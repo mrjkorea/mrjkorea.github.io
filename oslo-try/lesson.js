@@ -1,4 +1,5 @@
-/* Lesson 20 try page. Logic is pure so test/logic.test.mjs can run it. */
+/* Lesson 20 try page. Logic is pure so test/logic.test.mjs can run it.
+   Speech is one item at a time. A line is never queued or played straight through. */
 (function () {
   const FATHER_LINE = "For the O key, use your right ring finger.";
   const RESETS = 3;
@@ -18,13 +19,9 @@
   function sp() { return { t: "space" }; }
   function letter(ch, id, text) { return { t: "letter", ch: ch, id: id, text: text }; }
   function word(w, sh) { return { t: "word", w: w, sh: !!sh }; }
-  function phon(ch, url, text) { return { t: "phon", ch: ch, url: url, text: text }; }
 
   const J = letter("j", "letter-j", "the letter J");
   const D = letter("d", "letter-d", "the letter D");
-  const B = letter("b", "letter-b", "the letter B");
-  const W = letter("w", "letter-w", "the letter W");
-  const G = letter("g", "letter-g", "the letter G");
 
   const MEET = [
     [o()],
@@ -46,27 +43,6 @@
     [o(), sp(), word("hot"), sp(), word("not")],
     [word("hot"), sp(), word("dot"), sp(), word("jot")],
     [o(), sp(), word("dot"), sp(), word("hot")]
-  ];
-
-  const LISTEN = [
-    {
-      id: "A",
-      title: "Practice A. Lesson 3, Taiwan, Ting. Sound t.",
-      typed: "t ␣ fat ␣ t ␣ at ␣ tat",
-      line: [phon("t", PHON.t, "[t]"), sp(), word("fat"), sp(), phon("t", PHON.t, "[t]"), sp(), word("at"), sp(), word("tat")]
-    },
-    {
-      id: "B",
-      title: "Practice B. Lesson 20, Oslo, Otto. Short o. Same as Practice line 1.",
-      typed: "o ␣ hot ␣ j ␣ jot ␣ d ␣ dot ␣ not ␣ rot",
-      line: PRACTICE[0]
-    },
-    {
-      id: "C",
-      title: "Practice C. Lesson 35, Cook Islands, Brook. Short oo as in book.",
-      typed: "b ␣ book ␣ w ␣ wood ␣ g ␣ good ␣ look",
-      line: [B, sp(), word("book"), sp(), W, sp(), word("wood"), sp(), G, sp(), word("good"), sp(), word("look")]
-    }
   ];
 
   function pic(wordName, answer, file, placeholder) {
@@ -109,7 +85,6 @@
     if (tok.t === "os") return "o".repeat(tok.n);
     if (tok.t === "letter") return tok.ch;
     if (tok.t === "word") return tok.w;
-    if (tok.t === "phon") return tok.ch;
     return "";
   }
 
@@ -127,23 +102,48 @@
       } else if (tok.t === "letter") steps.push({ key: tok.ch, tok: tok, i: 0 });
       else if (tok.t === "word") {
         for (let i = 0; i < tok.w.length; i++) steps.push({ key: tok.w[i], tok: tok, i: i });
-      } else if (tok.t === "phon") steps.push({ key: tok.ch, tok: tok, i: 0 });
+      }
     });
     return steps;
   }
 
-  function spokenParts(line) {
-    const parts = [];
+  function partForToken(tok, index) {
+    if (tok.t === "space") return { kind: "harper", id: "space", text: "space" };
+    if (tok.t === "o" || tok.t === "os") return { kind: "phonetic", url: PHON.o, text: "[short o]" };
+    if (tok.t === "letter") return { kind: "harper", id: tok.id, text: tok.text };
+    if (tok.t === "word") return { kind: "harper", id: tok.w, text: tok.w };
+    return { kind: "none", text: "", index: index };
+  }
+
+  /* One spoken item is one isolated sound, one "space", one "the letter X", or one whole word.
+     A run of o's is one sound per key. A word is one clip, then its letters. */
+  function spokenItems(line) {
+    const items = [];
     line.forEach(function (tok) {
-      if (tok.t === "space") parts.push({ kind: "harper", id: "space", text: "space" });
-      else if (tok.t === "o") parts.push({ kind: "phonetic", url: PHON.o, text: "[short o]" });
-      else if (tok.t === "os") {
-        for (let i = 0; i < tok.n; i++) parts.push({ kind: "phonetic", url: PHON.o, text: "[short o]" });
-      } else if (tok.t === "letter") parts.push({ kind: "harper", id: tok.id, text: tok.text });
-      else if (tok.t === "word") parts.push({ kind: "harper", id: tok.w, text: tok.w });
-      else if (tok.t === "phon") parts.push({ kind: "phonetic", url: tok.url, text: tok.text });
+      if (tok.t === "os") {
+        for (let i = 0; i < tok.n; i++) items.push({ part: partForToken(tok, i), keys: 1 });
+      } else if (tok.t === "word") {
+        items.push({ part: partForToken(tok, 0), keys: tok.w.length });
+      } else {
+        items.push({ part: partForToken(tok, 0), keys: 1 });
+      }
     });
-    return parts;
+    return items;
+  }
+
+  function spokenParts(line) {
+    return spokenItems(line).map(function (item) { return item.part; });
+  }
+
+  function itemAtKey(line, keyIndex) {
+    const items = spokenItems(line);
+    let cursor = 0;
+    for (let i = 0; i < items.length; i++) {
+      const end = cursor + items[i].keys;
+      if (keyIndex < end) return { index: i, item: items[i], start: cursor, end: end };
+      cursor = end;
+    }
+    return null;
   }
 
   function soundForStep(step) {
@@ -151,7 +151,6 @@
     if (tok.t === "space") return { kind: "harper", id: "space", text: "space" };
     if (tok.t === "o" || tok.t === "os") return { kind: "phonetic", url: PHON.o, text: "[short o]" };
     if (tok.t === "letter") return { kind: "harper", id: tok.id, text: tok.text };
-    if (tok.t === "phon") return { kind: "phonetic", url: tok.url, text: tok.text };
     if (tok.t === "word") {
       if (tok.sh && step.i === 0) return { kind: "none", reason: "sh-wait", text: "s of sh" };
       if (tok.sh && step.i === 1) return { kind: "phonetic", url: PHON.sh, text: "[sh]" };
@@ -200,6 +199,20 @@
     return !!(stage.hidden && state.phase === "play" && !state.challenge.revealed);
   }
 
+  function currentSpeech(state) {
+    if (!state || state.phase !== "play") return null;
+    const stage = stageOf(state);
+    if (stage.kind === "picture") {
+      const picture = stage.pictures[state.itemIndex];
+      if (!picture) return null;
+      return { kind: "harper", id: picture.word, text: picture.word };
+    }
+    const line = stage.lines[state.itemIndex];
+    if (!line) return null;
+    const at = itemAtKey(line, state.keyIndex);
+    return at ? at.item.part : null;
+  }
+
   function applyKey(state, key) {
     if (!state || state.phase !== "play") return { state: state, effects: [] };
     const stage = stageOf(state);
@@ -224,13 +237,17 @@
     }
     const keyIndex = state.keyIndex + 1;
     if (keyIndex < steps.length) {
+      const before = itemAtKey(line, state.keyIndex);
+      const after = itemAtKey(line, keyIndex);
+      if (before && after && before.index !== after.index) effects.push({ type: "hear-item" });
+      effects.push({ type: "pose", boy: "type", drone: "hover" });
       return {
         state: Object.assign({}, state, { keyIndex: keyIndex, message: message, messageKind: messageKind }),
         effects: effects
       };
     }
     const completed = state.completed + 1;
-    effects.push({ type: "pose", boy: "happy", drone: "hover" });
+    effects.push({ type: "pose", boy: "happy", drone: "hurt" });
     if (state.itemIndex + 1 >= stage.lines.length) {
       return {
         state: Object.assign({}, state, {
@@ -243,7 +260,7 @@
         effects: effects
       };
     }
-    effects.push({ type: "hear-line" });
+    effects.push({ type: "hear-item" });
     return {
       state: Object.assign({}, state, {
         keyIndex: 0,
@@ -270,7 +287,7 @@
         effects: [
           { type: "shake" },
           { type: "pose", boy: "lose", drone: "angry" },
-          { type: "hear-line" }
+          { type: "hear-item" }
         ]
       };
     }
@@ -282,7 +299,7 @@
       };
       const message = ch.soft
         ? "Here is the exact line. A wrong key now waits until the right one."
-        : "Wrong key. Here is the exact line. Listen, then try again.";
+        : "Wrong key. Here is the exact line. Listen to this item, then try again.";
       return {
         state: Object.assign({}, state, {
           challenge: ch,
@@ -290,7 +307,11 @@
           message: message,
           messageKind: "bad"
         }),
-        effects: [{ type: "shake" }, { type: "replay-line" }]
+        effects: [
+          { type: "shake" },
+          { type: "pose", boy: "lose", drone: "angry" },
+          { type: "replay-item" }
+        ]
       };
     }
     return {
@@ -298,7 +319,11 @@
         message: "Wrong key. It waits. Press the right key.",
         messageKind: "bad"
       }),
-      effects: [{ type: "shake" }]
+      effects: [
+        { type: "shake" },
+        { type: "pose", boy: "lose", drone: "angry" },
+        { type: "replay-item" }
+      ]
     };
   }
 
@@ -311,11 +336,15 @@
       else if (key === "o") message = "Not o for this picture. Press Enter.";
       return {
         state: Object.assign({}, state, { message: message, messageKind: "bad" }),
-        effects: [{ type: "shake" }, { type: "replay-word" }]
+        effects: [
+          { type: "shake" },
+          { type: "pose", boy: "lose", drone: "angry" },
+          { type: "replay-item" }
+        ]
       };
     }
     const completed = state.completed + 1;
-    const effects = [{ type: "pose", boy: "happy", drone: "hover" }];
+    const effects = [{ type: "pose", boy: "happy", drone: "hurt" }];
     if (state.itemIndex + 1 >= stage.pictures.length) {
       return {
         state: Object.assign({}, state, {
@@ -327,7 +356,7 @@
         effects: effects
       };
     }
-    effects.push({ type: "hear-word" });
+    effects.push({ type: "hear-item" });
     return {
       state: Object.assign({}, state, {
         completed: completed,
@@ -355,12 +384,14 @@
     RESETS: RESETS,
     PHON: PHON,
     STAGES: STAGES,
-    LISTEN: LISTEN,
     PICTURES_BEGIN: PICTURES_BEGIN,
     PICTURES_END: PICTURES_END,
     lineSpec: lineSpec,
     flatten: flatten,
+    spokenItems: spokenItems,
     spokenParts: spokenParts,
+    itemAtKey: itemAtKey,
+    currentSpeech: currentSpeech,
     soundForStep: soundForStep,
     newState: newState,
     applyKey: applyKey,
@@ -422,6 +453,13 @@
       }
     }
 
+    function stopKey() {
+      if (keyAudio) {
+        keyAudio.pause();
+        keyAudio = null;
+      }
+    }
+
     function playUrl(url, which) {
       return new Promise(function (resolve) {
         if (!url || knownMissing(url)) {
@@ -452,36 +490,11 @@
       return lineHidden(state);
     }
 
-    function missingNote(parts, results) {
-      const missing = [];
-      parts.forEach(function (part, i) {
-        if (results[i] === "missing") missing.push(part);
-      });
-      if (!missing.length) return "";
-      if (hiddenNow()) return "Some Harper words are not recorded yet, so this listen is incomplete.";
-      const names = missing.map(function (part) {
-        if (part.kind === "harper") {
-          const clip = clipById(part.id);
-          return (clip ? clip.file : part.id) + ' ("' + part.text + '")';
-        }
-        return part.text;
-      });
-      return "Not recorded yet: " + names.join(", ") + ".";
-    }
-
-    async function playParts(parts) {
+    function playOne(part) {
       const token = ++lineToken;
-      const results = [];
-      for (let i = 0; i < parts.length; i++) {
-        if (token !== lineToken) return;
-        const part = parts[i];
-        if (part.kind !== "phonetic" && part.kind !== "harper") {
-          results.push("skip");
-          continue;
-        }
-        const url = urlForSound(part);
-        const result = await playUrl(url, "line");
-        results.push(result);
+      if (!part || (part.kind !== "phonetic" && part.kind !== "harper")) return;
+      const url = urlForSound(part);
+      playUrl(url, "line").then(function (result) {
         if (token !== lineToken) return;
         if (result === "blocked") {
           if (state.messageKind !== "bad") {
@@ -493,43 +506,30 @@
           }
           return;
         }
-      }
-      if (token !== lineToken) return;
-      if (state.messageKind === "bad") return;
-      const note = missingNote(parts, results);
-      const played = results.indexOf("ok") !== -1;
-      if (!played && results.length && results.every(function (r) { return r === "missing" || r === "skip"; })) {
-        state = Object.assign({}, state, {
-          message: hiddenNow()
-            ? "Harper recordings for this line are not in the folder yet."
-            : (note || "Those recordings are not in the folder yet."),
-          messageKind: "info"
-        });
-        render();
-        return;
-      }
-      if (note) {
-        state = Object.assign({}, state, { message: note, messageKind: "info" });
-        render();
-      }
-    }
-
-    function currentParts() {
-      const stage = stageOf(state);
-      if (stage.kind === "picture") {
-        const picture = stage.pictures[state.itemIndex];
-        return [{ kind: "harper", id: picture.word, text: picture.word }];
-      }
-      return spokenParts(stage.lines[state.itemIndex]);
+        if (result === "missing" && state.messageKind !== "bad") {
+          const name = part.kind === "harper"
+            ? ((clipById(part.id) ? clipById(part.id).file : part.id) + ' ("' + part.text + '")')
+            : part.text;
+          state = Object.assign({}, state, {
+            message: hiddenNow()
+              ? "That recording is not in the folder yet."
+              : "Not recorded yet: " + name + ".",
+            messageKind: "info"
+          });
+          render();
+        }
+      });
     }
 
     function hearCurrent() {
       stopLine();
-      playParts(currentParts());
+      const part = currentSpeech(state);
+      if (!part) return;
+      playOne(part);
     }
 
     function playKeySound(sound) {
-      if (!sound || (sound.kind !== "phonetic" && sound.kind !== "harper")) return;
+      if (!sound || (sound.kind !== "phonetic" && sound.kind !== "harper")) return null;
       const url = urlForSound(sound);
       if (!url || knownMissing(url)) {
         if (!hiddenNow() && sound.kind === "harper") {
@@ -539,10 +539,10 @@
             messageKind: "info"
           });
         }
-        return;
+        return null;
       }
-      if (keyAudio) keyAudio.pause();
-      playUrl(url, "key").then(function (result) {
+      stopKey();
+      return playUrl(url, "key").then(function (result) {
         if (result === "missing" && !hiddenNow()) {
           state = Object.assign({}, state, {
             message: 'No recording yet for "' + sound.text + '".',
@@ -550,6 +550,7 @@
           });
           render();
         }
+        return result;
       });
     }
 
@@ -566,18 +567,38 @@
     }
 
     function handleEffects(effects) {
+      const token = lineToken;
+      let hear = false;
+      let sound = null;
       effects.forEach(function (effect) {
         if (effect.type === "shake") shake = true;
         if (effect.type === "pose") setPose(effect.boy, effect.drone);
-        if (effect.type === "key-sound") playKeySound(effect.sound);
-        if (effect.type === "hear-line" || effect.type === "replay-line" || effect.type === "hear-word" || effect.type === "replay-word") {
-          hearCurrent();
-        }
+        if (effect.type === "key-sound") sound = effect.sound;
+        if (effect.type === "hear-item" || effect.type === "replay-item") hear = true;
+      });
+      const pending = sound ? playKeySound(sound) : null;
+      if (!hear) return;
+      if (!pending) {
+        hearCurrent();
+        return;
+      }
+      pending.then(function () {
+        if (token !== lineToken) return;
+        hearCurrent();
       });
     }
 
+    function wakeStage() {
+      const video = document.querySelector(".stage-video");
+      if (!video || !video.paused) return;
+      const started = video.play();
+      if (started && started.catch) started.catch(function () {});
+    }
+
     function press(key) {
+      wakeStage();
       stopLine();
+      stopKey();
       const out = applyKey(state, key);
       state = out.state;
       if (state.phase === "all-clear") pose = { boy: "win", drone: "hurt" };
@@ -586,7 +607,9 @@
     }
 
     function goStage(index) {
+      wakeStage();
       stopLine();
+      stopKey();
       state = newState(index);
       pose = { boy: "idle", drone: "hover" };
       render();
@@ -594,7 +617,9 @@
     }
 
     function goNext() {
+      wakeStage();
       stopLine();
+      stopKey();
       const wasLast = state.stageIndex >= STAGES.length - 1;
       state = nextStage(state);
       pose = wasLast ? { boy: "win", drone: "hurt" } : { boy: "idle", drone: "hover" };
@@ -604,19 +629,25 @@
 
     function renderLine(line, keyIndex, hidden) {
       if (hidden) {
-        return '<p class="prompt hidden-line">Listen, then type the whole line. The line stays hidden until a mistake.</p>';
+        return '<p class="prompt hidden-line">Listen, then type. One item at a time. The line stays hidden until a mistake.</p>';
       }
+      const steps = flatten(line);
+      const at = keyIndex < steps.length ? itemAtKey(line, keyIndex) : null;
       let html = '<p class="prompt" data-spec="' + esc(lineSpec(line)) + '">';
       let n = 0;
       line.forEach(function (tok) {
+        const count = tok.t === "os" ? tok.n : tok.t === "word" ? tok.w.length : 1;
+        const start = n;
+        const end = n + count;
+        const live = at && start < at.end && end > at.start ? " live" : "";
         if (tok.t === "space") {
           const cls = n < keyIndex ? "done" : n === keyIndex ? "now" : "";
-          html += '<span class="chip ' + cls + '">space</span>';
+          html += '<span class="chip ' + cls + live + '">space</span>';
           n += 1;
           return;
         }
         const chars = tokenText(tok);
-        html += '<span class="chunk">';
+        html += '<span class="chunk' + live + '">';
         for (let i = 0; i < chars.length; i++) {
           const cls = n < keyIndex ? "done" : n === keyIndex ? "now" : "";
           html += '<span class="ch ' + cls + '">' + esc(chars[i]) + "</span>";
@@ -650,40 +681,106 @@
       return html;
     }
 
+    function spriteSrc(who, name) {
+      return "sprites/" + who + "-stage-" + name + ".webp";
+    }
+
+    function setSrc(img, src) {
+      if (!img) return;
+      if (img.getAttribute("src") !== src) img.setAttribute("src", src);
+    }
+
+    function buildShell() {
+      app.innerHTML = ''
+        + '<div class="stage" id="stage">'
+        + '<div class="stage-art" aria-hidden="true"><div class="drift" id="drift"></div></div>'
+        + '<header class="top" id="top"></header>'
+        + '<div class="arena" id="arena"></div>'
+        + '<div class="cast" id="cast" aria-hidden="true">'
+        + '<img id="boy" class="sprite sprite-boy" alt="">'
+        + '<img id="drone" class="sprite sprite-drone" alt="">'
+        + '</div>'
+        + '<div class="hud" id="hud"></div>'
+        + '</div>';
+      const drift = document.getElementById("drift");
+      const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (!reduce) {
+        const video = document.createElement("video");
+        video.className = "stage-video";
+        video.muted = true;
+        video.defaultMuted = true;
+        video.loop = true;
+        video.autoplay = true;
+        video.playsInline = true;
+        video.setAttribute("playsinline", "");
+        video.poster = "stages/L20-oslo.webp";
+        video.src = "stages/L20-oslo-loop.mp4";
+        video.addEventListener("playing", function () { video.classList.add("is-on"); });
+        video.addEventListener("error", function () { video.remove(); });
+        drift.appendChild(video);
+        const started = video.play();
+        if (started && started.catch) started.catch(function () {});
+      }
+    }
+
     function render() {
       const stage = stageOf(state);
       const total = stage.kind === "picture" ? stage.pictures.length : stage.lines.length;
       const p = progressOf(state);
       const hidden = lineHidden(state);
-      let body = "";
-      body += '<p class="banner">Test only. Short o, sh, f, t, h, s, n, and r are phonetic recordings by margo_heston (Freesound, English Phonemes, 2013), license CC BY-NC 4.0. Fine for this test. Not cleared for the game.</p>';
-      body += "<header><p class=\"kicker\">Lesson 20 · Oslo, Norway · friend Otto</p>";
-      body += "<h1>Short o as in hot</h1></header>";
-      body += '<nav class="stages">';
-      STAGES.forEach(function (item, index) {
-        body += '<button type="button" class="stage' + (index === state.stageIndex ? " on" : "") + '" data-stage="' + index + '">' + esc(item.name) + "</button>";
-      });
-      body += "</nav>";
-
-      if (stage.id === "meet") {
-        body += '<p class="father">' + esc(FATHER_LINE) + ' <span>Shown as text. No father recording of this sentence was available.</span></p>';
-      }
+      const stageEl = document.getElementById("stage");
+      const top = document.getElementById("top");
+      const arena = document.getElementById("arena");
+      const hud = document.getElementById("hud");
+      if (!stageEl || !top || !arena || !hud) return;
 
       document.body.classList.toggle("picture-mode", stage.kind === "picture" && state.phase === "play");
-      app.dataset.phase = state.phase;
-      app.dataset.stage = stage.id;
-      app.dataset.hidden = hidden ? "yes" : "no";
-      app.dataset.progress = String(p);
-      app.dataset.item = String(state.itemIndex);
-      app.dataset.key = String(state.keyIndex);
-      const boySrc = "sprites/boy-" + pose.boy + ".webp";
-      const droneSrc = "sprites/drone-" + pose.drone + ".webp";
-      const track = '<div class="track' + (stage.kind === "picture" ? " slim" : "") + (shake ? " shake" : "") + '" style="--p:' + p + '">' +
-        '<img class="boy" src="' + boySrc + '" alt="">' +
-        '<img class="drone" src="' + droneSrc + '" alt="">' +
-        "</div>";
+      stageEl.dataset.phase = state.phase;
+      stageEl.dataset.stage = stage.id;
+      stageEl.dataset.hidden = hidden ? "yes" : "no";
+      stageEl.dataset.progress = String(p);
+      stageEl.dataset.item = String(state.itemIndex);
+      stageEl.dataset.key = String(state.keyIndex);
+      const speech = currentSpeech(state);
+      if (speech && !hidden) stageEl.dataset.speech = speech.text;
+      else delete stageEl.dataset.speech;
+      stageEl.style.setProperty("--p", String(p));
+      stageEl.classList.remove("shake");
+      if (shake) {
+        void stageEl.offsetWidth;
+        stageEl.classList.add("shake");
+      }
+
+      setSrc(document.getElementById("boy"), spriteSrc("boy", pose.boy));
+      setSrc(document.getElementById("drone"), spriteSrc("drone", pose.drone));
+
+      let topHtml = '<div class="titlebar"><p class="kicker">Lesson 20 · Oslo · Otto · short o as in hot</p></div>';
+      topHtml += '<nav class="stages">';
+      STAGES.forEach(function (item, index) {
+        topHtml += '<button type="button" class="stage-btn' + (index === state.stageIndex ? " on" : "") + '" data-stage="' + index + '">' + esc(item.name) + "</button>";
+      });
+      topHtml += "</nav>";
+      if (stage.id === "meet" && state.phase !== "all-clear") {
+        topHtml += '<p class="father">' + esc(FATHER_LINE) + ' <span>Shown as text. No father recording of this sentence was available.</span></p>';
+      }
+      top.innerHTML = topHtml;
+
+      let arenaHtml = "";
+      if (state.phase !== "all-clear" && stage.kind === "picture" && state.phase === "play") {
+        const picture = stage.pictures[state.itemIndex];
+        arenaHtml += '<div class="pic">';
+        arenaHtml += '<img src="' + esc(picture.file) + '" alt="' + esc(picture.word) + '">';
+        if (picture.placeholder) arenaHtml += '<p class="cap">Placeholder picture. The game had no picture for this word.</p>';
+        const wordUrl = "harper/" + (clipById(picture.word) ? clipById(picture.word).file : picture.word + ".mp3");
+        if (have[wordUrl] === false) {
+          arenaHtml += '<p class="cap">Harper file missing, so the word is written: ' + esc(picture.word) + "</p>";
+        }
+        arenaHtml += "</div>";
+      }
+      arena.innerHTML = arenaHtml;
+
       const where = '<p class="where">' + esc(stage.name) + " · " + Math.min(state.completed + (state.phase === "play" ? 1 : 0), total) + " of " + total + "</p>";
-      if (stage.kind !== "picture") body += track + where;
+      let body = "";
 
       if (state.phase === "all-clear") {
         body += '<p class="done">Lesson 20 is done. You can tap a stage name to try it again.</p>';
@@ -691,94 +788,69 @@
         const line = stage.lines[state.itemIndex];
         const steps = flatten(line);
         const nextKey = state.keyIndex < steps.length ? steps[state.keyIndex].key : "";
+        body += '<div class="linebox">';
+        body += where;
         body += renderLine(line, state.phase === "stage-clear" ? steps.length : state.keyIndex, hidden);
         if (stage.hidden && state.challenge.revealed && state.phase === "play") {
           const left = Math.max(0, RESETS - state.challenge.mistakeResets);
           body += '<p class="hint">The exact line is on screen. Full tries that start this line over: ' + left + " left.</p>";
         }
-        if (state.phase === "stage-clear") {
-          const nextName = state.stageIndex < STAGES.length - 1 ? STAGES[state.stageIndex + 1].name : "";
-          body += '<button type="button" class="next" id="next">' + (nextName ? "Next: " + esc(nextName) : "Finish") + "</button>";
-        } else {
-          const anyPlayable = spokenParts(line).some(function (part) {
-            const url = urlForSound(part);
-            return url && have[url] !== false;
-          });
-          if (anyPlayable) body += '<button type="button" class="hear" id="hear">Hear it again</button>';
-          else body += '<p class="hint">Harper recordings for this line are not in the folder yet. The line is on screen so you can still type it.</p>';
-          body += renderKeyboard(nextKey, !hidden && state.phase === "play");
-        }
-      } else {
-        const picture = stage.pictures[state.itemIndex];
-        body += where;
-        if (stage.ask === "begin") {
-          body += '<p class="ask">Hear the word. Do not type the word. If it begins with short o, press o. If it does not, press Enter.</p>';
-        } else {
-          body += '<p class="endnote">Short o does not end these words, so every answer is Enter.</p>';
-          body += '<p class="ask">Same pictures game. hot, pot, and dot are not used. They end with t.</p>';
-        }
-        body += '<div class="frame">';
-        body += '<img src="' + esc(picture.file) + '" alt="' + esc(picture.word) + '">';
-        if (picture.placeholder) body += '<p class="cap">Placeholder picture. The game had no picture for this word.</p>';
-        const wordUrl = "harper/" + (clipById(picture.word) ? clipById(picture.word).file : picture.word + ".mp3");
-        if (have[wordUrl] === false) {
-          body += '<p class="cap">Harper file missing, so the word is written: ' + esc(picture.word) + "</p>";
+        if (state.phase !== "stage-clear") {
+          const part = currentSpeech(state);
+          const url = part ? urlForSound(part) : "";
+          if (url && have[url] !== false) body += '<button type="button" class="hear" id="hear">Hear it again</button>';
+          else body += '<p class="hint">That recording is not in the folder yet. The line is on screen so you can still type it.</p>';
         }
         body += "</div>";
         if (state.phase === "stage-clear") {
           const nextName = state.stageIndex < STAGES.length - 1 ? STAGES[state.stageIndex + 1].name : "";
           body += '<button type="button" class="next" id="next">' + (nextName ? "Next: " + esc(nextName) : "Finish") + "</button>";
         } else {
-          if (have[wordUrl] !== false) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
-          body += '<div class="choices">';
-          body += '<button type="button" class="choice o" data-key="o">o</button>';
-          body += '<button type="button" class="choice enter" data-key="Enter">Enter</button>';
-          body += "</div>";
+          body += renderKeyboard(nextKey, !hidden && state.phase === "play");
         }
-        body += track;
+      } else if (state.phase === "stage-clear") {
+        const nextName = state.stageIndex < STAGES.length - 1 ? STAGES[state.stageIndex + 1].name : "";
+        body += '<button type="button" class="next" id="next">' + (nextName ? "Next: " + esc(nextName) : "Finish") + "</button>";
+      } else {
+        body += where;
+        const picture = stage.pictures[state.itemIndex];
+        if (stage.ask === "begin") {
+          body += '<p class="ask">Hear the word. Do not type the word. If it begins with short o, press o. If it does not, press Enter.</p>';
+        } else {
+          body += '<p class="endnote">Short o does not end these words, so every answer is Enter.</p>';
+          body += '<p class="ask">Hear the word. Do not type the word. hot, pot, and dot are not used. They end with t.</p>';
+        }
+        const wordUrl = "harper/" + (clipById(picture.word) ? clipById(picture.word).file : picture.word + ".mp3");
+        if (have[wordUrl] !== false) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
+        body += '<div class="choices">';
+        body += '<button type="button" class="choice o" data-key="o">o</button>';
+        body += '<button type="button" class="choice enter" data-key="Enter">Enter</button>';
+        body += "</div>";
       }
 
       if (state.message) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";
-      body += '<p class="manifest">Voice list: harper/manifest.json (' + esc(manifestSource) + "). Miss Harper only.</p>";
-
-      body += '<section class="listen"><h2>Hear three practice lines</h2>';
-      body += "<p>These are listen examples, not extra typing stages. A is lesson 3, B is lesson 20, C is lesson 35. Short a in fat, at, and tat is the apple sound. oo in book, wood, good, and look is the short oo of book.</p>";
-      LISTEN.forEach(function (item) {
-        const parts = spokenParts(item.line);
-        const spoken = parts.map(function (part) { return part.text; }).join(" ");
-        body += '<article class="ex"><h3>' + esc(item.title) + "</h3>";
-        body += "<p>Typed: " + esc(item.typed) + "</p>";
-        body += "<p>Spoken: " + esc(spoken) + "</p>";
-        body += '<button type="button" class="hear" data-listen="' + esc(item.id) + '">Hear this line</button></article>';
-      });
-      body += "</section>";
-
-      app.innerHTML = body;
+      body += '<p class="banner">Test only. Short o, sh, f, t, h, s, n, and r are phonetic recordings by margo_heston (Freesound, English Phonemes, 2013), license CC BY-NC 4.0. Fine for this test. Not cleared for the game.</p>';
+      body += '<p class="manifest">Voice list: harper/manifest.json (' + esc(manifestSource) + "). Miss Harper only. One item at a time.</p>";
+      hud.innerHTML = body;
+      stageEl.style.setProperty("--hud", hud.offsetHeight + "px");
       shake = false;
 
-      app.querySelectorAll("[data-stage]").forEach(function (button) {
+      app.querySelectorAll("button[data-stage]").forEach(function (button) {
         button.addEventListener("click", function () { goStage(Number(button.getAttribute("data-stage"))); });
       });
-      app.querySelectorAll("[data-key]").forEach(function (button) {
+      app.querySelectorAll("button[data-key]").forEach(function (button) {
         button.addEventListener("click", function () { press(button.getAttribute("data-key")); });
       });
       const next = document.getElementById("next");
       if (next) next.addEventListener("click", goNext);
       const hear = document.getElementById("hear");
-      if (hear) hear.addEventListener("click", hearCurrent);
-      app.querySelectorAll("[data-listen]").forEach(function (button) {
-        button.addEventListener("click", function () {
-          const id = button.getAttribute("data-listen");
-          const item = LISTEN.filter(function (row) { return row.id === id; })[0];
-          if (!item) return;
-          stopLine();
-          playParts(spokenParts(item.line));
-        });
-      });
+      if (hear) hear.addEventListener("click", function () { wakeStage(); hearCurrent(); });
     }
 
     document.addEventListener("keydown", function (event) {
       if (event.metaKey || event.ctrlKey || event.altKey || event.repeat) return;
+      const tag = event.target && event.target.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
       let key = "";
       if (event.key === "Enter") key = "Enter";
       else if (event.key === " ") key = " ";
@@ -820,6 +892,7 @@
       }
     }
 
+    buildShell();
     loadManifest().then(function (loaded) {
       manifest = loaded.data;
       manifestSource = loaded.source;

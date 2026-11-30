@@ -4,19 +4,40 @@ This folder is a test. It does not change the live game.
 How to open it
 Open oslo-try/index.html in a browser. On a phone, use the on-screen keys. On a computer, use the keyboard or the on-screen keys. There is no timer and no speed score.
 
+How it looks
+The page is the live game's Oslo typing stage. The still picture is stages/L20-oslo.webp. The moving picture is stages/L20-oslo-loop.mp4, played full-bleed, muted, and looping. If the moving picture cannot play, the still picture stays. The boy stands on the left, on the wooden floor. The drone stays on the right, over that same floor. A finished correct line, or a correct picture, moves the boy toward the drone. The boy goes back only in Meet the key.
+
+The stage picture, the loop, and the boy and drone sprites were copied from the live game's own Oslo stage and stage sprites. The originals were not edited. This page does not use Street Fighter characters or Read, Write and Type art.
+
 The five stages
-The stage names are Meet the key, Practice, Pictures begin, Pictures end, and Challenge. You can tap a name to jump to that stage. The boy stands on the left. The drone stays on the right. A finished correct line, or a correct picture, moves the boy toward the drone. The boy goes back only in Meet the key.
+The stage names are Meet the key, Practice, Pictures begin, Pictures end, and Challenge. You can tap a name to jump to that stage.
+
+How speech works
+The page never plays a whole line at once. It speaks only the item you are about to type, then it waits.
+
+Meet the key, Practice, and Challenge:
+- One isolated o is the phonetic short o (sounds/20-short-o.mp3). A row of o's is still one short o at a time. You type that o, and only then the next o is spoken.
+- Space is Miss Harper saying the word "space".
+- A lone j is Miss Harper saying "the letter J". A lone d is Miss Harper saying "the letter D".
+- A real word is Miss Harper saying that one word (hot, jot, dot, and the rest). You then type its letters. hot is h, o, t.
+- Hear it again replays only that current item.
+- After the item is typed correctly, the next item is spoken. The rest of the line is not queued.
+- Pressing a letter still plays that letter's sound when an approved phonetic recording exists. In shot, s then h is one /sh/ (sounds/18-sh.mp3) when h is pressed, not /s/ then /h/. j and d inside a word are not given their own clip.
+- A wrong key in Practice is not accepted and does not push the boy back. The current item may be spoken again. The rest of the line is not played as a prompt.
+- A wrong key in Meet the key sends the boy back to the start of Meet the key and speaks only the first item of line 1.
+- Challenge hides the line until a mistake, then shows the exact line. It does not play the rest of the line as a prompt. The current item may be spoken again. No timer.
+
+Pictures begin and Pictures end already speak one word. You never type the word. If it begins with short o, press o. If it does not, press Enter. Space is not the no key. Pictures end is Enter only. The page says: "Short o does not end these words, so every answer is Enter."
+
+At the start of Meet the key the page shows, as text: "For the O key, use your right ring finger." There is no father recording of that sentence, so it is text only. It is not the drone voice.
 
 Meet the key
-Only o and space. Each o plays sounds/20-short-o.mp3 (short o, as in hot, never "oh"). Each space plays Miss Harper saying the word "space" when harper/space.mp3 is present.
-The five lines are:
+Only o and space. The five lines are:
   o
   ooo space o
   o space o space o space o
   oo space oo space o
   o space space o space ooo
-A wrong key sends the boy back to the start of Meet the key and starts line 1 again. The wrong letter is not kept.
-At the start of this stage the page shows, as text: "For the O key, use your right ring finger." There is no father recording of that sentence, so it is text only. It is not the drone voice.
 
 Practice
 Five full lines. No pushback. A wrong key is not accepted. The boy stays. You press the right key when you are ready.
@@ -25,13 +46,10 @@ Five full lines. No pushback. A wrong key is not accepted. The boy stays. You pr
   hot space not space dot space jot space rot space nod space o
   o space shot space o space hot space not space dot space rot
   j space jot space d space dot space o space odd space off space on
-A lone o is the phonetic short o. A lone j is Miss Harper saying "the letter J". A lone d is Miss Harper saying "the letter D". A real word is Miss Harper saying that word. Space is the word "space".
-In shot, you type s then h then o then t. s and h together are one /sh/ sound (sounds/18-sh.mp3), played when h is pressed. It is not /s/ then /h/.
-Other letters inside words use phonetic recordings when that sound can stand alone: f, t, h, s, n, r, and short o. j and d cannot stand alone. Inside jot, dot, nod, and odd they are not given a separate clip and they are not called "jay" or "dee". You hear them inside the word when the line is spoken.
 There is no home-row lesson and no made-up two-letter items.
 
 Pictures begin
-The pictures are large. You hear the word. You never type the word. If the word begins with short o, press o. If it does not, press Enter. Space is not the no key.
+The pictures are large. You hear the word.
   ox o
   fish Enter
   otter o
@@ -40,19 +58,19 @@ The pictures are large. You hear the word. You never type the word. If the word 
   cat Enter
   on o
   dog Enter
-A wrong key is not accepted and the boy does not go back.
+A wrong key is not accepted and the boy does not go back. On a phone, o and Enter are on the screen.
 
 Pictures end
-Same two buttons. The question is whether the word ends with short o. It does not, for any word on this stage, so every answer is Enter. The page says: "Short o does not end these words, so every answer is Enter."
+Same two buttons. Every answer is Enter.
 The eight words are cat, fish, sun, dog, hat, net, leaf, and foot.
 hot, pot, and dot are not used. They end with t. No pictured word that truly ends with short o was found, so none was added.
 
 Challenge
-Shorter. Three lines. You see nothing at first. You hear the line, then type the whole line. No pushback. No timer.
+Shorter. Three lines. You see nothing at first. You hear one item, then you type it, then you hear the next item.
   o space hot space not
   hot space dot space jot
   o space dot space hot
-A wrong key shows the exact line at once, says it again, and lets you start that line over. That can happen three times (the first time, plus a couple more). After that the line stays up and a wrong key waits until the right one. The boy is not sent back.
+A wrong key shows the exact line at once and lets you start that line over. That can happen three times (the first time, plus a couple more). After that the line stays up and a wrong key waits until the right one. The boy is not sent back.
 
 Pictures that are real game art, copied here
 ox, fish, sun, octopus, hat, net, leaf, foot.
@@ -62,22 +80,7 @@ Placeholder pictures
 otter, cat, on, and dog. The game had no picture for those words. Each one is a large labeled drawing made for this test, marked PLACEHOLDER. on is a ball on a box, labeled ON, because that word is hard to draw.
 
 Sounds that are already in this folder
-Phonetic, copied from phonics-test/sounds (Source A, CC BY-NC 4.0, test only, not cleared for the game):
+Phonetic, copied from the sound check (Source A, CC BY-NC 4.0, test only, not cleared for the game):
   20-short-o.mp3, 18-sh.mp3, 01-f.mp3, 03-t.mp3, 06-h.mp3, 08-s.mp3, 12-n.mp3, 13-r.mp3
-Miss Harper clips are all in harper/. They are the trimmed, levelled takes. space.mp3, fat.mp3, and tat.mp3 replace the older take-1 copies. The source path recorded for each one is phonics-test/practice-lines/items/harper-<name>.mp3 (letter clips use harper-letter-j.mp3 and the same pattern). The page reads harper/manifest.json, and the same list is copied inside the page. Jay's ear still decides if jot is short o (not jote).
-AUDIO-NEEDED.txt says these Harper files are in the folder. None are still missing.
-The page checks each file with a HEAD request before the first play, so a file that is present is not called missing. The page does not invent speech and does not call Fish.
+Miss Harper clips are the ones this lesson speaks. They are listed in harper/manifest.json and in AUDIO-NEEDED.txt. The page reads harper/manifest.json, and the same list is copied inside the page. The page checks each file before the first play. The page does not invent speech and does not call Fish.
 Dolly is not used. Jay's voice is not used. The drone voice is not used for keys, letter names, or words.
-
-Hear three practice lines
-At the bottom of the page, for checking speech, not for typing:
-  A. Lesson 3: t space fat space t space at space tat
-     Spoken: [t] space fat space [t] space at space tat
-     [t] is sounds/03-t.mp3. a in those words is short a, as in apple.
-  B. Lesson 20: the first Practice line above.
-  C. Lesson 35: b space book space w space wood space g space good space look
-     Spoken with "the letter B", "the letter W", "the letter G", and the words.
-     oo in those words is short oo, as in book, not the oo in moon.
-
-Boy and drone
-Copied from the live game's sprites. The originals were not edited.
