@@ -1,284 +1,54 @@
-Operation Override — phonics sound check: SOURCES
-Built 2026-11-30 (KST). Letter sounds and joined phonetic files were not made with text-to-speech.
-Read, Write and Type disc audio was NOT used.
-Read the Miss Harper update below before the older Dolly notes. Dolly is no longer played.
+Operation Override — phonics sound check: what this folder still has
+30 Nov 2026. This page plays one item at a time. It does not play a whole line.
 
-===== UPDATE 30 Nov 2026 — Miss Harper (read this first) =====
-Keyboard voice for the spoken word "space" and for real three-letter words: Miss Harper.
-Fish reference_id: 736de7d32d7949469ba4664bce9f3f32
-Model header: s2.1-pro-free ONLY. No other model.
-Request: POST https://api.fish.audio/v1/tts
-JSON fields: text, reference_id, format "mp3".
-Jay's voice a79698cbbba6435d86ee335fbd999c41 was not used.
-Dolly Parton (reference_id 234e60f891c1414dabf5737c98190e1c) is not played. She has an accent.
-The old files in dolly/ are still on disk. index.html does not link them.
+Kept, because the buttons still use them:
 
-FISH
-Clips were recorded 30 Nov 2026 14:43 KST on Jay's Mac with ~/oo-audio-tmp/gen.py.
-Key read in memory from creds.py. Never printed. Every request used model header s2.1-pro-free (done-log model_sent). No 402.
-Voice 736de7d32d7949469ba4664bce9f3f32 only. Jay's voice not used. Dolly not used.
+Lesson 3 items
+  sounds/03-t.mp3
+  practice-lines/items/harper-space.mp3
+  practice-lines/items/harper-fat.mp3
+  practice-lines/items/harper-at.mp3
+  practice-lines/items/harper-tat.mp3
 
-RECORDED (harper/)
-Two takes each: space, fat, tat, aft, bat, and the line "fat space tat space aft".
-Take 1 is the main button. Take 2 is the second button.
-Computer speech-to-text is only a rough hint (weak on short clips):
-  space t1/t2: "Space."
-  fat t1: "Fat."   fat t2: heard nothing
-  tat t1: "TAT"    tat t2: wrong guess
-  aft t1: "aft."   aft t2: wrong guess
-  bat t1 and t2: heard as "that" / "That."  Jay must listen.
-  line t1: heard as "fat space, fat space aft" (middle word may not be clearly tat)
-  line t2: heard as "That's Space Tetspace Aft."
-Jay's ear decides.
+Lesson 20 items
+  sounds/20-short-o.mp3
+  practice-lines/items/harper-hot.mp3
+  practice-lines/items/harper-letter-j.mp3
+  practice-lines/items/harper-jot.mp3
+  practice-lines/items/harper-letter-d.mp3
+  practice-lines/items/harper-dot.mp3
+  practice-lines/items/harper-not.mp3
+  practice-lines/items/harper-rot.mp3
+  (space is the same harper-space.mp3 as lesson 3)
 
-b-from-bat
-File harper/harper-b-from-bat.mp3
-Cut from harper-bat-t1.mp3, kept 0.030-0.085 s only.
-Vowel (steady low spectral centroid) begins about 0.09 s. Final t burst is about 0.48-0.61 s.
-10 ms fade-out at the end of the cut, then loudnorm -18 LUFS. No pitch change, no time-stretch.
-The kept piece is about 0.055 s of audio. It may be too short to hear as a clear b. Jay must judge.
-It is not the letter name "bee", and the "at" was not kept.
+Lesson 35 items
+  practice-lines/items/harper-letter-b.mp3
+  practice-lines/items/harper-book.mp3
+  practice-lines/items/harper-letter-w.mp3
+  practice-lines/items/harper-wood.mp3
+  practice-lines/items/harper-letter-g.mp3
+  practice-lines/items/harper-good.mp3
+  practice-lines/items/harper-look.mp3
+  (space is the same harper-space.mp3)
 
+Source A phonetic files that remain
+Recorder: margo_heston, Freesound pack "English Phonemes" (2013).
+License: CC BY-NC 4.0. Fine for this test. Not cleared for the game.
+  sounds/03-t.mp3        Freesound 193273  https://freesound.org/people/margo_heston/sounds/193273/
+  sounds/20-short-o.mp3  Freesound 193264  https://freesound.org/people/margo_heston/sounds/193264/
+    The recorder calls 193264 a "dark a". On this page it is the short o of hot. Jay still confirms that by ear.
 
-PAGE
-Isolated f, short a, and t stay the approved phonetic recordings:
-  sounds/01-f.mp3, sounds/02-short-a.mp3, sounds/03-t.mp3.
-The phonetic "fat" beside Harper "fat" take 1 is the existing join combos/L3-fat.mp3 (f + short a + t).
-Two-letter blends (fa, af, ta, at, afa, and the rest of that kind) are not shown.
-Same-letter repeats (ff, fff, aa, aaa, tt) are still linked. They are one sound repeated, not a blend.
-Combo files that include Dolly saying "space" are not linked.
-Source A (margo_heston) stays CC BY-NC 4.0. That set is not cleared for the game.
+Miss Harper
+Voice reference_id 736de7d32d7949469ba4664bce9f3f32.
+Model s2.1-pro-free only.
+Recorded on Jay's Mac. Jay's voice was not used. Dolly is not used.
+Jay's ear still decides if jot is short o (not jote), and if book, wood, good, and look use the short oo of book.
 
-HOW EACH SOUND WAS CHECKED (honest note)
-I (Grok Bot) cannot listen with human ears. Each file was checked by machine:
- - waveform energy over time (to see one sound vs. sound+vowel or vowel+sound+vowel),
- - voicing / pitch tracking (an f, s, t, k, p, h must have NO voiced vowel in it),
- - vowel formants F1/F2 (apple-a must be a low FRONT vowel, steady, not gliding like "ay"),
- - speech-recognition as a hint only (it never heard "eff", "ay" or "tee"; it heard the short a as "ah" and
-   the t-a-t join as "TAT"; it is unreliable on single sounds).
-"What it sounds like" below = what those checks show. Jay's ear is the final check.
-
-===== SOURCE A (main set, one female voice) =====
-Recorder: margo_heston, Freesound pack "English Phonemes" (pack 12249), uploaded 2013.
-License: CC BY-NC 4.0 (Freesound page). NON-COMMERCIAL ONLY. Fine for this test page.
-  Using these inside the game/academy needs Jay's OK and ideally the recorder's permission.
-Downloaded: Freesound HQ preview mp3 (https://cdn.freesound.org/previews/193/<id>_3597275-hq.mp3).
-Processing: trimmed to the sound, light noise reduction (afftdn), 70 Hz high-pass, 12 ms fade-in,
-  short fade-out, loudness-normalised (loudnorm -18 LUFS). No time-stretch, no pitch change.
-
-file                 | Freesound id / name | recorder's label            | machine check
-01-f.mp3             | 193270 Ff.wav       | (f)                         | 0.46 s sustained voiceless fff, no vowel at all. TRUE isolated /f/.
-02-short-a.mp3       | 193265 Aah.wav      | "Short a"                   | steady low front vowel (F1~1000, F2~1780 Hz, female); no glide, so not "ay"; lower than her short e, fronter than her "dark a". Judged /ae/ (apple). 
-03-t.mp3             | 193273 Tt.wav       | (t)                         | 0.08 s voiceless burst + short puff, no voicing, no vowel. TRUE isolated /t/ (no "tee", no "tuh").
-04-c-k.mp3           | 193283 K.wav        | "aspirated k sound"         | voiceless burst, no vowel. True /k/.
-05-j.mp3             | 193276 Jj.wav       | (j)                         | affricate with ~0.1 s voicing at the end; may have a tiny "uh". Uncertain.
-06-h.mp3             | 193278 Hh.wav       | (h)                         | breath only, no vowel. True /h/.
-07-short-i.mp3       | 193277 Ih.wav       | "short i sound"             | steady high-front vowel. /I/.
-08-s.mp3             | 193272 Ss.wav       | (s)                         | sustained hiss, no vowel. True /s/.
-10-th.mp3            | 193320 Th.wav       | "th as in thanks"           | voiceless fricative; noisy recording. /th/.
-11-d.mp3             | 193268 D.wav        | "d phoneme"                 | short voiced burst (~0.08 s voicing); may carry a tiny "uh". Uncertain.
-12-n.mp3             | 193280 Nn.wav       | (n)                         | sustained nasal. /n/.
-13-r.mp3             | 193275 Rr.wav       | (r)                         | sustained r. /r/.
-14-short-e.mp3       | 193266 Eh.wav       | "Short e sound"             | steady mid-front vowel. /E/.
-15-long-e.mp3        | 193267 Ee.wav       | (ee)                        | /i:/.
-16-long-a.mp3        | 193262 Ay.wav       | "Long a"                    | gliding vowel (F2 rises). /eI/.
-17-long-i.mp3        | 193269 Aye.wav      | "Long i sound"              | /aI/.
-18-sh.mp3            | 193312 Shh.wav      | (sh)                        | sustained, no vowel. /S/.
-19-ch.mp3            | 193305 Ch.wav       | (ch)                        | voiceless affricate, no vowel. /tS/.
-20-short-o.mp3       | 193264 Ahh.wav      | "dark a sound"              | low back vowel (American "hot"). /A/. Jay to confirm it matches "hot".
-21-long-o.mp3        | 193285 Ohh.wav      | "long o sound"              | /oU/.
-22-l.mp3             | 193282 Ll.wav       | (l)                         | sustained l. /l/.
-23-p.mp3             | 193284 Pp.wav       | (p)                         | voiceless burst, no vowel. True /p/.
-24-short-u.mp3       | 193318 Uh.wav       | "uh as in 'Uhhh, no.'"      | /V/.
-25-g.mp3             | 193279 G.wav        | "hard g sound"              | voiced ~0.2 s with vowel-like resonance: probably "guh". Uncertain.
-26-long-u.mp3        | 193271 Ewe.wav      | "A Liquid u"                | /ju:/.
-27-m.mp3             | 193281 Mm.wav       | (m)                         | sustained hum. /m/.
-29-w.mp3             | 193326 Wuh.wav      | (wuh)                       | glide ending in a short vowel ("wuh"). Uncertain.
-30-wh.mp3            | 193311 Hw.wav       | (hw)                        | breathy w. /hw/.
-31-v.mp3             | 193322 Vvv.wav      | (v)                         | sustained voiced fricative. /v/.
-32-qu.mp3            | 193274 Qu.wav       | "Liquid qu sound"           | kw + short vowel. Uncertain.
-33-y.mp3             | 193324 Yyuh.wav     | (yyuh)                      | glide ending in short vowel ("yuh"). Uncertain.
-34-z.mp3             | 193321 Zzz.wav      | (z)                         | sustained buzz. /z/.
-35-short-oo.mp3      | 193319 oo.wav       | "oo as in book"             | /U/.
-36-long-oo.mp3       | 193309 Ooo.wav      | "ooo as in cool"            | /u:/.
-37-aw.mp3            | 193306 Au.wav       | "au as in tall"             | /O/.
-38-ou.mp3            | 193308 Oww.wav      | "oww as in ouch"            | /aU/.
-39-ng.mp3            | 193310 Nng.wav      | (ng)                        | sustained ng. /N/.
-40-x.mp3             | 193323 kss.wav      | "kss as in box"             | k + s, no vowel. /ks/.
-Page URL for each: https://freesound.org/people/margo_heston/sounds/<id>/
-
-===== SOURCE B (free-license alternatives) =====
-01B-f.mp3  Nixinova, Wikimedia Commons "File:Voiceless labio-dental fricative.ogg", CC0.
-   https://commons.wikimedia.org/wiki/File:Voiceless_labio-dental_fricative.ogg
-   The file itself is "fa ... afa". I used ONLY 0.04-0.225 s: the fff before his first vowel starts
-   (voicing begins at 0.240 s). Machine check: voiceless, no vowel. The "afa" part was NOT used.
-02B-short-a.mp3  Denelson83 (recorded for Wikipedia's IPA pages), uploaded by Yann,
-   "File:Near-open front unrounded vowel.ogg", CC BY-SA 3.0.
-   https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg
-   Machine check: steady vowel, male, F1~680 F2~1750 Hz = textbook /ae/ (Peterson & Barney 660/1720). No glide.
-
-===== REJECTED =====
-- Karmosin (= Peter Isotalo) "Voiceless labiodental fricative.ogg", "Voiceless alveolar plosive.ogg": [afa]/[ata] (vowel-consonant-vowel). Rejected.
-- Joni "Voiceless alveolar stop.ogg", "Aspirated voiceless alveolar stop.ogg": [ata]. Rejected.
-- RoachPeter "PR-voiceless labiodental fricative.ogg" (CC BY-SA 4.0): "fa ... afa"; usable only as a cut; Nixinova CC0 cut chosen instead.
-- XxXsuperprobablymanXxX "Near open front unrounded vowel.ogg": F1~1000 F2~1500 with a female voice = more like "ah", not apple a. Rejected.
-- Shouai "Near-open frontal unrounded vowel (ae).ogg": uploader calls it "my approximation", very short. Not used.
-- Dvortygirl En-us-fat / En-us-tap word cuts: vowel only 0.11 s and the f onset very faint; too short to judge. Not used.
-- International Phonetic Association chart audio: not used this round.
-- No letter-name recordings used.
-
-===== COMBINATIONS (combos/) =====
-Made ONLY by joining Source A files 01-f, 02-short-a, 03-t (ffmpeg concat, 60 ms gap; "-slow" = 450 ms gap),
-then loudnorm. "space" in a line = Dolly Parton's "space" clip. No TTS for any letter.
-L1: f ff fff  f_f  fff_f  f_f_f_f
-L2: a aa aaa fa af faf afa fa_af
-L3: t tt at ta tat fat aft taf fat_at_tat      ( _ = space key )
-30 Nov 2026: index.html no longer links two-letter blends (fa, af, ta, at, afa, and the rest of that kind)
-or any combo that contains Dolly's "space". Files were not deleted.
-Still linked: isolated f, a, t; same-letter repeats ff, fff, aa, aaa, tt;
-and the real three-letter joins tat, fat, aft (plus their slow versions).
-
-===== DOLLY PARTON / OLD KEYBOARD VOICE (dolly/) — RETIRED, NOT PLAYED =====
-Retired 30 Nov 2026. Accent. index.html does not link these files. Left on disk.
-Fish Audio, reference_id 234e60f891c1414dabf5737c98190e1c, model header s2.1-pro-free only,
-generated on Jay's Mac with the existing gen.py (key never printed). Real words only:
-space, fan, fish, fat, at, tat, ant, apple, "Fat. At. Tat." ; take 2 (lowercase, no full stop) for fan, fat, tat, at, ant.
-Speech-recognition hint: space, fish, apple, "fat at tat" recognised correctly. Single words fan/fat/tat/at/ant
-were mis-heard by the recogniser (it is weak on one-word clips) — Jay must listen to these.
-
-===== UPDATE 30 Nov 2026 ~15:00 KST — b and wh, new tries (folder tries-b-wh/) =====
-Why: Jay said b and wh still do not work. Two methods: (1) downloaded recordings from a different place, (2) Miss Harper says a real word, then only the opening is kept.
-No letter names were recorded or used. No two-letter blends. Old files (sounds/30-wh.mp3, sounds/29-w.mp3, harper/harper-b-from-bat.mp3) kept and still linked lower on the page.
-
-FISH (Miss Harper)
-Voice reference_id 736de7d32d7949469ba4664bce9f3f32 only. Model header s2.1-pro-free only (done-log model_sent column). No 402.
-Recorded 30 Nov 2026 14:55-14:57 KST on Jay's Mac with ~/oo-audio-tmp/gen.py (key read in memory via creds.py, never printed). Jay's voice and Dolly not used.
-Text sent, two takes each: take 1 = capitalised with full stop (e.g. 'Ball.'), take 2 = lowercase, no stop (e.g. 'ball').
-Words: bat bit bus bag bed big box ball bob ; whale white wheel what. (26 requests, all ok.)
-Speech-to-text hint (faster-whisper small.en / medium.en; weak on one-word clips):
-  bat t1/t2 -> 'That' (both models); bit t1 -> 'There', bit t2 -> 'I had'/'And'; bus t1 -> 'BASS', bus t2 -> 'Us'; bed -> 'Bad'.
-  => bat, bit, bus, bed NOT used for cuts (the full word may not sound like the word). Files kept only on the Mac (~/oo-audio-tmp/tries-b-wh/out, out2).
-  big t1/t2 -> 'Big' (both); box -> 'Box'; bob t1 -> 'Bob'; ball t2 -> 'ball' (both); bag t2 -> 'bag'.
-  whale t1/t2 -> 'whale'; white -> 'white'; wheel -> 'wheel'; what -> 'What?'. Wheel was not cut (whale/white/what were enough).
-Acoustic check (5 ms frames: loudness, spectral centroid, voicing; 2 ms high-band >2 kHz for pops):
-  Harper's ball/bob/bag/bat t1 start with a voiced hum with closed lips (low centroid ~500-650 Hz), then a lip pop (high-band burst), then the vowel.
-  ball t2: hum 0.045-0.160, pop ~0.164-0.176, vowel from ~0.177.  bob t1: hum 0.045-0.124, short closure, pop ~0.138-0.148, vowel ~0.150.
-  big t1: no hum, pop/release 0.048-0.076, vowel from ~0.078.
-  whale t2: rounded w (centroid 480-600 Hz, voiced) 0.045-~0.190, vowel rise after ~0.195. No breathy noise: plain American w.
-  whale t1: soft breath (unvoiced) ~0.045-0.090, then w to ~0.185.  what t1: breathy onset 0.04-0.14 (low voicing), w 0.14-~0.20, vowel after.
-  white t1: w 0.055-0.150, vowel rising after ~0.150.
-Speech-to-text on the cut clips only produced 'You' / 'Okay' / 'Oh' / nothing: useless for clips this short. Jay must listen.
-
-DOWNLOADS
-  A) https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg  (file https://upload.wikimedia.org/wikipedia/commons/2/2c/Voiced_bilabial_plosive.ogg)
-     Recorded by Peter Isotalo. GFDL, relicensed; Commons lists CC BY-SA 3.0. Contents: 'ba, aba'. Only the first 'ba' was cut.
-     Faint voicing ~0.15-0.188, pop 0.188-0.205, vowel from ~0.206.
-  B) https://commons.wikimedia.org/wiki/File:Voiceless_labio-velar_fricative.ogg  (file .../a/a7/Voiceless_labio-velar_fricative.ogg)
-     Recorded by Peter Isotalo. CC BY-SA 3.0 (GFDL relicensed). Contents: breathy wh + a, then a + breathy wh + a. First one cut.
-     Breath (unvoiced, centroid ~2 kHz) 0.195-0.412, voice starts ~0.415.
-  C) https://commons.wikimedia.org/wiki/File:Voiceless_labial-velar_approximant.wav  (file .../8/81/Voiceless_labial-velar_approximant.wav)
-     Recorded by Eshaan011, 2024-03-03. CC0. Contents: breathy wh + vowel, a + wh + vowel. Breath very faint 0.43-0.52, voice from ~0.52.
-  Looked at but NOT used: https://commons.wikimedia.org/wiki/File:Voiced_Bilabial_Plosive_Pronunciation_Guide.wav (2.lili34, labelled CC0).
-     It is 10 s of spoken explanation, then 'ba, aba' whose waveform matches Peter Isotalo's file A (correlation 0.996 over 0.45 s), so the CC0 label is doubtful. Not used.
-  Not used: Voiced_labio-velar_approximant.ogg (Isotalo, 'wa awa') — Harper's whale covers plain w.
-
-CUTS (tries-b-wh/). Each: start-end in the source, 8 ms fade-out at the cut end (3 ms fade-in where the cut starts mid-sound),
-gain only (active part ~-18 dBFS RMS, peak capped at -1 dBFS), 0.12 s silence before and 0.15 s after. No time-stretch, no pitch change. mp3 128k.
-  b-ball-pop-short.mp3  <- Harper harper-ball-t2.mp3  kept 0.150-0.176 s (26 ms)  gain +23.2 dB
-  b-ball-hum-pop.mp3  <- Harper harper-ball-t2.mp3  kept 0.045-0.176 s (131 ms)  gain +11.7 dB
-  b-ball-hum-pop-longer.mp3  <- Harper harper-ball-t2.mp3  kept 0.045-0.186 s (141 ms)  gain +11.8 dB
-  b-big-short.mp3  <- Harper harper-big-t1.mp3  kept 0.044-0.076 s (32 ms)  gain +29.7 dB
-  b-big-longer.mp3  <- Harper harper-big-t1.mp3  kept 0.044-0.088 s (44 ms)  gain +19.1 dB
-  b-bob-hum-pop.mp3  <- Harper harper-bob-t1.mp3  kept 0.040-0.149 s (109 ms)  gain +17.3 dB
-  b-dl-isotalo-short.mp3  <- download Voiced_bilabial_plosive.ogg  kept 0.180-0.206 s (26 ms)  gain +36.8 dB
-  b-dl-isotalo-longer.mp3  <- download Voiced_bilabial_plosive.ogg  kept 0.150-0.214 s (64 ms)  gain +21.6 dB (peak-capped)
-  wh-whale-w.mp3  <- Harper harper-whale-t2.mp3  kept 0.035-0.190 s (155 ms)  gain +6.7 dB
-  wh-whale-w-longer.mp3  <- Harper harper-whale-t2.mp3  kept 0.035-0.210 s (175 ms)  gain +6.4 dB
-  wh-what-breath.mp3  <- Harper harper-what-t1.mp3  kept 0.035-0.145 s (110 ms)  gain +18.3 dB
-  wh-what-breath-w.mp3  <- Harper harper-what-t1.mp3  kept 0.035-0.200 s (165 ms)  gain +16.4 dB
-  wh-whale-t1-breath-w.mp3  <- Harper harper-whale-t1.mp3  kept 0.040-0.190 s (150 ms)  gain +18.4 dB
-  wh-white-w.mp3  <- Harper harper-white-t1.mp3  kept 0.050-0.150 s (100 ms)  gain +11.0 dB
-  wh-dl-isotalo-breath.mp3  <- download Voiceless_labio-velar_fricative.ogg  kept 0.190-0.412 s (222 ms)  gain +19.6 dB
-  wh-dl-isotalo-breath-w.mp3  <- download Voiceless_labio-velar_fricative.ogg  kept 0.190-0.445 s (255 ms)  gain +13.0 dB (peak-capped)
-  wh-dl-eshaan-breath.mp3  <- download Voiceless_labial-velar_approximant.wav  kept 0.430-0.520 s (90 ms)  gain +32.7 dB
-Full-word buttons: harper-ball-t2, harper-big-t1, harper-bob-t1, harper-whale-t1, harper-whale-t2, harper-what-t1, harper-white-t1 (loudnorm -18 LUFS),
-  dl-isotalo-b-full, dl-isotalo-wh-full, dl-eshaan-wh-full (whole downloaded files, loudnorm -18 LUFS).
-Licence summary: Harper = same Fish TTS status as the other Harper clips. Isotalo = CC BY-SA 3.0 (free; game use needs a credit line and share-alike on that file).
-  Eshaan011 = CC0 (free for anything). None of these is the CC BY-NC set.
-Short cuts (pop only, ~26-32 ms) may be too short to hear as b. 'a little longer' ones include about 10 ms of the vowel start. Jay's ear decides.
-
-===== UPDATE 30 Nov 2026 ~15:45 KST — Three Practice lines (folder practice-lines/) =====
-What: one Practice line each from Lesson 3 (Taiwan), Lesson 20 (Oslo), Lesson 35 (Cook Islands), from /workspace/oo-oslo-try/SPEC.md. Typed lines not changed.
-  A  typed: t ␣ fat ␣ t ␣ at ␣ tat
-     spoken: [t phonetic] space fat space [t phonetic] space at space tat
-  B  typed: o ␣ hot ␣ j ␣ jot ␣ d ␣ dot ␣ not ␣ rot
-     spoken: [short o phonetic] space hot space "the letter J" space jot space "the letter D" space dot space not space rot
-  C  typed: b ␣ book ␣ w ␣ wood ␣ g ␣ good ␣ look
-     spoken: "the letter B" space book space "the letter W" space wood space "the letter G" space good space look
-Rule: a lone letter that can be said alone (t, short o) = phonetic recording; a lone b/d/g/j/w = Miss Harper "the letter X"; space = Miss Harper "space"; real words = Miss Harper word.
-
-FISH (Miss Harper). Voice reference_id 736de7d32d7949469ba4664bce9f3f32 only. Model header s2.1-pro-free only (done-log model_sent column = s2.1-pro-free for all 78 requests). No 402. No failures.
-Recorded 30 Nov 2026 15:35-15:38 KST on Jay's Mac with ~/oo-audio-tmp/gen.py (key read in memory via creds.py, never printed). Jay's voice, Dolly and HAL not used.
-Texts, two takes each: take 1 = capitalised with full stop ('Hot.', 'The letter J.'), take 2 = lowercase no stop ('hot', 'the letter J').
-  Words: fat at tat hot jot dot not rot book wood good look nod shot odd off on ox otter octopus fish sun cat dog hat net leaf foot space
-  Phrases: "The letter J/D/B/W/G."
-Extra takes 3 and 4 for words whose first two takes looked doubtful: take 3 = 'Look!' style, take 4 = 'look.' style, for look, rot, hot, leaf, at.
-Speech-to-text hint (faster-whisper small.en / medium.en; only a hint, Jay's ear decides):
-  look t1/t2 -> 'Luck' (both models) => NOT used. look t3 'Look!', t4 'Look.' -> used t4.
-  rot t1 -> 'Right'/'Rat', t2 -> 'You'/'Rot' => NOT used. rot t3 -> 'RAT'/'rat' => NOT used. rot t4 -> 'ROT'/'Rot.' => used.
-  hot t1/t2 -> 'Hat' (small) / 'Hot' (medium); hot t3 -> 'Hot!'/'Hot.' => used t3.
-  leaf t1/t2 -> 'Leave' => not used; leaf t3 -> 'LEAF'/'Leaf.' => used t3.
-  at t1 'at'/'', t2 'hats'/'', t3 'Hats'/"That's" => not used; at t4 'At'/'At' => used t4.
-  book t2 -> 'Buck'/'you' => not used; book t1 'book.'/'Book.' => used.
-  wood t1 'What?'/'Wood.', t2 'Wood.'/'' => used t1 (in the whole line small.en heard it as 'word'; listen).
-  dot t2 -> 'da'/'Done' (not used). odd t2 -> 'Ad'/'Add' (not used). net t1 -> 'nah'/'Nope' (not used). otter t2 med 'Anna' (not used).
-  letter-b t2 -> 'Let it be.' (not used). All other chosen takes were heard as the right word by at least one model.
-  jot: both takes heard as 'Jot'. Speech-to-text cannot tell short o from long o; Jay please check it is not 'jote'.
-  book/wood/good/look: heard as book/wood/good/look; it cannot prove short oo vs moon oo. Jay please check.
-Chosen takes: fat t2, at t4, tat t1, hot t3, jot t1, dot t1, not t1, rot t4, book t1, wood t1, good t1, look t4, nod t1, shot t1, odd t1, off t1,
-  on t1, ox t1, otter t1, octopus t2, fish t1, sun t1, cat t2, dog t1, hat t1, net t2, leaf t3, foot t2, letter J/D/B/W/G t1.
-  space = the existing harper/harper-space-t1.mp3 (the one already on this page), trimmed and levelled.
-Item clips (practice-lines/items/): silence trimmed (5 ms frames, kept from 30 ms before the first frame within 40 dB of the peak to 60 ms after the last),
-  gain only to about -18 dBFS RMS on the active part, peak capped at -1 dBFS, 3 ms fade-in, 8 ms fade-out. No time-stretch, no pitch change. mp3 128k mono 44.1 kHz.
-  items/harper-fat.mp3             <- harper-fat-t2.mp3 kept 0.025-0.683 s, gain +3.4 dB
-  items/harper-at.mp3              <- harper-at-t4.mp3 kept 0.020-0.549 s, gain +5.2 dB
-  items/harper-tat.mp3             <- harper-tat-t1.mp3 kept 0.025-0.579 s, gain +2.6 dB
-  items/harper-hot.mp3             <- harper-hot-t3.mp3 kept 0.020-0.705 s, gain +4.7 dB
-  items/harper-jot.mp3             <- harper-jot-t1.mp3 kept 0.020-0.862 s, gain +4.7 dB
-  items/harper-dot.mp3             <- harper-dot-t1.mp3 kept 0.035-0.705 s, gain +4.4 dB
-  items/harper-not.mp3             <- harper-not-t1.mp3 kept 0.020-0.862 s, gain +4.7 dB
-  items/harper-rot.mp3             <- harper-rot-t4.mp3 kept 0.020-0.873 s, gain +3.9 dB
-  items/harper-book.mp3            <- harper-book-t1.mp3 kept 0.020-0.668 s, gain +3.4 dB
-  items/harper-wood.mp3            <- harper-wood-t1.mp3 kept 0.020-0.678 s, gain +4.0 dB
-  items/harper-good.mp3            <- harper-good-t1.mp3 kept 0.020-0.888 s, gain +5.4 dB
-  items/harper-look.mp3            <- harper-look-t4.mp3 kept 0.025-0.678 s, gain +3.7 dB
-  items/harper-nod.mp3             <- harper-nod-t1.mp3 kept 0.020-0.818 s, gain +2.8 dB
-  items/harper-shot.mp3            <- harper-shot-t1.mp3 kept 0.025-0.627 s, gain +2.0 dB
-  items/harper-odd.mp3             <- harper-odd-t1.mp3 kept 0.020-0.723 s, gain +2.6 dB
-  items/harper-off.mp3             <- harper-off-t1.mp3 kept 0.055-0.888 s, gain +4.3 dB
-  items/harper-on.mp3              <- harper-on-t1.mp3 kept 0.020-0.705 s, gain +4.4 dB
-  items/harper-ox.mp3              <- harper-ox-t1.mp3 kept 0.020-0.862 s, gain +4.1 dB
-  items/harper-otter.mp3           <- harper-otter-t1.mp3 kept 0.020-0.888 s, gain +4.2 dB
-  items/harper-octopus.mp3         <- harper-octopus-t2.mp3 kept 0.020-1.088 s, gain +4.6 dB
-  items/harper-fish.mp3            <- harper-fish-t1.mp3 kept 0.020-0.738 s, gain +2.1 dB
-  items/harper-sun.mp3             <- harper-sun-t1.mp3 kept 0.020-0.705 s, gain +2.8 dB
-  items/harper-cat.mp3             <- harper-cat-t2.mp3 kept 0.020-0.888 s, gain +5.1 dB
-  items/harper-dog.mp3             <- harper-dog-t1.mp3 kept 0.020-0.858 s, gain +4.2 dB
-  items/harper-hat.mp3             <- harper-hat-t1.mp3 kept 0.020-0.624 s, gain +3.4 dB
-  items/harper-net.mp3             <- harper-net-t2.mp3 kept 0.020-0.708 s, gain +3.7 dB
-  items/harper-leaf.mp3            <- harper-leaf-t3.mp3 kept 0.020-0.862 s, gain +3.0 dB
-  items/harper-foot.mp3            <- harper-foot-t2.mp3 kept 0.030-0.688 s, gain +2.1 dB
-  items/harper-letter-j.mp3        <- harper-letter-j-t1.mp3 kept 0.020-1.162 s, gain +3.6 dB
-  items/harper-letter-d.mp3        <- harper-letter-d-t1.mp3 kept 0.020-0.978 s, gain +1.9 dB
-  items/harper-letter-b.mp3        <- harper-letter-b-t1.mp3 kept 0.025-1.048 s, gain +1.8 dB
-  items/harper-letter-w.mp3        <- harper-letter-w-t1.mp3 kept 0.020-1.187 s, gain +3.5 dB
-  items/harper-letter-g.mp3        <- harper-letter-g-t1.mp3 kept 0.025-0.953 s, gain +3.5 dB
-  items/harper-space.mp3           <- existing harper/harper-space-t1.mp3 kept 0.025-0.798 s, gain +3.5 dB
-  items/phonetic-03-t.mp3           <- sounds/03-t.mp3 copied byte-for-byte (no change)
-  items/phonetic-20-short-o.mp3     <- sounds/20-short-o.mp3 copied byte-for-byte (no change)
-Whole lines (practice-lines/practice-*.mp3): the item clips above joined in order with 0.35 s silence between items, 0.15 s silence before, 0.3 s after.
-  Not one TTS sentence (that could spell the letters or change the sounds). Lengths: A 8.5 s, B 17.3 s, C 15.3 s.
-  Speech-to-text on whole lines (hint): A 't space fat space t space at space tat'; B 'ah space hot space the letter J space jot space the letter D space dot space not space rot';
-  C 'the letter B space book space the letter W word space the letter G space good space look'.
-Extra Harper words for the Oslo try level (nod shot odd off on ox otter octopus fish sun cat dog hat net leaf foot) are in practice-lines/items/ but not on the page.
-All raw takes (t1-t4) are on Jay's Mac in ~/oo-audio-tmp/practice/out/ and in the box game folder /workspace/oo-oslo-try/audio/raw/.
+Removed from this folder so old experiments are not left behind
+  tries-b-wh/
+  combos/
+  dolly/
+  harper/ (the earlier take-1 and take-2 set, including bat and b-from-bat)
+  the other Source A catalog files that no remaining button plays
+  the three whole-line files practice-A, practice-B, and practice-C
+  practice-line items that no remaining button plays
