@@ -1,0 +1,105 @@
+Miss Harper recordings still needed in oslo-try/harper/
+Voice: Miss Harper only. Model s2.1-pro-free. Reference id 736de7d32d7949469ba4664bce9f3f32.
+Do not use Dolly. Do not use Jay's voice. Do not use the drone voice.
+Say the text exactly. Do not spell the words. "space" is the word space.
+"the letter J" is the letter name, not the sound in jot.
+Short o is never "oh". oo in book, wood, good, and look is the short oo of book.
+a in fat, at, and tat is the apple sound, never "ay".
+
+Already in the folder, so not listed below:
+  space.mp3  text: space
+  fat.mp3    text: fat     (copied take; Jay's ear decides)
+  tat.mp3    text: tat     (copied take; Jay's ear decides)
+
+the-letter-j.mp3
+text: the letter J
+
+the-letter-d.mp3
+text: the letter D
+
+the-letter-b.mp3
+text: the letter B
+
+the-letter-w.mp3
+text: the letter W
+
+the-letter-g.mp3
+text: the letter G
+
+hot.mp3
+text: hot
+
+jot.mp3
+text: jot
+
+dot.mp3
+text: dot
+
+not.mp3
+text: not
+
+rot.mp3
+text: rot
+
+nod.mp3
+text: nod
+
+shot.mp3
+text: shot
+
+odd.mp3
+text: odd
+
+off.mp3
+text: off
+
+on.mp3
+text: on
+
+ox.mp3
+text: ox
+
+fish.mp3
+text: fish
+
+otter.mp3
+text: otter
+
+sun.mp3
+text: sun
+
+octopus.mp3
+text: octopus
+
+cat.mp3
+text: cat
+
+dog.mp3
+text: dog
+
+hat.mp3
+text: hat
+
+net.mp3
+text: net
+
+leaf.mp3
+text: leaf
+
+foot.mp3
+text: foot
+
+at.mp3
+text: at
+
+book.mp3
+text: book
+
+wood.mp3
+text: wood
+
+good.mp3
+text: good
+
+look.mp3
+text: look
