@@ -123,6 +123,9 @@ assert.equal(effectTypes(out).includes("hear-item"), true);
 state = out.state;
 assert.equal(Oslo.currentSpeech(state).text, "space");
 out = Oslo.applyKey(state, " ");
+assert.equal(out.effects.some((effect) => effect.type === "key-sound"), false);
+assert.equal(effectTypes(out).includes("hear-item"), true);
+assert.equal(Oslo.soundForStep(Oslo.flatten(practice[0])[1]).reason, "space-once");
 state = out.state;
 assert.equal(Oslo.currentSpeech(state).text, "hot");
 assert.equal(Oslo.currentSpeech(state).id, "hot");
@@ -262,9 +265,15 @@ assert.equal(html.includes("Hear three practice lines"), false);
 assert.equal(html.includes("data-listen"), false);
 assert.equal(fs.existsSync(path.join(root, "stages/L20-oslo.webp")), true);
 assert.equal(fs.existsSync(path.join(root, "stages/L20-oslo-loop.mp4")), true);
-for (const name of ["boy-stage-idle.webp", "boy-stage-type.webp", "boy-stage-happy.webp", "boy-stage-lose.webp", "boy-stage-win.webp", "drone-stage-hover.webp", "drone-stage-angry.webp", "drone-stage-hurt.webp"]) {
+for (const name of [
+  "boy-stage-idle.webp", "boy-stage-type.webp", "boy-stage-happy.webp", "boy-stage-lose.webp", "boy-stage-win.webp", "boy-stage-talk.webp",
+  "drone-stage-hover.webp", "drone-stage-angry.webp", "drone-stage-hurt.webp", "drone-stage-talk.webp",
+  "dad-stage-explain.webp", "dad-stage-talk.webp", "dad-stage-idle.webp"
+]) {
   assert.equal(fs.existsSync(path.join(root, "sprites", name)), true, name);
 }
+assert.equal(js.includes("dad-stage-") || js.includes("\"dad\""), true);
+assert.equal(js.includes("sprites/\" + who + \"-stage-"), true);
 assert.equal(js.includes("stages/L20-oslo-loop.mp4"), true);
 assert.equal(js.includes("sprites/\" + who + \"-stage-"), true);
 
@@ -304,5 +313,77 @@ assert.equal(fs.existsSync(path.join(repo, "phonics-test/harper")), false);
 for (const name of ["practice-A-lesson03-taiwan.mp3", "practice-B-lesson20-oslo.mp3", "practice-C-lesson35-cook-islands.mp3"]) {
   assert.equal(fs.existsSync(path.join(repo, "phonics-test/practice-lines", name)), false, name);
 }
+
+assert.equal(Oslo.startLesson().phase, "father");
+assert.equal(Oslo.keyboardVisible(Oslo.startLesson()), false);
+assert.equal(Oslo.currentSpeech(Oslo.startLesson()), null);
+assert.equal(js.includes("state = startLesson()"), true);
+assert.equal(js.includes("space-once"), true);
+const opened = Oslo.continueLesson(Oslo.startLesson());
+assert.equal(opened.state.phase, "play");
+assert.equal(Oslo.stageOf(opened.state).id, "meet");
+assert.equal(opened.effects.some((effect) => effect.type === "hear-item"), true);
+assert.equal(Oslo.keyboardVisible(opened.state), false);
+
+let keys = Oslo.newState(0);
+assert.equal(Oslo.keyboardVisible(keys), false);
+let missed = Oslo.applyKey(keys, "x");
+assert.equal(missed.state.showKeyboard, true);
+assert.equal(Oslo.keyboardVisible(missed.state), true);
+assert.equal(Oslo.keyboardVisible(Oslo.applyKey(missed.state, "o").state), false);
+keys = Oslo.newState(1);
+missed = Oslo.applyKey(keys, "x");
+assert.equal(Oslo.keyboardVisible(missed.state), true);
+assert.equal(Oslo.keyboardVisible(Oslo.applyKey(missed.state, "o").state), false);
+assert.equal(Oslo.keyboardVisible(Oslo.applyKey(Oslo.newState(2), "x").state), false);
+keys = Oslo.newState(4);
+assert.equal(Oslo.lineHidden(keys), true);
+assert.equal(Oslo.keyboardVisible(keys), false);
+missed = Oslo.applyKey(keys, "x");
+assert.equal(Oslo.lineHidden(missed.state), false);
+assert.equal(Oslo.keyboardVisible(missed.state), true);
+
+let duo = Object.assign({}, Oslo.newState(0), { itemIndex: 4, keyIndex: 1 });
+assert.equal(Oslo.currentSpeech(duo).text, "space");
+const firstGap = Oslo.applyKey(duo, " ");
+assert.equal(firstGap.effects.some((effect) => effect.type === "key-sound"), false);
+assert.equal(firstGap.effects.some((effect) => effect.type === "hear-item"), true);
+assert.equal(Oslo.currentSpeech(firstGap.state).text, "space");
+const secondGap = Oslo.applyKey(firstGap.state, " ");
+assert.equal(secondGap.effects.some((effect) => effect.type === "key-sound"), false);
+assert.equal(Oslo.currentSpeech(secondGap.state).text, "[short o]");
+
+function playStage(s) {
+  const stage = Oslo.stageOf(s);
+  let guard = 0;
+  while (s.phase === "play" && guard < 500) {
+    if (stage.kind === "type") {
+      const step = Oslo.flatten(stage.lines[s.itemIndex])[s.keyIndex];
+      const typed = Oslo.applyKey(s, step.key);
+      if (step.key === " ") assert.equal(typed.effects.some((effect) => effect.type === "key-sound"), false);
+      s = typed.state;
+    } else {
+      s = Oslo.applyKey(s, stage.pictures[s.itemIndex].answer).state;
+    }
+    guard += 1;
+  }
+  assert.equal(s.phase, "stage-clear");
+  return s;
+}
+
+let lesson = Oslo.startLesson();
+const seen = ["father"];
+lesson = Oslo.continueLesson(lesson).state;
+seen.push(Oslo.stageOf(lesson).id);
+while (lesson.phase !== "all-clear") {
+  lesson = playStage(lesson);
+  seen.push(Oslo.stageOf(lesson).id + "-clear");
+  lesson = Oslo.continueLesson(lesson).state;
+  seen.push(lesson.phase === "all-clear" ? "done" : Oslo.stageOf(lesson).id);
+}
+assert.deepEqual(seen, [
+  "father", "meet", "meet-clear", "practice", "practice-clear",
+  "begin", "begin-clear", "end", "end-clear", "challenge", "challenge-clear", "done"
+]);
 
 console.log("logic tests passed");

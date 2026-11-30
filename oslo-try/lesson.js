@@ -148,7 +148,7 @@
 
   function soundForStep(step) {
     const tok = step.tok;
-    if (tok.t === "space") return { kind: "harper", id: "space", text: "space" };
+    if (tok.t === "space") return { kind: "none", reason: "space-once", text: "space" };
     if (tok.t === "o" || tok.t === "os") return { kind: "phonetic", url: PHON.o, text: "[short o]" };
     if (tok.t === "letter") return { kind: "harper", id: tok.id, text: tok.text };
     if (tok.t === "word") {
@@ -174,9 +174,42 @@
       completed: 0,
       challenge: freshChallenge(),
       phase: "play",
+      showKeyboard: false,
       message: "",
       messageKind: ""
     };
+  }
+
+  function startLesson() {
+    return {
+      stageIndex: 0,
+      itemIndex: 0,
+      keyIndex: 0,
+      completed: 0,
+      challenge: freshChallenge(),
+      phase: "father",
+      showKeyboard: false,
+      message: "",
+      messageKind: ""
+    };
+  }
+
+  function keyboardVisible(state) {
+    if (!state || !state.showKeyboard || state.phase !== "play") return false;
+    const stage = stageOf(state);
+    return !!(stage && stage.kind === "type");
+  }
+
+  function continueLesson(state) {
+    if (!state) return { state: state, effects: [] };
+    if (state.phase === "father") {
+      return { state: newState(0), effects: [{ type: "hear-item" }] };
+    }
+    if (state.phase === "stage-clear") {
+      const next = nextStage(state);
+      return { state: next, effects: next.phase === "play" ? [{ type: "hear-item" }] : [] };
+    }
+    return { state: state, effects: [] };
   }
 
   function stageOf(state) {
@@ -242,7 +275,12 @@
       if (before && after && before.index !== after.index) effects.push({ type: "hear-item" });
       effects.push({ type: "pose", boy: "type", drone: "hover" });
       return {
-        state: Object.assign({}, state, { keyIndex: keyIndex, message: message, messageKind: messageKind }),
+        state: Object.assign({}, state, {
+          keyIndex: keyIndex,
+          showKeyboard: false,
+          message: message,
+          messageKind: messageKind
+        }),
         effects: effects
       };
     }
@@ -254,6 +292,7 @@
           keyIndex: keyIndex,
           completed: completed,
           phase: "stage-clear",
+          showKeyboard: false,
           message: stage.name + " is done.",
           messageKind: "good"
         }),
@@ -267,6 +306,7 @@
         itemIndex: state.itemIndex + 1,
         completed: completed,
         challenge: freshChallenge(),
+        showKeyboard: false,
         message: "Line done.",
         messageKind: "good"
       }),
@@ -281,7 +321,8 @@
           itemIndex: 0,
           keyIndex: 0,
           completed: 0,
-          message: "Wrong key. Back to the start of Meet the key.",
+          showKeyboard: true,
+          message: "Wrong key. Back to the start of Meet the key. The keyboard is here for this mistake.",
           messageKind: "bad"
         }),
         effects: [
@@ -304,6 +345,7 @@
         state: Object.assign({}, state, {
           challenge: ch,
           keyIndex: 0,
+          showKeyboard: true,
           message: message,
           messageKind: "bad"
         }),
@@ -316,7 +358,8 @@
     }
     return {
       state: Object.assign({}, state, {
-        message: "Wrong key. It waits. Press the right key.",
+        showKeyboard: true,
+        message: "Wrong key. It waits. The right key is lit.",
         messageKind: "bad"
       }),
       effects: [
@@ -335,7 +378,7 @@
       else if (key === "Enter") message = "Not Enter for this picture. Press o.";
       else if (key === "o") message = "Not o for this picture. Press Enter.";
       return {
-        state: Object.assign({}, state, { message: message, messageKind: "bad" }),
+        state: Object.assign({}, state, { showKeyboard: false, message: message, messageKind: "bad" }),
         effects: [
           { type: "shake" },
           { type: "pose", boy: "lose", drone: "angry" },
@@ -350,6 +393,7 @@
         state: Object.assign({}, state, {
           completed: completed,
           phase: "stage-clear",
+          showKeyboard: false,
           message: stage.name + " is done.",
           messageKind: "good"
         }),
@@ -361,6 +405,7 @@
       state: Object.assign({}, state, {
         completed: completed,
         itemIndex: state.itemIndex + 1,
+        showKeyboard: false,
         message: "",
         messageKind: "good"
       }),
@@ -372,6 +417,7 @@
     if (state.stageIndex >= STAGES.length - 1) {
       return Object.assign({}, state, {
         phase: "all-clear",
+        showKeyboard: false,
         message: "Lesson 20 is done.",
         messageKind: "good"
       });
@@ -394,6 +440,9 @@
     currentSpeech: currentSpeech,
     soundForStep: soundForStep,
     newState: newState,
+    startLesson: startLesson,
+    continueLesson: continueLesson,
+    keyboardVisible: keyboardVisible,
     applyKey: applyKey,
     nextStage: nextStage,
     progressOf: progressOf,
@@ -406,9 +455,12 @@
 
   function boot() {
     const app = document.getElementById("app");
-    let state = newState(0);
-    let pose = { boy: "idle", drone: "hover" };
+    let state = startLesson();
+    let pose = { boy: "talk", drone: "talk", dad: "explain" };
     let shake = false;
+    let bounce = "";
+    let advanceTimer = 0;
+    let advanceKey = "";
     let manifest = null;
     let manifestSource = "page copy";
     const have = Object.create(null);
@@ -555,15 +607,64 @@
     }
 
     function setPose(boy, drone) {
-      pose = { boy: boy, drone: drone };
+      pose = { boy: boy, drone: drone, dad: pose.dad || "explain" };
+      if (boy === "type" || boy === "happy") bounce = boy === "happy" ? "step" : "tap";
       window.clearTimeout(poseTimer);
-      if (state.phase === "all-clear") return;
+      if (state.phase === "all-clear" || state.phase === "father") return;
       if (boy === "idle" && drone === "hover") return;
       poseTimer = window.setTimeout(function () {
-        if (state.phase === "all-clear") return;
-        pose = { boy: "idle", drone: "hover" };
+        if (state.phase === "all-clear" || state.phase === "father") return;
+        pose = { boy: "idle", drone: "hover", dad: "idle" };
         render();
       }, 700);
+    }
+
+    function cancelAdvance() {
+      window.clearTimeout(advanceTimer);
+      window.clearTimeout(dadCue);
+      advanceKey = "";
+    }
+
+    let dadCue = 0;
+    function cueDad() {
+      window.clearTimeout(dadCue);
+      pose.dad = "explain";
+      dadCue = window.setTimeout(function () {
+        if (state.phase !== "father") return;
+        pose.dad = "talk";
+        setSrc(document.getElementById("dad"), spriteSrc("dad", "talk"));
+        dadCue = window.setTimeout(function () {
+          if (state.phase !== "father") return;
+          pose.dad = "explain";
+          setSrc(document.getElementById("dad"), spriteSrc("dad", "explain"));
+        }, 1400);
+      }, 1500);
+    }
+
+    function armAdvance() {
+      if (state.phase !== "father" && state.phase !== "stage-clear") {
+        cancelAdvance();
+        return;
+      }
+      const key = state.phase + ":" + state.stageIndex + ":" + state.completed;
+      if (advanceKey === key) return;
+      advanceKey = key;
+      if (state.phase === "father") cueDad();
+      const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const wait = state.phase === "father" ? (reduce ? 1200 : 4300) : (reduce ? 400 : 900);
+      advanceTimer = window.setTimeout(runAdvance, wait);
+    }
+
+    function runAdvance() {
+      advanceKey = "";
+      if (state.phase !== "father" && state.phase !== "stage-clear") return;
+      const out = continueLesson(state);
+      state = out.state;
+      pose = state.phase === "all-clear"
+        ? { boy: "win", drone: "hurt", dad: "idle" }
+        : { boy: "idle", drone: "hover", dad: "idle" };
+      render();
+      handleEffects(out.effects || []);
     }
 
     function handleEffects(effects) {
@@ -596,35 +697,44 @@
     }
 
     function press(key) {
+      if (state.phase === "father") return;
       wakeStage();
       stopLine();
       stopKey();
       const out = applyKey(state, key);
       state = out.state;
-      if (state.phase === "all-clear") pose = { boy: "win", drone: "hurt" };
+      if (state.phase === "all-clear") pose = { boy: "win", drone: "hurt", dad: "idle" };
       handleEffects(out.effects || []);
+      render();
+    }
+
+    function goFather() {
+      wakeStage();
+      cancelAdvance();
+      stopLine();
+      stopKey();
+      state = startLesson();
+      pose = { boy: "talk", drone: "talk", dad: "explain" };
       render();
     }
 
     function goStage(index) {
       wakeStage();
+      cancelAdvance();
       stopLine();
       stopKey();
       state = newState(index);
-      pose = { boy: "idle", drone: "hover" };
+      pose = { boy: "idle", drone: "hover", dad: "idle" };
       render();
       hearCurrent();
     }
 
     function goNext() {
       wakeStage();
+      cancelAdvance();
       stopLine();
       stopKey();
-      const wasLast = state.stageIndex >= STAGES.length - 1;
-      state = nextStage(state);
-      pose = wasLast ? { boy: "win", drone: "hurt" } : { boy: "idle", drone: "hover" };
-      render();
-      if (!wasLast) hearCurrent();
+      runAdvance();
     }
 
     function renderLine(line, keyIndex, hidden) {
@@ -642,7 +752,8 @@
         const live = at && start < at.end && end > at.start ? " live" : "";
         if (tok.t === "space") {
           const cls = n < keyIndex ? "done" : n === keyIndex ? "now" : "";
-          html += '<span class="chip ' + cls + live + '">space</span>';
+          if (n === keyIndex) html += '<button type="button" class="chip now live" data-key=" ">space</button>';
+          else html += '<span class="chip ' + cls + live + '">space</span>';
           n += 1;
           return;
         }
@@ -650,7 +761,8 @@
         html += '<span class="chunk' + live + '">';
         for (let i = 0; i < chars.length; i++) {
           const cls = n < keyIndex ? "done" : n === keyIndex ? "now" : "";
-          html += '<span class="ch ' + cls + '">' + esc(chars[i]) + "</span>";
+          if (n === keyIndex) html += '<button type="button" class="ch now" data-key="' + esc(chars[i]) + '">' + esc(chars[i]) + "</button>";
+          else html += '<span class="ch ' + cls + '">' + esc(chars[i]) + "</span>";
           n += 1;
         }
         html += "</span>";
@@ -694,13 +806,30 @@
       app.innerHTML = ''
         + '<div class="stage" id="stage">'
         + '<div class="stage-art" aria-hidden="true"><div class="drift" id="drift"></div></div>'
-        + '<header class="top" id="top"></header>'
-        + '<div class="arena" id="arena"></div>'
         + '<div class="cast" id="cast" aria-hidden="true">'
         + '<img id="boy" class="sprite sprite-boy" alt="">'
+        + '<img id="dad" class="sprite sprite-dad" alt="" hidden>'
         + '<img id="drone" class="sprite sprite-drone" alt="">'
         + '</div>'
+        + '<div class="holo" id="holo" hidden>'
+        + '<p class="ring-note">right ring finger</p>'
+        + '<div class="big-key" id="big-key">O</div>'
+        + '<svg class="hand" viewBox="0 0 260 240" aria-hidden="true">'
+        + '<g fill="rgba(186,244,255,0.5)" stroke="#f4feff" stroke-width="4" stroke-linejoin="round">'
+        + '<rect x="86" y="70" width="24" height="86" rx="12"/>'
+        + '<rect x="116" y="52" width="26" height="104" rx="13"/>'
+        + '<rect x="148" y="16" width="32" height="154" rx="16" fill="rgba(255,244,180,0.78)" stroke="#ffe56a"/>'
+        + '<rect x="186" y="84" width="22" height="70" rx="11"/>'
+        + '<path d="M78 148c0-26 24-44 62-44h70c26 0 42 16 42 40 0 38-30 74-80 74s-94-28-94-70z"/>'
+        + '<ellipse cx="64" cy="162" rx="20" ry="32" transform="rotate(-40 64 162)"/>'
+        + '</g>'
+        + '</svg>'
+        + '</div>'
+        + '<div class="overlay">'
+        + '<header class="top" id="top"></header>'
+        + '<div class="arena" id="arena"></div>'
         + '<div class="hud" id="hud"></div>'
+        + '</div>'
         + '</div>';
       const drift = document.getElementById("drift");
       const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -725,19 +854,25 @@
 
     function render() {
       const stage = stageOf(state);
+      const father = state.phase === "father";
       const total = stage.kind === "picture" ? stage.pictures.length : stage.lines.length;
-      const p = progressOf(state);
+      const p = father ? 0 : progressOf(state);
       const hidden = lineHidden(state);
+      const keysOn = keyboardVisible(state);
       const stageEl = document.getElementById("stage");
       const top = document.getElementById("top");
       const arena = document.getElementById("arena");
       const hud = document.getElementById("hud");
+      const holo = document.getElementById("holo");
       if (!stageEl || !top || !arena || !hud) return;
 
-      document.body.classList.toggle("picture-mode", stage.kind === "picture" && state.phase === "play");
+      stageEl.classList.toggle("picture-mode", !father && stage.kind === "picture" && state.phase === "play");
+      stageEl.classList.toggle("is-father", father);
+      stageEl.classList.toggle("show-keys", keysOn);
       stageEl.dataset.phase = state.phase;
-      stageEl.dataset.stage = stage.id;
+      stageEl.dataset.stage = father ? "father" : stage.id;
       stageEl.dataset.hidden = hidden ? "yes" : "no";
+      stageEl.dataset.keyboard = keysOn ? "yes" : "no";
       stageEl.dataset.progress = String(p);
       stageEl.dataset.item = String(state.itemIndex);
       stageEl.dataset.key = String(state.keyIndex);
@@ -751,18 +886,33 @@
         stageEl.classList.add("shake");
       }
 
-      setSrc(document.getElementById("boy"), spriteSrc("boy", pose.boy));
+      const boy = document.getElementById("boy");
+      const dad = document.getElementById("dad");
+      setSrc(boy, spriteSrc("boy", pose.boy));
+      setSrc(dad, spriteSrc("dad", pose.dad || "explain"));
       setSrc(document.getElementById("drone"), spriteSrc("drone", pose.drone));
+      if (dad) dad.hidden = !father;
+      if (holo) holo.hidden = !father;
+      if (boy && bounce) {
+        boy.classList.remove("tap", "step");
+        void boy.offsetWidth;
+        boy.classList.add(bounce);
+        bounce = "";
+      }
+      if (boy) {
+        window.requestAnimationFrame(function () {
+          if (boy.offsetWidth) stageEl.style.setProperty("--boy-w", boy.offsetWidth + "px");
+        });
+      }
 
       let topHtml = '<div class="titlebar"><p class="kicker">Lesson 20 · Oslo · Otto · short o as in hot</p></div>';
-      topHtml += '<nav class="stages">';
+      topHtml += '<nav class="stages" aria-label="Replay a part">';
+      topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1">Father</button>';
       STAGES.forEach(function (item, index) {
-        topHtml += '<button type="button" class="stage-btn' + (index === state.stageIndex ? " on" : "") + '" data-stage="' + index + '">' + esc(item.name) + "</button>";
+        const on = !father && index === state.stageIndex && state.phase !== "all-clear";
+        topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '">' + esc(item.name) + "</button>";
       });
       topHtml += "</nav>";
-      if (stage.id === "meet" && state.phase !== "all-clear") {
-        topHtml += '<p class="father">' + esc(FATHER_LINE) + ' <span>Shown as text. No father recording of this sentence was available.</span></p>';
-      }
       top.innerHTML = topHtml;
 
       let arenaHtml = "";
@@ -782,7 +932,13 @@
       const where = '<p class="where">' + esc(stage.name) + " · " + Math.min(state.completed + (state.phase === "play" ? 1 : 0), total) + " of " + total + "</p>";
       let body = "";
 
-      if (state.phase === "all-clear") {
+      if (father) {
+        body += '<div class="linebox father-box">';
+        body += '<p class="father">' + esc(FATHER_LINE) + '</p>';
+        body += '<p class="father-note">Shown as text. No father recording of this sentence was available.</p>';
+        body += '<p class="hint">His right ring finger types the O. Then the lesson starts. The full keyboard stays off.</p>';
+        body += '</div>';
+      } else if (state.phase === "all-clear") {
         body += '<p class="done">Lesson 20 is done. You can tap a stage name to try it again.</p>';
       } else if (stage.kind === "type") {
         const line = stage.lines[state.itemIndex];
@@ -804,13 +960,13 @@
         body += "</div>";
         if (state.phase === "stage-clear") {
           const nextName = state.stageIndex < STAGES.length - 1 ? STAGES[state.stageIndex + 1].name : "";
-          body += '<button type="button" class="next" id="next">' + (nextName ? "Next: " + esc(nextName) : "Finish") + "</button>";
-        } else {
-          body += renderKeyboard(nextKey, !hidden && state.phase === "play");
+          body += '<p class="hint">On to ' + (nextName ? esc(nextName) : "the end") + '.</p>';
+        } else if (keysOn) {
+          body += renderKeyboard(nextKey, true);
         }
       } else if (state.phase === "stage-clear") {
         const nextName = state.stageIndex < STAGES.length - 1 ? STAGES[state.stageIndex + 1].name : "";
-        body += '<button type="button" class="next" id="next">' + (nextName ? "Next: " + esc(nextName) : "Finish") + "</button>";
+        body += '<p class="hint">On to ' + (nextName ? esc(nextName) : "the end") + '.</p>';
       } else {
         body += where;
         const picture = stage.pictures[state.itemIndex];
@@ -830,19 +986,19 @@
 
       if (state.message) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";
       body += '<p class="banner">Test only. Short o, sh, f, t, h, s, n, and r are phonetic recordings by margo_heston (Freesound, English Phonemes, 2013), license CC BY-NC 4.0. Fine for this test. Not cleared for the game.</p>';
-      body += '<p class="manifest">Voice list: harper/manifest.json (' + esc(manifestSource) + "). Miss Harper only. One item at a time.</p>";
       hud.innerHTML = body;
-      stageEl.style.setProperty("--hud", hud.offsetHeight + "px");
       shake = false;
+      armAdvance();
 
+      app.querySelectorAll("button[data-father]").forEach(function (button) {
+        button.addEventListener("click", goFather);
+      });
       app.querySelectorAll("button[data-stage]").forEach(function (button) {
         button.addEventListener("click", function () { goStage(Number(button.getAttribute("data-stage"))); });
       });
       app.querySelectorAll("button[data-key]").forEach(function (button) {
         button.addEventListener("click", function () { press(button.getAttribute("data-key")); });
       });
-      const next = document.getElementById("next");
-      if (next) next.addEventListener("click", goNext);
       const hear = document.getElementById("hear");
       if (hear) hear.addEventListener("click", function () { wakeStage(); hearCurrent(); });
     }
@@ -893,6 +1049,7 @@
     }
 
     buildShell();
+    render();
     loadManifest().then(function (loaded) {
       manifest = loaded.data;
       manifestSource = loaded.source;
@@ -907,7 +1064,7 @@
       }));
     }).then(function () {
       render();
-      hearCurrent();
+      if (state.phase !== "father") hearCurrent();
     }).catch(function () {
       render();
     });

@@ -2,7 +2,7 @@ Miss Harper recordings for this Oslo lesson are in oslo-try/harper/.
 
 None are still missing.
 
-Each file is the chosen take, trimmed and levelled. The page plays one item at a time. It never plays a whole line in one go. Jay's ear still decides if jot is short o (not jote).
+Each file is the chosen take, trimmed and levelled. The page plays one item at a time. It never plays a whole line in one go. Harper says "space" once, as the prompt for that item. A correct space does not play space.mp3 again. Jay's ear still decides if jot is short o (not jote).
 
 These clips are the ones the lesson and the pictures actually speak. Lesson 3 and lesson 35 listen clips are not in this folder.
 
