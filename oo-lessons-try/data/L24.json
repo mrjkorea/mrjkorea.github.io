@@ -1,0 +1,1284 @@
+{
+  "id": "L24",
+  "n": 24,
+  "kind": "lesson",
+  "place": "Hungary",
+  "friend": "Hunor",
+  "sound": "u",
+  "say": "short u /u/ as in cup",
+  "stage_slug": "L24-hungary",
+  "allowed_letters": "acdefhijklnoprstu",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the U key, use your right pointer finger.",
+  "meet_letters": [
+    "u"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            }
+          ],
+          "display": "u",
+          "keys": [
+            "u"
+          ],
+          "spoken": [
+            "[short u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 3,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            }
+          ],
+          "display": "uuu ␣ u",
+          "keys": [
+            "u",
+            "u",
+            "u",
+            " ",
+            "u"
+          ],
+          "spoken": [
+            "[short u]",
+            "[short u]",
+            "[short u]",
+            "space",
+            "[short u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            }
+          ],
+          "display": "u ␣ u ␣ u ␣ u",
+          "keys": [
+            "u",
+            " ",
+            "u",
+            " ",
+            "u",
+            " ",
+            "u"
+          ],
+          "spoken": [
+            "[short u]",
+            "space",
+            "[short u]",
+            "space",
+            "[short u]",
+            "space",
+            "[short u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 2,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 2,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            }
+          ],
+          "display": "uu ␣ uu ␣ u",
+          "keys": [
+            "u",
+            "u",
+            " ",
+            "u",
+            "u",
+            " ",
+            "u"
+          ],
+          "spoken": [
+            "[short u]",
+            "[short u]",
+            "space",
+            "[short u]",
+            "[short u]",
+            "space",
+            "[short u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 3,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            }
+          ],
+          "display": "u ␣ ␣ u ␣ uuu",
+          "keys": [
+            "u",
+            " ",
+            " ",
+            "u",
+            " ",
+            "u",
+            "u",
+            "u"
+          ],
+          "spoken": [
+            "[short u]",
+            "space",
+            "space",
+            "[short u]",
+            "space",
+            "[short u]",
+            "[short u]",
+            "[short u]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "duck",
+              "say": "duck"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ran",
+              "say": "ran"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cup",
+              "say": "cup"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sun",
+              "say": "sun"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nut",
+              "say": "nut"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cut",
+              "say": "cut"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hut",
+              "say": "hut"
+            }
+          ],
+          "display": "u ␣ the ␣ duck ␣ ran . ␣ cup ␣ sun ␣ nut ␣ cut ␣ hut",
+          "keys": [
+            "u",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "d",
+            "u",
+            "c",
+            "k",
+            " ",
+            "r",
+            "a",
+            "n",
+            ".",
+            " ",
+            "c",
+            "u",
+            "p",
+            " ",
+            "s",
+            "u",
+            "n",
+            " ",
+            "n",
+            "u",
+            "t",
+            " ",
+            "c",
+            "u",
+            "t",
+            " ",
+            "h",
+            "u",
+            "t"
+          ],
+          "spoken": [
+            "[short u]",
+            "space",
+            "the",
+            "space",
+            "duck",
+            "space",
+            "ran",
+            "period",
+            "space",
+            "cup",
+            "space",
+            "sun",
+            "space",
+            "nut",
+            "space",
+            "cut",
+            "space",
+            "hut"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "just",
+              "say": "just"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shut",
+              "say": "shut",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hut",
+              "say": "hut"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "luck",
+              "say": "luck"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "truck",
+              "say": "truck"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dust",
+              "say": "dust"
+            }
+          ],
+          "display": "u ␣ just ␣ shut ␣ the ␣ hut . ␣ luck ␣ truck ␣ dust",
+          "keys": [
+            "u",
+            " ",
+            "j",
+            "u",
+            "s",
+            "t",
+            " ",
+            "s",
+            "h",
+            "u",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "h",
+            "u",
+            "t",
+            ".",
+            " ",
+            "l",
+            "u",
+            "c",
+            "k",
+            " ",
+            "t",
+            "r",
+            "u",
+            "c",
+            "k",
+            " ",
+            "d",
+            "u",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "[short u]",
+            "space",
+            "just",
+            "space",
+            "shut",
+            "space",
+            "the",
+            "space",
+            "hut",
+            "period",
+            "space",
+            "luck",
+            "space",
+            "truck",
+            "space",
+            "dust"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fun",
+              "say": "fun"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "run",
+              "say": "run"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "up",
+              "say": "up"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pup",
+              "say": "pup"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "trust",
+              "say": "trust"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "crush",
+              "say": "crush",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rush",
+              "say": "rush",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            }
+          ],
+          "display": "fun ␣ run ␣ up . ␣ pup ␣ trust ␣ crush ␣ rush ␣ u",
+          "keys": [
+            "f",
+            "u",
+            "n",
+            " ",
+            "r",
+            "u",
+            "n",
+            " ",
+            "u",
+            "p",
+            ".",
+            " ",
+            "p",
+            "u",
+            "p",
+            " ",
+            "t",
+            "r",
+            "u",
+            "s",
+            "t",
+            " ",
+            "c",
+            "r",
+            "u",
+            "s",
+            "h",
+            " ",
+            "r",
+            "u",
+            "s",
+            "h",
+            " ",
+            "u"
+          ],
+          "spoken": [
+            "fun",
+            "space",
+            "run",
+            "space",
+            "up",
+            "period",
+            "space",
+            "pup",
+            "space",
+            "trust",
+            "space",
+            "crush",
+            "space",
+            "rush",
+            "space",
+            "[short u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "lunch",
+              "say": "lunch",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "punch",
+              "say": "punch",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "such",
+              "say": "such",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chunk",
+              "say": "chunk",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stuck",
+              "say": "stuck"
+            }
+          ],
+          "display": "u ␣ lunch ␣ and ␣ punch . ␣ such ␣ chunk ␣ stuck",
+          "keys": [
+            "u",
+            " ",
+            "l",
+            "u",
+            "n",
+            "c",
+            "h",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "p",
+            "u",
+            "n",
+            "c",
+            "h",
+            ".",
+            " ",
+            "s",
+            "u",
+            "c",
+            "h",
+            " ",
+            "c",
+            "h",
+            "u",
+            "n",
+            "k",
+            " ",
+            "s",
+            "t",
+            "u",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "[short u]",
+            "space",
+            "lunch",
+            "space",
+            "and",
+            "space",
+            "punch",
+            "period",
+            "space",
+            "such",
+            "space",
+            "chunk",
+            "space",
+            "stuck"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "duck",
+              "say": "duck"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "in",
+              "say": "in"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sun",
+              "say": "sun"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "just",
+              "say": "just"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "us",
+              "say": "us"
+            }
+          ],
+          "display": "the ␣ duck ␣ sat ␣ in ␣ the ␣ sun . ␣ just ␣ us",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "d",
+            "u",
+            "c",
+            "k",
+            " ",
+            "s",
+            "a",
+            "t",
+            " ",
+            "i",
+            "n",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "u",
+            "n",
+            ".",
+            " ",
+            "j",
+            "u",
+            "s",
+            "t",
+            " ",
+            "u",
+            "s"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "duck",
+            "space",
+            "sat",
+            "space",
+            "in",
+            "space",
+            "the",
+            "space",
+            "sun",
+            "period",
+            "space",
+            "just",
+            "space",
+            "us"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "u",
+      "sound": "short-u",
+      "accept": [
+        "u"
+      ],
+      "pictures": [
+        {
+          "word": "umbrella",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L24-umbrella.webp",
+          "placeholder": false,
+          "say": "umbrella"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "uncle",
+          "answer": "u",
+          "file": "pictures/uncle.webp",
+          "placeholder": true,
+          "say": "uncle"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "umpire",
+          "answer": "u",
+          "file": "pictures/umpire.webp",
+          "placeholder": true,
+          "say": "umpire"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "upset",
+          "answer": "u",
+          "file": "pictures/upset.webp",
+          "placeholder": true,
+          "say": "upset"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "u",
+      "sound": "short-u",
+      "accept": [
+        "u"
+      ],
+      "pictures": [
+        {
+          "word": "sun",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false,
+          "say": "sun"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "cup",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L04-cup.webp",
+          "placeholder": false,
+          "say": "cup"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "nut",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L12-nut.webp",
+          "placeholder": false,
+          "say": "nut"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "duck",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L11-duck.webp",
+          "placeholder": false,
+          "say": "duck"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "u",
+              "n": 1,
+              "say": "[short u]",
+              "phon": "sounds/24-short-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "duck",
+              "say": "duck"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "u ␣ the ␣ duck .",
+          "keys": [
+            "u",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "d",
+            "u",
+            "c",
+            "k",
+            "."
+          ],
+          "spoken": [
+            "[short u]",
+            "space",
+            "the",
+            "space",
+            "duck",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "just",
+              "say": "just"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shut",
+              "say": "shut",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "just ␣ shut",
+          "keys": [
+            "j",
+            "u",
+            "s",
+            "t",
+            " ",
+            "s",
+            "h",
+            "u",
+            "t"
+          ],
+          "spoken": [
+            "just",
+            "space",
+            "shut"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cup",
+              "say": "cup"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sun",
+              "say": "sun"
+            }
+          ],
+          "display": "cup ␣ sun",
+          "keys": [
+            "c",
+            "u",
+            "p",
+            " ",
+            "s",
+            "u",
+            "n"
+          ],
+          "spoken": [
+            "cup",
+            "space",
+            "sun"
+          ]
+        }
+      ]
+    }
+  ]
+}

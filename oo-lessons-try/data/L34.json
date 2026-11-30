@@ -1,0 +1,1243 @@
+{
+  "id": "L34",
+  "n": 34,
+  "kind": "lesson",
+  "place": "Zurich, Switzerland",
+  "friend": "Zoe",
+  "sound": "z",
+  "say": "/z/ as in zoo",
+  "stage_slug": "L34-zurich",
+  "allowed_letters": "abcdefghijklmnopqrstuvwyz",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the Z key, use your left little finger.",
+  "meet_letters": [
+    "z"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            }
+          ],
+          "display": "z",
+          "keys": [
+            "z"
+          ],
+          "spoken": [
+            "[z]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 3,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            }
+          ],
+          "display": "zzz ␣ z",
+          "keys": [
+            "z",
+            "z",
+            "z",
+            " ",
+            "z"
+          ],
+          "spoken": [
+            "[z]",
+            "[z]",
+            "[z]",
+            "space",
+            "[z]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            }
+          ],
+          "display": "z ␣ z ␣ z ␣ z",
+          "keys": [
+            "z",
+            " ",
+            "z",
+            " ",
+            "z",
+            " ",
+            "z"
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "[z]",
+            "space",
+            "[z]",
+            "space",
+            "[z]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 2,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 2,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            }
+          ],
+          "display": "zz ␣ zz ␣ z",
+          "keys": [
+            "z",
+            "z",
+            " ",
+            "z",
+            "z",
+            " ",
+            "z"
+          ],
+          "spoken": [
+            "[z]",
+            "[z]",
+            "space",
+            "[z]",
+            "[z]",
+            "space",
+            "[z]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 3,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            }
+          ],
+          "display": "z ␣ ␣ z ␣ zzz",
+          "keys": [
+            "z",
+            " ",
+            " ",
+            "z",
+            " ",
+            "z",
+            "z",
+            "z"
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "space",
+            "[z]",
+            "space",
+            "[z]",
+            "[z]",
+            "[z]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zebra",
+              "say": "zebra"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zoo",
+              "say": "zoo",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zip",
+              "say": "zip"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zap",
+              "say": "zap"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "buzz",
+              "say": "buzz"
+            }
+          ],
+          "display": "z ␣ the ␣ zebra ␣ at ␣ the ␣ zoo . ␣ zip ␣ zap ␣ buzz",
+          "keys": [
+            "z",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "e",
+            "b",
+            "r",
+            "a",
+            " ",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "o",
+            "o",
+            ".",
+            " ",
+            "z",
+            "i",
+            "p",
+            " ",
+            "z",
+            "a",
+            "p",
+            " ",
+            "b",
+            "u",
+            "z",
+            "z"
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "the",
+            "space",
+            "zebra",
+            "space",
+            "at",
+            "space",
+            "the",
+            "space",
+            "zoo",
+            "period",
+            "space",
+            "zip",
+            "space",
+            "zap",
+            "space",
+            "buzz"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "quiz",
+              "say": "quiz",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "size",
+              "say": "size"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zone",
+              "say": "zone"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "freeze",
+              "say": "freeze",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sneeze",
+              "say": "sneeze",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "z ␣ quiz ␣ size ␣ zone . ␣ freeze ␣ sneeze",
+          "keys": [
+            "z",
+            " ",
+            "q",
+            "u",
+            "i",
+            "z",
+            " ",
+            "s",
+            "i",
+            "z",
+            "e",
+            " ",
+            "z",
+            "o",
+            "n",
+            "e",
+            ".",
+            " ",
+            "f",
+            "r",
+            "e",
+            "e",
+            "z",
+            "e",
+            " ",
+            "s",
+            "n",
+            "e",
+            "e",
+            "z",
+            "e"
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "quiz",
+            "space",
+            "size",
+            "space",
+            "zone",
+            "period",
+            "space",
+            "freeze",
+            "space",
+            "sneeze"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fuzz",
+              "say": "fuzz"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fizz",
+              "say": "fizz"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jazz",
+              "say": "jazz"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zipper",
+              "say": "zipper"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zip",
+              "say": "zip"
+            }
+          ],
+          "display": "fuzz ␣ fizz ␣ jazz . ␣ the ␣ zipper ␣ can ␣ zip",
+          "keys": [
+            "f",
+            "u",
+            "z",
+            "z",
+            " ",
+            "f",
+            "i",
+            "z",
+            "z",
+            " ",
+            "j",
+            "a",
+            "z",
+            "z",
+            ".",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "i",
+            "p",
+            "p",
+            "e",
+            "r",
+            " ",
+            "c",
+            "a",
+            "n",
+            " ",
+            "z",
+            "i",
+            "p"
+          ],
+          "spoken": [
+            "fuzz",
+            "space",
+            "fizz",
+            "space",
+            "jazz",
+            "period",
+            "space",
+            "the",
+            "space",
+            "zipper",
+            "space",
+            "can",
+            "space",
+            "zip"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "gaze",
+              "say": "gaze"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "maze",
+              "say": "maze"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "lazy",
+              "say": "lazy"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zebra",
+              "say": "zebra"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zoo",
+              "say": "zoo",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "z ␣ gaze ␣ at ␣ the ␣ maze . ␣ lazy ␣ zebra ␣ zoo",
+          "keys": [
+            "z",
+            " ",
+            "g",
+            "a",
+            "z",
+            "e",
+            " ",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "a",
+            "z",
+            "e",
+            ".",
+            " ",
+            "l",
+            "a",
+            "z",
+            "y",
+            " ",
+            "z",
+            "e",
+            "b",
+            "r",
+            "a",
+            " ",
+            "z",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "gaze",
+            "space",
+            "at",
+            "space",
+            "the",
+            "space",
+            "maze",
+            "period",
+            "space",
+            "lazy",
+            "space",
+            "zebra",
+            "space",
+            "zoo"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zoo",
+              "say": "zoo",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "big",
+              "say": "big"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "buzz",
+              "say": "buzz"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zap",
+              "say": "zap"
+            }
+          ],
+          "display": "the ␣ zoo ␣ is ␣ big . ␣ buzz ␣ and ␣ zap",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "o",
+            "o",
+            " ",
+            "i",
+            "s",
+            " ",
+            "b",
+            "i",
+            "g",
+            ".",
+            " ",
+            "b",
+            "u",
+            "z",
+            "z",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "z",
+            "a",
+            "p"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "zoo",
+            "space",
+            "is",
+            "space",
+            "big",
+            "period",
+            "space",
+            "buzz",
+            "space",
+            "and",
+            "space",
+            "zap"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "z",
+      "sound": "z",
+      "accept": [
+        "z"
+      ],
+      "pictures": [
+        {
+          "word": "zebra",
+          "answer": "z",
+          "file": "operation-override/assets/objects/L34-zebra.webp",
+          "placeholder": false,
+          "say": "zebra"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "zero",
+          "answer": "z",
+          "file": "operation-override/assets/objects/L34-zero.webp",
+          "placeholder": false,
+          "say": "zero"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "zipper",
+          "answer": "z",
+          "file": "operation-override/assets/objects/L34-zipper.webp",
+          "placeholder": false,
+          "say": "zipper"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "zoo",
+          "answer": "z",
+          "file": "operation-override/assets/objects/L34-zoo.webp",
+          "placeholder": false,
+          "say": "zoo"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "z",
+      "sound": "z",
+      "accept": [
+        "z"
+      ],
+      "pictures": [
+        {
+          "word": "buzz",
+          "answer": "z",
+          "file": "pictures/buzz.webp",
+          "placeholder": true,
+          "say": "buzz"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "jazz",
+          "answer": "z",
+          "file": "pictures/jazz.webp",
+          "placeholder": true,
+          "say": "jazz"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "quiz",
+          "answer": "z",
+          "file": "pictures/quiz.webp",
+          "placeholder": true,
+          "say": "quiz"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "fuzz",
+          "answer": "z",
+          "file": "pictures/fuzz.webp",
+          "placeholder": true,
+          "say": "fuzz"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zoo",
+              "say": "zoo",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "z ␣ the ␣ zoo .",
+          "keys": [
+            "z",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "o",
+            "o",
+            "."
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "the",
+            "space",
+            "zoo",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "zebra",
+              "say": "zebra"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zip",
+              "say": "zip"
+            }
+          ],
+          "display": "zebra ␣ zip",
+          "keys": [
+            "z",
+            "e",
+            "b",
+            "r",
+            "a",
+            " ",
+            "z",
+            "i",
+            "p"
+          ],
+          "spoken": [
+            "zebra",
+            "space",
+            "zip"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "buzz",
+              "say": "buzz"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "quiz",
+              "say": "quiz",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            }
+          ],
+          "display": "buzz ␣ quiz",
+          "keys": [
+            "b",
+            "u",
+            "z",
+            "z",
+            " ",
+            "q",
+            "u",
+            "i",
+            "z"
+          ],
+          "spoken": [
+            "buzz",
+            "space",
+            "quiz"
+          ]
+        }
+      ]
+    }
+  ]
+}

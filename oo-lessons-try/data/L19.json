@@ -1,0 +1,1408 @@
+{
+  "id": "L19",
+  "n": 19,
+  "kind": "lesson",
+  "place": "Chile",
+  "friend": "Nacho",
+  "sound": "ch",
+  "say": "ch as in chair",
+  "stage_slug": "L19-chile",
+  "allowed_letters": "acdefhijknrst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For ch, type C then H.",
+  "meet_letters": [
+    "c",
+    "h"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            }
+          ],
+          "display": "ch",
+          "keys": [
+            "c",
+            "h"
+          ],
+          "spoken": [
+            "[ch]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            }
+          ],
+          "display": "ch ch ch ␣ ch",
+          "keys": [
+            "c",
+            "h",
+            "c",
+            "h",
+            "c",
+            "h",
+            " ",
+            "c",
+            "h"
+          ],
+          "spoken": [
+            "[ch]",
+            "[ch]",
+            "[ch]",
+            "space",
+            "[ch]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            }
+          ],
+          "display": "ch ␣ ch ␣ ch ␣ ch",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "c",
+            "h",
+            " ",
+            "c",
+            "h",
+            " ",
+            "c",
+            "h"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "[ch]",
+            "space",
+            "[ch]",
+            "space",
+            "[ch]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            }
+          ],
+          "display": "ch ch ␣ ch ch ␣ ch",
+          "keys": [
+            "c",
+            "h",
+            "c",
+            "h",
+            " ",
+            "c",
+            "h",
+            "c",
+            "h",
+            " ",
+            "c",
+            "h"
+          ],
+          "spoken": [
+            "[ch]",
+            "[ch]",
+            "space",
+            "[ch]",
+            "[ch]",
+            "space",
+            "[ch]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            }
+          ],
+          "display": "ch ␣ ␣ ch ␣ ch ch",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            " ",
+            "c",
+            "h",
+            " ",
+            "c",
+            "h",
+            "c",
+            "h"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "space",
+            "[ch]",
+            "space",
+            "[ch]",
+            "[ch]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chick",
+              "say": "chick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cheese",
+              "say": "cheese",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chat",
+              "say": "chat",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chin",
+              "say": "chin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "check",
+              "say": "check",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            }
+          ],
+          "display": "ch ␣ the ␣ chick . ␣ cheese ␣ chat ␣ chin ␣ check",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "h",
+            "i",
+            "c",
+            "k",
+            ".",
+            " ",
+            "c",
+            "h",
+            "e",
+            "e",
+            "s",
+            "e",
+            " ",
+            "c",
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "h",
+            "i",
+            "n",
+            " ",
+            "c",
+            "h",
+            "e",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "the",
+            "space",
+            "chick",
+            "period",
+            "space",
+            "cheese",
+            "space",
+            "chat",
+            "space",
+            "chin",
+            "space",
+            "check"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chest",
+              "say": "chest",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chess",
+              "say": "chess",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cheek",
+              "say": "cheek",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cheer",
+              "say": "cheer",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "ch ␣ chest ␣ and ␣ chess . ␣ cheek ␣ cheer",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "c",
+            "h",
+            "e",
+            "s",
+            "t",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "c",
+            "h",
+            "e",
+            "s",
+            "s",
+            ".",
+            " ",
+            "c",
+            "h",
+            "e",
+            "e",
+            "k",
+            " ",
+            "c",
+            "h",
+            "e",
+            "e",
+            "r"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "chest",
+            "space",
+            "and",
+            "space",
+            "chess",
+            "period",
+            "space",
+            "cheek",
+            "space",
+            "cheer"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "rich",
+              "say": "rich",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "inch",
+              "say": "inch",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chick",
+              "say": "chick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chat",
+              "say": "chat",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chin",
+              "say": "chin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            }
+          ],
+          "display": "rich ␣ inch ␣ and ␣ the ␣ chick . ␣ chat ␣ chin",
+          "keys": [
+            "r",
+            "i",
+            "c",
+            "h",
+            " ",
+            "i",
+            "n",
+            "c",
+            "h",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "h",
+            "i",
+            "c",
+            "k",
+            ".",
+            " ",
+            "c",
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "h",
+            "i",
+            "n"
+          ],
+          "spoken": [
+            "rich",
+            "space",
+            "inch",
+            "space",
+            "and",
+            "space",
+            "the",
+            "space",
+            "chick",
+            "period",
+            "space",
+            "chat",
+            "space",
+            "chin"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cheese",
+              "say": "cheese",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "check",
+              "say": "check",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chest",
+              "say": "chest",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            }
+          ],
+          "display": "ch ␣ the ␣ cheese ␣ sat . ␣ check ␣ the ␣ chest",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "h",
+            "e",
+            "e",
+            "s",
+            "e",
+            " ",
+            "s",
+            "a",
+            "t",
+            ".",
+            " ",
+            "c",
+            "h",
+            "e",
+            "c",
+            "k",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "h",
+            "e",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "the",
+            "space",
+            "cheese",
+            "space",
+            "sat",
+            "period",
+            "space",
+            "check",
+            "space",
+            "the",
+            "space",
+            "chest"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cheer",
+              "say": "cheer",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chick",
+              "say": "chick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chin",
+              "say": "chin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chat",
+              "say": "chat",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chess",
+              "say": "chess",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            }
+          ],
+          "display": "cheer ␣ the ␣ chick . ␣ chin ␣ chat ␣ chess ␣ ch",
+          "keys": [
+            "c",
+            "h",
+            "e",
+            "e",
+            "r",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "h",
+            "i",
+            "c",
+            "k",
+            ".",
+            " ",
+            "c",
+            "h",
+            "i",
+            "n",
+            " ",
+            "c",
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "h",
+            "e",
+            "s",
+            "s",
+            " ",
+            "c",
+            "h"
+          ],
+          "spoken": [
+            "cheer",
+            "space",
+            "the",
+            "space",
+            "chick",
+            "period",
+            "space",
+            "chin",
+            "space",
+            "chat",
+            "space",
+            "chess",
+            "space",
+            "[ch]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "ch",
+      "sound": "ch",
+      "accept": [
+        "ch"
+      ],
+      "pictures": [
+        {
+          "word": "chair",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/L18-chair.webp",
+          "placeholder": false,
+          "say": "chair"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "cheese",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/L19-cheese.webp",
+          "placeholder": false,
+          "say": "cheese"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "cherry",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/L19-cherry.webp",
+          "placeholder": false,
+          "say": "cherry"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "chili pepper",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/L19-chili-pepper.webp",
+          "placeholder": false,
+          "say": "chili pepper"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ch",
+      "sound": "ch",
+      "accept": [
+        "ch"
+      ],
+      "pictures": [
+        {
+          "word": "bench",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/L19-bench.webp",
+          "placeholder": false,
+          "say": "bench"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "beach",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/L15-beach.webp",
+          "placeholder": false,
+          "say": "beach"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "sandwich",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/L08-sandwich.webp",
+          "placeholder": false,
+          "say": "sandwich"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "ostrich",
+          "answer": "ch",
+          "file": "operation-override/assets/objects/R05-ostrich.webp",
+          "placeholder": false,
+          "say": "ostrich"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chick",
+              "say": "chick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "ch ␣ the ␣ chick .",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "h",
+            "i",
+            "c",
+            "k",
+            "."
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "the",
+            "space",
+            "chick",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cheese",
+              "say": "cheese",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chat",
+              "say": "chat",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            }
+          ],
+          "display": "cheese ␣ chat",
+          "keys": [
+            "c",
+            "h",
+            "e",
+            "e",
+            "s",
+            "e",
+            " ",
+            "c",
+            "h",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "cheese",
+            "space",
+            "chat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chin",
+              "say": "chin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            }
+          ],
+          "display": "ch ␣ chin",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "c",
+            "h",
+            "i",
+            "n"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "chin"
+          ]
+        }
+      ]
+    }
+  ]
+}

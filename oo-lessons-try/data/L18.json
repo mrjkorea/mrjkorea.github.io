@@ -1,0 +1,1439 @@
+{
+  "id": "L18",
+  "n": 18,
+  "kind": "lesson",
+  "place": "Shanghai, China",
+  "friend": "Shan",
+  "sound": "sh",
+  "say": "sh as in ship",
+  "stage_slug": "L18-shanghai",
+  "allowed_letters": "acdefhijknrst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For sh, type S then H.",
+  "meet_letters": [
+    "s",
+    "h"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            }
+          ],
+          "display": "sh",
+          "keys": [
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "[sh]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            }
+          ],
+          "display": "sh sh sh ␣ sh",
+          "keys": [
+            "s",
+            "h",
+            "s",
+            "h",
+            "s",
+            "h",
+            " ",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "[sh]",
+            "[sh]",
+            "[sh]",
+            "space",
+            "[sh]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            }
+          ],
+          "display": "sh ␣ sh ␣ sh ␣ sh",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "s",
+            "h",
+            " ",
+            "s",
+            "h",
+            " ",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "[sh]",
+            "space",
+            "[sh]",
+            "space",
+            "[sh]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            }
+          ],
+          "display": "sh sh ␣ sh sh ␣ sh",
+          "keys": [
+            "s",
+            "h",
+            "s",
+            "h",
+            " ",
+            "s",
+            "h",
+            "s",
+            "h",
+            " ",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "[sh]",
+            "[sh]",
+            "space",
+            "[sh]",
+            "[sh]",
+            "space",
+            "[sh]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            }
+          ],
+          "display": "sh ␣ ␣ sh ␣ sh sh",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            " ",
+            "s",
+            "h",
+            " ",
+            "s",
+            "h",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "space",
+            "[sh]",
+            "space",
+            "[sh]",
+            "[sh]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fish",
+              "say": "fish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fresh",
+              "say": "fresh",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dish",
+              "say": "dish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "crash",
+              "say": "crash",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shed",
+              "say": "shed",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "sh ␣ the ␣ fish . ␣ fresh ␣ dish ␣ crash ␣ shed",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "i",
+            "s",
+            "h",
+            ".",
+            " ",
+            "f",
+            "r",
+            "e",
+            "s",
+            "h",
+            " ",
+            "d",
+            "i",
+            "s",
+            "h",
+            " ",
+            "c",
+            "r",
+            "a",
+            "s",
+            "h",
+            " ",
+            "s",
+            "h",
+            "e",
+            "d"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "the",
+            "space",
+            "fish",
+            "period",
+            "space",
+            "fresh",
+            "space",
+            "dish",
+            "space",
+            "crash",
+            "space",
+            "shed"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shake",
+              "say": "shake",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sheet",
+              "say": "sheet",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shine",
+              "say": "shine",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shade",
+              "say": "shade",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "sh ␣ shake ␣ the ␣ sheet . ␣ shine ␣ the ␣ shade",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "s",
+            "h",
+            "a",
+            "k",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "h",
+            "e",
+            "e",
+            "t",
+            ".",
+            " ",
+            "s",
+            "h",
+            "i",
+            "n",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "h",
+            "a",
+            "d",
+            "e"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "shake",
+            "space",
+            "the",
+            "space",
+            "sheet",
+            "period",
+            "space",
+            "shine",
+            "space",
+            "the",
+            "space",
+            "shade"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "trash",
+              "say": "trash",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ash",
+              "say": "ash",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shin",
+              "say": "shin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cash",
+              "say": "cash",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dash",
+              "say": "dash",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rash",
+              "say": "rash",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "trash ␣ and ␣ ash . ␣ shin ␣ cash ␣ dash ␣ rash",
+          "keys": [
+            "t",
+            "r",
+            "a",
+            "s",
+            "h",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "a",
+            "s",
+            "h",
+            ".",
+            " ",
+            "s",
+            "h",
+            "i",
+            "n",
+            " ",
+            "c",
+            "a",
+            "s",
+            "h",
+            " ",
+            "d",
+            "a",
+            "s",
+            "h",
+            " ",
+            "r",
+            "a",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "trash",
+            "space",
+            "and",
+            "space",
+            "ash",
+            "period",
+            "space",
+            "shin",
+            "space",
+            "cash",
+            "space",
+            "dash",
+            "space",
+            "rash"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fresh",
+              "say": "fresh",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fish",
+              "say": "fish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shed",
+              "say": "shed",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hash",
+              "say": "hash",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "sh ␣ the ␣ fresh ␣ fish ␣ sat . ␣ shed ␣ hash",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "r",
+            "e",
+            "s",
+            "h",
+            " ",
+            "f",
+            "i",
+            "s",
+            "h",
+            " ",
+            "s",
+            "a",
+            "t",
+            ".",
+            " ",
+            "s",
+            "h",
+            "e",
+            "d",
+            " ",
+            "h",
+            "a",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "the",
+            "space",
+            "fresh",
+            "space",
+            "fish",
+            "space",
+            "sat",
+            "period",
+            "space",
+            "shed",
+            "space",
+            "hash"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "crash",
+              "say": "crash",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shed",
+              "say": "shed",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shine",
+              "say": "shine",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sheet",
+              "say": "sheet",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            }
+          ],
+          "display": "crash ␣ the ␣ shed . ␣ shine ␣ the ␣ sheet ␣ sh",
+          "keys": [
+            "c",
+            "r",
+            "a",
+            "s",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "h",
+            "e",
+            "d",
+            ".",
+            " ",
+            "s",
+            "h",
+            "i",
+            "n",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "h",
+            "e",
+            "e",
+            "t",
+            " ",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "crash",
+            "space",
+            "the",
+            "space",
+            "shed",
+            "period",
+            "space",
+            "shine",
+            "space",
+            "the",
+            "space",
+            "sheet",
+            "space",
+            "[sh]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "sh",
+      "sound": "sh",
+      "accept": [
+        "sh"
+      ],
+      "pictures": [
+        {
+          "word": "ship",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L18-ship.webp",
+          "placeholder": false,
+          "say": "ship"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "shell",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L18-shell.webp",
+          "placeholder": false,
+          "say": "shell"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "shoe",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L18-shoe.webp",
+          "placeholder": false,
+          "say": "shoe"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "sheep",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L15-sheep.webp",
+          "placeholder": false,
+          "say": "sheep"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "sh",
+      "sound": "sh",
+      "accept": [
+        "sh"
+      ],
+      "pictures": [
+        {
+          "word": "fish",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "brush",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L18-brush.webp",
+          "placeholder": false,
+          "say": "brush"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "dish",
+          "answer": "sh",
+          "file": "pictures/dish.webp",
+          "placeholder": true,
+          "say": "dish"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "splash",
+          "answer": "sh",
+          "file": "pictures/splash.webp",
+          "placeholder": true,
+          "say": "splash"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fish",
+              "say": "fish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "sh ␣ the ␣ fish .",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "i",
+            "s",
+            "h",
+            "."
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "the",
+            "space",
+            "fish",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fresh",
+              "say": "fresh",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dish",
+              "say": "dish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "fresh ␣ dish",
+          "keys": [
+            "f",
+            "r",
+            "e",
+            "s",
+            "h",
+            " ",
+            "d",
+            "i",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "fresh",
+            "space",
+            "dish"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shed",
+              "say": "shed",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "sh ␣ shed",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "s",
+            "h",
+            "e",
+            "d"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "shed"
+          ]
+        }
+      ]
+    }
+  ]
+}

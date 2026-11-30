@@ -1,0 +1,1435 @@
+{
+  "id": "L36",
+  "n": 36,
+  "kind": "lesson",
+  "place": "Waterloo, Belgium",
+  "friend": "Joost",
+  "sound": "oo",
+  "say": "long oo as in moon",
+  "stage_slug": "L36-waterloo",
+  "allowed_letters": "abcdefghijklmnopqrstuvwyz",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For long oo, type O then O.",
+  "meet_letters": [
+    "o"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            }
+          ],
+          "display": "oo",
+          "keys": [
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[long oo]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            }
+          ],
+          "display": "oo oo oo ␣ oo",
+          "keys": [
+            "o",
+            "o",
+            "o",
+            "o",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[long oo]",
+            "[long oo]",
+            "[long oo]",
+            "space",
+            "[long oo]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            }
+          ],
+          "display": "oo ␣ oo ␣ oo ␣ oo",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "[long oo]",
+            "space",
+            "[long oo]",
+            "space",
+            "[long oo]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            }
+          ],
+          "display": "oo oo ␣ oo oo ␣ oo",
+          "keys": [
+            "o",
+            "o",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[long oo]",
+            "[long oo]",
+            "space",
+            "[long oo]",
+            "[long oo]",
+            "space",
+            "[long oo]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            }
+          ],
+          "display": "oo ␣ ␣ oo ␣ oo oo",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            " ",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "space",
+            "[long oo]",
+            "space",
+            "[long oo]",
+            "[long oo]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "moon",
+              "say": "moon",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cool",
+              "say": "cool",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "spoon",
+              "say": "spoon",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "food",
+              "say": "food",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "room",
+              "say": "room",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "oo ␣ the ␣ moon ␣ is ␣ cool . ␣ spoon ␣ food ␣ room",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "o",
+            "o",
+            "n",
+            " ",
+            "i",
+            "s",
+            " ",
+            "c",
+            "o",
+            "o",
+            "l",
+            ".",
+            " ",
+            "s",
+            "p",
+            "o",
+            "o",
+            "n",
+            " ",
+            "f",
+            "o",
+            "o",
+            "d",
+            " ",
+            "r",
+            "o",
+            "o",
+            "m"
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "the",
+            "space",
+            "moon",
+            "space",
+            "is",
+            "space",
+            "cool",
+            "period",
+            "space",
+            "spoon",
+            "space",
+            "food",
+            "space",
+            "room"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "too",
+              "say": "too",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "soon",
+              "say": "soon",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "boot",
+              "say": "boot",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "roof",
+              "say": "roof",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tooth",
+              "say": "tooth",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "th"
+                },
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "broom",
+              "say": "broom",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "oo ␣ too ␣ soon . ␣ boot ␣ roof ␣ tooth ␣ broom",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "t",
+            "o",
+            "o",
+            " ",
+            "s",
+            "o",
+            "o",
+            "n",
+            ".",
+            " ",
+            "b",
+            "o",
+            "o",
+            "t",
+            " ",
+            "r",
+            "o",
+            "o",
+            "f",
+            " ",
+            "t",
+            "o",
+            "o",
+            "t",
+            "h",
+            " ",
+            "b",
+            "r",
+            "o",
+            "o",
+            "m"
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "too",
+            "space",
+            "soon",
+            "period",
+            "space",
+            "boot",
+            "space",
+            "roof",
+            "space",
+            "tooth",
+            "space",
+            "broom"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "choose",
+              "say": "choose",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "goose",
+              "say": "goose",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "scoop",
+              "say": "scoop",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pool",
+              "say": "pool",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tool",
+              "say": "tool",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "choose ␣ the ␣ goose . ␣ scoop ␣ pool ␣ tool",
+          "keys": [
+            "c",
+            "h",
+            "o",
+            "o",
+            "s",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "g",
+            "o",
+            "o",
+            "s",
+            "e",
+            ".",
+            " ",
+            "s",
+            "c",
+            "o",
+            "o",
+            "p",
+            " ",
+            "p",
+            "o",
+            "o",
+            "l",
+            " ",
+            "t",
+            "o",
+            "o",
+            "l"
+          ],
+          "spoken": [
+            "choose",
+            "space",
+            "the",
+            "space",
+            "goose",
+            "period",
+            "space",
+            "scoop",
+            "space",
+            "pool",
+            "space",
+            "tool"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "balloon",
+              "say": "balloon",
+              "pairs": [
+                {
+                  "at": 4,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "boom",
+              "say": "boom",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "loop",
+              "say": "loop",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hoop",
+              "say": "hoop",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "noon",
+              "say": "noon",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "oo ␣ balloon ␣ and ␣ boom . ␣ loop ␣ hoop ␣ noon",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "b",
+            "a",
+            "l",
+            "l",
+            "o",
+            "o",
+            "n",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "b",
+            "o",
+            "o",
+            "m",
+            ".",
+            " ",
+            "l",
+            "o",
+            "o",
+            "p",
+            " ",
+            "h",
+            "o",
+            "o",
+            "p",
+            " ",
+            "n",
+            "o",
+            "o",
+            "n"
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "balloon",
+            "space",
+            "and",
+            "space",
+            "boom",
+            "period",
+            "space",
+            "loop",
+            "space",
+            "hoop",
+            "space",
+            "noon"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "smooth",
+              "say": "smooth",
+              "pairs": [
+                {
+                  "at": 4,
+                  "letters": "th"
+                },
+                {
+                  "at": 2,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "food",
+              "say": "food",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cool",
+              "say": "cool",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "moon",
+              "say": "moon",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "too",
+              "say": "too",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            }
+          ],
+          "display": "the ␣ smooth ␣ food ␣ is ␣ cool . ␣ moon ␣ too ␣ oo",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "m",
+            "o",
+            "o",
+            "t",
+            "h",
+            " ",
+            "f",
+            "o",
+            "o",
+            "d",
+            " ",
+            "i",
+            "s",
+            " ",
+            "c",
+            "o",
+            "o",
+            "l",
+            ".",
+            " ",
+            "m",
+            "o",
+            "o",
+            "n",
+            " ",
+            "t",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "smooth",
+            "space",
+            "food",
+            "space",
+            "is",
+            "space",
+            "cool",
+            "period",
+            "space",
+            "moon",
+            "space",
+            "too",
+            "space",
+            "[long oo]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "oo",
+      "sound": "oo-long",
+      "accept": [
+        "oo"
+      ],
+      "pictures": [
+        {
+          "word": "moon",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "book",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L09-book.webp",
+          "placeholder": false,
+          "say": "book"
+        },
+        {
+          "word": "spoon",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L36-spoon.webp",
+          "placeholder": false,
+          "say": "spoon"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "boot",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L03-boot.webp",
+          "placeholder": false,
+          "say": "boot"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "broom",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L36-broom.webp",
+          "placeholder": false,
+          "say": "broom"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "oo",
+      "sound": "oo-long",
+      "accept": [
+        "oo"
+      ],
+      "pictures": [
+        {
+          "word": "zoo",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L34-zoo.webp",
+          "placeholder": false,
+          "say": "zoo"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "igloo",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/R09-igloo.webp",
+          "placeholder": false,
+          "say": "igloo"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "kangaroo",
+          "answer": "oo",
+          "file": "pictures/kangaroo.webp",
+          "placeholder": true,
+          "say": "kangaroo"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "bamboo",
+          "answer": "oo",
+          "file": "pictures/bamboo.webp",
+          "placeholder": true,
+          "say": "bamboo"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "moon",
+              "say": "moon",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "oo ␣ the ␣ moon .",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "o",
+            "o",
+            "n",
+            "."
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "the",
+            "space",
+            "moon",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "too",
+              "say": "too",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "soon",
+              "say": "soon",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "too ␣ soon",
+          "keys": [
+            "t",
+            "o",
+            "o",
+            " ",
+            "s",
+            "o",
+            "o",
+            "n"
+          ],
+          "spoken": [
+            "too",
+            "space",
+            "soon"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cool",
+              "say": "cool",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "food",
+              "say": "food",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "cool ␣ food",
+          "keys": [
+            "c",
+            "o",
+            "o",
+            "l",
+            " ",
+            "f",
+            "o",
+            "o",
+            "d"
+          ],
+          "spoken": [
+            "cool",
+            "space",
+            "food"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1279 @@
+{
+  "id": "L38",
+  "n": 38,
+  "kind": "lesson",
+  "place": "South Africa",
+  "friend": "Louw",
+  "sound": "ou/ow",
+  "say": "ou as in out (also ow as in cow)",
+  "stage_slug": "L38-south-africa",
+  "allowed_letters": "abcdefghijklmnopqrstuvwyz",
+  "allowed_other": [
+    "space",
+    ".",
+    "shift",
+    "?"
+  ],
+  "father_line": "For ou or ow, type O then U, or O then W.",
+  "meet_letters": [
+    "o",
+    "u",
+    "w"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            }
+          ],
+          "display": "ou",
+          "keys": [
+            "o",
+            "u"
+          ],
+          "spoken": [
+            "[ou]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            }
+          ],
+          "display": "ou ow ␣ ow",
+          "keys": [
+            "o",
+            "u",
+            "o",
+            "w",
+            " ",
+            "o",
+            "w"
+          ],
+          "spoken": [
+            "[ou]",
+            "[ow]",
+            "space",
+            "[ow]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            }
+          ],
+          "display": "ow ␣ ou ␣ ow ␣ ou",
+          "keys": [
+            "o",
+            "w",
+            " ",
+            "o",
+            "u",
+            " ",
+            "o",
+            "w",
+            " ",
+            "o",
+            "u"
+          ],
+          "spoken": [
+            "[ow]",
+            "space",
+            "[ou]",
+            "space",
+            "[ow]",
+            "space",
+            "[ou]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            }
+          ],
+          "display": "ou ou ␣ ow ow ␣ ou",
+          "keys": [
+            "o",
+            "u",
+            "o",
+            "u",
+            " ",
+            "o",
+            "w",
+            "o",
+            "w",
+            " ",
+            "o",
+            "u"
+          ],
+          "spoken": [
+            "[ou]",
+            "[ou]",
+            "space",
+            "[ow]",
+            "[ow]",
+            "space",
+            "[ou]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ou",
+              "n": 1,
+              "say": "[ou]",
+              "phon": "sounds/38-ou.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ow",
+              "n": 1,
+              "say": "[ow]",
+              "phon": "sounds/38-ow.mp3"
+            }
+          ],
+          "display": "ow ␣ ␣ ou ␣ ow ow",
+          "keys": [
+            "o",
+            "w",
+            " ",
+            " ",
+            "o",
+            "u",
+            " ",
+            "o",
+            "w",
+            "o",
+            "w"
+          ],
+          "spoken": [
+            "[ow]",
+            "space",
+            "space",
+            "[ou]",
+            "space",
+            "[ow]",
+            "[ow]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "How",
+              "say": "how",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "did",
+              "say": "did"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cow",
+              "say": "cow",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "get",
+              "say": "get"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "out",
+              "say": "out",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "question",
+              "say": "question mark"
+            }
+          ],
+          "display": "How ␣ did ␣ the ␣ cow ␣ get ␣ out ?",
+          "keys": [
+            "Shift",
+            "h",
+            "o",
+            "w",
+            " ",
+            "d",
+            "i",
+            "d",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "o",
+            "w",
+            " ",
+            "g",
+            "e",
+            "t",
+            " ",
+            "o",
+            "u",
+            "t",
+            "?"
+          ],
+          "spoken": [
+            "how",
+            "space",
+            "did",
+            "space",
+            "the",
+            "space",
+            "cow",
+            "space",
+            "get",
+            "space",
+            "out",
+            "question mark"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "The",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "brown",
+              "say": "brown",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "mouse",
+              "say": "mouse",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ran",
+              "say": "ran"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "out",
+              "say": "out",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "The ␣ brown ␣ mouse ␣ ran ␣ out .",
+          "keys": [
+            "Shift",
+            "t",
+            "h",
+            "e",
+            " ",
+            "b",
+            "r",
+            "o",
+            "w",
+            "n",
+            " ",
+            "m",
+            "o",
+            "u",
+            "s",
+            "e",
+            " ",
+            "r",
+            "a",
+            "n",
+            " ",
+            "o",
+            "u",
+            "t",
+            "."
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "brown",
+            "space",
+            "mouse",
+            "space",
+            "ran",
+            "space",
+            "out",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Shout",
+              "say": "shout",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                },
+                {
+                  "at": 2,
+                  "letters": "ou"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "loud",
+              "say": "loud",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "crowd",
+              "say": "crowd",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "Shout ␣ at ␣ the ␣ loud ␣ crowd .",
+          "keys": [
+            "Shift",
+            "s",
+            "h",
+            "o",
+            "u",
+            "t",
+            " ",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "l",
+            "o",
+            "u",
+            "d",
+            " ",
+            "c",
+            "r",
+            "o",
+            "w",
+            "d",
+            "."
+          ],
+          "spoken": [
+            "shout",
+            "space",
+            "at",
+            "space",
+            "the",
+            "space",
+            "loud",
+            "space",
+            "crowd",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Count",
+              "say": "count",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "clouds",
+              "say": "clouds",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "in",
+              "say": "in"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "town",
+              "say": "town",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "Count ␣ the ␣ clouds ␣ in ␣ town .",
+          "keys": [
+            "Shift",
+            "c",
+            "o",
+            "u",
+            "n",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "l",
+            "o",
+            "u",
+            "d",
+            "s",
+            " ",
+            "i",
+            "n",
+            " ",
+            "t",
+            "o",
+            "w",
+            "n",
+            "."
+          ],
+          "spoken": [
+            "count",
+            "space",
+            "the",
+            "space",
+            "clouds",
+            "space",
+            "in",
+            "space",
+            "town",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Now",
+              "say": "now",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "owl",
+              "say": "owl",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "growl",
+              "say": "growl",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "loud",
+              "say": "loud",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "Now ␣ the ␣ owl ␣ can ␣ growl ␣ loud .",
+          "keys": [
+            "Shift",
+            "n",
+            "o",
+            "w",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "o",
+            "w",
+            "l",
+            " ",
+            "c",
+            "a",
+            "n",
+            " ",
+            "g",
+            "r",
+            "o",
+            "w",
+            "l",
+            " ",
+            "l",
+            "o",
+            "u",
+            "d",
+            "."
+          ],
+          "spoken": [
+            "now",
+            "space",
+            "the",
+            "space",
+            "owl",
+            "space",
+            "can",
+            "space",
+            "growl",
+            "space",
+            "loud",
+            "period"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "ou",
+      "sound": "ou/ow",
+      "accept": [
+        "ou",
+        "ow"
+      ],
+      "pictures": [
+        {
+          "word": "owl",
+          "answer": "ow",
+          "file": "operation-override/assets/objects/L04-owl.webp",
+          "placeholder": false,
+          "say": "owl"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "out",
+          "answer": "ou",
+          "file": "pictures/out.webp",
+          "placeholder": true,
+          "say": "out"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "ouch",
+          "answer": "ou",
+          "file": "pictures/ouch.webp",
+          "placeholder": true,
+          "say": "ouch"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "outfit",
+          "answer": "ou",
+          "file": "pictures/outfit.webp",
+          "placeholder": true,
+          "say": "outfit"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ow",
+      "sound": "ou/ow",
+      "accept": [
+        "ou",
+        "ow"
+      ],
+      "pictures": [
+        {
+          "word": "cow",
+          "answer": "ow",
+          "file": "operation-override/assets/objects/L37-cow.webp",
+          "placeholder": false,
+          "say": "cow"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "meow",
+          "answer": "ow",
+          "file": "pictures/meow.webp",
+          "placeholder": true,
+          "say": "meow"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "eyebrow",
+          "answer": "ow",
+          "file": "pictures/eyebrow.webp",
+          "placeholder": true,
+          "say": "eyebrow"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "plow",
+          "answer": "ow",
+          "file": "pictures/plow.webp",
+          "placeholder": true,
+          "say": "plow"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "The",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cow",
+              "say": "cow",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ran",
+              "say": "ran"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "out",
+              "say": "out",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "The ␣ cow ␣ ran ␣ out .",
+          "keys": [
+            "Shift",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "o",
+            "w",
+            " ",
+            "r",
+            "a",
+            "n",
+            " ",
+            "o",
+            "u",
+            "t",
+            "."
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "cow",
+            "space",
+            "ran",
+            "space",
+            "out",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "The",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "mouse",
+              "say": "mouse",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ou"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ran",
+              "say": "ran"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "The ␣ mouse ␣ ran .",
+          "keys": [
+            "Shift",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "o",
+            "u",
+            "s",
+            "e",
+            " ",
+            "r",
+            "a",
+            "n",
+            "."
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "mouse",
+            "space",
+            "ran",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Shout",
+              "say": "shout",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                },
+                {
+                  "at": 2,
+                  "letters": "ou"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "now",
+              "say": "now",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ow"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "Shout ␣ now .",
+          "keys": [
+            "Shift",
+            "s",
+            "h",
+            "o",
+            "u",
+            "t",
+            " ",
+            "n",
+            "o",
+            "w",
+            "."
+          ],
+          "spoken": [
+            "shout",
+            "space",
+            "now",
+            "period"
+          ]
+        }
+      ]
+    }
+  ]
+}

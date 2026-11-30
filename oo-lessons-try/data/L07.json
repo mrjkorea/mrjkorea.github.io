@@ -1,0 +1,906 @@
+{
+  "id": "L07",
+  "n": 7,
+  "kind": "lesson",
+  "place": "India",
+  "friend": "Indira",
+  "sound": "i",
+  "say": "short i /i/ as in pig",
+  "stage_slug": "L07-india",
+  "allowed_letters": "acfhijt",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the I key, use your right middle finger.",
+  "meet_letters": [
+    "i"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            }
+          ],
+          "display": "i",
+          "keys": [
+            "i"
+          ],
+          "spoken": [
+            "[short i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 3,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            }
+          ],
+          "display": "iii ␣ i",
+          "keys": [
+            "i",
+            "i",
+            "i",
+            " ",
+            "i"
+          ],
+          "spoken": [
+            "[short i]",
+            "[short i]",
+            "[short i]",
+            "space",
+            "[short i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            }
+          ],
+          "display": "i ␣ i ␣ i ␣ i",
+          "keys": [
+            "i",
+            " ",
+            "i",
+            " ",
+            "i",
+            " ",
+            "i"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "[short i]",
+            "space",
+            "[short i]",
+            "space",
+            "[short i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 2,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 2,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            }
+          ],
+          "display": "ii ␣ ii ␣ i",
+          "keys": [
+            "i",
+            "i",
+            " ",
+            "i",
+            "i",
+            " ",
+            "i"
+          ],
+          "spoken": [
+            "[short i]",
+            "[short i]",
+            "space",
+            "[short i]",
+            "[short i]",
+            "space",
+            "[short i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 3,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            }
+          ],
+          "display": "i ␣ ␣ i ␣ iii",
+          "keys": [
+            "i",
+            " ",
+            " ",
+            "i",
+            " ",
+            "i",
+            "i",
+            "i"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "space",
+            "[short i]",
+            "space",
+            "[short i]",
+            "[short i]",
+            "[short i]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "if",
+              "say": "if"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hit",
+              "say": "hit"
+            }
+          ],
+          "display": "i ␣ it ␣ if ␣ fit ␣ hit",
+          "keys": [
+            "i",
+            " ",
+            "i",
+            "t",
+            " ",
+            "i",
+            "f",
+            " ",
+            "f",
+            "i",
+            "t",
+            " ",
+            "h",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "it",
+            "space",
+            "if",
+            "space",
+            "fit",
+            "space",
+            "hit"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hit",
+              "say": "hit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            }
+          ],
+          "display": "i ␣ hit ␣ fit ␣ cat ␣ it",
+          "keys": [
+            "i",
+            " ",
+            "h",
+            "i",
+            "t",
+            " ",
+            "f",
+            "i",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "hit",
+            "space",
+            "fit",
+            "space",
+            "cat",
+            "space",
+            "it"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hit",
+              "say": "hit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tic",
+              "say": "tic"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "if",
+              "say": "if"
+            }
+          ],
+          "display": "fit ␣ hit ␣ it ␣ tic ␣ if",
+          "keys": [
+            "f",
+            "i",
+            "t",
+            " ",
+            "h",
+            "i",
+            "t",
+            " ",
+            "i",
+            "t",
+            " ",
+            "t",
+            "i",
+            "c",
+            " ",
+            "i",
+            "f"
+          ],
+          "spoken": [
+            "fit",
+            "space",
+            "hit",
+            "space",
+            "it",
+            "space",
+            "tic",
+            "space",
+            "if"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tic",
+              "say": "tic"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            }
+          ],
+          "display": "i ␣ tic ␣ fit ␣ hat ␣ it",
+          "keys": [
+            "i",
+            " ",
+            "t",
+            "i",
+            "c",
+            " ",
+            "f",
+            "i",
+            "t",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "tic",
+            "space",
+            "fit",
+            "space",
+            "hat",
+            "space",
+            "it"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hit",
+              "say": "hit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "if",
+              "say": "if"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            }
+          ],
+          "display": "hit ␣ if ␣ fit ␣ it ␣ i",
+          "keys": [
+            "h",
+            "i",
+            "t",
+            " ",
+            "i",
+            "f",
+            " ",
+            "f",
+            "i",
+            "t",
+            " ",
+            "i",
+            "t",
+            " ",
+            "i"
+          ],
+          "spoken": [
+            "hit",
+            "space",
+            "if",
+            "space",
+            "fit",
+            "space",
+            "it",
+            "space",
+            "[short i]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "i",
+      "sound": "short-i",
+      "accept": [
+        "i"
+      ],
+      "pictures": [
+        {
+          "word": "insect",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L07-insect.webp",
+          "placeholder": false,
+          "say": "insect"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "igloo",
+          "answer": "i",
+          "file": "operation-override/assets/objects/R09-igloo.webp",
+          "placeholder": false,
+          "say": "igloo"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "inn",
+          "answer": "i",
+          "file": "operation-override/assets/objects/R03-inn.webp",
+          "placeholder": false,
+          "say": "inn"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "infant",
+          "answer": "i",
+          "file": "pictures/infant.webp",
+          "placeholder": true,
+          "say": "infant"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "i",
+      "sound": "short-i",
+      "accept": [
+        "i"
+      ],
+      "pictures": [
+        {
+          "word": "pig",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L02-pig.webp",
+          "placeholder": false,
+          "say": "pig"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "fish",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "six",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L40-six.webp",
+          "placeholder": false,
+          "say": "six"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "lips",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L07-lips.webp",
+          "placeholder": false,
+          "say": "lips"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            }
+          ],
+          "display": "i ␣ it ␣ fit",
+          "keys": [
+            "i",
+            " ",
+            "i",
+            "t",
+            " ",
+            "f",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "it",
+            "space",
+            "fit"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "if",
+              "say": "if"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hit",
+              "say": "hit"
+            }
+          ],
+          "display": "if ␣ hit",
+          "keys": [
+            "i",
+            "f",
+            " ",
+            "h",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "if",
+            "space",
+            "hit"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            }
+          ],
+          "display": "i ␣ it",
+          "keys": [
+            "i",
+            " ",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "it"
+          ]
+        }
+      ]
+    }
+  ]
+}

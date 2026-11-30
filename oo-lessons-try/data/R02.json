@@ -1,0 +1,1199 @@
+{
+  "id": "R02",
+  "n": 2,
+  "kind": "review",
+  "place": "Inside the drone",
+  "friend": "Jun, Henri, Indira, Siti",
+  "sound": "j, h, i, s",
+  "say": "Review of j, h, i, s. No new key.",
+  "stage_slug": "review-inside-drone",
+  "allowed_letters": "acfhijst",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": null,
+  "meet_letters": [
+    "a",
+    "c",
+    "f",
+    "h",
+    "i",
+    "j",
+    "s",
+    "t"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "j ␣ h ␣ i ␣ s",
+          "keys": [
+            "j",
+            " ",
+            "h",
+            " ",
+            "i",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "[h]",
+            "space",
+            "[short i]",
+            "space",
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "s ␣ i ␣ h ␣ j",
+          "keys": [
+            "s",
+            " ",
+            "i",
+            " ",
+            "h",
+            " ",
+            "j"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "[short i]",
+            "space",
+            "[h]",
+            "space",
+            "the letter J"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "a",
+              "n": 1,
+              "say": "[short a]",
+              "phon": "sounds/02-short-a.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "f ␣ a ␣ t ␣ c ␣ s",
+          "keys": [
+            "f",
+            " ",
+            "a",
+            " ",
+            "t",
+            " ",
+            "c",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "[short a]",
+            "space",
+            "[t]",
+            "space",
+            "[k]",
+            "space",
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "a",
+              "n": 1,
+              "say": "[short a]",
+              "phon": "sounds/02-short-a.mp3"
+            }
+          ],
+          "display": "h ␣ i ␣ j ␣ s ␣ a",
+          "keys": [
+            "h",
+            " ",
+            "i",
+            " ",
+            "j",
+            " ",
+            "s",
+            " ",
+            "a"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "[short i]",
+            "space",
+            "the letter J",
+            "space",
+            "[s]",
+            "space",
+            "[short a]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            }
+          ],
+          "display": "s ␣ h ␣ j ␣ i ␣ t",
+          "keys": [
+            "s",
+            " ",
+            "h",
+            " ",
+            "j",
+            " ",
+            "i",
+            " ",
+            "t"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "[h]",
+            "space",
+            "the letter J",
+            "space",
+            "[short i]",
+            "space",
+            "[t]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fast",
+              "say": "fast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fist",
+              "say": "fist"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            }
+          ],
+          "display": "s ␣ sat ␣ sit ␣ fast ␣ fist ␣ hat",
+          "keys": [
+            "s",
+            " ",
+            "s",
+            "a",
+            "t",
+            " ",
+            "s",
+            "i",
+            "t",
+            " ",
+            "f",
+            "a",
+            "s",
+            "t",
+            " ",
+            "f",
+            "i",
+            "s",
+            "t",
+            " ",
+            "h",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "sat",
+            "space",
+            "sit",
+            "space",
+            "fast",
+            "space",
+            "fist",
+            "space",
+            "hat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hit",
+              "say": "hit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "if",
+              "say": "if"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            }
+          ],
+          "display": "j ␣ hit ␣ fit ␣ if ␣ it ␣ sat",
+          "keys": [
+            "j",
+            " ",
+            "h",
+            "i",
+            "t",
+            " ",
+            "f",
+            "i",
+            "t",
+            " ",
+            "i",
+            "f",
+            " ",
+            "i",
+            "t",
+            " ",
+            "s",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "hit",
+            "space",
+            "fit",
+            "space",
+            "if",
+            "space",
+            "it",
+            "space",
+            "sat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sift",
+              "say": "sift"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cast",
+              "say": "cast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "its",
+              "say": "its"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            }
+          ],
+          "display": "h ␣ hat ␣ sift ␣ cast ␣ its ␣ fact",
+          "keys": [
+            "h",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "s",
+            "i",
+            "f",
+            "t",
+            " ",
+            "c",
+            "a",
+            "s",
+            "t",
+            " ",
+            "i",
+            "t",
+            "s",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "hat",
+            "space",
+            "sift",
+            "space",
+            "cast",
+            "space",
+            "its",
+            "space",
+            "fact"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "staff",
+              "say": "staff"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stiff",
+              "say": "stiff"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fist",
+              "say": "fist"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fast",
+              "say": "fast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "staff ␣ stiff ␣ fist ␣ fast ␣ sit ␣ j",
+          "keys": [
+            "s",
+            "t",
+            "a",
+            "f",
+            "f",
+            " ",
+            "s",
+            "t",
+            "i",
+            "f",
+            "f",
+            " ",
+            "f",
+            "i",
+            "s",
+            "t",
+            " ",
+            "f",
+            "a",
+            "s",
+            "t",
+            " ",
+            "s",
+            "i",
+            "t",
+            " ",
+            "j"
+          ],
+          "spoken": [
+            "staff",
+            "space",
+            "stiff",
+            "space",
+            "fist",
+            "space",
+            "fast",
+            "space",
+            "sit",
+            "space",
+            "the letter J"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "i",
+              "n": 1,
+              "say": "[short i]",
+              "phon": "sounds/07-short-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "if",
+              "say": "if"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hit",
+              "say": "hit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "i ␣ if ␣ it ␣ hit ␣ fit ␣ hat ␣ s",
+          "keys": [
+            "i",
+            " ",
+            "i",
+            "f",
+            " ",
+            "i",
+            "t",
+            " ",
+            "h",
+            "i",
+            "t",
+            " ",
+            "f",
+            "i",
+            "t",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "[short i]",
+            "space",
+            "if",
+            "space",
+            "it",
+            "space",
+            "hit",
+            "space",
+            "fit",
+            "space",
+            "hat",
+            "space",
+            "[s]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "j",
+      "sound": "j",
+      "accept": [
+        "j"
+      ],
+      "pictures": [
+        {
+          "word": "jacket",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-jacket.webp",
+          "placeholder": false,
+          "say": "jacket"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "jar",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-jar.webp",
+          "placeholder": false,
+          "say": "jar"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "jellyfish",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-jellyfish.webp",
+          "placeholder": false,
+          "say": "jellyfish"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "juice",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-juice.webp",
+          "placeholder": false,
+          "say": "juice"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "s",
+      "sound": "s",
+      "accept": [
+        "s"
+      ],
+      "pictures": [
+        {
+          "word": "bus",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L08-bus.webp",
+          "placeholder": false,
+          "say": "bus"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "octopus",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L20-octopus.webp",
+          "placeholder": false,
+          "say": "octopus"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "horse",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L06-horse.webp",
+          "placeholder": false,
+          "say": "horse"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "house",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L06-house.webp",
+          "placeholder": false,
+          "say": "house"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            }
+          ],
+          "display": "j ␣ hat ␣ sit",
+          "keys": [
+            "j",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "s",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "hat",
+            "space",
+            "sit"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fast",
+              "say": "fast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fist",
+              "say": "fist"
+            }
+          ],
+          "display": "fast ␣ fist",
+          "keys": [
+            "f",
+            "a",
+            "s",
+            "t",
+            " ",
+            "f",
+            "i",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "fast",
+            "space",
+            "fist"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "if",
+              "say": "if"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            }
+          ],
+          "display": "s ␣ if ␣ it",
+          "keys": [
+            "s",
+            " ",
+            "i",
+            "f",
+            " ",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "if",
+            "space",
+            "it"
+          ]
+        }
+      ]
+    }
+  ],
+  "after_lesson": 8,
+  "sounds": [
+    "j",
+    "h",
+    "i",
+    "s"
+  ],
+  "friends": [
+    "Jun",
+    "Henri",
+    "Indira",
+    "Siti"
+  ],
+  "review_story": [
+    {
+      "id": "zap",
+      "text": "The drone zaps the boy and transfers him into itself."
+    },
+    {
+      "id": "inside",
+      "text": "The review is inside the drone. The boy stands on the left. The drone interior is the stage."
+    },
+    {
+      "id": "explode",
+      "text": "When Challenge is finished, the drone explodes and the boy pops out."
+    },
+    {
+      "id": "reassemble",
+      "text": "The drone puts itself back together."
+    }
+  ]
+}

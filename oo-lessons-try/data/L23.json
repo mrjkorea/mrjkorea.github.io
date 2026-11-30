@@ -1,0 +1,1280 @@
+{
+  "id": "L23",
+  "n": 23,
+  "kind": "lesson",
+  "place": "Prague, Czech Republic",
+  "friend": "Petra",
+  "sound": "p",
+  "say": "/p/ as in pot",
+  "stage_slug": "L23-prague",
+  "allowed_letters": "acdefhijklnoprst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the P key, use your right little finger.",
+  "meet_letters": [
+    "p"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            }
+          ],
+          "display": "p",
+          "keys": [
+            "p"
+          ],
+          "spoken": [
+            "[p]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 3,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            }
+          ],
+          "display": "ppp ␣ p",
+          "keys": [
+            "p",
+            "p",
+            "p",
+            " ",
+            "p"
+          ],
+          "spoken": [
+            "[p]",
+            "[p]",
+            "[p]",
+            "space",
+            "[p]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            }
+          ],
+          "display": "p ␣ p ␣ p ␣ p",
+          "keys": [
+            "p",
+            " ",
+            "p",
+            " ",
+            "p",
+            " ",
+            "p"
+          ],
+          "spoken": [
+            "[p]",
+            "space",
+            "[p]",
+            "space",
+            "[p]",
+            "space",
+            "[p]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 2,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 2,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            }
+          ],
+          "display": "pp ␣ pp ␣ p",
+          "keys": [
+            "p",
+            "p",
+            " ",
+            "p",
+            "p",
+            " ",
+            "p"
+          ],
+          "spoken": [
+            "[p]",
+            "[p]",
+            "space",
+            "[p]",
+            "[p]",
+            "space",
+            "[p]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 3,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            }
+          ],
+          "display": "p ␣ ␣ p ␣ ppp",
+          "keys": [
+            "p",
+            " ",
+            " ",
+            "p",
+            " ",
+            "p",
+            "p",
+            "p"
+          ],
+          "spoken": [
+            "[p]",
+            "space",
+            "space",
+            "[p]",
+            "space",
+            "[p]",
+            "[p]",
+            "[p]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stop",
+              "say": "stop"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ship",
+              "say": "ship",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sheep",
+              "say": "sheep",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sleep",
+              "say": "sleep",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "spot",
+              "say": "spot"
+            }
+          ],
+          "display": "p ␣ stop ␣ the ␣ ship . ␣ sheep ␣ sleep ␣ spot",
+          "keys": [
+            "p",
+            " ",
+            "s",
+            "t",
+            "o",
+            "p",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "h",
+            "i",
+            "p",
+            ".",
+            " ",
+            "s",
+            "h",
+            "e",
+            "e",
+            "p",
+            " ",
+            "s",
+            "l",
+            "e",
+            "e",
+            "p",
+            " ",
+            "s",
+            "p",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[p]",
+            "space",
+            "stop",
+            "space",
+            "the",
+            "space",
+            "ship",
+            "period",
+            "space",
+            "sheep",
+            "space",
+            "sleep",
+            "space",
+            "spot"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "plan",
+              "say": "plan"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "trip",
+              "say": "trip"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "drop",
+              "say": "drop"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "step",
+              "say": "step"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "plant",
+              "say": "plant"
+            }
+          ],
+          "display": "p ␣ plan ␣ the ␣ trip . ␣ drop ␣ step ␣ plant",
+          "keys": [
+            "p",
+            " ",
+            "p",
+            "l",
+            "a",
+            "n",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "r",
+            "i",
+            "p",
+            ".",
+            " ",
+            "d",
+            "r",
+            "o",
+            "p",
+            " ",
+            "s",
+            "t",
+            "e",
+            "p",
+            " ",
+            "p",
+            "l",
+            "a",
+            "n",
+            "t"
+          ],
+          "spoken": [
+            "[p]",
+            "space",
+            "plan",
+            "space",
+            "the",
+            "space",
+            "trip",
+            "period",
+            "space",
+            "drop",
+            "space",
+            "step",
+            "space",
+            "plant"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "pot",
+              "say": "pot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pan",
+              "say": "pan"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pin",
+              "say": "pin"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pen",
+              "say": "pen"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "top",
+              "say": "top"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sip",
+              "say": "sip"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tip",
+              "say": "tip"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pop",
+              "say": "pop"
+            }
+          ],
+          "display": "pot ␣ pan ␣ pin ␣ pen . ␣ top ␣ sip ␣ tip ␣ pop",
+          "keys": [
+            "p",
+            "o",
+            "t",
+            " ",
+            "p",
+            "a",
+            "n",
+            " ",
+            "p",
+            "i",
+            "n",
+            " ",
+            "p",
+            "e",
+            "n",
+            ".",
+            " ",
+            "t",
+            "o",
+            "p",
+            " ",
+            "s",
+            "i",
+            "p",
+            " ",
+            "t",
+            "i",
+            "p",
+            " ",
+            "p",
+            "o",
+            "p"
+          ],
+          "spoken": [
+            "pot",
+            "space",
+            "pan",
+            "space",
+            "pin",
+            "space",
+            "pen",
+            "period",
+            "space",
+            "top",
+            "space",
+            "sip",
+            "space",
+            "tip",
+            "space",
+            "pop"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hope",
+              "say": "hope"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rope",
+              "say": "rope"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stop",
+              "say": "stop"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pie",
+              "say": "pie"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shop",
+              "say": "shop",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "p ␣ hope ␣ the ␣ rope ␣ can ␣ stop . ␣ pie ␣ shop",
+          "keys": [
+            "p",
+            " ",
+            "h",
+            "o",
+            "p",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "r",
+            "o",
+            "p",
+            "e",
+            " ",
+            "c",
+            "a",
+            "n",
+            " ",
+            "s",
+            "t",
+            "o",
+            "p",
+            ".",
+            " ",
+            "p",
+            "i",
+            "e",
+            " ",
+            "s",
+            "h",
+            "o",
+            "p"
+          ],
+          "spoken": [
+            "[p]",
+            "space",
+            "hope",
+            "space",
+            "the",
+            "space",
+            "rope",
+            "space",
+            "can",
+            "space",
+            "stop",
+            "period",
+            "space",
+            "pie",
+            "space",
+            "shop"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "snap",
+              "say": "snap"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "trap",
+              "say": "trap"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "spin",
+              "say": "spin"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "drip",
+              "say": "drip"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "trip",
+              "say": "trip"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "help",
+              "say": "help"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            }
+          ],
+          "display": "snap ␣ the ␣ trap . ␣ spin ␣ drip ␣ trip ␣ help ␣ p",
+          "keys": [
+            "s",
+            "n",
+            "a",
+            "p",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "r",
+            "a",
+            "p",
+            ".",
+            " ",
+            "s",
+            "p",
+            "i",
+            "n",
+            " ",
+            "d",
+            "r",
+            "i",
+            "p",
+            " ",
+            "t",
+            "r",
+            "i",
+            "p",
+            " ",
+            "h",
+            "e",
+            "l",
+            "p",
+            " ",
+            "p"
+          ],
+          "spoken": [
+            "snap",
+            "space",
+            "the",
+            "space",
+            "trap",
+            "period",
+            "space",
+            "spin",
+            "space",
+            "drip",
+            "space",
+            "trip",
+            "space",
+            "help",
+            "space",
+            "[p]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "p",
+      "sound": "p",
+      "accept": [
+        "p"
+      ],
+      "pictures": [
+        {
+          "word": "pot",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L20-pot.webp",
+          "placeholder": false,
+          "say": "pot"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "pig",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L02-pig.webp",
+          "placeholder": false,
+          "say": "pig"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "pear",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L23-pear.webp",
+          "placeholder": false,
+          "say": "pear"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "puppet",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L23-puppet.webp",
+          "placeholder": false,
+          "say": "puppet"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "p",
+      "sound": "p",
+      "accept": [
+        "p"
+      ],
+      "pictures": [
+        {
+          "word": "cup",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L04-cup.webp",
+          "placeholder": false,
+          "say": "cup"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "map",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L02-map.webp",
+          "placeholder": false,
+          "say": "map"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "ship",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L18-ship.webp",
+          "placeholder": false,
+          "say": "ship"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "sheep",
+          "answer": "p",
+          "file": "operation-override/assets/objects/L15-sheep.webp",
+          "placeholder": false,
+          "say": "sheep"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stop",
+              "say": "stop"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ship",
+              "say": "ship",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "p ␣ stop ␣ the ␣ ship .",
+          "keys": [
+            "p",
+            " ",
+            "s",
+            "t",
+            "o",
+            "p",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "h",
+            "i",
+            "p",
+            "."
+          ],
+          "spoken": [
+            "[p]",
+            "space",
+            "stop",
+            "space",
+            "the",
+            "space",
+            "ship",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hope",
+              "say": "hope"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rope",
+              "say": "rope"
+            }
+          ],
+          "display": "hope ␣ the ␣ rope",
+          "keys": [
+            "h",
+            "o",
+            "p",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "r",
+            "o",
+            "p",
+            "e"
+          ],
+          "spoken": [
+            "hope",
+            "space",
+            "the",
+            "space",
+            "rope"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "p",
+              "n": 1,
+              "say": "[p]",
+              "phon": "sounds/23-p.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "pot",
+              "say": "pot"
+            }
+          ],
+          "display": "p ␣ pot",
+          "keys": [
+            "p",
+            " ",
+            "p",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[p]",
+            "space",
+            "pot"
+          ]
+        }
+      ]
+    }
+  ]
+}

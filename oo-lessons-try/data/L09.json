@@ -1,0 +1,940 @@
+{
+  "id": "L09",
+  "n": 9,
+  "kind": "lesson",
+  "place": "Korea",
+  "friend": "Kim",
+  "sound": "k",
+  "say": "/k/ as in kite",
+  "stage_slug": "L09-korea",
+  "allowed_letters": "acfhijkst",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the K key, use your right middle finger.",
+  "meet_letters": [
+    "k"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "k",
+          "keys": [
+            "k"
+          ],
+          "spoken": [
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 3,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "kkk ␣ k",
+          "keys": [
+            "k",
+            "k",
+            "k",
+            " ",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "[k]",
+            "[k]",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "k ␣ k ␣ k ␣ k",
+          "keys": [
+            "k",
+            " ",
+            "k",
+            " ",
+            "k",
+            " ",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "[k]",
+            "space",
+            "[k]",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 2,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 2,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "kk ␣ kk ␣ k",
+          "keys": [
+            "k",
+            "k",
+            " ",
+            "k",
+            "k",
+            " ",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "[k]",
+            "space",
+            "[k]",
+            "[k]",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 3,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "k ␣ ␣ k ␣ kkk",
+          "keys": [
+            "k",
+            " ",
+            " ",
+            "k",
+            " ",
+            "k",
+            "k",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "space",
+            "[k]",
+            "space",
+            "[k]",
+            "[k]",
+            "[k]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kit",
+              "say": "kit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kick",
+              "say": "kick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jack",
+              "say": "jack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ask",
+              "say": "ask"
+            }
+          ],
+          "display": "k ␣ kit ␣ kick ␣ jack ␣ ask",
+          "keys": [
+            "k",
+            " ",
+            "k",
+            "i",
+            "t",
+            " ",
+            "k",
+            "i",
+            "c",
+            "k",
+            " ",
+            "j",
+            "a",
+            "c",
+            "k",
+            " ",
+            "a",
+            "s",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "kit",
+            "space",
+            "kick",
+            "space",
+            "jack",
+            "space",
+            "ask"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stack",
+              "say": "stack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sack",
+              "say": "sack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tick",
+              "say": "tick"
+            }
+          ],
+          "display": "k ␣ stick ␣ stack ␣ sack ␣ tick",
+          "keys": [
+            "k",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k",
+            " ",
+            "s",
+            "t",
+            "a",
+            "c",
+            "k",
+            " ",
+            "s",
+            "a",
+            "c",
+            "k",
+            " ",
+            "t",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "stick",
+            "space",
+            "stack",
+            "space",
+            "sack",
+            "space",
+            "tick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "sick",
+              "say": "sick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tack",
+              "say": "tack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kiss",
+              "say": "kiss"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "skit",
+              "say": "skit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "sick ␣ tack ␣ kiss ␣ skit ␣ k",
+          "keys": [
+            "s",
+            "i",
+            "c",
+            "k",
+            " ",
+            "t",
+            "a",
+            "c",
+            "k",
+            " ",
+            "k",
+            "i",
+            "s",
+            "s",
+            " ",
+            "s",
+            "k",
+            "i",
+            "t",
+            " ",
+            "k"
+          ],
+          "spoken": [
+            "sick",
+            "space",
+            "tack",
+            "space",
+            "kiss",
+            "space",
+            "skit",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "task",
+              "say": "task"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ask",
+              "say": "ask"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kit",
+              "say": "kit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hack",
+              "say": "hack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            }
+          ],
+          "display": "task ␣ ask ␣ kit ␣ hack ␣ stick",
+          "keys": [
+            "t",
+            "a",
+            "s",
+            "k",
+            " ",
+            "a",
+            "s",
+            "k",
+            " ",
+            "k",
+            "i",
+            "t",
+            " ",
+            "h",
+            "a",
+            "c",
+            "k",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "task",
+            "space",
+            "ask",
+            "space",
+            "kit",
+            "space",
+            "hack",
+            "space",
+            "stick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "jack",
+              "say": "jack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kick",
+              "say": "kick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stack",
+              "say": "stack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sick",
+              "say": "sick"
+            }
+          ],
+          "display": "jack ␣ kick ␣ k ␣ stack ␣ sick",
+          "keys": [
+            "j",
+            "a",
+            "c",
+            "k",
+            " ",
+            "k",
+            "i",
+            "c",
+            "k",
+            " ",
+            "k",
+            " ",
+            "s",
+            "t",
+            "a",
+            "c",
+            "k",
+            " ",
+            "s",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "jack",
+            "space",
+            "kick",
+            "space",
+            "[k]",
+            "space",
+            "stack",
+            "space",
+            "sick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "k",
+      "sound": "k",
+      "accept": [
+        "k"
+      ],
+      "pictures": [
+        {
+          "word": "kite",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L08-kite.webp",
+          "placeholder": false,
+          "say": "kite"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "kettle",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L09-kettle.webp",
+          "placeholder": false,
+          "say": "kettle"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "key",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L09-key.webp",
+          "placeholder": false,
+          "say": "key"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "kimchi",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L09-kimchi.webp",
+          "placeholder": false,
+          "say": "kimchi"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "k",
+      "sound": "k",
+      "accept": [
+        "k"
+      ],
+      "pictures": [
+        {
+          "word": "sock",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L08-sock.webp",
+          "placeholder": false,
+          "say": "sock"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "rock",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L20-rock.webp",
+          "placeholder": false,
+          "say": "rock"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "fork",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L01-fork.webp",
+          "placeholder": false,
+          "say": "fork"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "book",
+          "answer": "k",
+          "file": "operation-override/assets/objects/L09-book.webp",
+          "placeholder": false,
+          "say": "book"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kit",
+              "say": "kit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kick",
+              "say": "kick"
+            }
+          ],
+          "display": "k ␣ kit ␣ kick",
+          "keys": [
+            "k",
+            " ",
+            "k",
+            "i",
+            "t",
+            " ",
+            "k",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "kit",
+            "space",
+            "kick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ask",
+              "say": "ask"
+            }
+          ],
+          "display": "k ␣ ask",
+          "keys": [
+            "k",
+            " ",
+            "a",
+            "s",
+            "k"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "ask"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "jack",
+              "say": "jack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "jack ␣ k",
+          "keys": [
+            "j",
+            "a",
+            "c",
+            "k",
+            " ",
+            "k"
+          ],
+          "spoken": [
+            "jack",
+            "space",
+            "[k]"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1234 @@
+{
+  "id": "L17",
+  "n": 17,
+  "kind": "lesson",
+  "place": "Iceland",
+  "friend": "Ida",
+  "sound": "i-e",
+  "say": "long i, spelled i-e, as in kite",
+  "stage_slug": "L17-iceland",
+  "allowed_letters": "acdefhijknrst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For i-e, type I, then a quiet E.",
+  "meet_letters": [
+    "i",
+    "e"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            }
+          ],
+          "display": "ie",
+          "keys": [
+            "i",
+            "e"
+          ],
+          "spoken": [
+            "[long i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            }
+          ],
+          "display": "ie ie ie ␣ ie",
+          "keys": [
+            "i",
+            "e",
+            "i",
+            "e",
+            "i",
+            "e",
+            " ",
+            "i",
+            "e"
+          ],
+          "spoken": [
+            "[long i]",
+            "[long i]",
+            "[long i]",
+            "space",
+            "[long i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            }
+          ],
+          "display": "ie ␣ ie ␣ ie ␣ ie",
+          "keys": [
+            "i",
+            "e",
+            " ",
+            "i",
+            "e",
+            " ",
+            "i",
+            "e",
+            " ",
+            "i",
+            "e"
+          ],
+          "spoken": [
+            "[long i]",
+            "space",
+            "[long i]",
+            "space",
+            "[long i]",
+            "space",
+            "[long i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            }
+          ],
+          "display": "ie ie ␣ ie ie ␣ ie",
+          "keys": [
+            "i",
+            "e",
+            "i",
+            "e",
+            " ",
+            "i",
+            "e",
+            "i",
+            "e",
+            " ",
+            "i",
+            "e"
+          ],
+          "spoken": [
+            "[long i]",
+            "[long i]",
+            "space",
+            "[long i]",
+            "[long i]",
+            "space",
+            "[long i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            }
+          ],
+          "display": "ie ␣ ␣ ie ␣ ie ie",
+          "keys": [
+            "i",
+            "e",
+            " ",
+            " ",
+            "i",
+            "e",
+            " ",
+            "i",
+            "e",
+            "i",
+            "e"
+          ],
+          "spoken": [
+            "[long i]",
+            "space",
+            "space",
+            "[long i]",
+            "space",
+            "[long i]",
+            "[long i]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "ride",
+              "say": "ride"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kite",
+              "say": "kite"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nine",
+              "say": "nine"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fine",
+              "say": "fine"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dice",
+              "say": "dice"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hide",
+              "say": "hide"
+            }
+          ],
+          "display": "ride ␣ the ␣ kite . ␣ nine ␣ fine ␣ dice ␣ hide",
+          "keys": [
+            "r",
+            "i",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "t",
+            "e",
+            ".",
+            " ",
+            "n",
+            "i",
+            "n",
+            "e",
+            " ",
+            "f",
+            "i",
+            "n",
+            "e",
+            " ",
+            "d",
+            "i",
+            "c",
+            "e",
+            " ",
+            "h",
+            "i",
+            "d",
+            "e"
+          ],
+          "spoken": [
+            "ride",
+            "space",
+            "the",
+            "space",
+            "kite",
+            "period",
+            "space",
+            "nine",
+            "space",
+            "fine",
+            "space",
+            "dice",
+            "space",
+            "hide"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "side",
+              "say": "side"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tide",
+              "say": "tide"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "strike",
+              "say": "strike"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rice",
+              "say": "rice"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fire",
+              "say": "fire"
+            }
+          ],
+          "display": "side ␣ the ␣ tide . ␣ strike ␣ the ␣ rice ␣ fire",
+          "keys": [
+            "s",
+            "i",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "i",
+            "d",
+            "e",
+            ".",
+            " ",
+            "s",
+            "t",
+            "r",
+            "i",
+            "k",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "r",
+            "i",
+            "c",
+            "e",
+            " ",
+            "f",
+            "i",
+            "r",
+            "e"
+          ],
+          "spoken": [
+            "side",
+            "space",
+            "the",
+            "space",
+            "tide",
+            "period",
+            "space",
+            "strike",
+            "space",
+            "the",
+            "space",
+            "rice",
+            "space",
+            "fire"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "tie",
+              "say": "tie"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kite",
+              "say": "kite"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "side",
+              "say": "side"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nice",
+              "say": "nice"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ice",
+              "say": "ice"
+            }
+          ],
+          "display": "tie ␣ the ␣ kite ␣ side . ␣ nice ␣ ice",
+          "keys": [
+            "t",
+            "i",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "t",
+            "e",
+            " ",
+            "s",
+            "i",
+            "d",
+            "e",
+            ".",
+            " ",
+            "n",
+            "i",
+            "c",
+            "e",
+            " ",
+            "i",
+            "c",
+            "e"
+          ],
+          "spoken": [
+            "tie",
+            "space",
+            "the",
+            "space",
+            "kite",
+            "space",
+            "side",
+            "period",
+            "space",
+            "nice",
+            "space",
+            "ice"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hide",
+              "say": "hide"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nine",
+              "say": "nine"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kites",
+              "say": "kites"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ride",
+              "say": "ride"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tide",
+              "say": "tide"
+            }
+          ],
+          "display": "hide ␣ the ␣ nine ␣ kites . ␣ ride ␣ the ␣ tide",
+          "keys": [
+            "h",
+            "i",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "n",
+            "i",
+            "n",
+            "e",
+            " ",
+            "k",
+            "i",
+            "t",
+            "e",
+            "s",
+            ".",
+            " ",
+            "r",
+            "i",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "i",
+            "d",
+            "e"
+          ],
+          "spoken": [
+            "hide",
+            "space",
+            "the",
+            "space",
+            "nine",
+            "space",
+            "kites",
+            "period",
+            "space",
+            "ride",
+            "space",
+            "the",
+            "space",
+            "tide"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "ice",
+              "say": "ice"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rice",
+              "say": "rice"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fine",
+              "say": "fine"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kite",
+              "say": "kite"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "did",
+              "say": "did"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ride",
+              "say": "ride"
+            }
+          ],
+          "display": "ice ␣ and ␣ rice . ␣ the ␣ fine ␣ kite ␣ did ␣ ride",
+          "keys": [
+            "i",
+            "c",
+            "e",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "r",
+            "i",
+            "c",
+            "e",
+            ".",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "i",
+            "n",
+            "e",
+            " ",
+            "k",
+            "i",
+            "t",
+            "e",
+            " ",
+            "d",
+            "i",
+            "d",
+            " ",
+            "r",
+            "i",
+            "d",
+            "e"
+          ],
+          "spoken": [
+            "ice",
+            "space",
+            "and",
+            "space",
+            "rice",
+            "period",
+            "space",
+            "the",
+            "space",
+            "fine",
+            "space",
+            "kite",
+            "space",
+            "did",
+            "space",
+            "ride"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "i",
+      "sound": "long-i",
+      "accept": [
+        "i"
+      ],
+      "pictures": [
+        {
+          "word": "ice",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L17-ice.webp",
+          "placeholder": false,
+          "say": "ice"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "ivy",
+          "answer": "i",
+          "file": "pictures/ivy.webp",
+          "placeholder": true,
+          "say": "ivy"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "iron",
+          "answer": "i",
+          "file": "pictures/iron.webp",
+          "placeholder": true,
+          "say": "iron"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "icicle",
+          "answer": "i",
+          "file": "pictures/icicle.webp",
+          "placeholder": true,
+          "say": "icicle"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "i",
+      "sound": "long-i",
+      "accept": [
+        "i"
+      ],
+      "pictures": [
+        {
+          "word": "bike",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L17-bike.webp",
+          "placeholder": false,
+          "say": "bike"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "kite",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L08-kite.webp",
+          "placeholder": false,
+          "say": "kite"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "nine",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L17-nine.webp",
+          "placeholder": false,
+          "say": "nine"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "rice",
+          "answer": "i",
+          "file": "operation-override/assets/objects/L05-rice.webp",
+          "placeholder": false,
+          "say": "rice"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "ride",
+              "say": "ride"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kite",
+              "say": "kite"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "ride ␣ the ␣ kite .",
+          "keys": [
+            "r",
+            "i",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "t",
+            "e",
+            "."
+          ],
+          "spoken": [
+            "ride",
+            "space",
+            "the",
+            "space",
+            "kite",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "nine",
+              "say": "nine"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fine",
+              "say": "fine"
+            }
+          ],
+          "display": "nine ␣ fine",
+          "keys": [
+            "n",
+            "i",
+            "n",
+            "e",
+            " ",
+            "f",
+            "i",
+            "n",
+            "e"
+          ],
+          "spoken": [
+            "nine",
+            "space",
+            "fine"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "tie",
+              "say": "tie"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ice",
+              "say": "ice"
+            }
+          ],
+          "display": "tie ␣ ice",
+          "keys": [
+            "t",
+            "i",
+            "e",
+            " ",
+            "i",
+            "c",
+            "e"
+          ],
+          "spoken": [
+            "tie",
+            "space",
+            "ice"
+          ]
+        }
+      ]
+    }
+  ]
+}

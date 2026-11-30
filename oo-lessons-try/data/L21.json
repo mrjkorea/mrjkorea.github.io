@@ -1,0 +1,1268 @@
+{
+  "id": "L21",
+  "n": 21,
+  "kind": "lesson",
+  "place": "Rome, Italy",
+  "friend": "Rosa",
+  "sound": "o-e",
+  "say": "long o, spelled o-e, as in rope",
+  "stage_slug": "L21-rome",
+  "allowed_letters": "acdefhijknorst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For o-e, type O, then a quiet E.",
+  "meet_letters": [
+    "o",
+    "e"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            }
+          ],
+          "display": "oe",
+          "keys": [
+            "o",
+            "e"
+          ],
+          "spoken": [
+            "[long o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            }
+          ],
+          "display": "oe oe oe ␣ oe",
+          "keys": [
+            "o",
+            "e",
+            "o",
+            "e",
+            "o",
+            "e",
+            " ",
+            "o",
+            "e"
+          ],
+          "spoken": [
+            "[long o]",
+            "[long o]",
+            "[long o]",
+            "space",
+            "[long o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            }
+          ],
+          "display": "oe ␣ oe ␣ oe ␣ oe",
+          "keys": [
+            "o",
+            "e",
+            " ",
+            "o",
+            "e",
+            " ",
+            "o",
+            "e",
+            " ",
+            "o",
+            "e"
+          ],
+          "spoken": [
+            "[long o]",
+            "space",
+            "[long o]",
+            "space",
+            "[long o]",
+            "space",
+            "[long o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            }
+          ],
+          "display": "oe oe ␣ oe oe ␣ oe",
+          "keys": [
+            "o",
+            "e",
+            "o",
+            "e",
+            " ",
+            "o",
+            "e",
+            "o",
+            "e",
+            " ",
+            "o",
+            "e"
+          ],
+          "spoken": [
+            "[long o]",
+            "[long o]",
+            "space",
+            "[long o]",
+            "[long o]",
+            "space",
+            "[long o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            }
+          ],
+          "display": "oe ␣ ␣ oe ␣ oe oe",
+          "keys": [
+            "o",
+            "e",
+            " ",
+            " ",
+            "o",
+            "e",
+            " ",
+            "o",
+            "e",
+            "o",
+            "e"
+          ],
+          "spoken": [
+            "[long o]",
+            "space",
+            "space",
+            "[long o]",
+            "space",
+            "[long o]",
+            "[long o]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "stone",
+              "say": "stone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rose",
+              "say": "rose"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "note",
+              "say": "note"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nose",
+              "say": "nose"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "joke",
+              "say": "joke"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "those",
+              "say": "those",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "stone ␣ the ␣ rose . ␣ note ␣ nose ␣ joke ␣ those",
+          "keys": [
+            "s",
+            "t",
+            "o",
+            "n",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "r",
+            "o",
+            "s",
+            "e",
+            ".",
+            " ",
+            "n",
+            "o",
+            "t",
+            "e",
+            " ",
+            "n",
+            "o",
+            "s",
+            "e",
+            " ",
+            "j",
+            "o",
+            "k",
+            "e",
+            " ",
+            "t",
+            "h",
+            "o",
+            "s",
+            "e"
+          ],
+          "spoken": [
+            "stone",
+            "space",
+            "the",
+            "space",
+            "rose",
+            "period",
+            "space",
+            "note",
+            "space",
+            "nose",
+            "space",
+            "joke",
+            "space",
+            "those"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "rode",
+              "say": "rode"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cone",
+              "say": "cone"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "code",
+              "say": "code"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tone",
+              "say": "tone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stone",
+              "say": "stone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rose",
+              "say": "rose"
+            }
+          ],
+          "display": "rode ␣ the ␣ cone . ␣ code ␣ tone ␣ stone ␣ rose",
+          "keys": [
+            "r",
+            "o",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "o",
+            "n",
+            "e",
+            ".",
+            " ",
+            "c",
+            "o",
+            "d",
+            "e",
+            " ",
+            "t",
+            "o",
+            "n",
+            "e",
+            " ",
+            "s",
+            "t",
+            "o",
+            "n",
+            "e",
+            " ",
+            "r",
+            "o",
+            "s",
+            "e"
+          ],
+          "spoken": [
+            "rode",
+            "space",
+            "the",
+            "space",
+            "cone",
+            "period",
+            "space",
+            "code",
+            "space",
+            "tone",
+            "space",
+            "stone",
+            "space",
+            "rose"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "those",
+              "say": "those",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jokes",
+              "say": "jokes"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rode",
+              "say": "rode"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "note",
+              "say": "note"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nose",
+              "say": "nose"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oe",
+              "n": 1,
+              "say": "[long o]",
+              "phon": "sounds/21-long-o.mp3"
+            }
+          ],
+          "display": "those ␣ jokes ␣ rode ␣ the ␣ note . ␣ nose ␣ oe",
+          "keys": [
+            "t",
+            "h",
+            "o",
+            "s",
+            "e",
+            " ",
+            "j",
+            "o",
+            "k",
+            "e",
+            "s",
+            " ",
+            "r",
+            "o",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "n",
+            "o",
+            "t",
+            "e",
+            ".",
+            " ",
+            "n",
+            "o",
+            "s",
+            "e",
+            " ",
+            "o",
+            "e"
+          ],
+          "spoken": [
+            "those",
+            "space",
+            "jokes",
+            "space",
+            "rode",
+            "space",
+            "the",
+            "space",
+            "note",
+            "period",
+            "space",
+            "nose",
+            "space",
+            "[long o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stone",
+              "say": "stone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "joke",
+              "say": "joke"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "those",
+              "say": "those",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "roses",
+              "say": "roses"
+            }
+          ],
+          "display": "the ␣ stone ␣ sat . ␣ joke ␣ and ␣ those ␣ roses",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "t",
+            "o",
+            "n",
+            "e",
+            " ",
+            "s",
+            "a",
+            "t",
+            ".",
+            " ",
+            "j",
+            "o",
+            "k",
+            "e",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "t",
+            "h",
+            "o",
+            "s",
+            "e",
+            " ",
+            "r",
+            "o",
+            "s",
+            "e",
+            "s"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "stone",
+            "space",
+            "sat",
+            "period",
+            "space",
+            "joke",
+            "space",
+            "and",
+            "space",
+            "those",
+            "space",
+            "roses"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "note",
+              "say": "note"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "code",
+              "say": "code"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rose",
+              "say": "rose"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stone",
+              "say": "stone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cone",
+              "say": "cone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "those",
+              "say": "those",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "note ␣ the ␣ code . ␣ rose ␣ stone ␣ cone ␣ those",
+          "keys": [
+            "n",
+            "o",
+            "t",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "o",
+            "d",
+            "e",
+            ".",
+            " ",
+            "r",
+            "o",
+            "s",
+            "e",
+            " ",
+            "s",
+            "t",
+            "o",
+            "n",
+            "e",
+            " ",
+            "c",
+            "o",
+            "n",
+            "e",
+            " ",
+            "t",
+            "h",
+            "o",
+            "s",
+            "e"
+          ],
+          "spoken": [
+            "note",
+            "space",
+            "the",
+            "space",
+            "code",
+            "period",
+            "space",
+            "rose",
+            "space",
+            "stone",
+            "space",
+            "cone",
+            "space",
+            "those"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "o",
+      "sound": "long-o",
+      "accept": [
+        "o"
+      ],
+      "pictures": [
+        {
+          "word": "open",
+          "answer": "o",
+          "file": "pictures/open.webp",
+          "placeholder": true,
+          "say": "open"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "oval",
+          "answer": "o",
+          "file": "pictures/oval.webp",
+          "placeholder": true,
+          "say": "oval"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "opal",
+          "answer": "o",
+          "file": "pictures/opal.webp",
+          "placeholder": true,
+          "say": "opal"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "ogre",
+          "answer": "o",
+          "file": "pictures/ogre.webp",
+          "placeholder": true,
+          "say": "ogre"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "o",
+      "sound": "long-o",
+      "accept": [
+        "o"
+      ],
+      "pictures": [
+        {
+          "word": "bone",
+          "answer": "o",
+          "file": "operation-override/assets/objects/L21-bone.webp",
+          "placeholder": false,
+          "say": "bone"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "rose",
+          "answer": "o",
+          "file": "operation-override/assets/objects/L21-rose.webp",
+          "placeholder": false,
+          "say": "rose"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "stone",
+          "answer": "o",
+          "file": "operation-override/assets/objects/L21-stone.webp",
+          "placeholder": false,
+          "say": "stone"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "rope",
+          "answer": "o",
+          "file": "operation-override/assets/objects/L07-rope.webp",
+          "placeholder": false,
+          "say": "rope"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "stone",
+              "say": "stone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rose",
+              "say": "rose"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "stone ␣ the ␣ rose .",
+          "keys": [
+            "s",
+            "t",
+            "o",
+            "n",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "r",
+            "o",
+            "s",
+            "e",
+            "."
+          ],
+          "spoken": [
+            "stone",
+            "space",
+            "the",
+            "space",
+            "rose",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "note",
+              "say": "note"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nose",
+              "say": "nose"
+            }
+          ],
+          "display": "note ␣ nose",
+          "keys": [
+            "n",
+            "o",
+            "t",
+            "e",
+            " ",
+            "n",
+            "o",
+            "s",
+            "e"
+          ],
+          "spoken": [
+            "note",
+            "space",
+            "nose"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "joke",
+              "say": "joke"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "those",
+              "say": "those",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "joke ␣ those",
+          "keys": [
+            "j",
+            "o",
+            "k",
+            "e",
+            " ",
+            "t",
+            "h",
+            "o",
+            "s",
+            "e"
+          ],
+          "spoken": [
+            "joke",
+            "space",
+            "those"
+          ]
+        }
+      ]
+    }
+  ]
+}

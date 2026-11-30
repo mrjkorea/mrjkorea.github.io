@@ -1,0 +1,1325 @@
+{
+  "id": "R03",
+  "n": 3,
+  "kind": "review",
+  "place": "Inside the drone",
+  "friend": "Kim, Thea, Dana, Ngozi",
+  "sound": "k, th, d, n",
+  "say": "Review of k, th, d, n. No new key.",
+  "stage_slug": "review-inside-drone",
+  "allowed_letters": "acdfhijknst",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": null,
+  "meet_letters": [
+    "a",
+    "c",
+    "d",
+    "f",
+    "h",
+    "i",
+    "j",
+    "k",
+    "n",
+    "s",
+    "t"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "n",
+              "n": 1,
+              "say": "[n]",
+              "phon": "sounds/12-n.mp3"
+            }
+          ],
+          "display": "k ␣ th ␣ d ␣ n",
+          "keys": [
+            "k",
+            " ",
+            "t",
+            "h",
+            " ",
+            "d",
+            " ",
+            "n"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "[th]",
+            "space",
+            "the letter D",
+            "space",
+            "[n]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "n",
+              "n": 1,
+              "say": "[n]",
+              "phon": "sounds/12-n.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            }
+          ],
+          "display": "n ␣ d ␣ th ␣ k",
+          "keys": [
+            "n",
+            " ",
+            "d",
+            " ",
+            "t",
+            "h",
+            " ",
+            "k"
+          ],
+          "spoken": [
+            "[n]",
+            "space",
+            "the letter D",
+            "space",
+            "[th]",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "n",
+              "n": 1,
+              "say": "[n]",
+              "phon": "sounds/12-n.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "d ␣ k ␣ n ␣ th ␣ s",
+          "keys": [
+            "d",
+            " ",
+            "k",
+            " ",
+            "n",
+            " ",
+            "t",
+            "h",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "[k]",
+            "space",
+            "[n]",
+            "space",
+            "[th]",
+            "space",
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "n",
+              "n": 1,
+              "say": "[n]",
+              "phon": "sounds/12-n.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "th ␣ n ␣ k ␣ d ␣ h",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            "n",
+            " ",
+            "k",
+            " ",
+            "d",
+            " ",
+            "h"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "[n]",
+            "space",
+            "[k]",
+            "space",
+            "the letter D",
+            "space",
+            "[h]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "n",
+              "n": 1,
+              "say": "[n]",
+              "phon": "sounds/12-n.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "k ␣ d ␣ n ␣ th ␣ j",
+          "keys": [
+            "k",
+            " ",
+            "d",
+            " ",
+            "n",
+            " ",
+            "t",
+            "h",
+            " ",
+            "j"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "the letter D",
+            "space",
+            "[n]",
+            "space",
+            "[th]",
+            "space",
+            "the letter J"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dad",
+              "say": "dad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hand",
+              "say": "hand"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stand",
+              "say": "stand"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "d ␣ dad ␣ and ␣ hand ␣ stand ␣ stick ␣ thick",
+          "keys": [
+            "d",
+            " ",
+            "d",
+            "a",
+            "d",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "h",
+            "a",
+            "n",
+            "d",
+            " ",
+            "s",
+            "t",
+            "a",
+            "n",
+            "d",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k",
+            " ",
+            "t",
+            "h",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "dad",
+            "space",
+            "and",
+            "space",
+            "hand",
+            "space",
+            "stand",
+            "space",
+            "stick",
+            "space",
+            "thick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "n",
+              "n": 1,
+              "say": "[n]",
+              "phon": "sounds/12-n.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "snack",
+              "say": "snack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "scan",
+              "say": "scan"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sink",
+              "say": "sink"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "skin",
+              "say": "skin"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ink",
+              "say": "ink"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kick",
+              "say": "kick"
+            }
+          ],
+          "display": "n ␣ snack ␣ scan ␣ sink ␣ skin ␣ ink ␣ kick",
+          "keys": [
+            "n",
+            " ",
+            "s",
+            "n",
+            "a",
+            "c",
+            "k",
+            " ",
+            "s",
+            "c",
+            "a",
+            "n",
+            " ",
+            "s",
+            "i",
+            "n",
+            "k",
+            " ",
+            "s",
+            "k",
+            "i",
+            "n",
+            " ",
+            "i",
+            "n",
+            "k",
+            " ",
+            "k",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "[n]",
+            "space",
+            "snack",
+            "space",
+            "scan",
+            "space",
+            "sink",
+            "space",
+            "skin",
+            "space",
+            "ink",
+            "space",
+            "kick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "this",
+              "say": "this",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fifth",
+              "say": "fifth",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thin",
+              "say": "thin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ninth",
+              "say": "ninth",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            }
+          ],
+          "display": "th ␣ that ␣ this ␣ fifth ␣ thin ␣ ninth ␣ hat",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "i",
+            "s",
+            " ",
+            "f",
+            "i",
+            "f",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "i",
+            "n",
+            " ",
+            "n",
+            "i",
+            "n",
+            "t",
+            "h",
+            " ",
+            "h",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "that",
+            "space",
+            "this",
+            "space",
+            "fifth",
+            "space",
+            "thin",
+            "space",
+            "ninth",
+            "space",
+            "hat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "k",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/09-k.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jack",
+              "say": "jack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ask",
+              "say": "ask"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "task",
+              "say": "task"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stack",
+              "say": "stack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "disk",
+              "say": "disk"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "did",
+              "say": "did"
+            }
+          ],
+          "display": "k ␣ jack ␣ ask ␣ task ␣ stack ␣ disk ␣ did",
+          "keys": [
+            "k",
+            " ",
+            "j",
+            "a",
+            "c",
+            "k",
+            " ",
+            "a",
+            "s",
+            "k",
+            " ",
+            "t",
+            "a",
+            "s",
+            "k",
+            " ",
+            "s",
+            "t",
+            "a",
+            "c",
+            "k",
+            " ",
+            "d",
+            "i",
+            "s",
+            "k",
+            " ",
+            "d",
+            "i",
+            "d"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "jack",
+            "space",
+            "ask",
+            "space",
+            "task",
+            "space",
+            "stack",
+            "space",
+            "disk",
+            "space",
+            "did"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hand",
+              "say": "hand"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sand",
+              "say": "sand"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stand",
+              "say": "stand"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dad",
+              "say": "dad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kid",
+              "say": "kid"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            }
+          ],
+          "display": "hand ␣ sand ␣ stand ␣ and ␣ dad ␣ kid ␣ stick",
+          "keys": [
+            "h",
+            "a",
+            "n",
+            "d",
+            " ",
+            "s",
+            "a",
+            "n",
+            "d",
+            " ",
+            "s",
+            "t",
+            "a",
+            "n",
+            "d",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "d",
+            "a",
+            "d",
+            " ",
+            "k",
+            "i",
+            "d",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "hand",
+            "space",
+            "sand",
+            "space",
+            "stand",
+            "space",
+            "and",
+            "space",
+            "dad",
+            "space",
+            "kid",
+            "space",
+            "stick"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "th",
+      "sound": "th",
+      "accept": [
+        "th"
+      ],
+      "pictures": [
+        {
+          "word": "thumb",
+          "answer": "th",
+          "file": "operation-override/assets/objects/L10-thumb.webp",
+          "placeholder": false,
+          "say": "thumb"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "three",
+          "answer": "th",
+          "file": "operation-override/assets/objects/L10-three.webp",
+          "placeholder": false,
+          "say": "three"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "thimble",
+          "answer": "th",
+          "file": "pictures/thimble.webp",
+          "placeholder": true,
+          "say": "thimble"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "thunder",
+          "answer": "th",
+          "file": "pictures/thunder.webp",
+          "placeholder": true,
+          "say": "thunder"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "n",
+      "sound": "n",
+      "accept": [
+        "n"
+      ],
+      "pictures": [
+        {
+          "word": "fan",
+          "answer": "n",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "moon",
+          "answer": "n",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "sun",
+          "answer": "n",
+          "file": "operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false,
+          "say": "sun"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        },
+        {
+          "word": "lemon",
+          "answer": "n",
+          "file": "operation-override/assets/objects/L12-lemon.webp",
+          "placeholder": false,
+          "say": "lemon"
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false,
+          "say": "boat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dad",
+              "say": "dad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            }
+          ],
+          "display": "d ␣ dad ␣ and",
+          "keys": [
+            "d",
+            " ",
+            "d",
+            "a",
+            "d",
+            " ",
+            "a",
+            "n",
+            "d"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "dad",
+            "space",
+            "and"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            }
+          ],
+          "display": "thick ␣ stick",
+          "keys": [
+            "t",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "thick",
+            "space",
+            "stick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hand",
+              "say": "hand"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sand",
+              "say": "sand"
+            }
+          ],
+          "display": "hand ␣ sand",
+          "keys": [
+            "h",
+            "a",
+            "n",
+            "d",
+            " ",
+            "s",
+            "a",
+            "n",
+            "d"
+          ],
+          "spoken": [
+            "hand",
+            "space",
+            "sand"
+          ]
+        }
+      ]
+    }
+  ],
+  "after_lesson": 12,
+  "sounds": [
+    "k",
+    "th",
+    "d",
+    "n"
+  ],
+  "friends": [
+    "Kim",
+    "Thea",
+    "Dana",
+    "Ngozi"
+  ],
+  "review_story": [
+    {
+      "id": "zap",
+      "text": "The drone zaps the boy and transfers him into itself."
+    },
+    {
+      "id": "inside",
+      "text": "The review is inside the drone. The boy stands on the left. The drone interior is the stage."
+    },
+    {
+      "id": "explode",
+      "text": "When Challenge is finished, the drone explodes and the boy pops out."
+    },
+    {
+      "id": "reassemble",
+      "text": "The drone puts itself back together."
+    }
+  ]
+}

@@ -1,0 +1,920 @@
+{
+  "id": "L04",
+  "n": 4,
+  "kind": "lesson",
+  "place": "Canada",
+  "friend": "Carl",
+  "sound": "c",
+  "say": "hard c /k/ as in cup",
+  "stage_slug": "L04-canada",
+  "allowed_letters": "acft",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the C key, use your left middle finger.",
+  "meet_letters": [
+    "c"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            }
+          ],
+          "display": "c",
+          "keys": [
+            "c"
+          ],
+          "spoken": [
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 3,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            }
+          ],
+          "display": "ccc ␣ c",
+          "keys": [
+            "c",
+            "c",
+            "c",
+            " ",
+            "c"
+          ],
+          "spoken": [
+            "[k]",
+            "[k]",
+            "[k]",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            }
+          ],
+          "display": "c ␣ c ␣ c ␣ c",
+          "keys": [
+            "c",
+            " ",
+            "c",
+            " ",
+            "c",
+            " ",
+            "c"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "[k]",
+            "space",
+            "[k]",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 2,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 2,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            }
+          ],
+          "display": "cc ␣ cc ␣ c",
+          "keys": [
+            "c",
+            "c",
+            " ",
+            "c",
+            "c",
+            " ",
+            "c"
+          ],
+          "spoken": [
+            "[k]",
+            "[k]",
+            "space",
+            "[k]",
+            "[k]",
+            "space",
+            "[k]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 3,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            }
+          ],
+          "display": "c ␣ ␣ c ␣ ccc",
+          "keys": [
+            "c",
+            " ",
+            " ",
+            "c",
+            " ",
+            "c",
+            "c",
+            "c"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "space",
+            "[k]",
+            "space",
+            "[k]",
+            "[k]",
+            "[k]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            }
+          ],
+          "display": "c ␣ cat ␣ act ␣ fact ␣ at",
+          "keys": [
+            "c",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "cat",
+            "space",
+            "act",
+            "space",
+            "fact",
+            "space",
+            "at"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            }
+          ],
+          "display": "t ␣ fact ␣ cat ␣ act ␣ fat",
+          "keys": [
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[t]",
+            "space",
+            "fact",
+            "space",
+            "cat",
+            "space",
+            "act",
+            "space",
+            "fat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "a",
+              "n": 1,
+              "say": "[short a]",
+              "phon": "sounds/02-short-a.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            }
+          ],
+          "display": "a ␣ act ␣ cat ␣ fact ␣ tat",
+          "keys": [
+            "a",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "t",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[short a]",
+            "space",
+            "act",
+            "space",
+            "cat",
+            "space",
+            "fact",
+            "space",
+            "tat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            }
+          ],
+          "display": "cat ␣ fact ␣ act ␣ fat ␣ at",
+          "keys": [
+            "c",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "cat",
+            "space",
+            "fact",
+            "space",
+            "act",
+            "space",
+            "fat",
+            "space",
+            "at"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            }
+          ],
+          "display": "f ␣ fact ␣ c ␣ cat ␣ act",
+          "keys": [
+            "f",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "c",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "fact",
+            "space",
+            "[k]",
+            "space",
+            "cat",
+            "space",
+            "act"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "c",
+      "sound": "hard-c",
+      "accept": [
+        "c"
+      ],
+      "pictures": [
+        {
+          "word": "cup",
+          "answer": "c",
+          "file": "operation-override/assets/objects/L04-cup.webp",
+          "placeholder": false,
+          "say": "cup"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "corn",
+          "answer": "c",
+          "file": "operation-override/assets/objects/L04-corn.webp",
+          "placeholder": false,
+          "say": "corn"
+        },
+        {
+          "word": "tent",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-tent.webp",
+          "placeholder": false,
+          "say": "tent"
+        },
+        {
+          "word": "carrot",
+          "answer": "c",
+          "file": "operation-override/assets/objects/L04-carrot.webp",
+          "placeholder": false,
+          "say": "carrot"
+        },
+        {
+          "word": "apple",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-apple.webp",
+          "placeholder": false,
+          "say": "apple"
+        },
+        {
+          "word": "cabin",
+          "answer": "c",
+          "file": "operation-override/assets/objects/L04-cabin.webp",
+          "placeholder": false,
+          "say": "cabin"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "c",
+      "sound": "hard-c",
+      "accept": [
+        "c"
+      ],
+      "pictures": [
+        {
+          "word": "octopus",
+          "answer": "c",
+          "file": "operation-override/assets/objects/L20-octopus.webp",
+          "placeholder": false,
+          "say": "octopus"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "doctor",
+          "answer": "c",
+          "file": "pictures/doctor.webp",
+          "placeholder": true,
+          "say": "doctor"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "taco",
+          "answer": "c",
+          "file": "pictures/taco.webp",
+          "placeholder": true,
+          "say": "taco"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "bacon",
+          "answer": "c",
+          "file": "pictures/bacon.webp",
+          "placeholder": true,
+          "say": "bacon"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            }
+          ],
+          "display": "c ␣ cat ␣ act",
+          "keys": [
+            "c",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "cat",
+            "space",
+            "act"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            }
+          ],
+          "display": "cat ␣ fact",
+          "keys": [
+            "c",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "cat",
+            "space",
+            "fact"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "c",
+              "n": 1,
+              "say": "[k]",
+              "phon": "sounds/04-c.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            }
+          ],
+          "display": "c ␣ at",
+          "keys": [
+            "c",
+            " ",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[k]",
+            "space",
+            "at"
+          ]
+        }
+      ]
+    }
+  ]
+}
