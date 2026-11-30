@@ -59,16 +59,16 @@ L33	middle	papaya	No papaya. The fruit pictures are other fruits.
 L33	middle	backyard	No backyard. L06-house.webp is a house by itself.
 L34	end	blaze	buzz is a sound, not one object. No blaze picture.
 L34	end	prize	jazz is a kind of music. L26-music-notes.webp is two notes, not a prize.
-L34	end	quartz	quiz cannot be one object. No quartz.
+L34	end	maze	quiz cannot be one object. Quartz ends with a ts sound, not z. No maze picture.
 L34	end	topaz	fuzz cannot be one object. No topaz. L25-gold.webp is gold nuggets.
 L35	middle-b	cook	L35-cookie.webp is a cookie, not a cook.
 L35	middle-b	wood	L35-wool.webp is a ball of wool. Wooden objects in the set are a cube, a chair, a ladder, and a crate.
 L36	end	kangaroo	No kangaroo in the object set.
 L36	end	bamboo	L30-wheat.webp is a bundle of wheat and L01-tree.webp is a tree, not bamboo.
-L37	begin	award	awful cannot be one object. No award or trophy in the object set.
+L37	begin	awful	awful cannot be one object. Award begins with a short a, not the aw sound. No other aw-begin object is free: awl, awning, and awkward are already on this stage.
 L37	begin	awl	awesome cannot be one object. No awl in the object set.
 L37	begin	awning	L24-umbrella.webp is an umbrella, not an awning.
-L37	begin	awkward	awkward cannot be one object. No other aw-begin object uses only taught keys. award and awl are already on this stage.
+L37	begin	awkward	awkward cannot be one object. awl and awning are already on this stage, and no other word both begins with the aw sound and can be one object.
 L37	end	jaw	L37-jaw.webp is a hippopotamus, not a jaw. The word stays jaw. The slot is a placeholder again.
 L38	begin	outlet	out cannot be one object. No outlet in the object set.
 L38	begin	owlet	ouch cannot be one object. No owlet. L04-owl.webp is an owl, and that picture is already the owl on this stage.

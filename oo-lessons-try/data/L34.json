@@ -94,9 +94,7 @@
           " ",
           "zebra",
           " ",
-          "at",
-          " ",
-          "the",
+          "can",
           " ",
           "zig",
           ".",
@@ -264,9 +262,9 @@
           "placeholder": false
         },
         {
-          "word": "quartz",
+          "word": "maze",
           "answer": "z",
-          "file": "pictures/quartz.webp",
+          "file": "pictures/maze.webp",
           "placeholder": true,
           "missing": true
         },

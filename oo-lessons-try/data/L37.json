@@ -290,9 +290,9 @@
       "target": "aw",
       "pictures": [
         {
-          "word": "award",
+          "word": "awful",
           "answer": "aw",
-          "file": "pictures/award.webp",
+          "file": "pictures/awful.webp",
           "placeholder": true,
           "missing": true
         },

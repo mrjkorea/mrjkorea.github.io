@@ -6895,18 +6895,16 @@ Line 1
 4. item: space | hears: space | keys: space
 5. item: zebra | hears: zebra | keys: z, e, b, r, a
 6. item: space | hears: space | keys: space
-7. item: at | hears: at | keys: a, t
+7. item: can | hears: can | keys: c, a, n
 8. item: space | hears: space | keys: space
-9. item: the | hears: the | keys: t, h, e
-10. item: space | hears: space | keys: space
-11. item: zig | hears: zig | keys: z, i, g
-12. item: . | hears: period | keys: .
+9. item: zig | hears: zig | keys: z, i, g
+10. item: . | hears: period | keys: .
+11. item: space | hears: space | keys: space
+12. item: zip | hears: zip | keys: z, i, p
 13. item: space | hears: space | keys: space
-14. item: zip | hears: zip | keys: z, i, p
+14. item: zap | hears: zap | keys: z, a, p
 15. item: space | hears: space | keys: space
-16. item: zap | hears: zap | keys: z, a, p
-17. item: space | hears: space | keys: space
-18. item: buzz | hears: buzz | keys: b, u, z, z
+16. item: buzz | hears: buzz | keys: b, u, z, z
 
 Line 2
 1. item: z | hears: [z] | keys: z
@@ -6991,7 +6989,7 @@ Place: end
 2. fan | Enter
 3. prize | sound's keys: z
 4. moon | Enter
-5. quartz | sound's keys: z
+5. maze | sound's keys: z
 6. tree | Enter
 7. topaz | sound's keys: z
 8. hat | Enter
@@ -7681,7 +7679,7 @@ Line 5
 ### 3. Pictures begin
 
 Place: begin
-1. award | sound's keys: a, w
+1. awful | sound's keys: a, w
 2. fan | Enter
 3. awl | sound's keys: a, w
 4. moon | Enter

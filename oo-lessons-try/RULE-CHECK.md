@@ -8,7 +8,7 @@ The three problems from the last check are fixed. No other typed line was change
 
 1. **L28 Practice "bring" is now "brick".** ng is L39, so "bring" was the ng sound typed as n then g. "brick" is in the word list. b, r, i, c, and k are already taught. Practice line 5 stays 32 keys. L39 still types "bring", after ng is taught.
 
-2. **L34 no longer types "zoo".** Short oo is L35 and long oo is L36, so the two o keys were the short-o sound. Practice line 1 and Practice line 4 now type "zig" (3 letters, so those lines stay 36 and 34 keys). Practice line 5 and Challenge now type "maze" (29 and 11 keys). "zig" and "maze" are in the word list and use z with no oo. The begin picture "zoo" is unchanged. R09 still types "zoo" with the oo digraph, after L36.
+2. **L34 no longer types "zoo".** Short oo is L35 and long oo is L36, so the two o keys were the short-o sound. Practice line 1 is "z the zebra can zig. zip zap buzz" (33 keys). Practice line 4 stays "lazy zebra zig" (34 keys). Practice line 5 and Challenge type "maze" (29 and 11 keys). "zig" and "maze" are in the word list and use z with no oo. The begin picture "zoo" is unchanged. R09 still types "zoo" with the oo digraph, after L36.
 
 3. **L37 picture "jaw" is a placeholder again.** `L37-jaw.webp` is a hippopotamus, not a jaw. The word stays "jaw", the answer stays aw at the end, and the file is `pictures/jaw.webp` with `placeholder: true` and `missing: true`. The typed word "jaw" in Practice line 4 is unchanged.
 
@@ -21,8 +21,8 @@ These slots now name a real word that can be one object, with the same sound in 
 - L24 begin: upset → usher
 - L30 middle: somewhere → cogwheel, awhile → eggwhisk
 - L32 middle: equal → square, liquid → squash
-- L34 end pictures only: buzz → blaze, jazz → prize, quiz → quartz, fuzz → topaz. The typed words buzz, jazz, quiz, and fuzz stay.
-- L37 begin: awful → award, awesome → awl
+- L34 end pictures only: buzz → blaze, jazz → prize, quiz → maze, fuzz → topaz. Quartz ends with a ts sound, not z. Maze ends with the z sound. The typed words buzz, jazz, quiz, and fuzz stay.
+- L37 begin: awful stays. Award is said a-WARD, so it does not begin with the aw sound. awl, awning, and awkward are already on that stage, and no other taught-key word both begins with the aw sound and can be one object. awesome → awl.
 - L38 begin: out → outlet, ouch → owlet
 - L38 end: meow → prow
 - L40 middle: next → mixer, exam → boxer
@@ -32,7 +32,7 @@ These still cannot be a picture, and no honest taught-key word was free for that
 - L05 middle enjoy. The only medial j word in f, a, t, c, j is not a word a picture can show.
 - L10 begin and R03 begin thunder. No th-begin object uses only the keys taught by then.
 - L26 begin unit. unicorn and ukulele are already real pictures on that stage, and uniform can be drawn. No other long-u object uses only the taught keys.
-- L37 begin awkward. award and awl are the other aw-begin objects, and both are already on that stage.
+- L37 begin awkward, and awful is only a placeholder. awl and awning are already on that stage. No other word begins with the aw sound, can be one object, and uses only taught keys.
 
 ## Checked, and these hold
 
