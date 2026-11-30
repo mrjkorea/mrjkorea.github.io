@@ -206,3 +206,79 @@ Full-word buttons: harper-ball-t2, harper-big-t1, harper-bob-t1, harper-whale-t1
 Licence summary: Harper = same Fish TTS status as the other Harper clips. Isotalo = CC BY-SA 3.0 (free; game use needs a credit line and share-alike on that file).
   Eshaan011 = CC0 (free for anything). None of these is the CC BY-NC set.
 Short cuts (pop only, ~26-32 ms) may be too short to hear as b. 'a little longer' ones include about 10 ms of the vowel start. Jay's ear decides.
+
+===== UPDATE 30 Nov 2026 ~15:45 KST — Three Practice lines (folder practice-lines/) =====
+What: one Practice line each from Lesson 3 (Taiwan), Lesson 20 (Oslo), Lesson 35 (Cook Islands), from /workspace/oo-oslo-try/SPEC.md. Typed lines not changed.
+  A  typed: t ␣ fat ␣ t ␣ at ␣ tat
+     spoken: [t phonetic] space fat space [t phonetic] space at space tat
+  B  typed: o ␣ hot ␣ j ␣ jot ␣ d ␣ dot ␣ not ␣ rot
+     spoken: [short o phonetic] space hot space "the letter J" space jot space "the letter D" space dot space not space rot
+  C  typed: b ␣ book ␣ w ␣ wood ␣ g ␣ good ␣ look
+     spoken: "the letter B" space book space "the letter W" space wood space "the letter G" space good space look
+Rule: a lone letter that can be said alone (t, short o) = phonetic recording; a lone b/d/g/j/w = Miss Harper "the letter X"; space = Miss Harper "space"; real words = Miss Harper word.
+
+FISH (Miss Harper). Voice reference_id 736de7d32d7949469ba4664bce9f3f32 only. Model header s2.1-pro-free only (done-log model_sent column = s2.1-pro-free for all 78 requests). No 402. No failures.
+Recorded 30 Nov 2026 15:35-15:38 KST on Jay's Mac with ~/oo-audio-tmp/gen.py (key read in memory via creds.py, never printed). Jay's voice, Dolly and HAL not used.
+Texts, two takes each: take 1 = capitalised with full stop ('Hot.', 'The letter J.'), take 2 = lowercase no stop ('hot', 'the letter J').
+  Words: fat at tat hot jot dot not rot book wood good look nod shot odd off on ox otter octopus fish sun cat dog hat net leaf foot space
+  Phrases: "The letter J/D/B/W/G."
+Extra takes 3 and 4 for words whose first two takes looked doubtful: take 3 = 'Look!' style, take 4 = 'look.' style, for look, rot, hot, leaf, at.
+Speech-to-text hint (faster-whisper small.en / medium.en; only a hint, Jay's ear decides):
+  look t1/t2 -> 'Luck' (both models) => NOT used. look t3 'Look!', t4 'Look.' -> used t4.
+  rot t1 -> 'Right'/'Rat', t2 -> 'You'/'Rot' => NOT used. rot t3 -> 'RAT'/'rat' => NOT used. rot t4 -> 'ROT'/'Rot.' => used.
+  hot t1/t2 -> 'Hat' (small) / 'Hot' (medium); hot t3 -> 'Hot!'/'Hot.' => used t3.
+  leaf t1/t2 -> 'Leave' => not used; leaf t3 -> 'LEAF'/'Leaf.' => used t3.
+  at t1 'at'/'', t2 'hats'/'', t3 'Hats'/"That's" => not used; at t4 'At'/'At' => used t4.
+  book t2 -> 'Buck'/'you' => not used; book t1 'book.'/'Book.' => used.
+  wood t1 'What?'/'Wood.', t2 'Wood.'/'' => used t1 (in the whole line small.en heard it as 'word'; listen).
+  dot t2 -> 'da'/'Done' (not used). odd t2 -> 'Ad'/'Add' (not used). net t1 -> 'nah'/'Nope' (not used). otter t2 med 'Anna' (not used).
+  letter-b t2 -> 'Let it be.' (not used). All other chosen takes were heard as the right word by at least one model.
+  jot: both takes heard as 'Jot'. Speech-to-text cannot tell short o from long o; Jay please check it is not 'jote'.
+  book/wood/good/look: heard as book/wood/good/look; it cannot prove short oo vs moon oo. Jay please check.
+Chosen takes: fat t2, at t4, tat t1, hot t3, jot t1, dot t1, not t1, rot t4, book t1, wood t1, good t1, look t4, nod t1, shot t1, odd t1, off t1,
+  on t1, ox t1, otter t1, octopus t2, fish t1, sun t1, cat t2, dog t1, hat t1, net t2, leaf t3, foot t2, letter J/D/B/W/G t1.
+  space = the existing harper/harper-space-t1.mp3 (the one already on this page), trimmed and levelled.
+Item clips (practice-lines/items/): silence trimmed (5 ms frames, kept from 30 ms before the first frame within 40 dB of the peak to 60 ms after the last),
+  gain only to about -18 dBFS RMS on the active part, peak capped at -1 dBFS, 3 ms fade-in, 8 ms fade-out. No time-stretch, no pitch change. mp3 128k mono 44.1 kHz.
+  items/harper-fat.mp3             <- harper-fat-t2.mp3 kept 0.025-0.683 s, gain +3.4 dB
+  items/harper-at.mp3              <- harper-at-t4.mp3 kept 0.020-0.549 s, gain +5.2 dB
+  items/harper-tat.mp3             <- harper-tat-t1.mp3 kept 0.025-0.579 s, gain +2.6 dB
+  items/harper-hot.mp3             <- harper-hot-t3.mp3 kept 0.020-0.705 s, gain +4.7 dB
+  items/harper-jot.mp3             <- harper-jot-t1.mp3 kept 0.020-0.862 s, gain +4.7 dB
+  items/harper-dot.mp3             <- harper-dot-t1.mp3 kept 0.035-0.705 s, gain +4.4 dB
+  items/harper-not.mp3             <- harper-not-t1.mp3 kept 0.020-0.862 s, gain +4.7 dB
+  items/harper-rot.mp3             <- harper-rot-t4.mp3 kept 0.020-0.873 s, gain +3.9 dB
+  items/harper-book.mp3            <- harper-book-t1.mp3 kept 0.020-0.668 s, gain +3.4 dB
+  items/harper-wood.mp3            <- harper-wood-t1.mp3 kept 0.020-0.678 s, gain +4.0 dB
+  items/harper-good.mp3            <- harper-good-t1.mp3 kept 0.020-0.888 s, gain +5.4 dB
+  items/harper-look.mp3            <- harper-look-t4.mp3 kept 0.025-0.678 s, gain +3.7 dB
+  items/harper-nod.mp3             <- harper-nod-t1.mp3 kept 0.020-0.818 s, gain +2.8 dB
+  items/harper-shot.mp3            <- harper-shot-t1.mp3 kept 0.025-0.627 s, gain +2.0 dB
+  items/harper-odd.mp3             <- harper-odd-t1.mp3 kept 0.020-0.723 s, gain +2.6 dB
+  items/harper-off.mp3             <- harper-off-t1.mp3 kept 0.055-0.888 s, gain +4.3 dB
+  items/harper-on.mp3              <- harper-on-t1.mp3 kept 0.020-0.705 s, gain +4.4 dB
+  items/harper-ox.mp3              <- harper-ox-t1.mp3 kept 0.020-0.862 s, gain +4.1 dB
+  items/harper-otter.mp3           <- harper-otter-t1.mp3 kept 0.020-0.888 s, gain +4.2 dB
+  items/harper-octopus.mp3         <- harper-octopus-t2.mp3 kept 0.020-1.088 s, gain +4.6 dB
+  items/harper-fish.mp3            <- harper-fish-t1.mp3 kept 0.020-0.738 s, gain +2.1 dB
+  items/harper-sun.mp3             <- harper-sun-t1.mp3 kept 0.020-0.705 s, gain +2.8 dB
+  items/harper-cat.mp3             <- harper-cat-t2.mp3 kept 0.020-0.888 s, gain +5.1 dB
+  items/harper-dog.mp3             <- harper-dog-t1.mp3 kept 0.020-0.858 s, gain +4.2 dB
+  items/harper-hat.mp3             <- harper-hat-t1.mp3 kept 0.020-0.624 s, gain +3.4 dB
+  items/harper-net.mp3             <- harper-net-t2.mp3 kept 0.020-0.708 s, gain +3.7 dB
+  items/harper-leaf.mp3            <- harper-leaf-t3.mp3 kept 0.020-0.862 s, gain +3.0 dB
+  items/harper-foot.mp3            <- harper-foot-t2.mp3 kept 0.030-0.688 s, gain +2.1 dB
+  items/harper-letter-j.mp3        <- harper-letter-j-t1.mp3 kept 0.020-1.162 s, gain +3.6 dB
+  items/harper-letter-d.mp3        <- harper-letter-d-t1.mp3 kept 0.020-0.978 s, gain +1.9 dB
+  items/harper-letter-b.mp3        <- harper-letter-b-t1.mp3 kept 0.025-1.048 s, gain +1.8 dB
+  items/harper-letter-w.mp3        <- harper-letter-w-t1.mp3 kept 0.020-1.187 s, gain +3.5 dB
+  items/harper-letter-g.mp3        <- harper-letter-g-t1.mp3 kept 0.025-0.953 s, gain +3.5 dB
+  items/harper-space.mp3           <- existing harper/harper-space-t1.mp3 kept 0.025-0.798 s, gain +3.5 dB
+  items/phonetic-03-t.mp3           <- sounds/03-t.mp3 copied byte-for-byte (no change)
+  items/phonetic-20-short-o.mp3     <- sounds/20-short-o.mp3 copied byte-for-byte (no change)
+Whole lines (practice-lines/practice-*.mp3): the item clips above joined in order with 0.35 s silence between items, 0.15 s silence before, 0.3 s after.
+  Not one TTS sentence (that could spell the letters or change the sounds). Lengths: A 8.5 s, B 17.3 s, C 15.3 s.
+  Speech-to-text on whole lines (hint): A 't space fat space t space at space tat'; B 'ah space hot space the letter J space jot space the letter D space dot space not space rot';
+  C 'the letter B space book space the letter W word space the letter G space good space look'.
+Extra Harper words for the Oslo try level (nod shot odd off on ox otter octopus fish sun cat dog hat net leaf foot) are in practice-lines/items/ but not on the page.
+All raw takes (t1-t4) are on Jay's Mac in ~/oo-audio-tmp/practice/out/ and in the box game folder /workspace/oo-oslo-try/audio/raw/.
