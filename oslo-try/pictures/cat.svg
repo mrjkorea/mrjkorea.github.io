@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-label="Placeholder picture of a cat">
+  <rect width="800" height="640" fill="#f4efe4"/>
+  <rect x="24" y="20" width="280" height="54" rx="10" fill="#9b1c1c"/>
+  <text x="164" y="56" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#fff">PLACEHOLDER</text>
+  <path d="M250 250 L300 140 L340 250" fill="#c47a3a"/>
+  <path d="M460 250 L500 140 L550 250" fill="#c47a3a"/>
+  <circle cx="400" cy="320" r="130" fill="#e0a15a"/>
+  <circle cx="350" cy="300" r="16" fill="#1c1a17"/>
+  <circle cx="450" cy="300" r="16" fill="#1c1a17"/>
+  <path d="M400 330 L380 360 L420 360 Z" fill="#9b1c1c"/>
+  <path d="M300 370 Q400 420 500 370" fill="none" stroke="#1c1a17" stroke-width="8"/>
+  <path d="M300 250 Q230 300 250 380" fill="none" stroke="#e0a15a" stroke-width="16"/>
+  <path d="M500 250 Q570 300 550 380" fill="none" stroke="#e0a15a" stroke-width="16"/>
+  <text x="400" y="560" text-anchor="middle" font-family="Arial, sans-serif" font-size="92" font-weight="800" fill="#1c1a17">CAT</text>
+</svg>
