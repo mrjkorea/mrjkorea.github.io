@@ -1,0 +1,93 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "oo-lesson",
+  "title": "Operation Override lesson or review",
+  "description": "Drop a file in as data/L01.json … data/L40.json or data/R01.json … data/R10.json. data/SAMPLE.json is a short letter lesson with every field. data/L20.json is the approved Oslo lesson. A review sets kind to review and omits father.",
+  "type": "object",
+  "required": ["id", "kind", "title", "answerKey", "isolated", "stages"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^(L[0-9]{2}|R[0-9]{2}|SAMPLE)$" },
+    "kind": { "enum": ["lesson", "review"] },
+    "title": { "type": "string" },
+    "sample": { "type": "boolean" },
+    "done": { "type": "string" },
+    "gateHint": { "type": "string" },
+    "answerKey": { "type": "string", "description": "The picture key that means the sound is in that place. Enter means it is not." },
+    "isolated": { "type": "string", "description": "Letters that can stand alone as a repeated sound. ooo with isolated o is three short o sounds, not a word." },
+    "allowedLetters": { "type": "string" },
+    "letterNameAlone": { "type": "array", "items": { "type": "string" }, "description": "b d g j w y and q stay letter names when alone. Inside a word they do not play a phonetic clip." },
+    "harperBase": { "type": "string" },
+    "father": {
+      "type": ["object", "null"],
+      "description": "One short line for a letter lesson. Omit for a review.",
+      "properties": {
+        "text": { "type": "string" },
+        "url": { "type": "string" },
+        "demoKey": { "type": "string" },
+        "finger": { "type": "string" }
+      },
+      "required": ["text", "url", "demoKey", "finger"]
+    },
+    "phonetic": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["url", "text"],
+        "properties": { "url": { "type": "string" }, "text": { "type": "string" } }
+      }
+    },
+    "letters": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "text"],
+        "properties": { "id": { "type": "string" }, "text": { "type": "string" } }
+      }
+    },
+    "words": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "properties": { "digraphs": { "type": "array", "items": { "type": "string" } } }
+      }
+    },
+    "pictureAsk": { "type": "object" },
+    "pictures": {
+      "type": "object",
+      "description": "Exactly two places. Each picture is heard, never typed. answer is the answerKey or Enter.",
+      "additionalProperties": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": ["word", "answer", "file"],
+          "properties": {
+            "word": { "type": "string" },
+            "answer": { "type": "string" },
+            "file": { "type": "string" },
+            "placeholder": { "type": "boolean" },
+            "painted": { "type": "string" }
+          }
+        }
+      }
+    },
+    "stages": {
+      "type": "array",
+      "minItems": 5,
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "required": ["id", "name", "kind"],
+        "properties": {
+          "id": { "enum": ["meet", "practice", "begin", "middle", "end", "challenge"] },
+          "name": { "type": "string" },
+          "kind": { "enum": ["type", "picture"] },
+          "pushback": { "type": "boolean" },
+          "hidden": { "type": "boolean" },
+          "ask": { "enum": ["begin", "middle", "end"] },
+          "pictures": { "type": "string" },
+          "lines": { "type": "array" }
+        }
+      }
+    }
+  }
+}

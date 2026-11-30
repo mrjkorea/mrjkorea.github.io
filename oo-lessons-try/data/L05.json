@@ -1,0 +1,322 @@
+{
+  "id": "L05",
+  "kind": "lesson",
+  "title": "Lesson 5 · Japan · Jun · j",
+  "done": "Lesson 5 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "j",
+  "isolated": "",
+  "allowedLetters": "acfjt",
+  "letterNameAlone": [
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L05.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the J key, use your right pointer finger.",
+    "url": "voice/dad/father-l05.mp3",
+    "demoKey": "j",
+    "finger": "right pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "j"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "j"
+          },
+          " ",
+          "j"
+        ],
+        [
+          "j",
+          " ",
+          "j",
+          " ",
+          "j",
+          " ",
+          "j"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "j"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "j"
+          },
+          " ",
+          "j"
+        ],
+        [
+          "j",
+          " ",
+          " ",
+          "j",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "j"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "j",
+          " ",
+          "cat",
+          " ",
+          "j",
+          " ",
+          "fact",
+          " ",
+          "act"
+        ],
+        [
+          "j",
+          " ",
+          "fat",
+          " ",
+          "cat",
+          " ",
+          "at",
+          " ",
+          "fact"
+        ],
+        [
+          "cat",
+          " ",
+          "j",
+          " ",
+          "act",
+          " ",
+          "fat",
+          " ",
+          "fact"
+        ],
+        [
+          "j",
+          " ",
+          "act",
+          " ",
+          "j",
+          " ",
+          "cat",
+          " ",
+          "fact"
+        ],
+        [
+          "fact",
+          " ",
+          "cat",
+          " ",
+          "j",
+          " ",
+          "fat",
+          " ",
+          "act"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "j",
+      "pictures": [
+        {
+          "word": "jacket",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-jacket.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "jar",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-jar.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "jellyfish",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-jellyfish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "juice",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-juice.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "j",
+      "pictures": [
+        {
+          "word": "banjo",
+          "answer": "j",
+          "file": "pictures/banjo.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ninja",
+          "answer": "j",
+          "file": "pictures/ninja.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "pajamas",
+          "answer": "j",
+          "file": "pictures/pajamas.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "enjoy",
+          "answer": "j",
+          "file": "pictures/enjoy.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "j",
+          " ",
+          "cat",
+          " ",
+          "fat"
+        ],
+        [
+          "j",
+          " ",
+          "act"
+        ],
+        [
+          "cat",
+          " ",
+          "j"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "j": {
+      "url": "../oslo-try/harper/the-letter-j.mp3",
+      "text": "the letter J"
+    }
+  },
+  "letters": {
+    "j": {
+      "id": "letter-j",
+      "text": "the letter J"
+    }
+  },
+  "words": {
+    "cat": {},
+    "fact": {},
+    "act": {},
+    "fat": {},
+    "at": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the j sound, press j. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the j sound, press j. If it does not, press Enter."
+  }
+}
