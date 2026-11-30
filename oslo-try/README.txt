@@ -2,22 +2,24 @@ Lesson 20 try page — Oslo, friend Otto, short o as in hot
 This folder is a test. It does not change the live game.
 
 How to open it
-Open oslo-try/index.html in a browser. On a phone, use the on-screen keys. On a computer, use the keyboard or the on-screen keys. There is no timer and no speed score.
+Open oslo-try/index.html in a browser. The lesson plays itself from the father through all five stages. The stage names at the top are for replay. On a phone, tap the letter that is marked, or tap o or Enter on the picture stages. On a computer, use the keyboard. There is no timer and no speed score. The full keyboard appears only after a mistake, with the right key lit.
 
 How it looks
-The page is the live game's Oslo typing stage. The still picture is stages/L20-oslo.webp. The moving picture is stages/L20-oslo-loop.mp4, played full-bleed, muted, and looping. If the moving picture cannot play, the still picture stays. The boy stands on the left, on the wooden floor. The drone stays on the right, over that same floor. A finished correct line, or a correct picture, moves the boy toward the drone. The boy goes back only in Meet the key.
+The page is the live game's Oslo typing stage. The still picture is stages/L20-oslo.webp. The moving picture is stages/L20-oslo-loop.mp4, played full-bleed, muted, and looping. If the moving picture cannot play, the still picture stays. The boy stands on the left, feet on the wooden dock. The drone stays on the right and may hover. A finished correct line, or a correct picture, steps the boy toward the drone along the dock. The boy goes back only in Meet the key.
+
+The lesson opens with the father. He stands on the dock and the line is shown as text: "For the O key, use your right ring finger." A holographic hand types that O with the right ring finger. There is no father recording of that sentence. After the show, Meet the key starts on its own.
 
 The stage picture, the loop, and the boy and drone sprites were copied from the live game's own Oslo stage and stage sprites. The originals were not edited. This page does not use Street Fighter characters or Read, Write and Type art.
 
 The five stages
-The stage names are Meet the key, Practice, Pictures begin, Pictures end, and Challenge. You can tap a name to jump to that stage.
+The lesson order is father, Meet the key, Practice, Pictures begin, Pictures end, and Challenge. When a stage is finished the next one starts on its own. You can tap a name to replay that part.
 
 How speech works
 The page never plays a whole line at once. It speaks only the item you are about to type, then it waits.
 
 Meet the key, Practice, and Challenge:
 - One isolated o is the phonetic short o (sounds/20-short-o.mp3). A row of o's is still one short o at a time. You type that o, and only then the next o is spoken.
-- Space is Miss Harper saying the word "space".
+- Space is Miss Harper saying the word "space" once, as the prompt. Typing space does not say "space" again. The next item is spoken.
 - A lone j is Miss Harper saying "the letter J". A lone d is Miss Harper saying "the letter D".
 - A real word is Miss Harper saying that one word (hot, jot, dot, and the rest). You then type its letters. hot is h, o, t.
 - Hear it again replays only that current item.
@@ -29,7 +31,7 @@ Meet the key, Practice, and Challenge:
 
 Pictures begin and Pictures end already speak one word. You never type the word. If it begins with short o, press o. If it does not, press Enter. Space is not the no key. Pictures end is Enter only. The page says: "Short o does not end these words, so every answer is Enter."
 
-At the start of Meet the key the page shows, as text: "For the O key, use your right ring finger." There is no father recording of that sentence, so it is text only. It is not the drone voice.
+The father line is only at the start, as text: "For the O key, use your right ring finger." It is not the drone voice. During Meet the key, Practice, and Challenge the screen shows the letters of the current line, with the current item marked. The full keyboard is hidden until a wrong key.
 
 Meet the key
 Only o and space. The five lines are:
