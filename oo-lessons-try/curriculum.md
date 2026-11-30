@@ -18,7 +18,7 @@ Line 1
 1. item: f | hears: f | keys: f
 
 Line 2
-1. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+1. item: f, f, f | hears: f, f, f | keys: f, f, f
 2. item: space | hears: space | keys: space
 3. item: f | hears: f | keys: f
 
@@ -32,9 +32,9 @@ Line 3
 7. item: f | hears: f | keys: f
 
 Line 4
-1. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+1. item: f, f | hears: f, f | keys: f, f
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+3. item: f, f | hears: f, f | keys: f, f
 4. item: space | hears: space | keys: space
 5. item: f | hears: f | keys: f
 
@@ -44,60 +44,60 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: f | hears: f | keys: f
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+6. item: f, f, f | hears: f, f, f | keys: f, f, f
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+1. item: f, f, f | hears: f, f, f | keys: f, f, f
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+3. item: f, f | hears: f, f | keys: f, f
 4. item: space | hears: space | keys: space
-5. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+5. item: f, f, f | hears: f, f, f | keys: f, f, f
 6. item: space | hears: space | keys: space
-7. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+7. item: f, f | hears: f, f | keys: f, f
 
 Line 2
 1. item: f | hears: f | keys: f
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+3. item: f, f, f | hears: f, f, f | keys: f, f, f
 4. item: space | hears: space | keys: space
 5. item: f | hears: f | keys: f
 6. item: space | hears: space | keys: space
-7. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+7. item: f, f | hears: f, f | keys: f, f
 8. item: space | hears: space | keys: space
 9. item: f | hears: f | keys: f
 
 Line 3
-1. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+1. item: f, f | hears: f, f | keys: f, f
 2. item: space | hears: space | keys: space
 3. item: f | hears: f | keys: f
 4. item: space | hears: space | keys: space
-5. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+5. item: f, f | hears: f, f | keys: f, f
 6. item: space | hears: space | keys: space
-7. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+7. item: f, f, f | hears: f, f, f | keys: f, f, f
 8. item: space | hears: space | keys: space
 9. item: f | hears: f | keys: f
 
 Line 4
-1. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+1. item: f, f, f | hears: f, f, f | keys: f, f, f
 2. item: space | hears: space | keys: space
 3. item: f | hears: f | keys: f
 4. item: space | hears: space | keys: space
-5. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+5. item: f, f | hears: f, f | keys: f, f
 6. item: space | hears: space | keys: space
 7. item: f | hears: f | keys: f
 8. item: space | hears: space | keys: space
-9. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+9. item: f, f, f | hears: f, f, f | keys: f, f, f
 
 Line 5
 1. item: f | hears: f | keys: f
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+3. item: f, f | hears: f, f | keys: f, f
 4. item: space | hears: space | keys: space
-5. item: {"t":"os","n":3,"key":"f"} | hears: f, f, f | keys: f, f, f
+5. item: f, f, f | hears: f, f, f | keys: f, f, f
 6. item: space | hears: space | keys: space
-7. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+7. item: f, f | hears: f, f | keys: f, f
 8. item: space | hears: space | keys: space
 9. item: f | hears: f | keys: f
 
@@ -133,14 +133,14 @@ Line 1
 3. item: f | hears: f | keys: f
 
 Line 2
-1. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+1. item: f, f | hears: f, f | keys: f, f
 2. item: space | hears: space | keys: space
 3. item: f | hears: f | keys: f
 
 Line 3
 1. item: f | hears: f | keys: f
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+3. item: f, f | hears: f, f | keys: f, f
 
 ## L02
 
@@ -156,7 +156,7 @@ Line 1
 1. item: a | hears: [a] | keys: a
 
 Line 2
-1. item: {"t":"os","n":3,"key":"a"} | hears: [a], [a], [a] | keys: a, a, a
+1. item: [a], [a], [a] | hears: [a], [a], [a] | keys: a, a, a
 2. item: space | hears: space | keys: space
 3. item: a | hears: [a] | keys: a
 
@@ -170,9 +170,9 @@ Line 3
 7. item: a | hears: [a] | keys: a
 
 Line 4
-1. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+1. item: [a], [a] | hears: [a], [a] | keys: a, a
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+3. item: [a], [a] | hears: [a], [a] | keys: a, a
 4. item: space | hears: space | keys: space
 5. item: a | hears: [a] | keys: a
 
@@ -182,7 +182,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: a | hears: [a] | keys: a
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"a"} | hears: [a], [a], [a] | keys: a, a, a
+6. item: [a], [a], [a] | hears: [a], [a], [a] | keys: a, a, a
 
 ### 2. Practice
 
@@ -191,9 +191,9 @@ Line 1
 2. item: space | hears: space | keys: space
 3. item: f | hears: f | keys: f
 4. item: space | hears: space | keys: space
-5. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+5. item: [a], [a] | hears: [a], [a] | keys: a, a
 6. item: space | hears: space | keys: space
-7. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+7. item: f, f | hears: f, f | keys: f, f
 8. item: space | hears: space | keys: space
 9. item: a | hears: [a] | keys: a
 
@@ -202,27 +202,27 @@ Line 2
 2. item: space | hears: space | keys: space
 3. item: a | hears: [a] | keys: a
 4. item: space | hears: space | keys: space
-5. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+5. item: f, f | hears: f, f | keys: f, f
 6. item: space | hears: space | keys: space
 7. item: a | hears: [a] | keys: a
 8. item: space | hears: space | keys: space
 9. item: f | hears: f | keys: f
 
 Line 3
-1. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+1. item: [a], [a] | hears: [a], [a] | keys: a, a
 2. item: space | hears: space | keys: space
 3. item: f | hears: f | keys: f
 4. item: space | hears: space | keys: space
 5. item: a | hears: [a] | keys: a
 6. item: space | hears: space | keys: space
-7. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+7. item: f, f | hears: f, f | keys: f, f
 8. item: space | hears: space | keys: space
-9. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+9. item: [a], [a] | hears: [a], [a] | keys: a, a
 
 Line 4
-1. item: {"t":"os","n":2,"key":"f"} | hears: f, f | keys: f, f
+1. item: f, f | hears: f, f | keys: f, f
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+3. item: [a], [a] | hears: [a], [a] | keys: a, a
 4. item: space | hears: space | keys: space
 5. item: f | hears: f | keys: f
 6. item: space | hears: space | keys: space
@@ -239,7 +239,7 @@ Line 5
 6. item: space | hears: space | keys: space
 7. item: f | hears: f | keys: f
 8. item: space | hears: space | keys: space
-9. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+9. item: [a], [a] | hears: [a], [a] | keys: a, a
 
 ### 3. Pictures begin
 
@@ -273,7 +273,7 @@ Line 1
 3. item: f | hears: f | keys: f
 
 Line 2
-1. item: {"t":"os","n":2,"key":"a"} | hears: [a], [a] | keys: a, a
+1. item: [a], [a] | hears: [a], [a] | keys: a, a
 2. item: space | hears: space | keys: space
 3. item: f | hears: f | keys: f
 
@@ -298,7 +298,7 @@ Line 1
 1. item: t | hears: t | keys: t
 
 Line 2
-1. item: {"t":"os","n":3,"key":"t"} | hears: t, t, t | keys: t, t, t
+1. item: t, t, t | hears: t, t, t | keys: t, t, t
 2. item: space | hears: space | keys: space
 3. item: t | hears: t | keys: t
 
@@ -312,9 +312,9 @@ Line 3
 7. item: t | hears: t | keys: t
 
 Line 4
-1. item: {"t":"os","n":2,"key":"t"} | hears: t, t | keys: t, t
+1. item: t, t | hears: t, t | keys: t, t
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"t"} | hears: t, t | keys: t, t
+3. item: t, t | hears: t, t | keys: t, t
 4. item: space | hears: space | keys: space
 5. item: t | hears: t | keys: t
 
@@ -324,7 +324,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: t | hears: t | keys: t
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"t"} | hears: t, t, t | keys: t, t, t
+6. item: t, t, t | hears: t, t, t | keys: t, t, t
 
 ### 2. Practice
 
@@ -440,7 +440,7 @@ Line 1
 1. item: c | hears: [c] | keys: c
 
 Line 2
-1. item: {"t":"os","n":3,"key":"c"} | hears: [c], [c], [c] | keys: c, c, c
+1. item: [c], [c], [c] | hears: [c], [c], [c] | keys: c, c, c
 2. item: space | hears: space | keys: space
 3. item: c | hears: [c] | keys: c
 
@@ -454,9 +454,9 @@ Line 3
 7. item: c | hears: [c] | keys: c
 
 Line 4
-1. item: {"t":"os","n":2,"key":"c"} | hears: [c], [c] | keys: c, c
+1. item: [c], [c] | hears: [c], [c] | keys: c, c
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"c"} | hears: [c], [c] | keys: c, c
+3. item: [c], [c] | hears: [c], [c] | keys: c, c
 4. item: space | hears: space | keys: space
 5. item: c | hears: [c] | keys: c
 
@@ -466,7 +466,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: c | hears: [c] | keys: c
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"c"} | hears: [c], [c], [c] | keys: c, c, c
+6. item: [c], [c], [c] | hears: [c], [c], [c] | keys: c, c, c
 
 ### 2. Practice
 
@@ -737,7 +737,7 @@ Line 1
 1. item: j | hears: the letter J | keys: j
 
 Line 2
-1. item: {"t":"os","n":3,"key":"j"} | hears: the letter J, the letter J, the letter J | keys: j, j, j
+1. item: the letter J, the letter J, the letter J | hears: the letter J, the letter J, the letter J | keys: j, j, j
 2. item: space | hears: space | keys: space
 3. item: j | hears: the letter J | keys: j
 
@@ -751,9 +751,9 @@ Line 3
 7. item: j | hears: the letter J | keys: j
 
 Line 4
-1. item: {"t":"os","n":2,"key":"j"} | hears: the letter J, the letter J | keys: j, j
+1. item: the letter J, the letter J | hears: the letter J, the letter J | keys: j, j
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"j"} | hears: the letter J, the letter J | keys: j, j
+3. item: the letter J, the letter J | hears: the letter J, the letter J | keys: j, j
 4. item: space | hears: space | keys: space
 5. item: j | hears: the letter J | keys: j
 
@@ -763,7 +763,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: j | hears: the letter J | keys: j
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"j"} | hears: the letter J, the letter J, the letter J | keys: j, j, j
+6. item: the letter J, the letter J, the letter J | hears: the letter J, the letter J, the letter J | keys: j, j, j
 
 ### 2. Practice
 
@@ -879,7 +879,7 @@ Line 1
 1. item: h | hears: h | keys: h
 
 Line 2
-1. item: {"t":"os","n":3,"key":"h"} | hears: h, h, h | keys: h, h, h
+1. item: h, h, h | hears: h, h, h | keys: h, h, h
 2. item: space | hears: space | keys: space
 3. item: h | hears: h | keys: h
 
@@ -893,9 +893,9 @@ Line 3
 7. item: h | hears: h | keys: h
 
 Line 4
-1. item: {"t":"os","n":2,"key":"h"} | hears: h, h | keys: h, h
+1. item: h, h | hears: h, h | keys: h, h
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"h"} | hears: h, h | keys: h, h
+3. item: h, h | hears: h, h | keys: h, h
 4. item: space | hears: space | keys: space
 5. item: h | hears: h | keys: h
 
@@ -905,7 +905,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: h | hears: h | keys: h
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"h"} | hears: h, h, h | keys: h, h, h
+6. item: h, h, h | hears: h, h, h | keys: h, h, h
 
 ### 2. Practice
 
@@ -1021,7 +1021,7 @@ Line 1
 1. item: i | hears: [i] | keys: i
 
 Line 2
-1. item: {"t":"os","n":3,"key":"i"} | hears: [i], [i], [i] | keys: i, i, i
+1. item: [i], [i], [i] | hears: [i], [i], [i] | keys: i, i, i
 2. item: space | hears: space | keys: space
 3. item: i | hears: [i] | keys: i
 
@@ -1035,9 +1035,9 @@ Line 3
 7. item: i | hears: [i] | keys: i
 
 Line 4
-1. item: {"t":"os","n":2,"key":"i"} | hears: [i], [i] | keys: i, i
+1. item: [i], [i] | hears: [i], [i] | keys: i, i
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"i"} | hears: [i], [i] | keys: i, i
+3. item: [i], [i] | hears: [i], [i] | keys: i, i
 4. item: space | hears: space | keys: space
 5. item: i | hears: [i] | keys: i
 
@@ -1047,7 +1047,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: i | hears: [i] | keys: i
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"i"} | hears: [i], [i], [i] | keys: i, i, i
+6. item: [i], [i], [i] | hears: [i], [i], [i] | keys: i, i, i
 
 ### 2. Practice
 
@@ -1163,7 +1163,7 @@ Line 1
 1. item: s | hears: s | keys: s
 
 Line 2
-1. item: {"t":"os","n":3,"key":"s"} | hears: s, s, s | keys: s, s, s
+1. item: s, s, s | hears: s, s, s | keys: s, s, s
 2. item: space | hears: space | keys: space
 3. item: s | hears: s | keys: s
 
@@ -1177,9 +1177,9 @@ Line 3
 7. item: s | hears: s | keys: s
 
 Line 4
-1. item: {"t":"os","n":2,"key":"s"} | hears: s, s | keys: s, s
+1. item: s, s | hears: s, s | keys: s, s
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"s"} | hears: s, s | keys: s, s
+3. item: s, s | hears: s, s | keys: s, s
 4. item: space | hears: space | keys: space
 5. item: s | hears: s | keys: s
 
@@ -1189,7 +1189,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: s | hears: s | keys: s
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"s"} | hears: s, s, s | keys: s, s, s
+6. item: s, s, s | hears: s, s, s | keys: s, s, s
 
 ### 2. Practice
 
@@ -1480,7 +1480,7 @@ Line 1
 1. item: k | hears: [k] | keys: k
 
 Line 2
-1. item: {"t":"os","n":3,"key":"k"} | hears: [k], [k], [k] | keys: k, k, k
+1. item: [k], [k], [k] | hears: [k], [k], [k] | keys: k, k, k
 2. item: space | hears: space | keys: space
 3. item: k | hears: [k] | keys: k
 
@@ -1494,9 +1494,9 @@ Line 3
 7. item: k | hears: [k] | keys: k
 
 Line 4
-1. item: {"t":"os","n":2,"key":"k"} | hears: [k], [k] | keys: k, k
+1. item: [k], [k] | hears: [k], [k] | keys: k, k
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"k"} | hears: [k], [k] | keys: k, k
+3. item: [k], [k] | hears: [k], [k] | keys: k, k
 4. item: space | hears: space | keys: space
 5. item: k | hears: [k] | keys: k
 
@@ -1506,7 +1506,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: k | hears: [k] | keys: k
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"k"} | hears: [k], [k], [k] | keys: k, k, k
+6. item: [k], [k], [k] | hears: [k], [k], [k] | keys: k, k, k
 
 ### 2. Practice
 
@@ -1619,46 +1619,46 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 
 Line 2
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
-2. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
-3. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
+2. item: [th] | hears: [th] | keys: t, h
+3. item: [th] | hears: [th] | keys: t, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+5. item: [th] | hears: [th] | keys: t, h
 
 Line 3
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+3. item: [th] | hears: [th] | keys: t, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+5. item: [th] | hears: [th] | keys: t, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+7. item: [th] | hears: [th] | keys: t, h
 
 Line 4
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
-2. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
+2. item: [th] | hears: [th] | keys: t, h
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
-5. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+4. item: [th] | hears: [th] | keys: t, h
+5. item: [th] | hears: [th] | keys: t, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+7. item: [th] | hears: [th] | keys: t, h
 
 Line 5
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+4. item: [th] | hears: [th] | keys: t, h
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
-7. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+6. item: [th] | hears: [th] | keys: t, h
+7. item: [th] | hears: [th] | keys: t, h
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
 3. item: thick | hears: thick | keys: t, h, i, c, k
 4. item: space | hears: space | keys: space
@@ -1671,7 +1671,7 @@ Line 1
 11. item: stick | hears: stick | keys: s, t, i, c, k
 
 Line 2
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
 3. item: fifth | hears: fifth | keys: f, i, f, t, h
 4. item: space | hears: space | keys: space
@@ -1686,7 +1686,7 @@ Line 3
 2. item: space | hears: space | keys: space
 3. item: this | hears: this | keys: t, h, i, s
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+5. item: [th] | hears: [th] | keys: t, h
 6. item: space | hears: space | keys: space
 7. item: ask | hears: ask | keys: a, s, k
 8. item: space | hears: space | keys: space
@@ -1703,7 +1703,7 @@ Line 4
 6. item: space | hears: space | keys: space
 7. item: kit | hears: kit | keys: k, i, t
 8. item: space | hears: space | keys: space
-9. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+9. item: [th] | hears: [th] | keys: t, h
 10. item: space | hears: space | keys: space
 11. item: this | hears: this | keys: t, h, i, s
 
@@ -1745,21 +1745,21 @@ Place: end
 ### 5. Challenge
 
 Line 1
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
 3. item: that | hears: that | keys: t, h, a, t
 4. item: space | hears: space | keys: space
 5. item: this | hears: this | keys: t, h, i, s
 
 Line 2
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
 3. item: thick | hears: thick | keys: t, h, i, c, k
 
 Line 3
 1. item: that | hears: that | keys: t, h, a, t
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+3. item: [th] | hears: [th] | keys: t, h
 
 ## L11
 
@@ -1775,7 +1775,7 @@ Line 1
 1. item: d | hears: the letter D | keys: d
 
 Line 2
-1. item: {"t":"os","n":3,"key":"d"} | hears: the letter D, the letter D, the letter D | keys: d, d, d
+1. item: the letter D, the letter D, the letter D | hears: the letter D, the letter D, the letter D | keys: d, d, d
 2. item: space | hears: space | keys: space
 3. item: d | hears: the letter D | keys: d
 
@@ -1789,9 +1789,9 @@ Line 3
 7. item: d | hears: the letter D | keys: d
 
 Line 4
-1. item: {"t":"os","n":2,"key":"d"} | hears: the letter D, the letter D | keys: d, d
+1. item: the letter D, the letter D | hears: the letter D, the letter D | keys: d, d
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"d"} | hears: the letter D, the letter D | keys: d, d
+3. item: the letter D, the letter D | hears: the letter D, the letter D | keys: d, d
 4. item: space | hears: space | keys: space
 5. item: d | hears: the letter D | keys: d
 
@@ -1801,7 +1801,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: d | hears: the letter D | keys: d
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"d"} | hears: the letter D, the letter D, the letter D | keys: d, d, d
+6. item: the letter D, the letter D, the letter D | hears: the letter D, the letter D, the letter D | keys: d, d, d
 
 ### 2. Practice
 
@@ -1943,7 +1943,7 @@ Line 1
 1. item: n | hears: n | keys: n
 
 Line 2
-1. item: {"t":"os","n":3,"key":"n"} | hears: n, n, n | keys: n, n, n
+1. item: n, n, n | hears: n, n, n | keys: n, n, n
 2. item: space | hears: space | keys: space
 3. item: n | hears: n | keys: n
 
@@ -1957,9 +1957,9 @@ Line 3
 7. item: n | hears: n | keys: n
 
 Line 4
-1. item: {"t":"os","n":2,"key":"n"} | hears: n, n | keys: n, n
+1. item: n, n | hears: n, n | keys: n, n
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"n"} | hears: n, n | keys: n, n
+3. item: n, n | hears: n, n | keys: n, n
 4. item: space | hears: space | keys: space
 5. item: n | hears: n | keys: n
 
@@ -1969,7 +1969,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: n | hears: n | keys: n
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"n"} | hears: n, n, n | keys: n, n, n
+6. item: n, n, n | hears: n, n, n | keys: n, n, n
 
 ### 2. Practice
 
@@ -2102,7 +2102,7 @@ Line 3
 Line 1
 1. item: k | hears: [k] | keys: k
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+3. item: [th] | hears: [th] | keys: t, h
 4. item: space | hears: space | keys: space
 5. item: d | hears: the letter D | keys: d
 6. item: space | hears: space | keys: space
@@ -2113,7 +2113,7 @@ Line 2
 2. item: space | hears: space | keys: space
 3. item: d | hears: the letter D | keys: d
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+5. item: [th] | hears: [th] | keys: t, h
 6. item: space | hears: space | keys: space
 7. item: k | hears: [k] | keys: k
 
@@ -2124,12 +2124,12 @@ Line 3
 4. item: space | hears: space | keys: space
 5. item: n | hears: n | keys: n
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+7. item: [th] | hears: [th] | keys: t, h
 8. item: space | hears: space | keys: space
 9. item: s | hears: s | keys: s
 
 Line 4
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
 3. item: n | hears: n | keys: n
 4. item: space | hears: space | keys: space
@@ -2146,7 +2146,7 @@ Line 5
 4. item: space | hears: space | keys: space
 5. item: n | hears: n | keys: n
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+7. item: [th] | hears: [th] | keys: t, h
 8. item: space | hears: space | keys: space
 9. item: j | hears: the letter J | keys: j
 
@@ -2183,7 +2183,7 @@ Line 2
 13. item: kick | hears: kick | keys: k, i, c, k
 
 Line 3
-1. item: {"t":"word","w":"th","digraphs":["th"],"loneDigraph":true} | hears: [th] | keys: t, h
+1. item: [th] | hears: [th] | keys: t, h
 2. item: space | hears: space | keys: space
 3. item: that | hears: that | keys: t, h, a, t
 4. item: space | hears: space | keys: space
@@ -2284,7 +2284,7 @@ Line 1
 1. item: r | hears: r | keys: r
 
 Line 2
-1. item: {"t":"os","n":3,"key":"r"} | hears: r, r, r | keys: r, r, r
+1. item: r, r, r | hears: r, r, r | keys: r, r, r
 2. item: space | hears: space | keys: space
 3. item: r | hears: r | keys: r
 
@@ -2298,9 +2298,9 @@ Line 3
 7. item: r | hears: r | keys: r
 
 Line 4
-1. item: {"t":"os","n":2,"key":"r"} | hears: r, r | keys: r, r
+1. item: r, r | hears: r, r | keys: r, r
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"r"} | hears: r, r | keys: r, r
+3. item: r, r | hears: r, r | keys: r, r
 4. item: space | hears: space | keys: space
 5. item: r | hears: r | keys: r
 
@@ -2310,7 +2310,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: r | hears: r | keys: r
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"r"} | hears: r, r, r | keys: r, r, r
+6. item: r, r, r | hears: r, r, r | keys: r, r, r
 
 ### 2. Practice
 
@@ -2449,7 +2449,7 @@ Line 1
 1. item: e | hears: [e] | keys: e
 
 Line 2
-1. item: {"t":"os","n":3,"key":"e"} | hears: [e], [e], [e] | keys: e, e, e
+1. item: [e], [e], [e] | hears: [e], [e], [e] | keys: e, e, e
 2. item: space | hears: space | keys: space
 3. item: e | hears: [e] | keys: e
 
@@ -2463,9 +2463,9 @@ Line 3
 7. item: e | hears: [e] | keys: e
 
 Line 4
-1. item: {"t":"os","n":2,"key":"e"} | hears: [e], [e] | keys: e, e
+1. item: [e], [e] | hears: [e], [e] | keys: e, e
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"e"} | hears: [e], [e] | keys: e, e
+3. item: [e], [e] | hears: [e], [e] | keys: e, e
 4. item: space | hears: space | keys: space
 5. item: e | hears: [e] | keys: e
 
@@ -2475,7 +2475,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: e | hears: [e] | keys: e
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"e"} | hears: [e], [e], [e] | keys: e, e, e
+6. item: [e], [e], [e] | hears: [e], [e], [e] | keys: e, e, e
 
 ### 2. Practice
 
@@ -2622,46 +2622,46 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 
 Line 2
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
-2. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
-3. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
+2. item: [ee] | hears: [ee] | keys: e, e
+3. item: [ee] | hears: [ee] | keys: e, e
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+5. item: [ee] | hears: [ee] | keys: e, e
 
 Line 3
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+3. item: [ee] | hears: [ee] | keys: e, e
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+5. item: [ee] | hears: [ee] | keys: e, e
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+7. item: [ee] | hears: [ee] | keys: e, e
 
 Line 4
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
-2. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
+2. item: [ee] | hears: [ee] | keys: e, e
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
-5. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+4. item: [ee] | hears: [ee] | keys: e, e
+5. item: [ee] | hears: [ee] | keys: e, e
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+7. item: [ee] | hears: [ee] | keys: e, e
 
 Line 5
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+4. item: [ee] | hears: [ee] | keys: e, e
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
-7. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+6. item: [ee] | hears: [ee] | keys: e, e
+7. item: [ee] | hears: [ee] | keys: e, e
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
 3. item: see | hears: see | keys: s, e, e
 4. item: space | hears: space | keys: space
@@ -2677,7 +2677,7 @@ Line 1
 14. item: feed | hears: feed | keys: f, e, e, d
 
 Line 2
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
 3. item: need | hears: need | keys: n, e, e, d
 4. item: space | hears: space | keys: space
@@ -2706,10 +2706,10 @@ Line 3
 11. item: space | hears: space | keys: space
 12. item: three | hears: three | keys: t, h, r, e, e
 13. item: space | hears: space | keys: space
-14. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+14. item: [ee] | hears: [ee] | keys: e, e
 
 Line 4
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -2740,7 +2740,7 @@ Line 5
 11. item: space | hears: space | keys: space
 12. item: feed | hears: feed | keys: f, e, e, d
 13. item: space | hears: space | keys: space
-14. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+14. item: [ee] | hears: [ee] | keys: e, e
 
 ### 3. Pictures middle
 
@@ -2769,7 +2769,7 @@ Place: end
 ### 5. Challenge
 
 Line 1
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
 3. item: see | hears: see | keys: s, e, e
 4. item: space | hears: space | keys: space
@@ -2784,7 +2784,7 @@ Line 2
 3. item: deer | hears: deer | keys: d, e, e, r
 
 Line 3
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
 3. item: feed | hears: feed | keys: f, e, e, d
 
@@ -2799,41 +2799,41 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+1. item: [long a] | hears: [long a] | keys: a
 
 Line 2
-1. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
-2. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
-3. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+1. item: [long a] | hears: [long a] | keys: a
+2. item: [long a] | hears: [long a] | keys: a
+3. item: [long a] | hears: [long a] | keys: a
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+5. item: [long a] | hears: [long a] | keys: a
 
 Line 3
-1. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+1. item: [long a] | hears: [long a] | keys: a
 2. item: space | hears: space | keys: space
-3. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+3. item: [long a] | hears: [long a] | keys: a
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+5. item: [long a] | hears: [long a] | keys: a
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+7. item: [long a] | hears: [long a] | keys: a
 
 Line 4
-1. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
-2. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+1. item: [long a] | hears: [long a] | keys: a
+2. item: [long a] | hears: [long a] | keys: a
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
-5. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+4. item: [long a] | hears: [long a] | keys: a
+5. item: [long a] | hears: [long a] | keys: a
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+7. item: [long a] | hears: [long a] | keys: a
 
 Line 5
-1. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+1. item: [long a] | hears: [long a] | keys: a
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+4. item: [long a] | hears: [long a] | keys: a
 5. item: space | hears: space | keys: space
-6. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
-7. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+6. item: [long a] | hears: [long a] | keys: a
+7. item: [long a] | hears: [long a] | keys: a
 
 ### 2. Practice
 
@@ -2966,34 +2966,34 @@ Line 1
 2. item: space | hears: space | keys: space
 3. item: e | hears: [e] | keys: e
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+5. item: [ee] | hears: [ee] | keys: e, e
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+7. item: [long a] | hears: [long a] | keys: a
 
 Line 2
-1. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+1. item: [ee] | hears: [ee] | keys: e, e
 2. item: space | hears: space | keys: space
 3. item: e | hears: [e] | keys: e
 4. item: space | hears: space | keys: space
 5. item: r | hears: r | keys: r
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+7. item: [long a] | hears: [long a] | keys: a
 
 Line 3
 1. item: a | hears: [a] | keys: a
 2. item: space | hears: space | keys: space
 3. item: t | hears: t | keys: t
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+5. item: [ee] | hears: [ee] | keys: e, e
 6. item: space | hears: space | keys: space
 7. item: r | hears: r | keys: r
 8. item: space | hears: space | keys: space
 9. item: e | hears: [e] | keys: e
 
 Line 4
-1. item: {"t":"sound","key":"a","phon":"long-a"} | hears: [long a] | keys: a
+1. item: [long a] | hears: [long a] | keys: a
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+3. item: [ee] | hears: [ee] | keys: e, e
 4. item: space | hears: space | keys: space
 5. item: e | hears: [e] | keys: e
 6. item: space | hears: space | keys: space
@@ -3004,7 +3004,7 @@ Line 5
 2. item: space | hears: space | keys: space
 3. item: r | hears: r | keys: r
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ee","digraphs":["ee"],"loneDigraph":true} | hears: [ee] | keys: e, e
+5. item: [ee] | hears: [ee] | keys: e, e
 6. item: space | hears: space | keys: space
 7. item: a | hears: [a] | keys: a
 8. item: space | hears: space | keys: space
@@ -3154,41 +3154,41 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+1. item: [long i] | hears: [long i] | keys: i
 
 Line 2
-1. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
-2. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
-3. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+1. item: [long i] | hears: [long i] | keys: i
+2. item: [long i] | hears: [long i] | keys: i
+3. item: [long i] | hears: [long i] | keys: i
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+5. item: [long i] | hears: [long i] | keys: i
 
 Line 3
-1. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+1. item: [long i] | hears: [long i] | keys: i
 2. item: space | hears: space | keys: space
-3. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+3. item: [long i] | hears: [long i] | keys: i
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+5. item: [long i] | hears: [long i] | keys: i
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+7. item: [long i] | hears: [long i] | keys: i
 
 Line 4
-1. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
-2. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+1. item: [long i] | hears: [long i] | keys: i
+2. item: [long i] | hears: [long i] | keys: i
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
-5. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+4. item: [long i] | hears: [long i] | keys: i
+5. item: [long i] | hears: [long i] | keys: i
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+7. item: [long i] | hears: [long i] | keys: i
 
 Line 5
-1. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+1. item: [long i] | hears: [long i] | keys: i
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+4. item: [long i] | hears: [long i] | keys: i
 5. item: space | hears: space | keys: space
-6. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
-7. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+6. item: [long i] | hears: [long i] | keys: i
+7. item: [long i] | hears: [long i] | keys: i
 
 ### 2. Practice
 
@@ -3327,46 +3327,46 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 
 Line 2
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
-2. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
-3. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
+2. item: [sh] | hears: [sh] | keys: s, h
+3. item: [sh] | hears: [sh] | keys: s, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+5. item: [sh] | hears: [sh] | keys: s, h
 
 Line 3
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+3. item: [sh] | hears: [sh] | keys: s, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+5. item: [sh] | hears: [sh] | keys: s, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+7. item: [sh] | hears: [sh] | keys: s, h
 
 Line 4
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
-2. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
+2. item: [sh] | hears: [sh] | keys: s, h
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
-5. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+4. item: [sh] | hears: [sh] | keys: s, h
+5. item: [sh] | hears: [sh] | keys: s, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+7. item: [sh] | hears: [sh] | keys: s, h
 
 Line 5
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+4. item: [sh] | hears: [sh] | keys: s, h
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
-7. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+6. item: [sh] | hears: [sh] | keys: s, h
+7. item: [sh] | hears: [sh] | keys: s, h
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -3382,7 +3382,7 @@ Line 1
 14. item: shed | hears: shed | keys: s, h, e, d
 
 Line 2
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: shake | hears: shake | keys: s, h, a, k, e
 4. item: space | hears: space | keys: space
@@ -3414,7 +3414,7 @@ Line 3
 14. item: crash | hears: crash | keys: c, r, a, s, h
 
 Line 4
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -3443,7 +3443,7 @@ Line 5
 11. item: space | hears: space | keys: space
 12. item: sheet | hears: sheet | keys: s, h, e, e, t
 13. item: space | hears: space | keys: space
-14. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+14. item: [sh] | hears: [sh] | keys: s, h
 
 ### 3. Pictures begin
 
@@ -3472,7 +3472,7 @@ Place: end
 ### 5. Challenge
 
 Line 1
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -3485,7 +3485,7 @@ Line 2
 3. item: dish | hears: dish | keys: d, i, s, h
 
 Line 3
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: shed | hears: shed | keys: s, h, e, d
 
@@ -3500,46 +3500,46 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 
 Line 2
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
-2. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
-3. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
+2. item: [ch] | hears: [ch] | keys: c, h
+3. item: [ch] | hears: [ch] | keys: c, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+5. item: [ch] | hears: [ch] | keys: c, h
 
 Line 3
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+3. item: [ch] | hears: [ch] | keys: c, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+5. item: [ch] | hears: [ch] | keys: c, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+7. item: [ch] | hears: [ch] | keys: c, h
 
 Line 4
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
-2. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
+2. item: [ch] | hears: [ch] | keys: c, h
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
-5. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+4. item: [ch] | hears: [ch] | keys: c, h
+5. item: [ch] | hears: [ch] | keys: c, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+7. item: [ch] | hears: [ch] | keys: c, h
 
 Line 5
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+4. item: [ch] | hears: [ch] | keys: c, h
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
-7. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+6. item: [ch] | hears: [ch] | keys: c, h
+7. item: [ch] | hears: [ch] | keys: c, h
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -3555,7 +3555,7 @@ Line 1
 14. item: check | hears: check | keys: c, h, e, c, k
 
 Line 2
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
 3. item: chest | hears: chest | keys: c, h, e, s, t
 4. item: space | hears: space | keys: space
@@ -3585,7 +3585,7 @@ Line 3
 14. item: chin | hears: chin | keys: c, h, i, n
 
 Line 4
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -3614,7 +3614,7 @@ Line 5
 11. item: space | hears: space | keys: space
 12. item: chess | hears: chess | keys: c, h, e, s, s
 13. item: space | hears: space | keys: space
-14. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+14. item: [ch] | hears: [ch] | keys: c, h
 
 ### 3. Pictures begin
 
@@ -3643,7 +3643,7 @@ Place: end
 ### 5. Challenge
 
 Line 1
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -3656,7 +3656,7 @@ Line 2
 3. item: chat | hears: chat | keys: c, h, a, t
 
 Line 3
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
 3. item: chin | hears: chin | keys: c, h, i, n
 
@@ -3843,49 +3843,49 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+1. item: [long i] | hears: [long i] | keys: i
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+3. item: [sh] | hears: [sh] | keys: s, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+5. item: [ch] | hears: [ch] | keys: c, h
 6. item: space | hears: space | keys: space
 7. item: o | hears: [short o] | keys: o
 
 Line 2
 1. item: o | hears: [short o] | keys: o
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+3. item: [ch] | hears: [ch] | keys: c, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+5. item: [sh] | hears: [sh] | keys: s, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+7. item: [long i] | hears: [long i] | keys: i
 
 Line 3
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: o | hears: [short o] | keys: o
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+5. item: [ch] | hears: [ch] | keys: c, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+7. item: [long i] | hears: [long i] | keys: i
 
 Line 4
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
-3. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+3. item: [long i] | hears: [long i] | keys: i
 4. item: space | hears: space | keys: space
 5. item: o | hears: [short o] | keys: o
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+7. item: [sh] | hears: [sh] | keys: s, h
 
 Line 5
 1. item: o | hears: [short o] | keys: o
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+3. item: [sh] | hears: [sh] | keys: s, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"i","phon":"long-i"} | hears: [long i] | keys: i
+5. item: [long i] | hears: [long i] | keys: i
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+7. item: [ch] | hears: [ch] | keys: c, h
 8. item: space | hears: space | keys: space
 9. item: o | hears: [short o] | keys: o
 
@@ -3922,7 +3922,7 @@ Line 2
 12. item: dice | hears: dice | keys: d, i, c, e
 
 Line 3
-1. item: {"t":"word","w":"ch","digraphs":["ch"],"loneDigraph":true} | hears: [ch] | keys: c, h
+1. item: [ch] | hears: [ch] | keys: c, h
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -3938,7 +3938,7 @@ Line 3
 14. item: chin | hears: chin | keys: c, h, i, n
 
 Line 4
-1. item: {"t":"word","w":"sh","digraphs":["sh"],"loneDigraph":true} | hears: [sh] | keys: s, h
+1. item: [sh] | hears: [sh] | keys: s, h
 2. item: space | hears: space | keys: space
 3. item: fresh | hears: fresh | keys: f, r, e, s, h
 4. item: space | hears: space | keys: space
@@ -4029,41 +4029,41 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+1. item: [long o] | hears: [long o] | keys: o
 
 Line 2
-1. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
-2. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
-3. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+1. item: [long o] | hears: [long o] | keys: o
+2. item: [long o] | hears: [long o] | keys: o
+3. item: [long o] | hears: [long o] | keys: o
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+5. item: [long o] | hears: [long o] | keys: o
 
 Line 3
-1. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+1. item: [long o] | hears: [long o] | keys: o
 2. item: space | hears: space | keys: space
-3. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+3. item: [long o] | hears: [long o] | keys: o
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+5. item: [long o] | hears: [long o] | keys: o
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+7. item: [long o] | hears: [long o] | keys: o
 
 Line 4
-1. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
-2. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+1. item: [long o] | hears: [long o] | keys: o
+2. item: [long o] | hears: [long o] | keys: o
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
-5. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+4. item: [long o] | hears: [long o] | keys: o
+5. item: [long o] | hears: [long o] | keys: o
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+7. item: [long o] | hears: [long o] | keys: o
 
 Line 5
-1. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+1. item: [long o] | hears: [long o] | keys: o
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+4. item: [long o] | hears: [long o] | keys: o
 5. item: space | hears: space | keys: space
-6. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
-7. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+6. item: [long o] | hears: [long o] | keys: o
+7. item: [long o] | hears: [long o] | keys: o
 
 ### 2. Practice
 
@@ -4203,7 +4203,7 @@ Line 1
 1. item: l | hears: [l] | keys: l
 
 Line 2
-1. item: {"t":"os","n":3,"key":"l"} | hears: [l], [l], [l] | keys: l, l, l
+1. item: [l], [l], [l] | hears: [l], [l], [l] | keys: l, l, l
 2. item: space | hears: space | keys: space
 3. item: l | hears: [l] | keys: l
 
@@ -4217,9 +4217,9 @@ Line 3
 7. item: l | hears: [l] | keys: l
 
 Line 4
-1. item: {"t":"os","n":2,"key":"l"} | hears: [l], [l] | keys: l, l
+1. item: [l], [l] | hears: [l], [l] | keys: l, l
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"l"} | hears: [l], [l] | keys: l, l
+3. item: [l], [l] | hears: [l], [l] | keys: l, l
 4. item: space | hears: space | keys: space
 5. item: l | hears: [l] | keys: l
 
@@ -4229,7 +4229,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: l | hears: [l] | keys: l
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"l"} | hears: [l], [l], [l] | keys: l, l, l
+6. item: [l], [l], [l] | hears: [l], [l], [l] | keys: l, l, l
 
 ### 2. Practice
 
@@ -4377,7 +4377,7 @@ Line 1
 1. item: p | hears: [p] | keys: p
 
 Line 2
-1. item: {"t":"os","n":3,"key":"p"} | hears: [p], [p], [p] | keys: p, p, p
+1. item: [p], [p], [p] | hears: [p], [p], [p] | keys: p, p, p
 2. item: space | hears: space | keys: space
 3. item: p | hears: [p] | keys: p
 
@@ -4391,9 +4391,9 @@ Line 3
 7. item: p | hears: [p] | keys: p
 
 Line 4
-1. item: {"t":"os","n":2,"key":"p"} | hears: [p], [p] | keys: p, p
+1. item: [p], [p] | hears: [p], [p] | keys: p, p
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"p"} | hears: [p], [p] | keys: p, p
+3. item: [p], [p] | hears: [p], [p] | keys: p, p
 4. item: space | hears: space | keys: space
 5. item: p | hears: [p] | keys: p
 
@@ -4403,7 +4403,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: p | hears: [p] | keys: p
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"p"} | hears: [p], [p], [p] | keys: p, p, p
+6. item: [p], [p], [p] | hears: [p], [p], [p] | keys: p, p, p
 
 ### 2. Practice
 
@@ -4555,7 +4555,7 @@ Line 1
 1. item: u | hears: [u] | keys: u
 
 Line 2
-1. item: {"t":"os","n":3,"key":"u"} | hears: [u], [u], [u] | keys: u, u, u
+1. item: [u], [u], [u] | hears: [u], [u], [u] | keys: u, u, u
 2. item: space | hears: space | keys: space
 3. item: u | hears: [u] | keys: u
 
@@ -4569,9 +4569,9 @@ Line 3
 7. item: u | hears: [u] | keys: u
 
 Line 4
-1. item: {"t":"os","n":2,"key":"u"} | hears: [u], [u] | keys: u, u
+1. item: [u], [u] | hears: [u], [u] | keys: u, u
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"u"} | hears: [u], [u] | keys: u, u
+3. item: [u], [u] | hears: [u], [u] | keys: u, u
 4. item: space | hears: space | keys: space
 5. item: u | hears: [u] | keys: u
 
@@ -4581,7 +4581,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: u | hears: [u] | keys: u
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"u"} | hears: [u], [u], [u] | keys: u, u, u
+6. item: [u], [u], [u] | hears: [u], [u], [u] | keys: u, u, u
 
 ### 2. Practice
 
@@ -4730,7 +4730,7 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+1. item: [long o] | hears: [long o] | keys: o
 2. item: space | hears: space | keys: space
 3. item: l | hears: [l] | keys: l
 4. item: space | hears: space | keys: space
@@ -4745,7 +4745,7 @@ Line 2
 4. item: space | hears: space | keys: space
 5. item: l | hears: [l] | keys: l
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+7. item: [long o] | hears: [long o] | keys: o
 
 Line 3
 1. item: l | hears: [l] | keys: l
@@ -4761,7 +4761,7 @@ Line 3
 Line 4
 1. item: p | hears: [p] | keys: p
 2. item: space | hears: space | keys: space
-3. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+3. item: [long o] | hears: [long o] | keys: o
 4. item: space | hears: space | keys: space
 5. item: u | hears: [u] | keys: u
 6. item: space | hears: space | keys: space
@@ -4774,7 +4774,7 @@ Line 5
 4. item: space | hears: space | keys: space
 5. item: p | hears: [p] | keys: p
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"o","phon":"long-o"} | hears: [long o] | keys: o
+7. item: [long o] | hears: [long o] | keys: o
 8. item: space | hears: space | keys: space
 9. item: u | hears: [u] | keys: u
 
@@ -4924,7 +4924,7 @@ Line 1
 1. item: g | hears: the letter G | keys: g
 
 Line 2
-1. item: {"t":"os","n":3,"key":"g"} | hears: the letter G, the letter G, the letter G | keys: g, g, g
+1. item: the letter G, the letter G, the letter G | hears: the letter G, the letter G, the letter G | keys: g, g, g
 2. item: space | hears: space | keys: space
 3. item: g | hears: the letter G | keys: g
 
@@ -4938,9 +4938,9 @@ Line 3
 7. item: g | hears: the letter G | keys: g
 
 Line 4
-1. item: {"t":"os","n":2,"key":"g"} | hears: the letter G, the letter G | keys: g, g
+1. item: the letter G, the letter G | hears: the letter G, the letter G | keys: g, g
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"g"} | hears: the letter G, the letter G | keys: g, g
+3. item: the letter G, the letter G | hears: the letter G, the letter G | keys: g, g
 4. item: space | hears: space | keys: space
 5. item: g | hears: the letter G | keys: g
 
@@ -4950,7 +4950,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: g | hears: the letter G | keys: g
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"g"} | hears: the letter G, the letter G, the letter G | keys: g, g, g
+6. item: the letter G, the letter G, the letter G | hears: the letter G, the letter G, the letter G | keys: g, g, g
 
 ### 2. Practice
 
@@ -5099,41 +5099,41 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+1. item: [long u] | hears: [long u] | keys: u
 
 Line 2
-1. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
-2. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
-3. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+1. item: [long u] | hears: [long u] | keys: u
+2. item: [long u] | hears: [long u] | keys: u
+3. item: [long u] | hears: [long u] | keys: u
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+5. item: [long u] | hears: [long u] | keys: u
 
 Line 3
-1. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+1. item: [long u] | hears: [long u] | keys: u
 2. item: space | hears: space | keys: space
-3. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+3. item: [long u] | hears: [long u] | keys: u
 4. item: space | hears: space | keys: space
-5. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+5. item: [long u] | hears: [long u] | keys: u
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+7. item: [long u] | hears: [long u] | keys: u
 
 Line 4
-1. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
-2. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+1. item: [long u] | hears: [long u] | keys: u
+2. item: [long u] | hears: [long u] | keys: u
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
-5. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+4. item: [long u] | hears: [long u] | keys: u
+5. item: [long u] | hears: [long u] | keys: u
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+7. item: [long u] | hears: [long u] | keys: u
 
 Line 5
-1. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+1. item: [long u] | hears: [long u] | keys: u
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+4. item: [long u] | hears: [long u] | keys: u
 5. item: space | hears: space | keys: space
-6. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
-7. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+6. item: [long u] | hears: [long u] | keys: u
+7. item: [long u] | hears: [long u] | keys: u
 
 ### 2. Practice
 
@@ -5275,7 +5275,7 @@ Line 1
 1. item: m | hears: [m] | keys: m
 
 Line 2
-1. item: {"t":"os","n":3,"key":"m"} | hears: [m], [m], [m] | keys: m, m, m
+1. item: [m], [m], [m] | hears: [m], [m], [m] | keys: m, m, m
 2. item: space | hears: space | keys: space
 3. item: m | hears: [m] | keys: m
 
@@ -5289,9 +5289,9 @@ Line 3
 7. item: m | hears: [m] | keys: m
 
 Line 4
-1. item: {"t":"os","n":2,"key":"m"} | hears: [m], [m] | keys: m, m
+1. item: [m], [m] | hears: [m], [m] | keys: m, m
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"m"} | hears: [m], [m] | keys: m, m
+3. item: [m], [m] | hears: [m], [m] | keys: m, m
 4. item: space | hears: space | keys: space
 5. item: m | hears: [m] | keys: m
 
@@ -5301,7 +5301,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: m | hears: [m] | keys: m
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"m"} | hears: [m], [m], [m] | keys: m, m, m
+6. item: [m], [m], [m] | hears: [m], [m], [m] | keys: m, m, m
 
 ### 2. Practice
 
@@ -5449,7 +5449,7 @@ Line 1
 1. item: b | hears: the letter B | keys: b
 
 Line 2
-1. item: {"t":"os","n":3,"key":"b"} | hears: the letter B, the letter B, the letter B | keys: b, b, b
+1. item: the letter B, the letter B, the letter B | hears: the letter B, the letter B, the letter B | keys: b, b, b
 2. item: space | hears: space | keys: space
 3. item: b | hears: the letter B | keys: b
 
@@ -5463,9 +5463,9 @@ Line 3
 7. item: b | hears: the letter B | keys: b
 
 Line 4
-1. item: {"t":"os","n":2,"key":"b"} | hears: the letter B, the letter B | keys: b, b
+1. item: the letter B, the letter B | hears: the letter B, the letter B | keys: b, b
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"b"} | hears: the letter B, the letter B | keys: b, b
+3. item: the letter B, the letter B | hears: the letter B, the letter B | keys: b, b
 4. item: space | hears: space | keys: space
 5. item: b | hears: the letter B | keys: b
 
@@ -5475,7 +5475,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: b | hears: the letter B | keys: b
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"b"} | hears: the letter B, the letter B, the letter B | keys: b, b, b
+6. item: the letter B, the letter B, the letter B | hears: the letter B, the letter B, the letter B | keys: b, b, b
 
 ### 2. Practice
 
@@ -5628,7 +5628,7 @@ Line 3
 Line 1
 1. item: g | hears: the letter G | keys: g
 2. item: space | hears: space | keys: space
-3. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+3. item: [long u] | hears: [long u] | keys: u
 4. item: space | hears: space | keys: space
 5. item: m | hears: [m] | keys: m
 6. item: space | hears: space | keys: space
@@ -5641,7 +5641,7 @@ Line 2
 4. item: space | hears: space | keys: space
 5. item: g | hears: the letter G | keys: g
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+7. item: [long u] | hears: [long u] | keys: u
 
 Line 3
 1. item: m | hears: [m] | keys: m
@@ -5655,7 +5655,7 @@ Line 3
 9. item: e | hears: [e] | keys: e
 
 Line 4
-1. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+1. item: [long u] | hears: [long u] | keys: u
 2. item: space | hears: space | keys: space
 3. item: g | hears: the letter G | keys: g
 4. item: space | hears: space | keys: space
@@ -5670,7 +5670,7 @@ Line 5
 4. item: space | hears: space | keys: space
 5. item: m | hears: [m] | keys: m
 6. item: space | hears: space | keys: space
-7. item: {"t":"sound","key":"u","phon":"long-u"} | hears: [long u] | keys: u
+7. item: [long u] | hears: [long u] | keys: u
 8. item: space | hears: space | keys: space
 9. item: b | hears: the letter B | keys: b
 
@@ -5822,7 +5822,7 @@ Line 1
 1. item: w | hears: the letter W | keys: w
 
 Line 2
-1. item: {"t":"os","n":3,"key":"w"} | hears: the letter W, the letter W, the letter W | keys: w, w, w
+1. item: the letter W, the letter W, the letter W | hears: the letter W, the letter W, the letter W | keys: w, w, w
 2. item: space | hears: space | keys: space
 3. item: w | hears: the letter W | keys: w
 
@@ -5836,9 +5836,9 @@ Line 3
 7. item: w | hears: the letter W | keys: w
 
 Line 4
-1. item: {"t":"os","n":2,"key":"w"} | hears: the letter W, the letter W | keys: w, w
+1. item: the letter W, the letter W | hears: the letter W, the letter W | keys: w, w
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"w"} | hears: the letter W, the letter W | keys: w, w
+3. item: the letter W, the letter W | hears: the letter W, the letter W | keys: w, w
 4. item: space | hears: space | keys: space
 5. item: w | hears: the letter W | keys: w
 
@@ -5848,7 +5848,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: w | hears: the letter W | keys: w
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"w"} | hears: the letter W, the letter W, the letter W | keys: w, w, w
+6. item: the letter W, the letter W, the letter W | hears: the letter W, the letter W, the letter W | keys: w, w, w
 
 ### 2. Practice
 
@@ -5991,42 +5991,42 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+1. item: [w] | hears: [w] | keys: w, h
 
 Line 2
-1. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
-2. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
-3. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+1. item: [w] | hears: [w] | keys: w, h
+2. item: [w] | hears: [w] | keys: w, h
+3. item: [w] | hears: [w] | keys: w, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+5. item: [w] | hears: [w] | keys: w, h
 
 Line 3
-1. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+1. item: [w] | hears: [w] | keys: w, h
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+3. item: [w] | hears: [w] | keys: w, h
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+5. item: [w] | hears: [w] | keys: w, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+7. item: [w] | hears: [w] | keys: w, h
 
 Line 4
-1. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
-2. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+1. item: [w] | hears: [w] | keys: w, h
+2. item: [w] | hears: [w] | keys: w, h
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
-5. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+4. item: [w] | hears: [w] | keys: w, h
+5. item: [w] | hears: [w] | keys: w, h
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+7. item: [w] | hears: [w] | keys: w, h
 
 Line 5
-1. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+1. item: [w] | hears: [w] | keys: w, h
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+4. item: [w] | hears: [w] | keys: w, h
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
-7. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
-8. item: {"t":"word","w":"wh","digraphs":["wh"],"loneDigraph":true} | hears: [w] | keys: w, h
+6. item: [w] | hears: [w] | keys: w, h
+7. item: [w] | hears: [w] | keys: w, h
+8. item: [w] | hears: [w] | keys: w, h
 
 ### 2. Practice
 
@@ -6160,7 +6160,7 @@ Line 1
 1. item: v | hears: [v] | keys: v
 
 Line 2
-1. item: {"t":"os","n":3,"key":"v"} | hears: [v], [v], [v] | keys: v, v, v
+1. item: [v], [v], [v] | hears: [v], [v], [v] | keys: v, v, v
 2. item: space | hears: space | keys: space
 3. item: v | hears: [v] | keys: v
 
@@ -6174,9 +6174,9 @@ Line 3
 7. item: v | hears: [v] | keys: v
 
 Line 4
-1. item: {"t":"os","n":2,"key":"v"} | hears: [v], [v] | keys: v, v
+1. item: [v], [v] | hears: [v], [v] | keys: v, v
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"v"} | hears: [v], [v] | keys: v, v
+3. item: [v], [v] | hears: [v], [v] | keys: v, v
 4. item: space | hears: space | keys: space
 5. item: v | hears: [v] | keys: v
 
@@ -6186,7 +6186,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: v | hears: [v] | keys: v
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"v"} | hears: [v], [v], [v] | keys: v, v, v
+6. item: [v], [v], [v] | hears: [v], [v], [v] | keys: v, v, v
 
 ### 2. Practice
 
@@ -6333,46 +6333,46 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
 
 Line 2
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
-2. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
-3. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
+2. item: the letter Q | hears: the letter Q | keys: q, u
+3. item: the letter Q | hears: the letter Q | keys: q, u
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+5. item: the letter Q | hears: the letter Q | keys: q, u
 
 Line 3
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+3. item: the letter Q | hears: the letter Q | keys: q, u
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+5. item: the letter Q | hears: the letter Q | keys: q, u
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+7. item: the letter Q | hears: the letter Q | keys: q, u
 
 Line 4
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
-2. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
+2. item: the letter Q | hears: the letter Q | keys: q, u
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
-5. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+4. item: the letter Q | hears: the letter Q | keys: q, u
+5. item: the letter Q | hears: the letter Q | keys: q, u
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+7. item: the letter Q | hears: the letter Q | keys: q, u
 
 Line 5
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+4. item: the letter Q | hears: the letter Q | keys: q, u
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
-7. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+6. item: the letter Q | hears: the letter Q | keys: q, u
+7. item: the letter Q | hears: the letter Q | keys: q, u
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -6388,7 +6388,7 @@ Line 1
 14. item: quest | hears: quest | keys: q, u, e, s, t
 
 Line 2
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
 2. item: space | hears: space | keys: space
 3. item: quack | hears: quack | keys: q, u, a, c, k
 4. item: space | hears: space | keys: space
@@ -6415,7 +6415,7 @@ Line 3
 11. item: space | hears: space | keys: space
 12. item: quick | hears: quick | keys: q, u, i, c, k
 13. item: space | hears: space | keys: space
-14. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+14. item: the letter Q | hears: the letter Q | keys: q, u
 
 Line 4
 1. item: squid | hears: squid | keys: s, q, u, i, d
@@ -6474,7 +6474,7 @@ Place: middle
 ### 5. Challenge
 
 Line 1
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -6506,32 +6506,32 @@ Line 1
 2. item: space | hears: space | keys: space
 3. item: v | hears: [v] | keys: v
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+5. item: the letter Q | hears: the letter Q | keys: q, u
 6. item: space | hears: space | keys: space
 7. item: w | hears: the letter W | keys: w
 
 Line 2
 1. item: v | hears: [v] | keys: v
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+3. item: the letter Q | hears: the letter Q | keys: q, u
 4. item: space | hears: space | keys: space
 5. item: w | hears: the letter W | keys: w
 6. item: space | hears: space | keys: space
 7. item: v | hears: [v] | keys: v
 
 Line 3
-1. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+1. item: the letter Q | hears: the letter Q | keys: q, u
 2. item: space | hears: space | keys: space
 3. item: w | hears: the letter W | keys: w
 4. item: space | hears: space | keys: space
 5. item: v | hears: [v] | keys: v
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+7. item: the letter Q | hears: the letter Q | keys: q, u
 
 Line 4
 1. item: w | hears: the letter W | keys: w
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+3. item: the letter Q | hears: the letter Q | keys: q, u
 4. item: space | hears: space | keys: space
 5. item: v | hears: [v] | keys: v
 6. item: space | hears: space | keys: space
@@ -6542,7 +6542,7 @@ Line 5
 2. item: space | hears: space | keys: space
 3. item: w | hears: the letter W | keys: w
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"qu","digraphs":["qu"],"loneDigraph":true} | hears: the letter Q | keys: q, u
+5. item: the letter Q | hears: the letter Q | keys: q, u
 6. item: space | hears: space | keys: space
 7. item: v | hears: [v] | keys: v
 8. item: space | hears: space | keys: space
@@ -6682,7 +6682,7 @@ Line 1
 1. item: y | hears: the letter Y | keys: y
 
 Line 2
-1. item: {"t":"os","n":3,"key":"y"} | hears: the letter Y, the letter Y, the letter Y | keys: y, y, y
+1. item: the letter Y, the letter Y, the letter Y | hears: the letter Y, the letter Y, the letter Y | keys: y, y, y
 2. item: space | hears: space | keys: space
 3. item: y | hears: the letter Y | keys: y
 
@@ -6696,9 +6696,9 @@ Line 3
 7. item: y | hears: the letter Y | keys: y
 
 Line 4
-1. item: {"t":"os","n":2,"key":"y"} | hears: the letter Y, the letter Y | keys: y, y
+1. item: the letter Y, the letter Y | hears: the letter Y, the letter Y | keys: y, y
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"y"} | hears: the letter Y, the letter Y | keys: y, y
+3. item: the letter Y, the letter Y | hears: the letter Y, the letter Y | keys: y, y
 4. item: space | hears: space | keys: space
 5. item: y | hears: the letter Y | keys: y
 
@@ -6708,7 +6708,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: y | hears: the letter Y | keys: y
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"y"} | hears: the letter Y, the letter Y, the letter Y | keys: y, y, y
+6. item: the letter Y, the letter Y, the letter Y | hears: the letter Y, the letter Y, the letter Y | keys: y, y, y
 
 ### 2. Practice
 
@@ -6858,7 +6858,7 @@ Line 1
 1. item: z | hears: [z] | keys: z
 
 Line 2
-1. item: {"t":"os","n":3,"key":"z"} | hears: [z], [z], [z] | keys: z, z, z
+1. item: [z], [z], [z] | hears: [z], [z], [z] | keys: z, z, z
 2. item: space | hears: space | keys: space
 3. item: z | hears: [z] | keys: z
 
@@ -6872,9 +6872,9 @@ Line 3
 7. item: z | hears: [z] | keys: z
 
 Line 4
-1. item: {"t":"os","n":2,"key":"z"} | hears: [z], [z] | keys: z, z
+1. item: [z], [z] | hears: [z], [z] | keys: z, z
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"z"} | hears: [z], [z] | keys: z, z
+3. item: [z], [z] | hears: [z], [z] | keys: z, z
 4. item: space | hears: space | keys: space
 5. item: z | hears: [z] | keys: z
 
@@ -6884,7 +6884,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: z | hears: [z] | keys: z
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"z"} | hears: [z], [z], [z] | keys: z, z, z
+6. item: [z], [z], [z] | hears: [z], [z], [z] | keys: z, z, z
 
 ### 2. Practice
 
@@ -7027,41 +7027,41 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
 
 Line 2
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
-2. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
-3. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
+2. item: [short oo] | hears: [short oo] | keys: o, o
+3. item: [short oo] | hears: [short oo] | keys: o, o
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+5. item: [short oo] | hears: [short oo] | keys: o, o
 
 Line 3
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+3. item: [short oo] | hears: [short oo] | keys: o, o
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+5. item: [short oo] | hears: [short oo] | keys: o, o
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+7. item: [short oo] | hears: [short oo] | keys: o, o
 
 Line 4
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
-2. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
+2. item: [short oo] | hears: [short oo] | keys: o, o
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+4. item: [short oo] | hears: [short oo] | keys: o, o
+5. item: [short oo] | hears: [short oo] | keys: o, o
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+7. item: [short oo] | hears: [short oo] | keys: o, o
 
 Line 5
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+4. item: [short oo] | hears: [short oo] | keys: o, o
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+6. item: [short oo] | hears: [short oo] | keys: o, o
+7. item: [short oo] | hears: [short oo] | keys: o, o
 
 ### 2. Practice
 
@@ -7081,7 +7081,7 @@ Line 1
 13. item: look | hears: look | keys: l, o, o, k
 
 Line 2
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -7115,7 +7115,7 @@ Line 3
 14. item: cookie | hears: cookie | keys: c, o, o, k, i, e
 
 Line 4
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: stood | hears: stood | keys: s, t, o, o, d
 4. item: space | hears: space | keys: space
@@ -7146,7 +7146,7 @@ Line 5
 13. item: space | hears: space | keys: space
 14. item: book | hears: book | keys: b, o, o, k
 15. item: space | hears: space | keys: space
-16. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+16. item: [short oo] | hears: [short oo] | keys: o, o
 
 ### 3. Pictures middle A
 
@@ -7187,7 +7187,7 @@ Line 2
 3. item: wood | hears: wood | keys: w, o, o, d
 
 Line 3
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [short oo] | keys: o, o
+1. item: [short oo] | hears: [short oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: hook | hears: hook | keys: h, o, o, k
 
@@ -7202,46 +7202,46 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 
 Line 2
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
-2. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
-3. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
+2. item: [long oo] | hears: [long oo] | keys: o, o
+3. item: [long oo] | hears: [long oo] | keys: o, o
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+5. item: [long oo] | hears: [long oo] | keys: o, o
 
 Line 3
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+3. item: [long oo] | hears: [long oo] | keys: o, o
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+5. item: [long oo] | hears: [long oo] | keys: o, o
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+7. item: [long oo] | hears: [long oo] | keys: o, o
 
 Line 4
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
-2. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
+2. item: [long oo] | hears: [long oo] | keys: o, o
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+4. item: [long oo] | hears: [long oo] | keys: o, o
+5. item: [long oo] | hears: [long oo] | keys: o, o
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+7. item: [long oo] | hears: [long oo] | keys: o, o
 
 Line 5
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+4. item: [long oo] | hears: [long oo] | keys: o, o
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+6. item: [long oo] | hears: [long oo] | keys: o, o
+7. item: [long oo] | hears: [long oo] | keys: o, o
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -7259,7 +7259,7 @@ Line 1
 16. item: room | hears: room | keys: r, o, o, m
 
 Line 2
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: too | hears: too | keys: t, o, o
 4. item: space | hears: space | keys: space
@@ -7289,7 +7289,7 @@ Line 3
 12. item: tool | hears: tool | keys: t, o, o, l
 
 Line 4
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: balloon | hears: balloon | keys: b, a, l, l, o, o, n
 4. item: space | hears: space | keys: space
@@ -7320,7 +7320,7 @@ Line 5
 13. item: space | hears: space | keys: space
 14. item: too | hears: too | keys: t, o, o
 15. item: space | hears: space | keys: space
-16. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+16. item: [long oo] | hears: [long oo] | keys: o, o
 
 ### 3. Pictures middle
 
@@ -7349,7 +7349,7 @@ Place: end
 ### 5. Challenge
 
 Line 1
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -7381,14 +7381,14 @@ Line 1
 2. item: space | hears: space | keys: space
 3. item: z | hears: [z] | keys: z
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+5. item: [long oo] | hears: [long oo] | keys: o, o
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+7. item: [long oo] | hears: [long oo] | keys: o, o
 
 Line 2
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+3. item: [long oo] | hears: [long oo] | keys: o, o
 4. item: space | hears: space | keys: space
 5. item: z | hears: [z] | keys: z
 6. item: space | hears: space | keys: space
@@ -7399,14 +7399,14 @@ Line 3
 2. item: space | hears: space | keys: space
 3. item: y | hears: the letter Y | keys: y
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+5. item: [long oo] | hears: [long oo] | keys: o, o
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+7. item: [long oo] | hears: [long oo] | keys: o, o
 
 Line 4
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+3. item: [long oo] | hears: [long oo] | keys: o, o
 4. item: space | hears: space | keys: space
 5. item: y | hears: the letter Y | keys: y
 6. item: space | hears: space | keys: space
@@ -7415,11 +7415,11 @@ Line 4
 Line 5
 1. item: y | hears: the letter Y | keys: y
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+3. item: [long oo] | hears: [long oo] | keys: o, o
 4. item: space | hears: space | keys: space
 5. item: z | hears: [z] | keys: z
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+7. item: [long oo] | hears: [long oo] | keys: o, o
 8. item: space | hears: space | keys: space
 9. item: y | hears: the letter Y | keys: y
 
@@ -7460,7 +7460,7 @@ Line 2
 16. item: buzz | hears: buzz | keys: b, u, z, z
 
 Line 3
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: look | hears: look | keys: l, o, o, k
 4. item: space | hears: space | keys: space
@@ -7478,7 +7478,7 @@ Line 3
 16. item: hook | hears: hook | keys: h, o, o, k
 
 Line 4
-1. item: {"t":"word","w":"oo","digraphs":["oo"],"loneDigraph":true} | hears: [long oo] | keys: o, o
+1. item: [long oo] | hears: [long oo] | keys: o, o
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -7562,41 +7562,41 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+1. item: [aw] | hears: [aw] | keys: a, w
 
 Line 2
-1. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
-2. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
-3. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+1. item: [aw] | hears: [aw] | keys: a, w
+2. item: [aw] | hears: [aw] | keys: a, w
+3. item: [aw] | hears: [aw] | keys: a, w
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+5. item: [aw] | hears: [aw] | keys: a, w
 
 Line 3
-1. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+1. item: [aw] | hears: [aw] | keys: a, w
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+3. item: [aw] | hears: [aw] | keys: a, w
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+5. item: [aw] | hears: [aw] | keys: a, w
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+7. item: [aw] | hears: [aw] | keys: a, w
 
 Line 4
-1. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
-2. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+1. item: [aw] | hears: [aw] | keys: a, w
+2. item: [aw] | hears: [aw] | keys: a, w
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
-5. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+4. item: [aw] | hears: [aw] | keys: a, w
+5. item: [aw] | hears: [aw] | keys: a, w
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+7. item: [aw] | hears: [aw] | keys: a, w
 
 Line 5
-1. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+1. item: [aw] | hears: [aw] | keys: a, w
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+4. item: [aw] | hears: [aw] | keys: a, w
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
-7. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+6. item: [aw] | hears: [aw] | keys: a, w
+7. item: [aw] | hears: [aw] | keys: a, w
 
 ### 2. Practice
 
@@ -7745,40 +7745,40 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+1. item: [ou] | hears: [ou] | keys: o, u
 
 Line 2
-1. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
-2. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+1. item: [ou] | hears: [ou] | keys: o, u
+2. item: [ow] | hears: [ow] | keys: o, w
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+4. item: [ow] | hears: [ow] | keys: o, w
 
 Line 3
-1. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+1. item: [ow] | hears: [ow] | keys: o, w
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+3. item: [ou] | hears: [ou] | keys: o, u
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+5. item: [ow] | hears: [ow] | keys: o, w
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+7. item: [ou] | hears: [ou] | keys: o, u
 
 Line 4
-1. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
-2. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+1. item: [ou] | hears: [ou] | keys: o, u
+2. item: [ou] | hears: [ou] | keys: o, u
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
-5. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+4. item: [ow] | hears: [ow] | keys: o, w
+5. item: [ow] | hears: [ow] | keys: o, w
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+7. item: [ou] | hears: [ou] | keys: o, u
 
 Line 5
-1. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+1. item: [ow] | hears: [ow] | keys: o, w
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+4. item: [ou] | hears: [ou] | keys: o, u
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
-7. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+6. item: [ow] | hears: [ow] | keys: o, w
+7. item: [ow] | hears: [ow] | keys: o, w
 
 ### 2. Practice
 
@@ -7916,46 +7916,46 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+1. item: [ng] | hears: [ng] | keys: n, g
 
 Line 2
-1. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
-2. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
-3. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+1. item: [ng] | hears: [ng] | keys: n, g
+2. item: [ng] | hears: [ng] | keys: n, g
+3. item: [ng] | hears: [ng] | keys: n, g
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+5. item: [ng] | hears: [ng] | keys: n, g
 
 Line 3
-1. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+1. item: [ng] | hears: [ng] | keys: n, g
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+3. item: [ng] | hears: [ng] | keys: n, g
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+5. item: [ng] | hears: [ng] | keys: n, g
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+7. item: [ng] | hears: [ng] | keys: n, g
 
 Line 4
-1. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
-2. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+1. item: [ng] | hears: [ng] | keys: n, g
+2. item: [ng] | hears: [ng] | keys: n, g
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
-5. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+4. item: [ng] | hears: [ng] | keys: n, g
+5. item: [ng] | hears: [ng] | keys: n, g
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+7. item: [ng] | hears: [ng] | keys: n, g
 
 Line 5
-1. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+1. item: [ng] | hears: [ng] | keys: n, g
 2. item: space | hears: space | keys: space
 3. item: space | hears: space | keys: space
-4. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+4. item: [ng] | hears: [ng] | keys: n, g
 5. item: space | hears: space | keys: space
-6. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
-7. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+6. item: [ng] | hears: [ng] | keys: n, g
+7. item: [ng] | hears: [ng] | keys: n, g
 
 ### 2. Practice
 
 Line 1
-1. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+1. item: [ng] | hears: [ng] | keys: n, g
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
@@ -7985,7 +7985,7 @@ Line 2
 12. item: space | hears: space | keys: space
 13. item: sing | hears: sing | keys: s, i, n, g
 14. item: space | hears: space | keys: space
-15. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+15. item: [ng] | hears: [ng] | keys: n, g
 
 Line 3
 1. item: Shift | hears: shift | keys: Shift
@@ -8105,7 +8105,7 @@ Line 1
 1. item: x | hears: [x] | keys: x
 
 Line 2
-1. item: {"t":"os","n":3,"key":"x"} | hears: [x], [x], [x] | keys: x, x, x
+1. item: [x], [x], [x] | hears: [x], [x], [x] | keys: x, x, x
 2. item: space | hears: space | keys: space
 3. item: x | hears: [x] | keys: x
 
@@ -8119,9 +8119,9 @@ Line 3
 7. item: x | hears: [x] | keys: x
 
 Line 4
-1. item: {"t":"os","n":2,"key":"x"} | hears: [x], [x] | keys: x, x
+1. item: [x], [x] | hears: [x], [x] | keys: x, x
 2. item: space | hears: space | keys: space
-3. item: {"t":"os","n":2,"key":"x"} | hears: [x], [x] | keys: x, x
+3. item: [x], [x] | hears: [x], [x] | keys: x, x
 4. item: space | hears: space | keys: space
 5. item: x | hears: [x] | keys: x
 
@@ -8131,7 +8131,7 @@ Line 5
 3. item: space | hears: space | keys: space
 4. item: x | hears: [x] | keys: x
 5. item: space | hears: space | keys: space
-6. item: {"t":"os","n":3,"key":"x"} | hears: [x], [x], [x] | keys: x, x, x
+6. item: [x], [x], [x] | hears: [x], [x], [x] | keys: x, x, x
 
 ### 2. Practice
 
@@ -8291,59 +8291,59 @@ Line 3
 ### 1. Meet the key
 
 Line 1
-1. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+1. item: [aw] | hears: [aw] | keys: a, w
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+3. item: [ou] | hears: [ou] | keys: o, u
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+5. item: [ow] | hears: [ow] | keys: o, w
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+7. item: [ng] | hears: [ng] | keys: n, g
 8. item: space | hears: space | keys: space
 9. item: x | hears: [x] | keys: x
 
 Line 2
 1. item: x | hears: [x] | keys: x
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+3. item: [ng] | hears: [ng] | keys: n, g
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+5. item: [ow] | hears: [ow] | keys: o, w
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+7. item: [ou] | hears: [ou] | keys: o, u
 8. item: space | hears: space | keys: space
-9. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+9. item: [aw] | hears: [aw] | keys: a, w
 
 Line 3
-1. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+1. item: [ng] | hears: [ng] | keys: n, g
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+3. item: [aw] | hears: [aw] | keys: a, w
 4. item: space | hears: space | keys: space
 5. item: x | hears: [x] | keys: x
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+7. item: [ou] | hears: [ou] | keys: o, u
 8. item: space | hears: space | keys: space
-9. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+9. item: [ow] | hears: [ow] | keys: o, w
 
 Line 4
-1. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+1. item: [ow] | hears: [ow] | keys: o, w
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+3. item: [aw] | hears: [aw] | keys: a, w
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+5. item: [ng] | hears: [ng] | keys: n, g
 6. item: space | hears: space | keys: space
 7. item: x | hears: [x] | keys: x
 8. item: space | hears: space | keys: space
-9. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+9. item: [ou] | hears: [ou] | keys: o, u
 
 Line 5
 1. item: x | hears: [x] | keys: x
 2. item: space | hears: space | keys: space
-3. item: {"t":"word","w":"aw","digraphs":["aw"],"loneDigraph":true} | hears: [aw] | keys: a, w
+3. item: [aw] | hears: [aw] | keys: a, w
 4. item: space | hears: space | keys: space
-5. item: {"t":"word","w":"ou","digraphs":["ou"],"loneDigraph":true} | hears: [ou] | keys: o, u
+5. item: [ou] | hears: [ou] | keys: o, u
 6. item: space | hears: space | keys: space
-7. item: {"t":"word","w":"ng","digraphs":["ng"],"loneDigraph":true} | hears: [ng] | keys: n, g
+7. item: [ng] | hears: [ng] | keys: n, g
 8. item: space | hears: space | keys: space
-9. item: {"t":"word","w":"ow","digraphs":["ow"],"loneDigraph":true} | hears: [ow] | keys: o, w
+9. item: [ow] | hears: [ow] | keys: o, w
 
 ### 2. Practice
 
