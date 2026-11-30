@@ -1,0 +1,37 @@
+Audio for the shared lesson player
+This page does not call Fish. It reuses oslo-try recordings where they already match.
+
+Lesson 20 and the Review 5 sample
+None of their spoken lines are still missing. They use the Oslo Harper clips, the father line, the phonetic files, and the shared boy / drone lines.
+
+Reused, present, do not record again
+Father, text: For the O key, use your right ring finger.
+  file: oslo-try/voice/dad/father-o.mp3
+Harper "space", once, as the prompt. Typing space does not say it again.
+  file: oslo-try/harper/space.mp3
+Harper letter names already recorded: the letter J, the letter D.
+Harper words already recorded for these two files: hot, jot, dot, not, rot, nod, shot, odd, off, on, ox, fish, otter, sun, octopus, cat, dog, hat, net, leaf, foot, rock, sock, pot.
+Phonetic, CC BY-NC, test only, not cleared for the finished game:
+  sounds/20-short-o.mp3, 18-sh.mp3, 01-f.mp3, 03-t.mp3, 06-h.mp3, 08-s.mp3, 12-n.mp3, 13-r.mp3
+Boy happy: voice/boy/happy-01.mp3 through happy-05.mp3
+Drone tease (HAL voice 3): voice/drone/tease-01.mp3 through tease-10.mp3
+Drone upset when the student is winning: voice/drone/upset-01.mp3 through upset-10.mp3
+Key clicks and the stage sting: oslo-try/sfx/click.mp3, wrong.mp3, right.mp3, blip.mp3, step.mp3, win.mp3
+Country tunes and the inside-drone tune: original WebAudio in catalog.js. No files. Not real songs.
+Review cinematic: original WebAudio in the player (zap, transfer, inside chime, explode, pop, rebuild). No files.
+
+Still needed when the other lesson files land
+One father line per new letter lesson, father voice only, one short sentence.
+  Pattern: "For the F key, use your left pointer finger."
+  Digraph pattern: "For th, type T then H."
+  Do not record a father line for a review.
+Harper, Miss Harper only, for every new real word, for "space" if a lesson cannot reuse the Oslo file, and for "the letter X" when the letter is alone.
+  Letter-name when alone: b, d, g, w, y, qu. j and d are already recorded.
+  p, c, k, and ch stay phonetic, not letter names.
+  Do not put a bare "wh" on a line. wh is w then h and sounds like w.
+Phonetic files still missing for sounds that are not in the Oslo set:
+  short a, hard c /k/, short i, k, th, short e, ee, a-e, i-e, ch, o-e, l, p, short u, hard g, u-e, m, b, w, wh, v, qu, y, z, short oo (book), long oo (moon), aw, ou/ow, ng, x.
+  Period, Shift, and the question mark need a spoken form only if a lesson prompt says them. Period is allowed from L13. Shift and ? are allowed from L37, and in R10 only among the reviews.
+The exact Harper sentences cannot be listed until each data/Lxx.json and data/Rxx.json file is in this folder. Those files are being written on another branch. When a clip is missing, the page says "Not recorded yet" and still shows the line.
+
+Jay's ear still decides if jot is short o (not jote).

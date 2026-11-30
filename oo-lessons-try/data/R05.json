@@ -1,0 +1,104 @@
+{
+  "id": "R05",
+  "kind": "review",
+  "sample": true,
+  "title": "Review 5 · inside the drone",
+  "done": "Review 5 is done. The drone put itself back together.",
+  "gateHint": "One tap starts the music. The drone zaps the boy and takes him inside. The review plays there. No new key.",
+  "answerKey": "o",
+  "isolated": "o",
+  "allowedLetters": "acdefhijknorst",
+  "letterNameAlone": ["j", "d"],
+  "harperBase": "../oslo-try/harper/",
+  "note": "Playable sample review so the zap, inside stage, explode, pop-out, and reassemble can be finished. Another branch may replace this file. Lines use only letters through Lesson 20 and the Oslo recordings. No father line.",
+  "phonetic": {
+    "f": { "url": "../oslo-try/sounds/01-f.mp3", "text": "f" },
+    "t": { "url": "../oslo-try/sounds/03-t.mp3", "text": "t" },
+    "h": { "url": "../oslo-try/sounds/06-h.mp3", "text": "h" },
+    "s": { "url": "../oslo-try/sounds/08-s.mp3", "text": "s" },
+    "n": { "url": "../oslo-try/sounds/12-n.mp3", "text": "n" },
+    "r": { "url": "../oslo-try/sounds/13-r.mp3", "text": "r" },
+    "o": { "url": "../oslo-try/sounds/20-short-o.mp3", "text": "[short o]" },
+    "sh": { "url": "../oslo-try/sounds/18-sh.mp3", "text": "[sh]" }
+  },
+  "letters": {
+    "j": { "id": "letter-j", "text": "the letter J" },
+    "d": { "id": "letter-d", "text": "the letter D" }
+  },
+  "words": {
+    "hot": {},
+    "jot": {},
+    "dot": {},
+    "not": {},
+    "rot": {},
+    "nod": {},
+    "shot": { "digraphs": ["sh"] },
+    "odd": {},
+    "off": {},
+    "on": {},
+    "ox": {},
+    "fish": {},
+    "otter": {},
+    "sun": {},
+    "octopus": {},
+    "cat": {},
+    "dog": {},
+    "rock": {},
+    "sock": {},
+    "pot": {},
+    "hat": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with short o, press o. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If short o is in the middle, press o. If it is not, press Enter."
+  },
+  "pictures": {
+    "begin": [
+      { "word": "ox", "answer": "o", "file": "../oslo-try/pictures/ox.webp", "placeholder": false },
+      { "word": "fish", "answer": "Enter", "file": "../oslo-try/pictures/fish.webp", "placeholder": false },
+      { "word": "otter", "answer": "o", "file": "pictures/otter.webp", "placeholder": false, "painted": "new" },
+      { "word": "cat", "answer": "Enter", "file": "pictures/cat.webp", "placeholder": false, "painted": "new" }
+    ],
+    "middle": [
+      { "word": "dog", "answer": "o", "file": "pictures/dog.webp", "placeholder": false, "painted": "new" },
+      { "word": "rock", "answer": "o", "file": "../oslo-try/pictures/rock.webp", "placeholder": false },
+      { "word": "sock", "answer": "o", "file": "../oslo-try/pictures/sock.webp", "placeholder": false },
+      { "word": "hat", "answer": "Enter", "file": "../oslo-try/pictures/hat.webp", "placeholder": false }
+    ]
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        ["o"],
+        ["o", " ", "o", " ", "o"]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        ["o", " ", "hot", " ", "j", " ", "jot", " ", "d", " ", "dot", " ", "not", " ", "rot"],
+        ["o", " ", "shot", " ", "o", " ", "hot", " ", "not", " ", "dot", " ", "rot"]
+      ]
+    },
+    { "id": "begin", "name": "Pictures begin", "kind": "picture", "ask": "begin", "pictures": "begin" },
+    { "id": "middle", "name": "Pictures middle", "kind": "picture", "ask": "middle", "pictures": "middle" },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        ["o", " ", "hot", " ", "not"],
+        ["hot", " ", "dot"]
+      ]
+    }
+  ]
+}
