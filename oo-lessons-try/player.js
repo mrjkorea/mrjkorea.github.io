@@ -21,10 +21,24 @@
     + '<ellipse cx="64" cy="162" rx="20" ry="32" transform="rotate(-40 64 162)"/>'
     + "</g>";
 
+  function assetCandidates(url) {
+    if (!url) return [];
+    const clean = String(url).replace(/^\//, "");
+    if (clean.indexOf("pictures/") === 0 || clean.indexOf("review/") === 0 || clean.indexOf("data/") === 0) return [clean];
+    const tryFirst = /^(voice|harper|sounds)\//;
+    if (clean.indexOf("../oslo-try/") === 0) {
+      const rest = clean.slice("../oslo-try/".length);
+      if (tryFirst.test(rest)) return [rest, clean];
+      return [clean];
+    }
+    if (clean.indexOf("../") === 0 || clean.indexOf("http://") === 0 || clean.indexOf("https://") === 0) return [clean];
+    if (tryFirst.test(clean)) return [clean, OSLO + clean];
+    return [OSLO + clean];
+  }
+
   function assetUrl(url) {
-    if (!url) return "";
-    if (url.indexOf("../") === 0 || url.indexOf("pictures/") === 0 || url.indexOf("review/") === 0 || url.indexOf("data/") === 0) return url;
-    return OSLO + url.replace(/^\//, "");
+    const list = assetCandidates(url);
+    return list.length ? list[0] : "";
   }
 
   function filmStub() {
@@ -157,7 +171,8 @@
       }
 
       function knownMissing(url) {
-        return !!(url && have[url] === false);
+        const list = assetCandidates(url);
+        return !!(url && list.length && list.every(function (item) { return have[item] === false; }));
       }
 
       function insideVisual() {
@@ -284,39 +299,53 @@
 
       function playUrl(url, which) {
         return new Promise(function (resolve) {
+          const list = assetCandidates(url);
+          let index = 0;
+          function attempt() {
+            while (index < list.length && have[list[index]] === false) index += 1;
+            if (!url || index >= list.length) {
+              resolve("missing");
+              return;
+            }
+            const chosen = list[index];
+            index += 1;
+            const audio = new Audio(chosen);
+            audio.setAttribute("playsinline", "");
+            let settled = false;
+            let untrack = function () {};
+            function finish(v) {
+              if (settled) return;
+              settled = true;
+              untrack();
+              if (which === "line" && lineAudio === audio) lineAudio = null;
+              try { audio.pause(); } catch (err) { /* already ended */ }
+              if (v === "ok") have[chosen] = true;
+              if (v === "missing") {
+                if (have[chosen] !== true) have[chosen] = false;
+                attempt();
+                return;
+              }
+              resolve(v === "stopped" ? "ok" : v);
+            }
+            if (which === "line") lineAudio = audio;
+            if (which === "key") untrack = speech.track(function () { finish("stopped"); });
+            audio.addEventListener("ended", function () { finish("ok"); });
+            audio.addEventListener("error", function () { finish("missing"); });
+            const started = audio.play();
+            if (started && started.catch) started.catch(function () { finish(audio.error ? "missing" : "blocked"); });
+          }
           if (!url || knownMissing(url)) {
             resolve("missing");
             return;
           }
-          const audio = new Audio(url);
-          audio.setAttribute("playsinline", "");
-          let settled = false;
-          let untrack = function () {};
-          function finish(v) {
-            if (settled) return;
-            settled = true;
-            untrack();
-            if (which === "line" && lineAudio === audio) lineAudio = null;
-            try { audio.pause(); } catch (err) { /* already ended */ }
-            if (v === "ok") have[url] = true;
-            if (v === "missing" && have[url] !== true) have[url] = false;
-            resolve(v === "stopped" ? "ok" : v);
-          }
-          if (which === "line") lineAudio = audio;
-          if (which === "key") untrack = speech.track(function () { finish("stopped"); });
-          audio.addEventListener("ended", function () { finish("ok"); });
-          audio.addEventListener("error", function () { finish("missing"); });
-          const started = audio.play();
-          if (started && started.catch) started.catch(function () { finish("blocked"); });
+          attempt();
         });
       }
 
       function playVoice(url) {
         return new Promise(function (resolve) {
-          if (!url) { resolve("missing"); return; }
-          const audio = new Audio(url);
-          audio.preload = "auto";
-          music.duck(true);
+          const list = assetCandidates(url);
+          let index = 0;
           let settled = false;
           function finish(value) {
             if (settled) return;
@@ -324,10 +353,34 @@
             music.duck(false);
             resolve(value);
           }
-          audio.addEventListener("ended", function () { finish("ok"); });
-          audio.addEventListener("error", function () { finish("missing"); });
-          const started = audio.play();
-          if (started && started.catch) started.catch(function () { finish("blocked"); });
+          function attempt() {
+            while (index < list.length && have[list[index]] === false) index += 1;
+            if (!url || index >= list.length) {
+              finish("missing");
+              return;
+            }
+            const chosen = list[index];
+            index += 1;
+            const audio = new Audio(chosen);
+            audio.preload = "auto";
+            let moved = false;
+            function fail() {
+              if (moved || settled) return;
+              moved = true;
+              if (have[chosen] !== true) have[chosen] = false;
+              attempt();
+            }
+            audio.addEventListener("ended", function () {
+              have[chosen] = true;
+              finish("ok");
+            });
+            audio.addEventListener("error", fail);
+            const started = audio.play();
+            if (started && started.catch) started.catch(function () { if (audio.error) fail(); else finish("blocked"); });
+          }
+          if (!url) { resolve("missing"); return; }
+          music.duck(true);
+          attempt();
         });
       }
 
@@ -932,7 +985,7 @@
           if (state.phase !== "stage-clear") {
             const part = api.currentSpeech(state);
             const url = part ? urlForSound(part) : "";
-            if (url && have[url] !== false) body += '<button type="button" class="hear" id="hear">Hear it again</button>';
+            if (url && !knownMissing(url)) body += '<button type="button" class="hear" id="hear">Hear it again</button>';
             else body += '<p class="hint">That recording is not in the folder yet. The line is on screen so you can still type it.</p>';
           }
           body += "</div>";
@@ -948,7 +1001,7 @@
           const picture = stage.pictures[state.itemIndex];
           body += '<p class="ask">' + esc((lesson.pictureAsk && lesson.pictureAsk[stage.ask]) || "Hear the word. Do not type the word.") + "</p>";
           const wordUrl = harperUrl(picture.word);
-          if (have[wordUrl] !== false) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
+          if (!knownMissing(wordUrl)) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
           body += '<div class="choices">';
           api.pictureChoices(state).forEach(function (choice) {
             body += '<button type="button" class="choice o" data-key="' + esc(choice) + '">' + esc(choice) + "</button>";
@@ -1008,12 +1061,18 @@
       }).then(function (data) {
         manifest = data;
         const urls = [];
+        function addProbe(raw) {
+          assetCandidates(raw).forEach(function (item) {
+            if (item && urls.indexOf(item) < 0) urls.push(item);
+          });
+        }
         if (manifest && Array.isArray(manifest.clips)) {
-          manifest.clips.forEach(function (clip) { urls.push(lesson.harperBase + clip.file); });
+          manifest.clips.forEach(function (clip) { addProbe(lesson.harperBase + clip.file); });
         }
         Object.keys(lesson.phonetic || {}).forEach(function (key) {
-          if (lesson.phonetic[key].url) urls.push(lesson.phonetic[key].url);
+          if (lesson.phonetic[key].url) addProbe(lesson.phonetic[key].url);
         });
+        if (lesson.father && lesson.father.url) addProbe(lesson.father.url);
         return Promise.all(urls.map(function (url) {
           return fetch(url, { method: "HEAD", cache: "no-store" }).then(function (response) {
             if (response.ok) have[url] = true;
@@ -1030,5 +1089,6 @@
     });
   }
 
+  if (typeof window !== "undefined") window.OOAsset = { assetUrl: assetUrl, assetCandidates: assetCandidates };
   if (typeof document !== "undefined" && document.getElementById("app") && document.body && document.body.dataset.page === "play") boot();
 })();
