@@ -1,5 +1,5 @@
 {
  "app": "day1-video",
- "build": "20261110m",
- "note": "Day 1: every lesson video loads from the Cloudflare Worker. Extra copies removed from the site folder."
+ "build": "20261130a",
+ "note": "Day 1: videos load from mrj-videos-edge.pages.dev (free R2 front door). The Bunny host b-cdn stopped serving on 2026-11-30 and was swapped out."
 }
