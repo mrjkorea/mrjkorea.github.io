@@ -691,12 +691,18 @@
         const drone = document.getElementById("drone");
         const stageNode = document.getElementById("stage");
         if (!boy || !drone || !cast || !stageNode || !boy.offsetWidth || !drone.offsetWidth) return;
+        const beat = stageNode.dataset.filmBeat || "";
+        if (beat === "explode" || beat === "pop" || beat === "rebuild") return;
         const boyW = boy.offsetWidth;
-        const droneLeft = drone.offsetLeft;
+        const castBox = cast.getBoundingClientRect();
+        const droneBox = drone.getBoundingClientRect();
+        if (droneBox.width < drone.offsetWidth * 0.75) return;
+        const droneLeft = droneBox.left - castBox.left;
         const goal = Math.round(droneLeft - boyW - 16);
         if (goal > 40) stageNode.style.setProperty("--reach", goal + "px");
-        const into = Math.round(droneLeft + drone.offsetWidth / 2 - boyW / 2);
+        const into = Math.round(droneLeft + droneBox.width / 2 - boyW / 2);
         stageNode.style.setProperty("--into", Math.max(goal + 8, into) + "px");
+        stageNode.style.setProperty("--into-x", Math.max(0, into) + "px");
         stageNode.style.setProperty("--boy-w", Math.round(boyW) + "px");
       }
 
@@ -816,12 +822,13 @@
         stageEl.classList.toggle("show-keys", keysOn);
         stageEl.classList.toggle("is-inside", inside);
         stageEl.classList.toggle("is-review", lesson.kind === "review");
+        stageEl.dataset.filmBeat = film ? state.beat : "";
+        measureReach();
         ["zap", "transfer", "inside", "explode", "pop", "rebuild"].forEach(function (beat) {
           stageEl.classList.toggle("film-" + beat, film && state.beat === beat);
         });
         stageEl.dataset.phase = state.phase;
         stageEl.dataset.stage = father ? "father" : gate ? "gate" : film ? "film" : stage.id;
-        stageEl.dataset.filmBeat = film ? state.beat : "";
         stageEl.dataset.fatherHeard = state.fatherHeard ? "yes" : "no";
         stageEl.dataset.music = musicStarted ? (music.muted() ? "muted" : "on") : "off";
         stageEl.dataset.hidden = hidden ? "yes" : "no";

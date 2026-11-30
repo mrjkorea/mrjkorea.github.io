@@ -534,14 +534,14 @@ button.pic {
 .film-pop .sprite-boy,
 .film-rebuild .sprite-boy { transition: none !important; }
 .film-transfer .sprite-boy {
+  left: 0 !important;
   animation: into-drone 1.8s linear forwards;
   transform-origin: center center;
 }
 @keyframes into-drone {
-  0% { left: 8px; transform: translateY(0) scale(1); opacity: 1; }
-  58% { left: var(--into, 78%); transform: translateY(-4%) scale(0.9); opacity: 1; }
-  84% { left: var(--into, 78%); transform: translateY(-16%) scale(0.16); opacity: 0.85; }
-  100% { left: var(--into, 78%); transform: translateY(-22%) scale(0.04); opacity: 0; }
+  0% { transform: translate3d(0, 0, 0) scale(1); opacity: 1; }
+  50% { transform: translate3d(var(--into-x, 72vw), -2%, 0) scale(1); opacity: 1; }
+  100% { transform: translate3d(var(--into-x, 72vw), -16%, 0) scale(0.02); opacity: 0; }
 }
 .burst {
   right: 1%;
@@ -647,7 +647,7 @@ body.index #app { height: auto; }
   .beam, .flash, .burst, .shard, .film-pop .sprite-boy, .film-rebuild .sprite-drone, .film-transfer .sprite-boy, .film-zap .sprite-boy, .is-inside .stage-art::after { animation: none; transition: none; }
   .film-zap .beam { opacity: 1; transform: rotate(6deg) scaleX(1); }
   .film-zap .sprite-boy { transform: translateX(24px) rotate(-8deg); filter: brightness(2.2) drop-shadow(0 0 16px #9ff); }
-  .film-transfer .sprite-boy { left: var(--into, 78%) !important; transform: scale(0.05); opacity: 0; }
+  .film-transfer .sprite-boy { left: 0 !important; transform: translate3d(var(--into-x, 72vw), -16%, 0) scale(0.05); opacity: 0; }
   .film-explode .shard, .film-explode .burst { opacity: 1; }
   .film-pop .sprite-boy { left: var(--reach, 70%) !important; transform: none; opacity: 1; }
   .film-rebuild .sprite-drone { opacity: 1; transform: none; }
