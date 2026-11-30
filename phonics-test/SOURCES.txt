@@ -1,0 +1,95 @@
+Operation Override — phonics sound check: SOURCES
+Built 2026-11-30 (KST). No text-to-speech was used for any letter sound or letter combination.
+Read, Write and Type disc audio was NOT used.
+
+HOW EACH SOUND WAS CHECKED (honest note)
+I (Grok Bot) cannot listen with human ears. Each file was checked by machine:
+ - waveform energy over time (to see one sound vs. sound+vowel or vowel+sound+vowel),
+ - voicing / pitch tracking (an f, s, t, k, p, h must have NO voiced vowel in it),
+ - vowel formants F1/F2 (apple-a must be a low FRONT vowel, steady, not gliding like "ay"),
+ - speech-recognition as a hint only (it never heard "eff", "ay" or "tee"; it heard the short a as "ah" and
+   the t-a-t join as "TAT"; it is unreliable on single sounds).
+"What it sounds like" below = what those checks show. Jay's ear is the final check.
+
+===== SOURCE A (main set, one female voice) =====
+Recorder: margo_heston, Freesound pack "English Phonemes" (pack 12249), uploaded 2013.
+License: CC BY-NC 4.0 (Freesound page). NON-COMMERCIAL ONLY. Fine for this test page.
+  Using these inside the game/academy needs Jay's OK and ideally the recorder's permission.
+Downloaded: Freesound HQ preview mp3 (https://cdn.freesound.org/previews/193/<id>_3597275-hq.mp3).
+Processing: trimmed to the sound, light noise reduction (afftdn), 70 Hz high-pass, 12 ms fade-in,
+  short fade-out, loudness-normalised (loudnorm -18 LUFS). No time-stretch, no pitch change.
+
+file                 | Freesound id / name | recorder's label            | machine check
+01-f.mp3             | 193270 Ff.wav       | (f)                         | 0.46 s sustained voiceless fff, no vowel at all. TRUE isolated /f/.
+02-short-a.mp3       | 193265 Aah.wav      | "Short a"                   | steady low front vowel (F1~1000, F2~1780 Hz, female); no glide, so not "ay"; lower than her short e, fronter than her "dark a". Judged /ae/ (apple). 
+03-t.mp3             | 193273 Tt.wav       | (t)                         | 0.08 s voiceless burst + short puff, no voicing, no vowel. TRUE isolated /t/ (no "tee", no "tuh").
+04-c-k.mp3           | 193283 K.wav        | "aspirated k sound"         | voiceless burst, no vowel. True /k/.
+05-j.mp3             | 193276 Jj.wav       | (j)                         | affricate with ~0.1 s voicing at the end; may have a tiny "uh". Uncertain.
+06-h.mp3             | 193278 Hh.wav       | (h)                         | breath only, no vowel. True /h/.
+07-short-i.mp3       | 193277 Ih.wav       | "short i sound"             | steady high-front vowel. /I/.
+08-s.mp3             | 193272 Ss.wav       | (s)                         | sustained hiss, no vowel. True /s/.
+10-th.mp3            | 193320 Th.wav       | "th as in thanks"           | voiceless fricative; noisy recording. /th/.
+11-d.mp3             | 193268 D.wav        | "d phoneme"                 | short voiced burst (~0.08 s voicing); may carry a tiny "uh". Uncertain.
+12-n.mp3             | 193280 Nn.wav       | (n)                         | sustained nasal. /n/.
+13-r.mp3             | 193275 Rr.wav       | (r)                         | sustained r. /r/.
+14-short-e.mp3       | 193266 Eh.wav       | "Short e sound"             | steady mid-front vowel. /E/.
+15-long-e.mp3        | 193267 Ee.wav       | (ee)                        | /i:/.
+16-long-a.mp3        | 193262 Ay.wav       | "Long a"                    | gliding vowel (F2 rises). /eI/.
+17-long-i.mp3        | 193269 Aye.wav      | "Long i sound"              | /aI/.
+18-sh.mp3            | 193312 Shh.wav      | (sh)                        | sustained, no vowel. /S/.
+19-ch.mp3            | 193305 Ch.wav       | (ch)                        | voiceless affricate, no vowel. /tS/.
+20-short-o.mp3       | 193264 Ahh.wav      | "dark a sound"              | low back vowel (American "hot"). /A/. Jay to confirm it matches "hot".
+21-long-o.mp3        | 193285 Ohh.wav      | "long o sound"              | /oU/.
+22-l.mp3             | 193282 Ll.wav       | (l)                         | sustained l. /l/.
+23-p.mp3             | 193284 Pp.wav       | (p)                         | voiceless burst, no vowel. True /p/.
+24-short-u.mp3       | 193318 Uh.wav       | "uh as in 'Uhhh, no.'"      | /V/.
+25-g.mp3             | 193279 G.wav        | "hard g sound"              | voiced ~0.2 s with vowel-like resonance: probably "guh". Uncertain.
+26-long-u.mp3        | 193271 Ewe.wav      | "A Liquid u"                | /ju:/.
+27-m.mp3             | 193281 Mm.wav       | (m)                         | sustained hum. /m/.
+29-w.mp3             | 193326 Wuh.wav      | (wuh)                       | glide ending in a short vowel ("wuh"). Uncertain.
+30-wh.mp3            | 193311 Hw.wav       | (hw)                        | breathy w. /hw/.
+31-v.mp3             | 193322 Vvv.wav      | (v)                         | sustained voiced fricative. /v/.
+32-qu.mp3            | 193274 Qu.wav       | "Liquid qu sound"           | kw + short vowel. Uncertain.
+33-y.mp3             | 193324 Yyuh.wav     | (yyuh)                      | glide ending in short vowel ("yuh"). Uncertain.
+34-z.mp3             | 193321 Zzz.wav      | (z)                         | sustained buzz. /z/.
+35-short-oo.mp3      | 193319 oo.wav       | "oo as in book"             | /U/.
+36-long-oo.mp3       | 193309 Ooo.wav      | "ooo as in cool"            | /u:/.
+37-aw.mp3            | 193306 Au.wav       | "au as in tall"             | /O/.
+38-ou.mp3            | 193308 Oww.wav      | "oww as in ouch"            | /aU/.
+39-ng.mp3            | 193310 Nng.wav      | (ng)                        | sustained ng. /N/.
+40-x.mp3             | 193323 kss.wav      | "kss as in box"             | k + s, no vowel. /ks/.
+Page URL for each: https://freesound.org/people/margo_heston/sounds/<id>/
+
+===== SOURCE B (free-license alternatives) =====
+01B-f.mp3  Nixinova, Wikimedia Commons "File:Voiceless labio-dental fricative.ogg", CC0.
+   https://commons.wikimedia.org/wiki/File:Voiceless_labio-dental_fricative.ogg
+   The file itself is "fa ... afa". I used ONLY 0.04-0.225 s: the fff before his first vowel starts
+   (voicing begins at 0.240 s). Machine check: voiceless, no vowel. The "afa" part was NOT used.
+02B-short-a.mp3  Denelson83 (recorded for Wikipedia's IPA pages), uploaded by Yann,
+   "File:Near-open front unrounded vowel.ogg", CC BY-SA 3.0.
+   https://commons.wikimedia.org/wiki/File:Near-open_front_unrounded_vowel.ogg
+   Machine check: steady vowel, male, F1~680 F2~1750 Hz = textbook /ae/ (Peterson & Barney 660/1720). No glide.
+
+===== REJECTED =====
+- Karmosin (= Peter Isotalo) "Voiceless labiodental fricative.ogg", "Voiceless alveolar plosive.ogg": [afa]/[ata] (vowel-consonant-vowel). Rejected.
+- Joni "Voiceless alveolar stop.ogg", "Aspirated voiceless alveolar stop.ogg": [ata]. Rejected.
+- RoachPeter "PR-voiceless labiodental fricative.ogg" (CC BY-SA 4.0): "fa ... afa"; usable only as a cut; Nixinova CC0 cut chosen instead.
+- XxXsuperprobablymanXxX "Near open front unrounded vowel.ogg": F1~1000 F2~1500 with a female voice = more like "ah", not apple a. Rejected.
+- Shouai "Near-open frontal unrounded vowel (ae).ogg": uploader calls it "my approximation", very short. Not used.
+- Dvortygirl En-us-fat / En-us-tap word cuts: vowel only 0.11 s and the f onset very faint; too short to judge. Not used.
+- International Phonetic Association chart audio: not used this round.
+- No letter-name recordings used.
+
+===== COMBINATIONS (combos/) =====
+Made ONLY by joining Source A files 01-f, 02-short-a, 03-t (ffmpeg concat, 60 ms gap; "-slow" = 450 ms gap),
+then loudnorm. "space" in a line = Dolly Parton's "space" clip. No TTS for any letter.
+L1: f ff fff  f_f  fff_f  f_f_f_f
+L2: a aa aaa fa af faf afa fa_af
+L3: t tt at ta tat fat aft taf fat_at_tat      ( _ = space key )
+
+===== DOLLY PARTON / KEYBOARD VOICE (dolly/) =====
+Fish Audio, reference_id 234e60f891c1414dabf5737c98190e1c, model header s2.1-pro-free only,
+generated on Jay's Mac with the existing gen.py (key never printed). Real words only:
+space, fan, fish, fat, at, tat, ant, apple, "Fat. At. Tat." ; take 2 (lowercase, no full stop) for fan, fat, tat, at, ant.
+Speech-recognition hint: space, fish, apple, "fat at tat" recognised correctly. Single words fan/fat/tat/at/ant
+were mis-heard by the recogniser (it is weak on one-word clips) — Jay must listen to these.
