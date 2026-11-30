@@ -2763,7 +2763,7 @@ Place: end
 4. moon | Enter
 5. three | sound's keys: e, e
 6. hat | Enter
-7. see | sound's keys: e, e
+7. knee | sound's keys: e, e
 8. fish | Enter
 
 ### 5. Challenge
@@ -3115,7 +3115,7 @@ Place: end
 4. moon | Enter
 5. three | sound's keys: e, e
 6. hat | Enter
-7. see | sound's keys: e, e
+7. knee | sound's keys: e, e
 8. fish | Enter
 
 ### 5. Challenge
@@ -4148,7 +4148,7 @@ Line 5
 ### 3. Pictures begin
 
 Place: begin
-1. open | sound's keys: o
+1. ocean | sound's keys: o
 2. fan | Enter
 3. oval | sound's keys: o
 4. moon | Enter
@@ -4684,7 +4684,7 @@ Place: begin
 4. moon | Enter
 5. umpire | sound's keys: u
 6. tree | Enter
-7. upset | sound's keys: u
+7. usher | sound's keys: u
 8. hat | Enter
 
 ### 4. Pictures middle
@@ -5567,7 +5567,7 @@ Line 5
 11. item: bun | hears: bun | keys: b, u, n
 12. item: . | hears: period | keys: .
 13. item: space | hears: space | keys: space
-14. item: bring | hears: bring | keys: b, r, i, n, g
+14. item: brick | hears: brick | keys: b, r, i, c, k
 15. item: space | hears: space | keys: space
 16. item: b | hears: the letter B | keys: b
 
@@ -6121,9 +6121,9 @@ Place: middle
 2. fan | Enter
 3. cartwheel | sound's keys: w, h
 4. moon | Enter
-5. somewhere | sound's keys: w, h
+5. cogwheel | sound's keys: w, h
 6. tree | Enter
-7. awhile | sound's keys: w, h
+7. eggwhisk | sound's keys: w, h
 8. hat | Enter
 
 ### 5. Challenge
@@ -6466,9 +6466,9 @@ Place: middle
 2. fan | Enter
 3. squid | sound's keys: q, u
 4. moon | Enter
-5. equal | sound's keys: q, u
+5. square | sound's keys: q, u
 6. tree | Enter
-7. liquid | sound's keys: q, u
+7. squash | sound's keys: q, u
 8. hat | Enter
 
 ### 5. Challenge
@@ -6899,7 +6899,7 @@ Line 1
 8. item: space | hears: space | keys: space
 9. item: the | hears: the | keys: t, h, e
 10. item: space | hears: space | keys: space
-11. item: zoo | hears: zoo | keys: z, o, o
+11. item: zig | hears: zig | keys: z, i, g
 12. item: . | hears: period | keys: .
 13. item: space | hears: space | keys: space
 14. item: zip | hears: zip | keys: z, i, p
@@ -6954,12 +6954,12 @@ Line 4
 13. item: space | hears: space | keys: space
 14. item: zebra | hears: zebra | keys: z, e, b, r, a
 15. item: space | hears: space | keys: space
-16. item: zoo | hears: zoo | keys: z, o, o
+16. item: zig | hears: zig | keys: z, i, g
 
 Line 5
 1. item: the | hears: the | keys: t, h, e
 2. item: space | hears: space | keys: space
-3. item: zoo | hears: zoo | keys: z, o, o
+3. item: maze | hears: maze | keys: m, a, z, e
 4. item: space | hears: space | keys: space
 5. item: is | hears: is | keys: i, s
 6. item: space | hears: space | keys: space
@@ -6987,13 +6987,13 @@ Place: begin
 ### 4. Pictures end
 
 Place: end
-1. buzz | sound's keys: z
+1. blaze | sound's keys: z
 2. fan | Enter
-3. jazz | sound's keys: z
+3. prize | sound's keys: z
 4. moon | Enter
-5. quiz | sound's keys: z
+5. quartz | sound's keys: z
 6. tree | Enter
-7. fuzz | sound's keys: z
+7. topaz | sound's keys: z
 8. hat | Enter
 
 ### 5. Challenge
@@ -7003,7 +7003,7 @@ Line 1
 2. item: space | hears: space | keys: space
 3. item: the | hears: the | keys: t, h, e
 4. item: space | hears: space | keys: space
-5. item: zoo | hears: zoo | keys: z, o, o
+5. item: maze | hears: maze | keys: m, a, z, e
 6. item: . | hears: period | keys: .
 
 Line 2
@@ -7681,9 +7681,9 @@ Line 5
 ### 3. Pictures begin
 
 Place: begin
-1. awful | sound's keys: a, w
+1. award | sound's keys: a, w
 2. fan | Enter
-3. awesome | sound's keys: a, w
+3. awl | sound's keys: a, w
 4. moon | Enter
 5. awning | sound's keys: a, w
 6. tree | Enter
@@ -7857,9 +7857,9 @@ Line 5
 Place: begin
 1. owl | sound's keys: o, w
 2. fan | Enter
-3. out | sound's keys: o, u
+3. outlet | sound's keys: o, u
 4. moon | Enter
-5. ouch | sound's keys: o, u
+5. owlet | sound's keys: o, w
 6. tree | Enter
 7. outfit | sound's keys: o, u
 8. hat | Enter
@@ -7869,7 +7869,7 @@ Place: begin
 Place: end
 1. cow | sound's keys: o, w
 2. fan | Enter
-3. meow | sound's keys: o, w
+3. prow | sound's keys: o, w
 4. moon | Enter
 5. eyebrow | sound's keys: o, w
 6. tree | Enter
@@ -8233,9 +8233,9 @@ Place: middle
 2. fan | Enter
 3. exit | sound's keys: x
 4. moon | Enter
-5. next | sound's keys: x
+5. mixer | sound's keys: x
 6. tree | Enter
-7. exam | sound's keys: x
+7. boxer | sound's keys: x
 8. hat | Enter
 
 ### 4. Pictures end

@@ -390,9 +390,9 @@
           "placeholder": false
         },
         {
-          "word": "equal",
+          "word": "square",
           "answer": "qu",
-          "file": "pictures/equal.webp",
+          "file": "pictures/square.webp",
           "placeholder": true,
           "missing": true
         },
@@ -403,9 +403,9 @@
           "placeholder": false
         },
         {
-          "word": "liquid",
+          "word": "squash",
           "answer": "qu",
-          "file": "pictures/liquid.webp",
+          "file": "pictures/squash.webp",
           "placeholder": true,
           "missing": true
         },

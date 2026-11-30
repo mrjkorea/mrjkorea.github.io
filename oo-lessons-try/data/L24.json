@@ -220,9 +220,9 @@
           "placeholder": false
         },
         {
-          "word": "upset",
+          "word": "usher",
           "answer": "u",
-          "file": "pictures/upset.webp",
+          "file": "pictures/usher.webp",
           "placeholder": true,
           "missing": true
         },

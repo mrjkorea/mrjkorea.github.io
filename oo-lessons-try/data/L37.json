@@ -290,9 +290,9 @@
       "target": "aw",
       "pictures": [
         {
-          "word": "awful",
+          "word": "award",
           "answer": "aw",
-          "file": "pictures/awful.webp",
+          "file": "pictures/award.webp",
           "placeholder": true,
           "missing": true
         },
@@ -303,9 +303,9 @@
           "placeholder": false
         },
         {
-          "word": "awesome",
+          "word": "awl",
           "answer": "aw",
-          "file": "pictures/awesome.webp",
+          "file": "pictures/awl.webp",
           "placeholder": true,
           "missing": true
         },
@@ -365,8 +365,9 @@
         {
           "word": "jaw",
           "answer": "aw",
-          "file": "../operation-override/assets/objects/L37-jaw.webp",
-          "placeholder": false
+          "file": "pictures/jaw.webp",
+          "placeholder": true,
+          "missing": true
         },
         {
           "word": "moon",

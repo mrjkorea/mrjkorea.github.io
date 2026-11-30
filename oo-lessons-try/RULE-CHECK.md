@@ -4,11 +4,35 @@ Checked `data/L01.json` through `data/L40.json` and `data/R01.json` through `dat
 
 ## Real problems
 
-1. **L28 Practice types "bring" before ng is taught.** ng is two keys and one sound, and that lesson is L39. In L28 the word is in Practice line 5: "the big bug bit the bun. bring b". `bring` is in `words` with no digraph, so n and g are separate keys. n was learned at L12 and g at L25, so no unlearned key is used, but the sound in "bring" is ng.
+The three problems from the last check are fixed. No other typed line was changed. No father line was changed.
 
-2. **L34 types "zoo" before oo is taught.** Short oo (o then o, as in book) is L35. Long oo, the vowel in zoo, is L36. L34 Practice line 1 ("the zebra at the zoo"), Practice line 4 ("lazy zebra zoo"), Practice line 5 ("the zoo is big"), and Challenge ("zoo") all type `zoo`. The two o keys use the short-o sound. `zoo` is in `words` with no oo digraph.
+1. **L28 Practice "bring" is now "brick".** ng is L39, so "bring" was the ng sound typed as n then g. "brick" is in the word list. b, r, i, c, and k are already taught. Practice line 5 stays 32 keys. L39 still types "bring", after ng is taught.
 
-3. **L37 picture "jaw" is a hippopotamus.** `L37-jaw.webp` shows a hippo with its mouth open. The jaw is not the subject. The file is already wired with `placeholder: false`. It was left as it is. No jaw picture exists to point at.
+2. **L34 no longer types "zoo".** Short oo is L35 and long oo is L36, so the two o keys were the short-o sound. Practice line 1 and Practice line 4 now type "zig" (3 letters, so those lines stay 36 and 34 keys). Practice line 5 and Challenge now type "maze" (29 and 11 keys). "zig" and "maze" are in the word list and use z with no oo. The begin picture "zoo" is unchanged. R09 still types "zoo" with the oo digraph, after L36.
+
+3. **L37 picture "jaw" is a placeholder again.** `L37-jaw.webp` is a hippopotamus, not a jaw. The word stays "jaw", the answer stays aw at the end, and the file is `pictures/jaw.webp` with `placeholder: true` and `missing: true`. The typed word "jaw" in Practice line 4 is unchanged.
+
+## Picture words that cannot be drawn
+
+These slots now name a real word that can be one object, with the same sound in the same place, using only keys taught by that lesson. Each one is still a placeholder. No existing object file was pointed at them.
+
+- L15 end and R04 end: see → knee
+- L21 begin: open → ocean
+- L24 begin: upset → usher
+- L30 middle: somewhere → cogwheel, awhile → eggwhisk
+- L32 middle: equal → square, liquid → squash
+- L34 end pictures only: buzz → blaze, jazz → prize, quiz → quartz, fuzz → topaz. The typed words buzz, jazz, quiz, and fuzz stay.
+- L37 begin: awful → award, awesome → awl
+- L38 begin: out → outlet, ouch → owlet
+- L38 end: meow → prow
+- L40 middle: next → mixer, exam → boxer
+
+These still cannot be a picture, and no honest taught-key word was free for that place:
+
+- L05 middle enjoy. The only medial j word in f, a, t, c, j is not a word a picture can show.
+- L10 begin and R03 begin thunder. No th-begin object uses only the keys taught by then.
+- L26 begin unit. unicorn and ukulele are already real pictures on that stage, and uniform can be drawn. No other long-u object uses only the taught keys.
+- L37 begin awkward. award and awl are the other aw-begin objects, and both are already on that stage.
 
 ## Checked, and these hold
 

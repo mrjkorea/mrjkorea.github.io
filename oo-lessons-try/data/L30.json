@@ -373,9 +373,9 @@
           "placeholder": false
         },
         {
-          "word": "somewhere",
+          "word": "cogwheel",
           "answer": "wh",
-          "file": "pictures/somewhere.webp",
+          "file": "pictures/cogwheel.webp",
           "placeholder": true,
           "missing": true
         },
@@ -386,9 +386,9 @@
           "placeholder": false
         },
         {
-          "word": "awhile",
+          "word": "eggwhisk",
           "answer": "wh",
-          "file": "pictures/awhile.webp",
+          "file": "pictures/eggwhisk.webp",
           "placeholder": true,
           "missing": true
         },

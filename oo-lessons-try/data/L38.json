@@ -286,9 +286,9 @@
           "placeholder": false
         },
         {
-          "word": "out",
+          "word": "outlet",
           "answer": "ou",
-          "file": "pictures/out.webp",
+          "file": "pictures/outlet.webp",
           "placeholder": true,
           "missing": true
         },
@@ -299,9 +299,9 @@
           "placeholder": false
         },
         {
-          "word": "ouch",
-          "answer": "ou",
-          "file": "pictures/ouch.webp",
+          "word": "owlet",
+          "answer": "ow",
+          "file": "pictures/owlet.webp",
           "placeholder": true,
           "missing": true
         },
@@ -346,9 +346,9 @@
           "placeholder": false
         },
         {
-          "word": "meow",
+          "word": "prow",
           "answer": "ow",
-          "file": "pictures/meow.webp",
+          "file": "pictures/prow.webp",
           "placeholder": true,
           "missing": true
         },

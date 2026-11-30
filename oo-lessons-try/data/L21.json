@@ -231,9 +231,9 @@
       "target": "o",
       "pictures": [
         {
-          "word": "open",
+          "word": "ocean",
           "answer": "o",
-          "file": "pictures/open.webp",
+          "file": "pictures/ocean.webp",
           "placeholder": true,
           "missing": true
         },

@@ -417,9 +417,9 @@
           "placeholder": false
         },
         {
-          "word": "see",
+          "word": "knee",
           "answer": "ee",
-          "file": "pictures/see.webp",
+          "file": "pictures/knee.webp",
           "placeholder": true,
           "missing": true
         },

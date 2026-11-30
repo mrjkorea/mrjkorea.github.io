@@ -213,9 +213,9 @@
           "placeholder": false
         },
         {
-          "word": "next",
+          "word": "mixer",
           "answer": "x",
-          "file": "pictures/next.webp",
+          "file": "pictures/mixer.webp",
           "placeholder": true,
           "missing": true
         },
@@ -226,9 +226,9 @@
           "placeholder": false
         },
         {
-          "word": "exam",
+          "word": "boxer",
           "answer": "x",
-          "file": "pictures/exam.webp",
+          "file": "pictures/boxer.webp",
           "placeholder": true,
           "missing": true
         },

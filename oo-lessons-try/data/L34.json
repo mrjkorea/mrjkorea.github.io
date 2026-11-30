@@ -98,7 +98,7 @@
           " ",
           "the",
           " ",
-          "zoo",
+          "zig",
           ".",
           " ",
           "zip",
@@ -153,12 +153,12 @@
           " ",
           "zebra",
           " ",
-          "zoo"
+          "zig"
         ],
         [
           "the",
           " ",
-          "zoo",
+          "maze",
           " ",
           "is",
           " ",
@@ -238,9 +238,9 @@
       "target": "z",
       "pictures": [
         {
-          "word": "buzz",
+          "word": "blaze",
           "answer": "z",
-          "file": "pictures/buzz.webp",
+          "file": "pictures/blaze.webp",
           "placeholder": true,
           "missing": true
         },
@@ -251,9 +251,9 @@
           "placeholder": false
         },
         {
-          "word": "jazz",
+          "word": "prize",
           "answer": "z",
-          "file": "pictures/jazz.webp",
+          "file": "pictures/prize.webp",
           "placeholder": true,
           "missing": true
         },
@@ -264,9 +264,9 @@
           "placeholder": false
         },
         {
-          "word": "quiz",
+          "word": "quartz",
           "answer": "z",
-          "file": "pictures/quiz.webp",
+          "file": "pictures/quartz.webp",
           "placeholder": true,
           "missing": true
         },
@@ -277,9 +277,9 @@
           "placeholder": false
         },
         {
-          "word": "fuzz",
+          "word": "topaz",
           "answer": "z",
-          "file": "pictures/fuzz.webp",
+          "file": "pictures/topaz.webp",
           "placeholder": true,
           "missing": true
         },
@@ -303,7 +303,7 @@
           " ",
           "the",
           " ",
-          "zoo",
+          "maze",
           "."
         ],
         [
@@ -423,7 +423,7 @@
     },
     "zebra": {},
     "at": {},
-    "zoo": {},
+    "zig": {},
     "zip": {},
     "zap": {},
     "buzz": {},
