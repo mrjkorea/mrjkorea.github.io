@@ -1,0 +1,909 @@
+{
+  "id": "L03",
+  "n": 3,
+  "kind": "lesson",
+  "place": "Taiwan",
+  "friend": "Ting",
+  "sound": "t",
+  "say": "/t/ as in tent",
+  "stage_slug": "L03-taiwan",
+  "allowed_letters": "aft",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the T key, use your left pointer finger.",
+  "meet_letters": [
+    "t"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            }
+          ],
+          "display": "t",
+          "keys": [
+            "t"
+          ],
+          "spoken": [
+            "[t]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 3,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            }
+          ],
+          "display": "ttt ␣ t",
+          "keys": [
+            "t",
+            "t",
+            "t",
+            " ",
+            "t"
+          ],
+          "spoken": [
+            "[t]",
+            "[t]",
+            "[t]",
+            "space",
+            "[t]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            }
+          ],
+          "display": "t ␣ t ␣ t ␣ t",
+          "keys": [
+            "t",
+            " ",
+            "t",
+            " ",
+            "t",
+            " ",
+            "t"
+          ],
+          "spoken": [
+            "[t]",
+            "space",
+            "[t]",
+            "space",
+            "[t]",
+            "space",
+            "[t]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 2,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 2,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            }
+          ],
+          "display": "tt ␣ tt ␣ t",
+          "keys": [
+            "t",
+            "t",
+            " ",
+            "t",
+            "t",
+            " ",
+            "t"
+          ],
+          "spoken": [
+            "[t]",
+            "[t]",
+            "space",
+            "[t]",
+            "[t]",
+            "space",
+            "[t]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 3,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            }
+          ],
+          "display": "t ␣ ␣ t ␣ ttt",
+          "keys": [
+            "t",
+            " ",
+            " ",
+            "t",
+            " ",
+            "t",
+            "t",
+            "t"
+          ],
+          "spoken": [
+            "[t]",
+            "space",
+            "space",
+            "[t]",
+            "space",
+            "[t]",
+            "[t]",
+            "[t]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            }
+          ],
+          "display": "t ␣ fat ␣ t ␣ at ␣ tat",
+          "keys": [
+            "t",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "t",
+            " ",
+            "a",
+            "t",
+            " ",
+            "t",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[t]",
+            "space",
+            "fat",
+            "space",
+            "[t]",
+            "space",
+            "at",
+            "space",
+            "tat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "a",
+              "n": 1,
+              "say": "[short a]",
+              "phon": "sounds/02-short-a.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "aft",
+              "say": "aft"
+            }
+          ],
+          "display": "a ␣ at ␣ fat ␣ tat ␣ aft",
+          "keys": [
+            "a",
+            " ",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "t",
+            "a",
+            "t",
+            " ",
+            "a",
+            "f",
+            "t"
+          ],
+          "spoken": [
+            "[short a]",
+            "space",
+            "at",
+            "space",
+            "fat",
+            "space",
+            "tat",
+            "space",
+            "aft"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            }
+          ],
+          "display": "f ␣ fat ␣ at ␣ tat ␣ at",
+          "keys": [
+            "f",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "a",
+            "t",
+            " ",
+            "t",
+            "a",
+            "t",
+            " ",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "fat",
+            "space",
+            "at",
+            "space",
+            "tat",
+            "space",
+            "at"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "aft",
+              "say": "aft"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            }
+          ],
+          "display": "tat ␣ fat ␣ at ␣ aft ␣ t",
+          "keys": [
+            "t",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "a",
+            "t",
+            " ",
+            "a",
+            "f",
+            "t",
+            " ",
+            "t"
+          ],
+          "spoken": [
+            "tat",
+            "space",
+            "fat",
+            "space",
+            "at",
+            "space",
+            "aft",
+            "space",
+            "[t]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "aft",
+              "say": "aft"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            }
+          ],
+          "display": "at ␣ fat ␣ t ␣ aft ␣ tat",
+          "keys": [
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "t",
+            " ",
+            "a",
+            "f",
+            "t",
+            " ",
+            "t",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "at",
+            "space",
+            "fat",
+            "space",
+            "[t]",
+            "space",
+            "aft",
+            "space",
+            "tat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "t",
+      "sound": "t",
+      "accept": [
+        "t"
+      ],
+      "pictures": [
+        {
+          "word": "tent",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L03-tent.webp",
+          "placeholder": false,
+          "say": "tent"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "tea",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L03-tea.webp",
+          "placeholder": false,
+          "say": "tea"
+        },
+        {
+          "word": "apple",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-apple.webp",
+          "placeholder": false,
+          "say": "apple"
+        },
+        {
+          "word": "tomato",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L03-tomato.webp",
+          "placeholder": false,
+          "say": "tomato"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "turtle",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L03-turtle.webp",
+          "placeholder": false,
+          "say": "turtle"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "t",
+      "sound": "t",
+      "accept": [
+        "t"
+      ],
+      "pictures": [
+        {
+          "word": "hat",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "pot",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L20-pot.webp",
+          "placeholder": false,
+          "say": "pot"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "net",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L12-net.webp",
+          "placeholder": false,
+          "say": "net"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        },
+        {
+          "word": "tent",
+          "answer": "t",
+          "file": "operation-override/assets/objects/L03-tent.webp",
+          "placeholder": false,
+          "say": "tent"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "t",
+              "n": 1,
+              "say": "[t]",
+              "phon": "sounds/03-t.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            }
+          ],
+          "display": "t ␣ at ␣ fat",
+          "keys": [
+            "t",
+            " ",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[t]",
+            "space",
+            "at",
+            "space",
+            "fat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            }
+          ],
+          "display": "fat ␣ tat",
+          "keys": [
+            "f",
+            "a",
+            "t",
+            " ",
+            "t",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "fat",
+            "space",
+            "tat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "a",
+              "n": 1,
+              "say": "[short a]",
+              "phon": "sounds/02-short-a.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            }
+          ],
+          "display": "a ␣ at",
+          "keys": [
+            "a",
+            " ",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[short a]",
+            "space",
+            "at"
+          ]
+        }
+      ]
+    }
+  ]
+}

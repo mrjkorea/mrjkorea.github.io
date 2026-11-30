@@ -1,0 +1,928 @@
+{
+  "id": "L08",
+  "n": 8,
+  "kind": "lesson",
+  "place": "Singapore",
+  "friend": "Siti",
+  "sound": "s",
+  "say": "/s/ as in sun",
+  "stage_slug": "L08-singapore",
+  "allowed_letters": "acfhijst",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the S key, use your left ring finger.",
+  "meet_letters": [
+    "s"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "s",
+          "keys": [
+            "s"
+          ],
+          "spoken": [
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 3,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "sss ␣ s",
+          "keys": [
+            "s",
+            "s",
+            "s",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "[s]",
+            "[s]",
+            "[s]",
+            "space",
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "s ␣ s ␣ s ␣ s",
+          "keys": [
+            "s",
+            " ",
+            "s",
+            " ",
+            "s",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "[s]",
+            "space",
+            "[s]",
+            "space",
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 2,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 2,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "ss ␣ ss ␣ s",
+          "keys": [
+            "s",
+            "s",
+            " ",
+            "s",
+            "s",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "[s]",
+            "[s]",
+            "space",
+            "[s]",
+            "[s]",
+            "space",
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 3,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "s ␣ ␣ s ␣ sss",
+          "keys": [
+            "s",
+            " ",
+            " ",
+            "s",
+            " ",
+            "s",
+            "s",
+            "s"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "space",
+            "[s]",
+            "space",
+            "[s]",
+            "[s]",
+            "[s]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fast",
+              "say": "fast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fist",
+              "say": "fist"
+            }
+          ],
+          "display": "s ␣ sat ␣ sit ␣ fast ␣ fist",
+          "keys": [
+            "s",
+            " ",
+            "s",
+            "a",
+            "t",
+            " ",
+            "s",
+            "i",
+            "t",
+            " ",
+            "f",
+            "a",
+            "s",
+            "t",
+            " ",
+            "f",
+            "i",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "sat",
+            "space",
+            "sit",
+            "space",
+            "fast",
+            "space",
+            "fist"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cast",
+              "say": "cast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sift",
+              "say": "sift"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "its",
+              "say": "its"
+            }
+          ],
+          "display": "s ␣ cast ␣ sift ␣ hat ␣ its",
+          "keys": [
+            "s",
+            " ",
+            "c",
+            "a",
+            "s",
+            "t",
+            " ",
+            "s",
+            "i",
+            "f",
+            "t",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "i",
+            "t",
+            "s"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "cast",
+            "space",
+            "sift",
+            "space",
+            "hat",
+            "space",
+            "its"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fast",
+              "say": "fast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fist",
+              "say": "fist"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "fast ␣ fist ␣ sat ␣ sit ␣ s",
+          "keys": [
+            "f",
+            "a",
+            "s",
+            "t",
+            " ",
+            "f",
+            "i",
+            "s",
+            "t",
+            " ",
+            "s",
+            "a",
+            "t",
+            " ",
+            "s",
+            "i",
+            "t",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "fast",
+            "space",
+            "fist",
+            "space",
+            "sat",
+            "space",
+            "sit",
+            "space",
+            "[s]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "its",
+              "say": "its"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cast",
+              "say": "cast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fit",
+              "say": "fit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            }
+          ],
+          "display": "s ␣ its ␣ cast ␣ fit ␣ sat",
+          "keys": [
+            "s",
+            " ",
+            "i",
+            "t",
+            "s",
+            " ",
+            "c",
+            "a",
+            "s",
+            "t",
+            " ",
+            "f",
+            "i",
+            "t",
+            " ",
+            "s",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "its",
+            "space",
+            "cast",
+            "space",
+            "fit",
+            "space",
+            "sat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fast",
+              "say": "fast"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fist",
+              "say": "fist"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cast",
+              "say": "cast"
+            }
+          ],
+          "display": "sit ␣ fast ␣ s ␣ fist ␣ cast",
+          "keys": [
+            "s",
+            "i",
+            "t",
+            " ",
+            "f",
+            "a",
+            "s",
+            "t",
+            " ",
+            "s",
+            " ",
+            "f",
+            "i",
+            "s",
+            "t",
+            " ",
+            "c",
+            "a",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "sit",
+            "space",
+            "fast",
+            "space",
+            "[s]",
+            "space",
+            "fist",
+            "space",
+            "cast"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "s",
+      "sound": "s",
+      "accept": [
+        "s"
+      ],
+      "pictures": [
+        {
+          "word": "sun",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false,
+          "say": "sun"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "sock",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L08-sock.webp",
+          "placeholder": false,
+          "say": "sock"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "star",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L08-star.webp",
+          "placeholder": false,
+          "say": "star"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "sandwich",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L08-sandwich.webp",
+          "placeholder": false,
+          "say": "sandwich"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "s",
+      "sound": "s",
+      "accept": [
+        "s"
+      ],
+      "pictures": [
+        {
+          "word": "bus",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L08-bus.webp",
+          "placeholder": false,
+          "say": "bus"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "octopus",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L20-octopus.webp",
+          "placeholder": false,
+          "say": "octopus"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "horse",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L06-horse.webp",
+          "placeholder": false,
+          "say": "horse"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "house",
+          "answer": "s",
+          "file": "operation-override/assets/objects/L06-house.webp",
+          "placeholder": false,
+          "say": "house"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            }
+          ],
+          "display": "s ␣ sat ␣ sit",
+          "keys": [
+            "s",
+            " ",
+            "s",
+            "a",
+            "t",
+            " ",
+            "s",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "sat",
+            "space",
+            "sit"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fast",
+              "say": "fast"
+            }
+          ],
+          "display": "s ␣ fast",
+          "keys": [
+            "s",
+            " ",
+            "f",
+            "a",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "[s]",
+            "space",
+            "fast"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "sit",
+              "say": "sit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "s",
+              "n": 1,
+              "say": "[s]",
+              "phon": "sounds/08-s.mp3"
+            }
+          ],
+          "display": "sit ␣ s",
+          "keys": [
+            "s",
+            "i",
+            "t",
+            " ",
+            "s"
+          ],
+          "spoken": [
+            "sit",
+            "space",
+            "[s]"
+          ]
+        }
+      ]
+    }
+  ]
+}

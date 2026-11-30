@@ -1,0 +1,823 @@
+Operation Override — audio still to record, and audio already in oslo-try or phonics-test.
+No Fish key on this agent. Nothing here was sent to Fish.
+Miss Harper (keyboard, words, letter names, space, period, question mark): Fish reference 736de7d32d7949469ba4664bce9f3f32, model s2.1-pro-free only.
+Father (one short line): Fish dad 811060e4f28a411da6e3cd92e0a40a6e. Not HAL. Not Harper.
+Phonetic isolated sounds on the test are CC BY-NC (margo_heston / Freesound where noted). Fine for a test. Not cleared for the finished game.
+Boy happy and HAL tease / upset already exist in oslo-try. Reuse them. Do not record new ones.
+
+REUSE boy happy
+REUSE oslo-try/voice/boy/happy-01.mp3
+REUSE oslo-try/voice/boy/happy-02.mp3
+REUSE oslo-try/voice/boy/happy-03.mp3
+REUSE oslo-try/voice/boy/happy-04.mp3
+REUSE oslo-try/voice/boy/happy-05.mp3
+
+REUSE HAL tease (mistake) and upset (stage clear)
+REUSE oslo-try/voice/drone/tease-01.mp3
+REUSE oslo-try/voice/drone/upset-01.mp3
+REUSE oslo-try/voice/drone/tease-02.mp3
+REUSE oslo-try/voice/drone/upset-02.mp3
+REUSE oslo-try/voice/drone/tease-03.mp3
+REUSE oslo-try/voice/drone/upset-03.mp3
+REUSE oslo-try/voice/drone/tease-04.mp3
+REUSE oslo-try/voice/drone/upset-04.mp3
+REUSE oslo-try/voice/drone/tease-05.mp3
+REUSE oslo-try/voice/drone/upset-05.mp3
+REUSE oslo-try/voice/drone/tease-06.mp3
+REUSE oslo-try/voice/drone/upset-06.mp3
+REUSE oslo-try/voice/drone/tease-07.mp3
+REUSE oslo-try/voice/drone/upset-07.mp3
+REUSE oslo-try/voice/drone/tease-08.mp3
+REUSE oslo-try/voice/drone/upset-08.mp3
+REUSE oslo-try/voice/drone/tease-09.mp3
+REUSE oslo-try/voice/drone/upset-09.mp3
+REUSE oslo-try/voice/drone/tease-10.mp3
+REUSE oslo-try/voice/drone/upset-10.mp3
+
+NEEDED review story sounds (no art in this folder; these beats are specified, not animated here)
+NEEDED voice/story/review-zap.mp3  text: zap, the drone takes the boy inside
+NEEDED voice/story/review-inside.mp3  text: inside the drone
+NEEDED voice/story/review-explode.mp3  text: the drone explodes, the boy pops out
+NEEDED voice/story/review-reassemble.mp3  text: the drone puts itself back together
+NEEDED art review-inside-drone stage, zap, explode, pop-out, reassemble. Not in this curriculum folder.
+
+FATHER
+NEEDED voice/dad/father-l01.mp3  text: For the F key, use your left pointer finger.
+NEEDED voice/dad/father-l02.mp3  text: For the A key, use your left little finger.
+NEEDED voice/dad/father-l03.mp3  text: For the T key, use your left pointer finger.
+NEEDED voice/dad/father-l04.mp3  text: For the C key, use your left middle finger.
+NEEDED voice/dad/father-l05.mp3  text: For the J key, use your right pointer finger.
+NEEDED voice/dad/father-l06.mp3  text: For the H key, use your right pointer finger.
+NEEDED voice/dad/father-l07.mp3  text: For the I key, use your right middle finger.
+NEEDED voice/dad/father-l08.mp3  text: For the S key, use your left ring finger.
+NEEDED voice/dad/father-l09.mp3  text: For the K key, use your right middle finger.
+NEEDED voice/dad/father-l10.mp3  text: For th, type T then H.
+NEEDED voice/dad/father-l11.mp3  text: For the D key, use your left middle finger.
+NEEDED voice/dad/father-l12.mp3  text: For the N key, use your right pointer finger.
+NEEDED voice/dad/father-l13.mp3  text: For the R key, use your left pointer finger.
+NEEDED voice/dad/father-l14.mp3  text: For the E key, use your left middle finger.
+NEEDED voice/dad/father-l15.mp3  text: For ee, type E then E.
+NEEDED voice/dad/father-l16.mp3  text: For a-e, type A, then a quiet E.
+NEEDED voice/dad/father-l17.mp3  text: For i-e, type I, then a quiet E.
+NEEDED voice/dad/father-l18.mp3  text: For sh, type S then H.
+NEEDED voice/dad/father-l19.mp3  text: For ch, type C then H.
+REUSE voice/dad/father-l20.mp3  text: For the O key, use your right ring finger.  source: oslo-try/voice/dad/father-o.mp3
+NEEDED voice/dad/father-l21.mp3  text: For o-e, type O, then a quiet E.
+NEEDED voice/dad/father-l22.mp3  text: For the L key, use your right ring finger.
+NEEDED voice/dad/father-l23.mp3  text: For the P key, use your right little finger.
+NEEDED voice/dad/father-l24.mp3  text: For the U key, use your right pointer finger.
+NEEDED voice/dad/father-l25.mp3  text: For the G key, use your left pointer finger.
+NEEDED voice/dad/father-l26.mp3  text: For u-e, type U, then a quiet E.
+NEEDED voice/dad/father-l27.mp3  text: For the M key, use your right pointer finger.
+NEEDED voice/dad/father-l28.mp3  text: For the B key, use your left pointer finger.
+NEEDED voice/dad/father-l29.mp3  text: For the W key, use your left ring finger.
+NEEDED voice/dad/father-l30.mp3  text: For wh, type W then H.
+NEEDED voice/dad/father-l31.mp3  text: For the V key, use your left pointer finger.
+NEEDED voice/dad/father-l32.mp3  text: For the Q key, use your left little finger.
+NEEDED voice/dad/father-l33.mp3  text: For the Y key, use your right pointer finger.
+NEEDED voice/dad/father-l34.mp3  text: For the Z key, use your left little finger.
+NEEDED voice/dad/father-l35.mp3  text: For short oo, type O then O.
+NEEDED voice/dad/father-l36.mp3  text: For long oo, type O then O.
+NEEDED voice/dad/father-l37.mp3  text: For aw, type A then W.
+NEEDED voice/dad/father-l38.mp3  text: For ou or ow, type O then U, or O then W.
+NEEDED voice/dad/father-l39.mp3  text: For ng, type N then G.
+NEEDED voice/dad/father-l40.mp3  text: For the X key, use your left ring finger.
+
+PHONETIC
+REUSE sounds/01-f.mp3  text: [f]  source: oslo-try/sounds/01-f.mp3
+NEEDED sounds/02-short-a.mp3  text: [short a]
+REUSE sounds/03-t.mp3  text: [t]  source: oslo-try/sounds/03-t.mp3
+NEEDED sounds/04-c.mp3  text: [k]
+REUSE sounds/06-h.mp3  text: [h]  source: oslo-try/sounds/06-h.mp3
+NEEDED sounds/07-short-i.mp3  text: [short i]
+REUSE sounds/08-s.mp3  text: [s]  source: oslo-try/sounds/08-s.mp3
+NEEDED sounds/09-k.mp3  text: [k]
+NEEDED sounds/10-th.mp3  text: [th]
+REUSE sounds/12-n.mp3  text: [n]  source: oslo-try/sounds/12-n.mp3
+REUSE sounds/13-r.mp3  text: [r]  source: oslo-try/sounds/13-r.mp3
+NEEDED sounds/14-short-e.mp3  text: [short e]
+NEEDED sounds/15-ee.mp3  text: [ee]
+NEEDED sounds/16-long-a.mp3  text: [long a]
+NEEDED sounds/17-long-i.mp3  text: [long i]
+REUSE sounds/18-sh.mp3  text: [sh]  source: oslo-try/sounds/18-sh.mp3
+NEEDED sounds/19-ch.mp3  text: [ch]
+REUSE sounds/20-short-o.mp3  text: [short o]  source: oslo-try/sounds/20-short-o.mp3
+NEEDED sounds/21-long-o.mp3  text: [long o]
+NEEDED sounds/22-l.mp3  text: [l]
+NEEDED sounds/23-p.mp3  text: [p]
+NEEDED sounds/24-short-u.mp3  text: [short u]
+NEEDED sounds/26-long-u.mp3  text: [long u]
+NEEDED sounds/27-m.mp3  text: [m]
+NEEDED sounds/31-v.mp3  text: [v]
+NEEDED sounds/34-z.mp3  text: [z]
+NEEDED sounds/35-short-oo.mp3  text: [short oo]
+NEEDED sounds/36-long-oo.mp3  text: [long oo]
+NEEDED sounds/37-aw.mp3  text: [aw]
+NEEDED sounds/38-ou.mp3  text: [ou]
+NEEDED sounds/38-ow.mp3  text: [ow]
+NEEDED sounds/39-ng.mp3  text: [ng]
+NEEDED sounds/40-x.mp3  text: [x]
+
+HARPER
+NEEDED harper/ace.mp3  text: ace
+NEEDED harper/acorn.mp3  text: acorn
+NEEDED harper/act.mp3  text: act
+NEEDED harper/add.mp3  text: add
+NEEDED harper/aft.mp3  text: aft
+NEEDED harper/alligator.mp3  text: alligator
+NEEDED harper/and.mp3  text: and
+NEEDED harper/ant.mp3  text: ant
+NEEDED harper/ape.mp3  text: ape
+NEEDED harper/apple.mp3  text: apple
+NEEDED harper/apron.mp3  text: apron
+NEEDED harper/ash.mp3  text: ash
+NEEDED harper/ask.mp3  text: ask
+REUSE harper/at.mp3  text: at  source: phonics-test/practice-lines/items/harper-at.mp3
+NEEDED harper/ate.mp3  text: ate
+NEEDED harper/attic.mp3  text: attic
+NEEDED harper/awesome.mp3  text: awesome
+NEEDED harper/awful.mp3  text: awful
+NEEDED harper/awhile.mp3  text: awhile
+NEEDED harper/awkward.mp3  text: awkward
+NEEDED harper/awning.mp3  text: awning
+NEEDED harper/ax.mp3  text: ax
+NEEDED harper/back.mp3  text: back
+NEEDED harper/backyard.mp3  text: backyard
+NEEDED harper/bacon.mp3  text: bacon
+NEEDED harper/bag.mp3  text: bag
+NEEDED harper/ball.mp3  text: ball
+NEEDED harper/balloon.mp3  text: balloon
+NEEDED harper/bamboo.mp3  text: bamboo
+NEEDED harper/banjo.mp3  text: banjo
+NEEDED harper/bath.mp3  text: bath
+NEEDED harper/beach.mp3  text: beach
+NEEDED harper/bear.mp3  text: bear
+NEEDED harper/bed.mp3  text: bed
+NEEDED harper/bee.mp3  text: bee
+NEEDED harper/beef.mp3  text: beef
+NEEDED harper/beehive.mp3  text: beehive
+NEEDED harper/beet.mp3  text: beet
+NEEDED harper/bell.mp3  text: bell
+NEEDED harper/bench.mp3  text: bench
+NEEDED harper/best.mp3  text: best
+NEEDED harper/big.mp3  text: big
+NEEDED harper/bike.mp3  text: bike
+NEEDED harper/bird.mp3  text: bird
+NEEDED harper/bit.mp3  text: bit
+NEEDED harper/black.mp3  text: black
+NEEDED harper/block.mp3  text: block
+NEEDED harper/boat.mp3  text: boat
+NEEDED harper/bobwhite.mp3  text: bobwhite
+NEEDED harper/bone.mp3  text: bone
+REUSE harper/book.mp3  text: book  source: phonics-test/practice-lines/items/harper-book.mp3
+NEEDED harper/boom.mp3  text: boom
+NEEDED harper/boot.mp3  text: boot
+NEEDED harper/box.mp3  text: box
+NEEDED harper/bring.mp3  text: bring
+NEEDED harper/brook.mp3  text: brook
+NEEDED harper/broom.mp3  text: broom
+NEEDED harper/brown.mp3  text: brown
+NEEDED harper/brush.mp3  text: brush
+NEEDED harper/bug.mp3  text: bug
+NEEDED harper/bugle.mp3  text: bugle
+NEEDED harper/bun.mp3  text: bun
+NEEDED harper/bus.mp3  text: bus
+NEEDED harper/buzz.mp3  text: buzz
+NEEDED harper/cab.mp3  text: cab
+NEEDED harper/cabin.mp3  text: cabin
+NEEDED harper/cake.mp3  text: cake
+NEEDED harper/camp.mp3  text: camp
+NEEDED harper/can.mp3  text: can
+NEEDED harper/candy.mp3  text: candy
+NEEDED harper/canyon.mp3  text: canyon
+NEEDED harper/carrot.mp3  text: carrot
+NEEDED harper/cartwheel.mp3  text: cartwheel
+NEEDED harper/cash.mp3  text: cash
+NEEDED harper/cast.mp3  text: cast
+REUSE harper/cat.mp3  text: cat  source: oslo-try/harper/cat.mp3
+NEEDED harper/cave.mp3  text: cave
+NEEDED harper/chair.mp3  text: chair
+NEEDED harper/chat.mp3  text: chat
+NEEDED harper/check.mp3  text: check
+NEEDED harper/cheek.mp3  text: cheek
+NEEDED harper/cheer.mp3  text: cheer
+NEEDED harper/cheese.mp3  text: cheese
+NEEDED harper/cherry.mp3  text: cherry
+NEEDED harper/chess.mp3  text: chess
+NEEDED harper/chest.mp3  text: chest
+NEEDED harper/chick.mp3  text: chick
+NEEDED harper/chili-pepper.mp3  text: chili pepper
+NEEDED harper/chin.mp3  text: chin
+NEEDED harper/choose.mp3  text: choose
+NEEDED harper/chunk.mp3  text: chunk
+NEEDED harper/claw.mp3  text: claw
+NEEDED harper/cliff.mp3  text: cliff
+NEEDED harper/clock.mp3  text: clock
+NEEDED harper/cloud.mp3  text: cloud
+NEEDED harper/clouds.mp3  text: clouds
+NEEDED harper/code.mp3  text: code
+NEEDED harper/cone.mp3  text: cone
+NEEDED harper/cook.mp3  text: cook
+NEEDED harper/cookie.mp3  text: cookie
+NEEDED harper/cool.mp3  text: cool
+NEEDED harper/corn.mp3  text: corn
+NEEDED harper/count.mp3  text: count
+NEEDED harper/cow.mp3  text: cow
+NEEDED harper/crab.mp3  text: crab
+NEEDED harper/crack.mp3  text: crack
+NEEDED harper/craft.mp3  text: craft
+NEEDED harper/crane.mp3  text: crane
+NEEDED harper/crash.mp3  text: crash
+NEEDED harper/crate.mp3  text: crate
+NEEDED harper/crawl.mp3  text: crawl
+NEEDED harper/creek.mp3  text: creek
+NEEDED harper/crowd.mp3  text: crowd
+NEEDED harper/crown.mp3  text: crown
+NEEDED harper/crush.mp3  text: crush
+NEEDED harper/cry.mp3  text: cry
+NEEDED harper/cube.mp3  text: cube
+NEEDED harper/cup.mp3  text: cup
+NEEDED harper/cut.mp3  text: cut
+NEEDED harper/cute.mp3  text: cute
+NEEDED harper/dad.mp3  text: dad
+NEEDED harper/damp.mp3  text: damp
+NEEDED harper/dash.mp3  text: dash
+NEEDED harper/date.mp3  text: date
+NEEDED harper/dates.mp3  text: dates
+NEEDED harper/dawn.mp3  text: dawn
+NEEDED harper/deck.mp3  text: deck
+NEEDED harper/deer.mp3  text: deer
+NEEDED harper/den.mp3  text: den
+NEEDED harper/desert.mp3  text: desert
+NEEDED harper/desk.mp3  text: desk
+NEEDED harper/dice.mp3  text: dice
+NEEDED harper/did.mp3  text: did
+NEEDED harper/dig.mp3  text: dig
+NEEDED harper/dish.mp3  text: dish
+NEEDED harper/disk.mp3  text: disk
+NEEDED harper/doctor.mp3  text: doctor
+REUSE harper/dog.mp3  text: dog  source: oslo-try/harper/dog.mp3
+NEEDED harper/doll.mp3  text: doll
+NEEDED harper/dollhouse.mp3  text: dollhouse
+NEEDED harper/door.mp3  text: door
+REUSE harper/dot.mp3  text: dot  source: oslo-try/harper/dot.mp3
+NEEDED harper/draft.mp3  text: draft
+NEEDED harper/drag.mp3  text: drag
+NEEDED harper/draw.mp3  text: draw
+NEEDED harper/drink.mp3  text: drink
+NEEDED harper/drip.mp3  text: drip
+NEEDED harper/drive.mp3  text: drive
+NEEDED harper/drop.mp3  text: drop
+NEEDED harper/drum.mp3  text: drum
+NEEDED harper/dry.mp3  text: dry
+NEEDED harper/duck.mp3  text: duck
+NEEDED harper/duke.mp3  text: duke
+NEEDED harper/dust.mp3  text: dust
+NEEDED harper/egg.mp3  text: egg
+NEEDED harper/elbow.mp3  text: elbow
+NEEDED harper/elephant.mp3  text: elephant
+NEEDED harper/end.mp3  text: end
+NEEDED harper/engine.mp3  text: engine
+NEEDED harper/enjoy.mp3  text: enjoy
+NEEDED harper/equal.mp3  text: equal
+NEEDED harper/ever.mp3  text: ever
+NEEDED harper/exam.mp3  text: exam
+NEEDED harper/exit.mp3  text: exit
+NEEDED harper/extra.mp3  text: extra
+NEEDED harper/eyebrow.mp3  text: eyebrow
+NEEDED harper/face.mp3  text: face
+NEEDED harper/fact.mp3  text: fact
+NEEDED harper/fad.mp3  text: fad
+NEEDED harper/fake.mp3  text: fake
+NEEDED harper/fall.mp3  text: fall
+NEEDED harper/fan.mp3  text: fan
+NEEDED harper/fast.mp3  text: fast
+REUSE harper/fat.mp3  text: fat  source: phonics-test/practice-lines/items/harper-fat.mp3
+NEEDED harper/fate.mp3  text: fate
+NEEDED harper/fawn.mp3  text: fawn
+NEEDED harper/feather.mp3  text: feather
+NEEDED harper/fed.mp3  text: fed
+NEEDED harper/feed.mp3  text: feed
+NEEDED harper/feet.mp3  text: feet
+NEEDED harper/fell.mp3  text: fell
+NEEDED harper/felt.mp3  text: felt
+NEEDED harper/fifth.mp3  text: fifth
+NEEDED harper/fig.mp3  text: fig
+NEEDED harper/fill.mp3  text: fill
+NEEDED harper/fine.mp3  text: fine
+NEEDED harper/finger.mp3  text: finger
+NEEDED harper/fire.mp3  text: fire
+REUSE harper/fish.mp3  text: fish  source: oslo-try/harper/fish.mp3
+NEEDED harper/fishhook.mp3  text: fishhook
+NEEDED harper/fist.mp3  text: fist
+NEEDED harper/fit.mp3  text: fit
+NEEDED harper/five.mp3  text: five
+NEEDED harper/fix.mp3  text: fix
+NEEDED harper/fizz.mp3  text: fizz
+NEEDED harper/flag.mp3  text: flag
+NEEDED harper/flat.mp3  text: flat
+NEEDED harper/flute.mp3  text: flute
+NEEDED harper/fly.mp3  text: fly
+NEEDED harper/food.mp3  text: food
+REUSE harper/foot.mp3  text: foot  source: oslo-try/harper/foot.mp3
+NEEDED harper/fork.mp3  text: fork
+NEEDED harper/fountain.mp3  text: fountain
+NEEDED harper/fox.mp3  text: fox
+NEEDED harper/frank.mp3  text: frank
+NEEDED harper/free.mp3  text: free
+NEEDED harper/freeze.mp3  text: freeze
+NEEDED harper/fresh.mp3  text: fresh
+NEEDED harper/frog.mp3  text: frog
+NEEDED harper/fun.mp3  text: fun
+NEEDED harper/funny.mp3  text: funny
+NEEDED harper/fuse.mp3  text: fuse
+NEEDED harper/fuzz.mp3  text: fuzz
+NEEDED harper/gas.mp3  text: gas
+NEEDED harper/gate.mp3  text: gate
+NEEDED harper/gave.mp3  text: gave
+NEEDED harper/gaze.mp3  text: gaze
+NEEDED harper/get.mp3  text: get
+NEEDED harper/gift.mp3  text: gift
+NEEDED harper/glove.mp3  text: glove
+NEEDED harper/goat.mp3  text: goat
+NEEDED harper/gold.mp3  text: gold
+NEEDED harper/gong.mp3  text: gong
+REUSE harper/good.mp3  text: good  source: phonics-test/practice-lines/items/harper-good.mp3
+NEEDED harper/goose.mp3  text: goose
+NEEDED harper/got.mp3  text: got
+NEEDED harper/grab.mp3  text: grab
+NEEDED harper/grass.mp3  text: grass
+NEEDED harper/green.mp3  text: green
+NEEDED harper/grin.mp3  text: grin
+NEEDED harper/growl.mp3  text: growl
+NEEDED harper/guitar.mp3  text: guitar
+NEEDED harper/hack.mp3  text: hack
+NEEDED harper/had.mp3  text: had
+NEEDED harper/ham.mp3  text: ham
+NEEDED harper/hand.mp3  text: hand
+NEEDED harper/hang.mp3  text: hang
+NEEDED harper/happy.mp3  text: happy
+NEEDED harper/hash.mp3  text: hash
+REUSE harper/hat.mp3  text: hat  source: oslo-try/harper/hat.mp3
+NEEDED harper/hate.mp3  text: hate
+NEEDED harper/hawk.mp3  text: hawk
+NEEDED harper/he.mp3  text: he
+NEEDED harper/held.mp3  text: held
+NEEDED harper/help.mp3  text: help
+NEEDED harper/hen.mp3  text: hen
+NEEDED harper/hens.mp3  text: hens
+NEEDED harper/hid.mp3  text: hid
+NEEDED harper/hide.mp3  text: hide
+NEEDED harper/hill.mp3  text: hill
+NEEDED harper/hit.mp3  text: hit
+NEEDED harper/hive.mp3  text: hive
+NEEDED harper/hog.mp3  text: hog
+NEEDED harper/homework.mp3  text: homework
+NEEDED harper/hood.mp3  text: hood
+NEEDED harper/hook.mp3  text: hook
+NEEDED harper/hoop.mp3  text: hoop
+NEEDED harper/hope.mp3  text: hope
+NEEDED harper/horse.mp3  text: horse
+REUSE harper/hot.mp3  text: hot  source: oslo-try/harper/hot.mp3
+NEEDED harper/house.mp3  text: house
+NEEDED harper/how.mp3  text: how
+NEEDED harper/howl.mp3  text: howl
+NEEDED harper/hug.mp3  text: hug
+NEEDED harper/hum.mp3  text: hum
+NEEDED harper/hut.mp3  text: hut
+NEEDED harper/ice.mp3  text: ice
+NEEDED harper/icicle.mp3  text: icicle
+NEEDED harper/if.mp3  text: if
+NEEDED harper/igloo.mp3  text: igloo
+NEEDED harper/in.mp3  text: in
+NEEDED harper/inch.mp3  text: inch
+NEEDED harper/infant.mp3  text: infant
+NEEDED harper/ink.mp3  text: ink
+NEEDED harper/inn.mp3  text: inn
+NEEDED harper/insect.mp3  text: insect
+NEEDED harper/iron.mp3  text: iron
+NEEDED harper/is.mp3  text: is
+NEEDED harper/it.mp3  text: it
+NEEDED harper/its.mp3  text: its
+NEEDED harper/ivy.mp3  text: ivy
+NEEDED harper/jack.mp3  text: jack
+NEEDED harper/jacket.mp3  text: jacket
+NEEDED harper/jam.mp3  text: jam
+NEEDED harper/jar.mp3  text: jar
+NEEDED harper/jaw.mp3  text: jaw
+NEEDED harper/jazz.mp3  text: jazz
+NEEDED harper/jellyfish.mp3  text: jellyfish
+NEEDED harper/jet.mp3  text: jet
+NEEDED harper/job.mp3  text: job
+NEEDED harper/joke.mp3  text: joke
+NEEDED harper/jokes.mp3  text: jokes
+REUSE harper/jot.mp3  text: jot  source: oslo-try/harper/jot.mp3
+NEEDED harper/juice.mp3  text: juice
+NEEDED harper/jump.mp3  text: jump
+NEEDED harper/just.mp3  text: just
+NEEDED harper/kangaroo.mp3  text: kangaroo
+NEEDED harper/kayak.mp3  text: kayak
+NEEDED harper/keen.mp3  text: keen
+NEEDED harper/kettle.mp3  text: kettle
+NEEDED harper/key.mp3  text: key
+NEEDED harper/keyhole.mp3  text: keyhole
+NEEDED harper/kick.mp3  text: kick
+NEEDED harper/kid.mp3  text: kid
+NEEDED harper/kimchi.mp3  text: kimchi
+NEEDED harper/kin.mp3  text: kin
+NEEDED harper/king.mp3  text: king
+NEEDED harper/kiss.mp3  text: kiss
+NEEDED harper/kit.mp3  text: kit
+NEEDED harper/kite.mp3  text: kite
+NEEDED harper/kites.mp3  text: kites
+NEEDED harper/kiwi.mp3  text: kiwi
+NEEDED harper/ladder.mp3  text: ladder
+NEEDED harper/lake.mp3  text: lake
+NEEDED harper/lamp.mp3  text: lamp
+NEEDED harper/land.mp3  text: land
+NEEDED harper/last.mp3  text: last
+NEEDED harper/lawn.mp3  text: lawn
+NEEDED harper/lazy.mp3  text: lazy
+REUSE harper/leaf.mp3  text: leaf  source: oslo-try/harper/leaf.mp3
+NEEDED harper/left.mp3  text: left
+NEEDED harper/lemon.mp3  text: lemon
+NEEDED harper/let.mp3  text: let
+REUSE harper/letter-b.mp3  text: the letter B  source: phonics-test/practice-lines/items/harper-letter-b.mp3
+REUSE harper/letter-d.mp3  text: the letter D  source: oslo-try/harper/the-letter-d.mp3
+REUSE harper/letter-g.mp3  text: the letter G  source: phonics-test/practice-lines/items/harper-letter-g.mp3
+REUSE harper/letter-j.mp3  text: the letter J  source: oslo-try/harper/the-letter-j.mp3
+NEEDED harper/letter-q.mp3  text: the letter Q
+REUSE harper/letter-w.mp3  text: the letter W  source: phonics-test/practice-lines/items/harper-letter-w.mp3
+NEEDED harper/letter-y.mp3  text: the letter Y
+NEEDED harper/like.mp3  text: like
+NEEDED harper/line.mp3  text: line
+NEEDED harper/lips.mp3  text: lips
+NEEDED harper/liquid.mp3  text: liquid
+NEEDED harper/list.mp3  text: list
+NEEDED harper/log.mp3  text: log
+NEEDED harper/long.mp3  text: long
+REUSE harper/look.mp3  text: look  source: phonics-test/practice-lines/items/harper-look.mp3
+NEEDED harper/loop.mp3  text: loop
+NEEDED harper/lot.mp3  text: lot
+NEEDED harper/loud.mp3  text: loud
+NEEDED harper/luck.mp3  text: luck
+NEEDED harper/lunch.mp3  text: lunch
+NEEDED harper/made.mp3  text: made
+NEEDED harper/man.mp3  text: man
+NEEDED harper/mango.mp3  text: mango
+NEEDED harper/map.mp3  text: map
+NEEDED harper/maze.mp3  text: maze
+NEEDED harper/meow.mp3  text: meow
+NEEDED harper/milk.mp3  text: milk
+NEEDED harper/mitten.mp3  text: mitten
+NEEDED harper/mix.mp3  text: mix
+NEEDED harper/mom.mp3  text: mom
+NEEDED harper/moon.mp3  text: moon
+NEEDED harper/mop.mp3  text: mop
+NEEDED harper/moth.mp3  text: moth
+NEEDED harper/mouse.mp3  text: mouse
+NEEDED harper/much.mp3  text: much
+NEEDED harper/mud.mp3  text: mud
+NEEDED harper/mule.mp3  text: mule
+NEEDED harper/music.mp3  text: music
+NEEDED harper/must.mp3  text: must
+NEEDED harper/my.mp3  text: my
+NEEDED harper/neck.mp3  text: neck
+NEEDED harper/need.mp3  text: need
+NEEDED harper/nest.mp3  text: nest
+REUSE harper/net.mp3  text: net  source: oslo-try/harper/net.mp3
+NEEDED harper/nets.mp3  text: nets
+NEEDED harper/never.mp3  text: never
+NEEDED harper/next.mp3  text: next
+NEEDED harper/nice.mp3  text: nice
+NEEDED harper/nine.mp3  text: nine
+NEEDED harper/ninja.mp3  text: ninja
+NEEDED harper/ninth.mp3  text: ninth
+REUSE harper/nod.mp3  text: nod  source: oslo-try/harper/nod.mp3
+NEEDED harper/noon.mp3  text: noon
+NEEDED harper/nose.mp3  text: nose
+REUSE harper/not.mp3  text: not  source: oslo-try/harper/not.mp3
+NEEDED harper/note.mp3  text: note
+NEEDED harper/now.mp3  text: now
+NEEDED harper/nut.mp3  text: nut
+REUSE harper/octopus.mp3  text: octopus  source: oslo-try/harper/octopus.mp3
+REUSE harper/odd.mp3  text: odd  source: oslo-try/harper/odd.mp3
+REUSE harper/off.mp3  text: off  source: oslo-try/harper/off.mp3
+NEEDED harper/ogre.mp3  text: ogre
+REUSE harper/on.mp3  text: on  source: oslo-try/harper/on.mp3
+NEEDED harper/oops.mp3  text: oops
+NEEDED harper/opal.mp3  text: opal
+NEEDED harper/open.mp3  text: open
+NEEDED harper/ostrich.mp3  text: ostrich
+REUSE harper/otter.mp3  text: otter  source: oslo-try/harper/otter.mp3
+NEEDED harper/ouch.mp3  text: ouch
+NEEDED harper/out.mp3  text: out
+NEEDED harper/outfit.mp3  text: outfit
+NEEDED harper/oval.mp3  text: oval
+NEEDED harper/over.mp3  text: over
+NEEDED harper/owl.mp3  text: owl
+REUSE harper/ox.mp3  text: ox  source: oslo-try/harper/ox.mp3
+NEEDED harper/pajamas.mp3  text: pajamas
+NEEDED harper/pan.mp3  text: pan
+NEEDED harper/papaya.mp3  text: papaya
+NEEDED harper/path.mp3  text: path
+NEEDED harper/pear.mp3  text: pear
+NEEDED harper/pen.mp3  text: pen
+NEEDED harper/penguin.mp3  text: penguin
+NEEDED harper/period.mp3  text: period
+NEEDED harper/pie.mp3  text: pie
+NEEDED harper/pig.mp3  text: pig
+NEEDED harper/pin.mp3  text: pin
+NEEDED harper/pinwheel.mp3  text: pinwheel
+NEEDED harper/plan.mp3  text: plan
+NEEDED harper/plant.mp3  text: plant
+NEEDED harper/plow.mp3  text: plow
+NEEDED harper/pool.mp3  text: pool
+NEEDED harper/pop.mp3  text: pop
+REUSE harper/pot.mp3  text: pot  source: oslo-try/harper/pot.mp3
+NEEDED harper/punch.mp3  text: punch
+NEEDED harper/pup.mp3  text: pup
+NEEDED harper/puppet.mp3  text: puppet
+NEEDED harper/puppy.mp3  text: puppy
+NEEDED harper/quack.mp3  text: quack
+NEEDED harper/quail.mp3  text: quail
+NEEDED harper/queen.mp3  text: queen
+NEEDED harper/quest.mp3  text: quest
+NEEDED harper/question-mark.mp3  text: question mark
+NEEDED harper/quick.mp3  text: quick
+NEEDED harper/quill.mp3  text: quill
+NEEDED harper/quilt.mp3  text: quilt
+NEEDED harper/quit.mp3  text: quit
+NEEDED harper/quiz.mp3  text: quiz
+NEEDED harper/quote.mp3  text: quote
+NEEDED harper/race.mp3  text: race
+NEEDED harper/raft.mp3  text: raft
+NEEDED harper/rag.mp3  text: rag
+NEEDED harper/rainbow.mp3  text: rainbow
+NEEDED harper/rake.mp3  text: rake
+NEEDED harper/ran.mp3  text: ran
+NEEDED harper/rant.mp3  text: rant
+NEEDED harper/rash.mp3  text: rash
+NEEDED harper/rat.mp3  text: rat
+NEEDED harper/red.mp3  text: red
+NEEDED harper/reef.mp3  text: reef
+NEEDED harper/refuse.mp3  text: refuse
+NEEDED harper/rent.mp3  text: rent
+NEEDED harper/rest.mp3  text: rest
+NEEDED harper/rice.mp3  text: rice
+NEEDED harper/rich.mp3  text: rich
+NEEDED harper/rid.mp3  text: rid
+NEEDED harper/ride.mp3  text: ride
+NEEDED harper/ring.mp3  text: ring
+NEEDED harper/river.mp3  text: river
+REUSE harper/rock.mp3  text: rock  source: oslo-try/harper/rock.mp3
+NEEDED harper/rocket.mp3  text: rocket
+NEEDED harper/rode.mp3  text: rode
+NEEDED harper/roof.mp3  text: roof
+NEEDED harper/room.mp3  text: room
+NEEDED harper/rope.mp3  text: rope
+NEEDED harper/rose.mp3  text: rose
+NEEDED harper/roses.mp3  text: roses
+REUSE harper/rot.mp3  text: rot  source: oslo-try/harper/rot.mp3
+NEEDED harper/rub.mp3  text: rub
+NEEDED harper/run.mp3  text: run
+NEEDED harper/rush.mp3  text: rush
+NEEDED harper/sack.mp3  text: sack
+NEEDED harper/sad.mp3  text: sad
+NEEDED harper/safe.mp3  text: safe
+NEEDED harper/sand.mp3  text: sand
+NEEDED harper/sandwich.mp3  text: sandwich
+NEEDED harper/sang.mp3  text: sang
+NEEDED harper/sat.mp3  text: sat
+NEEDED harper/save.mp3  text: save
+NEEDED harper/saw.mp3  text: saw
+NEEDED harper/scan.mp3  text: scan
+NEEDED harper/scoop.mp3  text: scoop
+NEEDED harper/screen.mp3  text: screen
+NEEDED harper/see.mp3  text: see
+NEEDED harper/seed.mp3  text: seed
+NEEDED harper/seek.mp3  text: seek
+NEEDED harper/sell.mp3  text: sell
+NEEDED harper/sent.mp3  text: sent
+NEEDED harper/set.mp3  text: set
+NEEDED harper/seven.mp3  text: seven
+NEEDED harper/shade.mp3  text: shade
+NEEDED harper/shake.mp3  text: shake
+NEEDED harper/shed.mp3  text: shed
+NEEDED harper/sheep.mp3  text: sheep
+NEEDED harper/sheet.mp3  text: sheet
+NEEDED harper/shell.mp3  text: shell
+NEEDED harper/shin.mp3  text: shin
+NEEDED harper/shine.mp3  text: shine
+NEEDED harper/ship.mp3  text: ship
+NEEDED harper/shoe.mp3  text: shoe
+NEEDED harper/shook.mp3  text: shook
+NEEDED harper/shop.mp3  text: shop
+REUSE harper/shot.mp3  text: shot  source: oslo-try/harper/shot.mp3
+NEEDED harper/shout.mp3  text: shout
+NEEDED harper/shut.mp3  text: shut
+NEEDED harper/sick.mp3  text: sick
+NEEDED harper/side.mp3  text: side
+NEEDED harper/sidewalk.mp3  text: sidewalk
+NEEDED harper/sift.mp3  text: sift
+NEEDED harper/sing.mp3  text: sing
+NEEDED harper/singer.mp3  text: singer
+NEEDED harper/sink.mp3  text: sink
+NEEDED harper/sip.mp3  text: sip
+NEEDED harper/sit.mp3  text: sit
+NEEDED harper/six.mp3  text: six
+NEEDED harper/size.mp3  text: size
+NEEDED harper/skate.mp3  text: skate
+NEEDED harper/skid.mp3  text: skid
+NEEDED harper/skin.mp3  text: skin
+NEEDED harper/skit.mp3  text: skit
+NEEDED harper/sky.mp3  text: sky
+NEEDED harper/sled.mp3  text: sled
+NEEDED harper/sleep.mp3  text: sleep
+NEEDED harper/sleeve.mp3  text: sleeve
+NEEDED harper/slid.mp3  text: slid
+NEEDED harper/smell.mp3  text: smell
+NEEDED harper/smile.mp3  text: smile
+NEEDED harper/smoke.mp3  text: smoke
+NEEDED harper/smooth.mp3  text: smooth
+NEEDED harper/snack.mp3  text: snack
+NEEDED harper/snake.mp3  text: snake
+NEEDED harper/snap.mp3  text: snap
+NEEDED harper/sneeze.mp3  text: sneeze
+REUSE harper/sock.mp3  text: sock  source: oslo-try/harper/sock.mp3
+NEEDED harper/song.mp3  text: song
+NEEDED harper/soon.mp3  text: soon
+NEEDED harper/soot.mp3  text: soot
+REUSE harper/space.mp3  text: space  source: oslo-try/harper/space.mp3
+NEEDED harper/spin.mp3  text: spin
+NEEDED harper/splash.mp3  text: splash
+NEEDED harper/spoon.mp3  text: spoon
+NEEDED harper/spot.mp3  text: spot
+NEEDED harper/spring.mp3  text: spring
+NEEDED harper/spun.mp3  text: spun
+NEEDED harper/squid.mp3  text: squid
+NEEDED harper/squirrel.mp3  text: squirrel
+NEEDED harper/stack.mp3  text: stack
+NEEDED harper/staff.mp3  text: staff
+NEEDED harper/stake.mp3  text: stake
+NEEDED harper/stamp.mp3  text: stamp
+NEEDED harper/stand.mp3  text: stand
+NEEDED harper/star.mp3  text: star
+NEEDED harper/state.mp3  text: state
+NEEDED harper/stem.mp3  text: stem
+NEEDED harper/step.mp3  text: step
+NEEDED harper/stick.mp3  text: stick
+NEEDED harper/stiff.mp3  text: stiff
+NEEDED harper/still.mp3  text: still
+NEEDED harper/stone.mp3  text: stone
+NEEDED harper/stood.mp3  text: stood
+NEEDED harper/stop.mp3  text: stop
+NEEDED harper/strand.mp3  text: strand
+NEEDED harper/straw.mp3  text: straw
+NEEDED harper/strike.mp3  text: strike
+NEEDED harper/string.mp3  text: string
+NEEDED harper/strong.mp3  text: strong
+NEEDED harper/stuck.mp3  text: stuck
+NEEDED harper/such.mp3  text: such
+NEEDED harper/sum.mp3  text: sum
+REUSE harper/sun.mp3  text: sun  source: oslo-try/harper/sun.mp3
+NEEDED harper/sunny.mp3  text: sunny
+NEEDED harper/swam.mp3  text: swam
+NEEDED harper/sweep.mp3  text: sweep
+NEEDED harper/sweet.mp3  text: sweet
+NEEDED harper/swell.mp3  text: swell
+NEEDED harper/swift.mp3  text: swift
+NEEDED harper/swim.mp3  text: swim
+NEEDED harper/swing.mp3  text: swing
+NEEDED harper/tack.mp3  text: tack
+NEEDED harper/taco.mp3  text: taco
+NEEDED harper/tad.mp3  text: tad
+NEEDED harper/tag.mp3  text: tag
+NEEDED harper/take.mp3  text: take
+NEEDED harper/task.mp3  text: task
+REUSE harper/tat.mp3  text: tat  source: phonics-test/practice-lines/items/harper-tat.mp3
+NEEDED harper/tax.mp3  text: tax
+NEEDED harper/taxi.mp3  text: taxi
+NEEDED harper/tea.mp3  text: tea
+NEEDED harper/teeth.mp3  text: teeth
+NEEDED harper/tell.mp3  text: tell
+NEEDED harper/ten.mp3  text: ten
+NEEDED harper/tent.mp3  text: tent
+NEEDED harper/test.mp3  text: test
+NEEDED harper/text.mp3  text: text
+NEEDED harper/that.mp3  text: that
+NEEDED harper/the.mp3  text: the
+NEEDED harper/then.mp3  text: then
+NEEDED harper/thick.mp3  text: thick
+NEEDED harper/thimble.mp3  text: thimble
+NEEDED harper/thin.mp3  text: thin
+NEEDED harper/this.mp3  text: this
+NEEDED harper/those.mp3  text: those
+NEEDED harper/three.mp3  text: three
+NEEDED harper/thumb.mp3  text: thumb
+NEEDED harper/thunder.mp3  text: thunder
+NEEDED harper/tic.mp3  text: tic
+NEEDED harper/tick.mp3  text: tick
+NEEDED harper/ticked.mp3  text: ticked
+NEEDED harper/tide.mp3  text: tide
+NEEDED harper/tie.mp3  text: tie
+NEEDED harper/tin.mp3  text: tin
+NEEDED harper/tip.mp3  text: tip
+NEEDED harper/tomato.mp3  text: tomato
+NEEDED harper/tone.mp3  text: tone
+NEEDED harper/too.mp3  text: too
+NEEDED harper/took.mp3  text: took
+NEEDED harper/tool.mp3  text: tool
+NEEDED harper/tooth.mp3  text: tooth
+NEEDED harper/top.mp3  text: top
+NEEDED harper/town.mp3  text: town
+NEEDED harper/trace.mp3  text: trace
+NEEDED harper/track.mp3  text: track
+NEEDED harper/trade.mp3  text: trade
+NEEDED harper/trap.mp3  text: trap
+NEEDED harper/trash.mp3  text: trash
+NEEDED harper/tree.mp3  text: tree
+NEEDED harper/trees.mp3  text: trees
+NEEDED harper/trick.mp3  text: trick
+NEEDED harper/trip.mp3  text: trip
+NEEDED harper/truck.mp3  text: truck
+NEEDED harper/trust.mp3  text: trust
+NEEDED harper/try.mp3  text: try
+NEEDED harper/tub.mp3  text: tub
+NEEDED harper/tune.mp3  text: tune
+NEEDED harper/turtle.mp3  text: turtle
+NEEDED harper/twig.mp3  text: twig
+NEEDED harper/twin.mp3  text: twin
+NEEDED harper/twine.mp3  text: twine
+NEEDED harper/twist.mp3  text: twist
+NEEDED harper/ukulele.mp3  text: ukulele
+NEEDED harper/umbrella.mp3  text: umbrella
+NEEDED harper/umpire.mp3  text: umpire
+NEEDED harper/uncle.mp3  text: uncle
+NEEDED harper/unicorn.mp3  text: unicorn
+NEEDED harper/uniform.mp3  text: uniform
+NEEDED harper/unit.mp3  text: unit
+NEEDED harper/up.mp3  text: up
+NEEDED harper/upset.mp3  text: upset
+NEEDED harper/us.mp3  text: us
+NEEDED harper/use.mp3  text: use
+NEEDED harper/van.mp3  text: van
+NEEDED harper/vans.mp3  text: vans
+NEEDED harper/vase.mp3  text: vase
+NEEDED harper/vest.mp3  text: vest
+NEEDED harper/vests.mp3  text: vests
+NEEDED harper/vet.mp3  text: vet
+NEEDED harper/vine.mp3  text: vine
+NEEDED harper/vines.mp3  text: vines
+NEEDED harper/violin.mp3  text: violin
+NEEDED harper/visit.mp3  text: visit
+NEEDED harper/vivid.mp3  text: vivid
+NEEDED harper/vote.mp3  text: vote
+NEEDED harper/wagon.mp3  text: wagon
+NEEDED harper/watermelon.mp3  text: watermelon
+NEEDED harper/wave.mp3  text: wave
+NEEDED harper/wax.mp3  text: wax
+NEEDED harper/web.mp3  text: web
+NEEDED harper/well.mp3  text: well
+NEEDED harper/went.mp3  text: went
+NEEDED harper/west.mp3  text: west
+NEEDED harper/whack.mp3  text: whack
+NEEDED harper/whale.mp3  text: whale
+NEEDED harper/wheat.mp3  text: wheat
+NEEDED harper/wheel.mp3  text: wheel
+NEEDED harper/when.mp3  text: when
+NEEDED harper/which.mp3  text: which
+NEEDED harper/while.mp3  text: while
+NEEDED harper/whip.mp3  text: whip
+NEEDED harper/whisk.mp3  text: whisk
+NEEDED harper/white.mp3  text: white
+NEEDED harper/wig.mp3  text: wig
+NEEDED harper/will.mp3  text: will
+NEEDED harper/win.mp3  text: win
+NEEDED harper/wind.mp3  text: wind
+NEEDED harper/window.mp3  text: window
+NEEDED harper/wing.mp3  text: wing
+NEEDED harper/wish.mp3  text: wish
+NEEDED harper/wit.mp3  text: wit
+NEEDED harper/with.mp3  text: with
+NEEDED harper/wolf.mp3  text: wolf
+REUSE harper/wood.mp3  text: wood  source: phonics-test/practice-lines/items/harper-wood.mp3
+NEEDED harper/wool.mp3  text: wool
+NEEDED harper/yak.mp3  text: yak
+NEEDED harper/yam.mp3  text: yam
+NEEDED harper/yank.mp3  text: yank
+NEEDED harper/yarn.mp3  text: yarn
+NEEDED harper/yawn.mp3  text: yawn
+NEEDED harper/yell.mp3  text: yell
+NEEDED harper/yelp.mp3  text: yelp
+NEEDED harper/yes.mp3  text: yes
+NEEDED harper/yet.mp3  text: yet
+NEEDED harper/yogurt.mp3  text: yogurt
+NEEDED harper/yolk.mp3  text: yolk
+NEEDED harper/zap.mp3  text: zap
+NEEDED harper/zebra.mp3  text: zebra
+NEEDED harper/zero.mp3  text: zero
+NEEDED harper/zip.mp3  text: zip
+NEEDED harper/zipper.mp3  text: zipper
+NEEDED harper/zone.mp3  text: zone
+NEEDED harper/zoo.mp3  text: zoo

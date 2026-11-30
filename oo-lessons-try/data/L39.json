@@ -1,0 +1,1424 @@
+{
+  "id": "L39",
+  "n": 39,
+  "kind": "lesson",
+  "place": "Bangkok, Thailand",
+  "friend": "Pong",
+  "sound": "ng",
+  "say": "ng as in ring",
+  "stage_slug": "L39-bangkok",
+  "allowed_letters": "abcdefghijklmnopqrstuvwyz",
+  "allowed_other": [
+    "space",
+    ".",
+    "shift",
+    "?"
+  ],
+  "father_line": "For ng, type N then G.",
+  "meet_letters": [
+    "n",
+    "g"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            }
+          ],
+          "display": "ng",
+          "keys": [
+            "n",
+            "g"
+          ],
+          "spoken": [
+            "[ng]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            }
+          ],
+          "display": "ng ng ng ␣ ng",
+          "keys": [
+            "n",
+            "g",
+            "n",
+            "g",
+            "n",
+            "g",
+            " ",
+            "n",
+            "g"
+          ],
+          "spoken": [
+            "[ng]",
+            "[ng]",
+            "[ng]",
+            "space",
+            "[ng]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            }
+          ],
+          "display": "ng ␣ ng ␣ ng ␣ ng",
+          "keys": [
+            "n",
+            "g",
+            " ",
+            "n",
+            "g",
+            " ",
+            "n",
+            "g",
+            " ",
+            "n",
+            "g"
+          ],
+          "spoken": [
+            "[ng]",
+            "space",
+            "[ng]",
+            "space",
+            "[ng]",
+            "space",
+            "[ng]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            }
+          ],
+          "display": "ng ng ␣ ng ng ␣ ng",
+          "keys": [
+            "n",
+            "g",
+            "n",
+            "g",
+            " ",
+            "n",
+            "g",
+            "n",
+            "g",
+            " ",
+            "n",
+            "g"
+          ],
+          "spoken": [
+            "[ng]",
+            "[ng]",
+            "space",
+            "[ng]",
+            "[ng]",
+            "space",
+            "[ng]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            }
+          ],
+          "display": "ng ␣ ␣ ng ␣ ng ng",
+          "keys": [
+            "n",
+            "g",
+            " ",
+            " ",
+            "n",
+            "g",
+            " ",
+            "n",
+            "g",
+            "n",
+            "g"
+          ],
+          "spoken": [
+            "[ng]",
+            "space",
+            "space",
+            "[ng]",
+            "space",
+            "[ng]",
+            "[ng]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "king",
+              "say": "king",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sang",
+              "say": "sang",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "long",
+              "say": "long",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "song",
+              "say": "song",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "ng ␣ the ␣ king ␣ sang ␣ the ␣ long ␣ song .",
+          "keys": [
+            "n",
+            "g",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "n",
+            "g",
+            " ",
+            "s",
+            "a",
+            "n",
+            "g",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "l",
+            "o",
+            "n",
+            "g",
+            " ",
+            "s",
+            "o",
+            "n",
+            "g",
+            "."
+          ],
+          "spoken": [
+            "[ng]",
+            "space",
+            "the",
+            "space",
+            "king",
+            "space",
+            "sang",
+            "space",
+            "the",
+            "space",
+            "long",
+            "space",
+            "song",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Bring",
+              "say": "bring",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "string",
+              "say": "string",
+              "pairs": [
+                {
+                  "at": 4,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "swing",
+              "say": "swing",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sing",
+              "say": "sing",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ng",
+              "n": 1,
+              "say": "[ng]",
+              "phon": "sounds/39-ng.mp3"
+            }
+          ],
+          "display": "Bring ␣ the ␣ string . ␣ swing ␣ and ␣ sing ␣ ng",
+          "keys": [
+            "Shift",
+            "b",
+            "r",
+            "i",
+            "n",
+            "g",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "t",
+            "r",
+            "i",
+            "n",
+            "g",
+            ".",
+            " ",
+            "s",
+            "w",
+            "i",
+            "n",
+            "g",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "s",
+            "i",
+            "n",
+            "g",
+            " ",
+            "n",
+            "g"
+          ],
+          "spoken": [
+            "bring",
+            "space",
+            "the",
+            "space",
+            "string",
+            "period",
+            "space",
+            "swing",
+            "space",
+            "and",
+            "space",
+            "sing",
+            "space",
+            "[ng]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "The",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "strong",
+              "say": "strong",
+              "pairs": [
+                {
+                  "at": 4,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ring",
+              "say": "ring",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "on",
+              "say": "on"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "gong",
+              "say": "gong",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "The ␣ strong ␣ ring ␣ is ␣ on ␣ the ␣ gong .",
+          "keys": [
+            "Shift",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "t",
+            "r",
+            "o",
+            "n",
+            "g",
+            " ",
+            "r",
+            "i",
+            "n",
+            "g",
+            " ",
+            "i",
+            "s",
+            " ",
+            "o",
+            "n",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "g",
+            "o",
+            "n",
+            "g",
+            "."
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "strong",
+            "space",
+            "ring",
+            "space",
+            "is",
+            "space",
+            "on",
+            "space",
+            "the",
+            "space",
+            "gong",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "The",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "wing",
+              "say": "wing",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "spring",
+              "say": "spring",
+              "pairs": [
+                {
+                  "at": 4,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hang",
+              "say": "hang",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            }
+          ],
+          "display": "The ␣ wing ␣ and ␣ the ␣ spring . ␣ hang ␣ it",
+          "keys": [
+            "Shift",
+            "t",
+            "h",
+            "e",
+            " ",
+            "w",
+            "i",
+            "n",
+            "g",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "p",
+            "r",
+            "i",
+            "n",
+            "g",
+            ".",
+            " ",
+            "h",
+            "a",
+            "n",
+            "g",
+            " ",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "wing",
+            "space",
+            "and",
+            "space",
+            "the",
+            "space",
+            "spring",
+            "period",
+            "space",
+            "hang",
+            "space",
+            "it"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "king",
+              "say": "king",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bring",
+              "say": "bring",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "string",
+              "say": "string",
+              "pairs": [
+                {
+                  "at": 4,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "question",
+              "say": "question mark"
+            }
+          ],
+          "display": "Can ␣ the ␣ king ␣ bring ␣ the ␣ string ?",
+          "keys": [
+            "Shift",
+            "c",
+            "a",
+            "n",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "n",
+            "g",
+            " ",
+            "b",
+            "r",
+            "i",
+            "n",
+            "g",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "t",
+            "r",
+            "i",
+            "n",
+            "g",
+            "?"
+          ],
+          "spoken": [
+            "can",
+            "space",
+            "the",
+            "space",
+            "king",
+            "space",
+            "bring",
+            "space",
+            "the",
+            "space",
+            "string",
+            "question mark"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "ng",
+      "sound": "ng",
+      "accept": [
+        "ng"
+      ],
+      "pictures": [
+        {
+          "word": "finger",
+          "answer": "ng",
+          "file": "pictures/finger.webp",
+          "placeholder": true,
+          "say": "finger"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "singer",
+          "answer": "ng",
+          "file": "pictures/singer.webp",
+          "placeholder": true,
+          "say": "singer"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "penguin",
+          "answer": "ng",
+          "file": "pictures/penguin.webp",
+          "placeholder": true,
+          "say": "penguin"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "mango",
+          "answer": "ng",
+          "file": "pictures/mango.webp",
+          "placeholder": true,
+          "say": "mango"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ng",
+      "sound": "ng",
+      "accept": [
+        "ng"
+      ],
+      "pictures": [
+        {
+          "word": "ring",
+          "answer": "ng",
+          "file": "operation-override/assets/objects/L13-ring.webp",
+          "placeholder": false,
+          "say": "ring"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "king",
+          "answer": "ng",
+          "file": "operation-override/assets/objects/L39-king.webp",
+          "placeholder": false,
+          "say": "king"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "wing",
+          "answer": "ng",
+          "file": "operation-override/assets/objects/L39-wing.webp",
+          "placeholder": false,
+          "say": "wing"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "gong",
+          "answer": "ng",
+          "file": "operation-override/assets/objects/L39-gong.webp",
+          "placeholder": false,
+          "say": "gong"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "The",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "king",
+              "say": "king",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sang",
+              "say": "sang",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "The ␣ king ␣ sang .",
+          "keys": [
+            "Shift",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "n",
+            "g",
+            " ",
+            "s",
+            "a",
+            "n",
+            "g",
+            "."
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "king",
+            "space",
+            "sang",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Bring",
+              "say": "bring",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "string",
+              "say": "string",
+              "pairs": [
+                {
+                  "at": 4,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "Bring ␣ the ␣ string .",
+          "keys": [
+            "Shift",
+            "b",
+            "r",
+            "i",
+            "n",
+            "g",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "t",
+            "r",
+            "i",
+            "n",
+            "g",
+            "."
+          ],
+          "spoken": [
+            "bring",
+            "space",
+            "the",
+            "space",
+            "string",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "Can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "he",
+              "say": "he"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sing",
+              "say": "sing",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "question",
+              "say": "question mark"
+            }
+          ],
+          "display": "Can ␣ he ␣ sing ?",
+          "keys": [
+            "Shift",
+            "c",
+            "a",
+            "n",
+            " ",
+            "h",
+            "e",
+            " ",
+            "s",
+            "i",
+            "n",
+            "g",
+            "?"
+          ],
+          "spoken": [
+            "can",
+            "space",
+            "he",
+            "space",
+            "sing",
+            "question mark"
+          ]
+        }
+      ]
+    }
+  ]
+}

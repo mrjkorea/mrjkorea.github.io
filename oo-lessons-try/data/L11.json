@@ -1,0 +1,1157 @@
+{
+  "id": "L11",
+  "n": 11,
+  "kind": "lesson",
+  "place": "Dubai, United Arab Emirates",
+  "friend": "Dana",
+  "sound": "d",
+  "say": "/d/ as in drum",
+  "stage_slug": "L11-dubai",
+  "allowed_letters": "acdfhijkst",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the D key, use your left middle finger.",
+  "meet_letters": [
+    "d"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            }
+          ],
+          "display": "d",
+          "keys": [
+            "d"
+          ],
+          "spoken": [
+            "the letter D"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 3,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            }
+          ],
+          "display": "ddd ␣ d",
+          "keys": [
+            "d",
+            "d",
+            "d",
+            " ",
+            "d"
+          ],
+          "spoken": [
+            "the letter D",
+            "the letter D",
+            "the letter D",
+            "space",
+            "the letter D"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            }
+          ],
+          "display": "d ␣ d ␣ d ␣ d",
+          "keys": [
+            "d",
+            " ",
+            "d",
+            " ",
+            "d",
+            " ",
+            "d"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "the letter D",
+            "space",
+            "the letter D",
+            "space",
+            "the letter D"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 2,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 2,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            }
+          ],
+          "display": "dd ␣ dd ␣ d",
+          "keys": [
+            "d",
+            "d",
+            " ",
+            "d",
+            "d",
+            " ",
+            "d"
+          ],
+          "spoken": [
+            "the letter D",
+            "the letter D",
+            "space",
+            "the letter D",
+            "the letter D",
+            "space",
+            "the letter D"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 3,
+              "say": "the letter D",
+              "id": "letter-d"
+            }
+          ],
+          "display": "d ␣ ␣ d ␣ ddd",
+          "keys": [
+            "d",
+            " ",
+            " ",
+            "d",
+            " ",
+            "d",
+            "d",
+            "d"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "space",
+            "the letter D",
+            "space",
+            "the letter D",
+            "the letter D",
+            "the letter D"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dad",
+              "say": "dad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "did",
+              "say": "did"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sad",
+              "say": "sad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "had",
+              "say": "had"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kid",
+              "say": "kid"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "disk",
+              "say": "disk"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            }
+          ],
+          "display": "d ␣ dad ␣ did ␣ sad ␣ had ␣ kid ␣ disk ␣ stick",
+          "keys": [
+            "d",
+            " ",
+            "d",
+            "a",
+            "d",
+            " ",
+            "d",
+            "i",
+            "d",
+            " ",
+            "s",
+            "a",
+            "d",
+            " ",
+            "h",
+            "a",
+            "d",
+            " ",
+            "k",
+            "i",
+            "d",
+            " ",
+            "d",
+            "i",
+            "s",
+            "k",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "dad",
+            "space",
+            "did",
+            "space",
+            "sad",
+            "space",
+            "had",
+            "space",
+            "kid",
+            "space",
+            "disk",
+            "space",
+            "stick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "add",
+              "say": "add"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tad",
+              "say": "tad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fad",
+              "say": "fad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hid",
+              "say": "hid"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "skid",
+              "say": "skid"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kick",
+              "say": "kick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ask",
+              "say": "ask"
+            }
+          ],
+          "display": "d ␣ add ␣ tad ␣ fad ␣ hid ␣ skid ␣ kick ␣ ask",
+          "keys": [
+            "d",
+            " ",
+            "a",
+            "d",
+            "d",
+            " ",
+            "t",
+            "a",
+            "d",
+            " ",
+            "f",
+            "a",
+            "d",
+            " ",
+            "h",
+            "i",
+            "d",
+            " ",
+            "s",
+            "k",
+            "i",
+            "d",
+            " ",
+            "k",
+            "i",
+            "c",
+            "k",
+            " ",
+            "a",
+            "s",
+            "k"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "add",
+            "space",
+            "tad",
+            "space",
+            "fad",
+            "space",
+            "hid",
+            "space",
+            "skid",
+            "space",
+            "kick",
+            "space",
+            "ask"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "dad",
+              "say": "dad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "did",
+              "say": "did"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "this",
+              "say": "this",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            }
+          ],
+          "display": "dad ␣ did ␣ thick ␣ that ␣ this ␣ stick ␣ d",
+          "keys": [
+            "d",
+            "a",
+            "d",
+            " ",
+            "d",
+            "i",
+            "d",
+            " ",
+            "t",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "t",
+            "h",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "i",
+            "s",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k",
+            " ",
+            "d"
+          ],
+          "spoken": [
+            "dad",
+            "space",
+            "did",
+            "space",
+            "thick",
+            "space",
+            "that",
+            "space",
+            "this",
+            "space",
+            "stick",
+            "space",
+            "the letter D"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "disk",
+              "say": "disk"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stack",
+              "say": "stack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sack",
+              "say": "sack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "had",
+              "say": "had"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sad",
+              "say": "sad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kid",
+              "say": "kid"
+            }
+          ],
+          "display": "d ␣ disk ␣ stack ␣ sack ␣ had ␣ sad ␣ kid",
+          "keys": [
+            "d",
+            " ",
+            "d",
+            "i",
+            "s",
+            "k",
+            " ",
+            "s",
+            "t",
+            "a",
+            "c",
+            "k",
+            " ",
+            "s",
+            "a",
+            "c",
+            "k",
+            " ",
+            "h",
+            "a",
+            "d",
+            " ",
+            "s",
+            "a",
+            "d",
+            " ",
+            "k",
+            "i",
+            "d"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "disk",
+            "space",
+            "stack",
+            "space",
+            "sack",
+            "space",
+            "had",
+            "space",
+            "sad",
+            "space",
+            "kid"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kick",
+              "say": "kick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dad",
+              "say": "dad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "did",
+              "say": "did"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ask",
+              "say": "ask"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            }
+          ],
+          "display": "stick ␣ kick ␣ dad ␣ did ␣ ask ␣ thick ␣ d",
+          "keys": [
+            "s",
+            "t",
+            "i",
+            "c",
+            "k",
+            " ",
+            "k",
+            "i",
+            "c",
+            "k",
+            " ",
+            "d",
+            "a",
+            "d",
+            " ",
+            "d",
+            "i",
+            "d",
+            " ",
+            "a",
+            "s",
+            "k",
+            " ",
+            "t",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "d"
+          ],
+          "spoken": [
+            "stick",
+            "space",
+            "kick",
+            "space",
+            "dad",
+            "space",
+            "did",
+            "space",
+            "ask",
+            "space",
+            "thick",
+            "space",
+            "the letter D"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "d",
+      "sound": "d",
+      "accept": [
+        "d"
+      ],
+      "pictures": [
+        {
+          "word": "door",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L11-door.webp",
+          "placeholder": false,
+          "say": "door"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "duck",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L11-duck.webp",
+          "placeholder": false,
+          "say": "duck"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "drum",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L07-drum.webp",
+          "placeholder": false,
+          "say": "drum"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "desert",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L11-desert.webp",
+          "placeholder": false,
+          "say": "desert"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "d",
+      "sound": "d",
+      "accept": [
+        "d"
+      ],
+      "pictures": [
+        {
+          "word": "bed",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L02-bed.webp",
+          "placeholder": false,
+          "say": "bed"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "hand",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L06-hand.webp",
+          "placeholder": false,
+          "say": "hand"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "bird",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L11-bird.webp",
+          "placeholder": false,
+          "say": "bird"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "cloud",
+          "answer": "d",
+          "file": "operation-override/assets/objects/L38-cloud.webp",
+          "placeholder": false,
+          "say": "cloud"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dad",
+              "say": "dad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "did",
+              "say": "did"
+            }
+          ],
+          "display": "d ␣ dad ␣ did",
+          "keys": [
+            "d",
+            " ",
+            "d",
+            "a",
+            "d",
+            " ",
+            "d",
+            "i",
+            "d"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "dad",
+            "space",
+            "did"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "sad",
+              "say": "sad"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "had",
+              "say": "had"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kid",
+              "say": "kid"
+            }
+          ],
+          "display": "sad ␣ had ␣ kid",
+          "keys": [
+            "s",
+            "a",
+            "d",
+            " ",
+            "h",
+            "a",
+            "d",
+            " ",
+            "k",
+            "i",
+            "d"
+          ],
+          "spoken": [
+            "sad",
+            "space",
+            "had",
+            "space",
+            "kid"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "disk",
+              "say": "disk"
+            }
+          ],
+          "display": "d ␣ disk",
+          "keys": [
+            "d",
+            " ",
+            "d",
+            "i",
+            "s",
+            "k"
+          ],
+          "spoken": [
+            "the letter D",
+            "space",
+            "disk"
+          ]
+        }
+      ]
+    }
+  ]
+}

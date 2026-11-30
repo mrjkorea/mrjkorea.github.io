@@ -1,0 +1,1309 @@
+{
+  "id": "L28",
+  "n": 28,
+  "kind": "lesson",
+  "place": "Berlin, Germany",
+  "friend": "Bruno",
+  "sound": "b",
+  "say": "/b/ as in ball",
+  "stage_slug": "L28-berlin",
+  "allowed_letters": "abcdefghijklmnoprstu",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the B key, use your left pointer finger.",
+  "meet_letters": [
+    "b"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            }
+          ],
+          "display": "b",
+          "keys": [
+            "b"
+          ],
+          "spoken": [
+            "the letter B"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 3,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            }
+          ],
+          "display": "bbb ␣ b",
+          "keys": [
+            "b",
+            "b",
+            "b",
+            " ",
+            "b"
+          ],
+          "spoken": [
+            "the letter B",
+            "the letter B",
+            "the letter B",
+            "space",
+            "the letter B"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            }
+          ],
+          "display": "b ␣ b ␣ b ␣ b",
+          "keys": [
+            "b",
+            " ",
+            "b",
+            " ",
+            "b",
+            " ",
+            "b"
+          ],
+          "spoken": [
+            "the letter B",
+            "space",
+            "the letter B",
+            "space",
+            "the letter B",
+            "space",
+            "the letter B"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 2,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 2,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            }
+          ],
+          "display": "bb ␣ bb ␣ b",
+          "keys": [
+            "b",
+            "b",
+            " ",
+            "b",
+            "b",
+            " ",
+            "b"
+          ],
+          "spoken": [
+            "the letter B",
+            "the letter B",
+            "space",
+            "the letter B",
+            "the letter B",
+            "space",
+            "the letter B"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 3,
+              "say": "the letter B",
+              "id": "letter-b"
+            }
+          ],
+          "display": "b ␣ ␣ b ␣ bbb",
+          "keys": [
+            "b",
+            " ",
+            " ",
+            "b",
+            " ",
+            "b",
+            "b",
+            "b"
+          ],
+          "spoken": [
+            "the letter B",
+            "space",
+            "space",
+            "the letter B",
+            "space",
+            "the letter B",
+            "the letter B",
+            "the letter B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bee",
+              "say": "bee",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bed",
+              "say": "bed"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bus",
+              "say": "bus"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bug",
+              "say": "bug"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "best",
+              "say": "best"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bath",
+              "say": "bath",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "b ␣ the ␣ bee ␣ sat . ␣ bed ␣ bus ␣ bug ␣ best ␣ bath",
+          "keys": [
+            "b",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "b",
+            "e",
+            "e",
+            " ",
+            "s",
+            "a",
+            "t",
+            ".",
+            " ",
+            "b",
+            "e",
+            "d",
+            " ",
+            "b",
+            "u",
+            "s",
+            " ",
+            "b",
+            "u",
+            "g",
+            " ",
+            "b",
+            "e",
+            "s",
+            "t",
+            " ",
+            "b",
+            "a",
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "the letter B",
+            "space",
+            "the",
+            "space",
+            "bee",
+            "space",
+            "sat",
+            "period",
+            "space",
+            "bed",
+            "space",
+            "bus",
+            "space",
+            "bug",
+            "space",
+            "best",
+            "space",
+            "bath"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "grab",
+              "say": "grab"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "crab",
+              "say": "crab"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cube",
+              "say": "cube"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bone",
+              "say": "bone"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bike",
+              "say": "bike"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bell",
+              "say": "bell"
+            }
+          ],
+          "display": "b ␣ grab ␣ the ␣ crab . ␣ cube ␣ bone ␣ bike ␣ bell",
+          "keys": [
+            "b",
+            " ",
+            "g",
+            "r",
+            "a",
+            "b",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "r",
+            "a",
+            "b",
+            ".",
+            " ",
+            "c",
+            "u",
+            "b",
+            "e",
+            " ",
+            "b",
+            "o",
+            "n",
+            "e",
+            " ",
+            "b",
+            "i",
+            "k",
+            "e",
+            " ",
+            "b",
+            "e",
+            "l",
+            "l"
+          ],
+          "spoken": [
+            "the letter B",
+            "space",
+            "grab",
+            "space",
+            "the",
+            "space",
+            "crab",
+            "period",
+            "space",
+            "cube",
+            "space",
+            "bone",
+            "space",
+            "bike",
+            "space",
+            "bell"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "back",
+              "say": "back"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "black",
+              "say": "black"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "block",
+              "say": "block"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "job",
+              "say": "job"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rub",
+              "say": "rub"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tub",
+              "say": "tub"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cab",
+              "say": "cab"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            }
+          ],
+          "display": "back ␣ black ␣ block . ␣ job ␣ rub ␣ tub ␣ cab ␣ b",
+          "keys": [
+            "b",
+            "a",
+            "c",
+            "k",
+            " ",
+            "b",
+            "l",
+            "a",
+            "c",
+            "k",
+            " ",
+            "b",
+            "l",
+            "o",
+            "c",
+            "k",
+            ".",
+            " ",
+            "j",
+            "o",
+            "b",
+            " ",
+            "r",
+            "u",
+            "b",
+            " ",
+            "t",
+            "u",
+            "b",
+            " ",
+            "c",
+            "a",
+            "b",
+            " ",
+            "b"
+          ],
+          "spoken": [
+            "back",
+            "space",
+            "black",
+            "space",
+            "block",
+            "period",
+            "space",
+            "job",
+            "space",
+            "rub",
+            "space",
+            "tub",
+            "space",
+            "cab",
+            "space",
+            "the letter B"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bench",
+              "say": "bench",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "brush",
+              "say": "brush",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "beet",
+              "say": "beet",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "beef",
+              "say": "beef",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "b ␣ the ␣ bench ␣ and ␣ the ␣ brush . ␣ beet ␣ beef",
+          "keys": [
+            "b",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "b",
+            "e",
+            "n",
+            "c",
+            "h",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "b",
+            "r",
+            "u",
+            "s",
+            "h",
+            ".",
+            " ",
+            "b",
+            "e",
+            "e",
+            "t",
+            " ",
+            "b",
+            "e",
+            "e",
+            "f"
+          ],
+          "spoken": [
+            "the letter B",
+            "space",
+            "the",
+            "space",
+            "bench",
+            "space",
+            "and",
+            "space",
+            "the",
+            "space",
+            "brush",
+            "period",
+            "space",
+            "beet",
+            "space",
+            "beef"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "big",
+              "say": "big"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bug",
+              "say": "bug"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bit",
+              "say": "bit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bun",
+              "say": "bun"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bring",
+              "say": "bring",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ng"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            }
+          ],
+          "display": "the ␣ big ␣ bug ␣ bit ␣ the ␣ bun . ␣ bring ␣ b",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "b",
+            "i",
+            "g",
+            " ",
+            "b",
+            "u",
+            "g",
+            " ",
+            "b",
+            "i",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "b",
+            "u",
+            "n",
+            ".",
+            " ",
+            "b",
+            "r",
+            "i",
+            "n",
+            "g",
+            " ",
+            "b"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "big",
+            "space",
+            "bug",
+            "space",
+            "bit",
+            "space",
+            "the",
+            "space",
+            "bun",
+            "period",
+            "space",
+            "bring",
+            "space",
+            "the letter B"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "b",
+      "sound": "b",
+      "accept": [
+        "b"
+      ],
+      "pictures": [
+        {
+          "word": "ball",
+          "answer": "b",
+          "file": "operation-override/assets/objects/L28-ball.webp",
+          "placeholder": false,
+          "say": "ball"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "bear",
+          "answer": "b",
+          "file": "operation-override/assets/objects/L28-bear.webp",
+          "placeholder": false,
+          "say": "bear"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "boat",
+          "answer": "b",
+          "file": "operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false,
+          "say": "boat"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "bus",
+          "answer": "b",
+          "file": "operation-override/assets/objects/L08-bus.webp",
+          "placeholder": false,
+          "say": "bus"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "b",
+      "sound": "b",
+      "accept": [
+        "b"
+      ],
+      "pictures": [
+        {
+          "word": "crab",
+          "answer": "b",
+          "file": "operation-override/assets/objects/L28-crab.webp",
+          "placeholder": false,
+          "say": "crab"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "web",
+          "answer": "b",
+          "file": "operation-override/assets/objects/L29-web.webp",
+          "placeholder": false,
+          "say": "web"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "cube",
+          "answer": "b",
+          "file": "operation-override/assets/objects/L26-cube.webp",
+          "placeholder": false,
+          "say": "cube"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "tub",
+          "answer": "b",
+          "file": "pictures/tub.webp",
+          "placeholder": true,
+          "say": "tub"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "b",
+              "n": 1,
+              "say": "the letter B",
+              "id": "letter-b"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bee",
+              "say": "bee",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "b ␣ the ␣ bee .",
+          "keys": [
+            "b",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "b",
+            "e",
+            "e",
+            "."
+          ],
+          "spoken": [
+            "the letter B",
+            "space",
+            "the",
+            "space",
+            "bee",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "crab",
+              "say": "crab"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cube",
+              "say": "cube"
+            }
+          ],
+          "display": "crab ␣ cube",
+          "keys": [
+            "c",
+            "r",
+            "a",
+            "b",
+            " ",
+            "c",
+            "u",
+            "b",
+            "e"
+          ],
+          "spoken": [
+            "crab",
+            "space",
+            "cube"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "best",
+              "say": "best"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "bed",
+              "say": "bed"
+            }
+          ],
+          "display": "best ␣ bed",
+          "keys": [
+            "b",
+            "e",
+            "s",
+            "t",
+            " ",
+            "b",
+            "e",
+            "d"
+          ],
+          "spoken": [
+            "best",
+            "space",
+            "bed"
+          ]
+        }
+      ]
+    }
+  ]
+}

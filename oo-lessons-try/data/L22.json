@@ -1,0 +1,1246 @@
+{
+  "id": "L22",
+  "n": 22,
+  "kind": "lesson",
+  "place": "Lisbon, Portugal",
+  "friend": "Lia",
+  "sound": "l",
+  "say": "/l/ as in leaf",
+  "stage_slug": "L22-lisbon",
+  "allowed_letters": "acdefhijklnorst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the L key, use your right ring finger.",
+  "meet_letters": [
+    "l"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            }
+          ],
+          "display": "l",
+          "keys": [
+            "l"
+          ],
+          "spoken": [
+            "[l]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 3,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            }
+          ],
+          "display": "lll ␣ l",
+          "keys": [
+            "l",
+            "l",
+            "l",
+            " ",
+            "l"
+          ],
+          "spoken": [
+            "[l]",
+            "[l]",
+            "[l]",
+            "space",
+            "[l]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            }
+          ],
+          "display": "l ␣ l ␣ l ␣ l",
+          "keys": [
+            "l",
+            " ",
+            "l",
+            " ",
+            "l",
+            " ",
+            "l"
+          ],
+          "spoken": [
+            "[l]",
+            "space",
+            "[l]",
+            "space",
+            "[l]",
+            "space",
+            "[l]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 2,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 2,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            }
+          ],
+          "display": "ll ␣ ll ␣ l",
+          "keys": [
+            "l",
+            "l",
+            " ",
+            "l",
+            "l",
+            " ",
+            "l"
+          ],
+          "spoken": [
+            "[l]",
+            "[l]",
+            "space",
+            "[l]",
+            "[l]",
+            "space",
+            "[l]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 3,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            }
+          ],
+          "display": "l ␣ ␣ l ␣ lll",
+          "keys": [
+            "l",
+            " ",
+            " ",
+            "l",
+            " ",
+            "l",
+            "l",
+            "l"
+          ],
+          "spoken": [
+            "[l]",
+            "space",
+            "space",
+            "[l]",
+            "space",
+            "[l]",
+            "[l]",
+            "[l]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "let",
+              "say": "let"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shell",
+              "say": "shell",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fall",
+              "say": "fall"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "clock",
+              "say": "clock"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "still",
+              "say": "still"
+            }
+          ],
+          "display": "l ␣ let ␣ the ␣ shell ␣ fall . ␣ clock ␣ still",
+          "keys": [
+            "l",
+            " ",
+            "l",
+            "e",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "h",
+            "e",
+            "l",
+            "l",
+            " ",
+            "f",
+            "a",
+            "l",
+            "l",
+            ".",
+            " ",
+            "c",
+            "l",
+            "o",
+            "c",
+            "k",
+            " ",
+            "s",
+            "t",
+            "i",
+            "l",
+            "l"
+          ],
+          "spoken": [
+            "[l]",
+            "space",
+            "let",
+            "space",
+            "the",
+            "space",
+            "shell",
+            "space",
+            "fall",
+            "period",
+            "space",
+            "clock",
+            "space",
+            "still"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "like",
+              "say": "like"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "lake",
+              "say": "lake"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "line",
+              "say": "line"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "list",
+              "say": "list"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "last",
+              "say": "last"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "land",
+              "say": "land"
+            }
+          ],
+          "display": "l ␣ like ␣ the ␣ lake . ␣ line ␣ list ␣ last ␣ land",
+          "keys": [
+            "l",
+            " ",
+            "l",
+            "i",
+            "k",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "l",
+            "a",
+            "k",
+            "e",
+            ".",
+            " ",
+            "l",
+            "i",
+            "n",
+            "e",
+            " ",
+            "l",
+            "i",
+            "s",
+            "t",
+            " ",
+            "l",
+            "a",
+            "s",
+            "t",
+            " ",
+            "l",
+            "a",
+            "n",
+            "d"
+          ],
+          "spoken": [
+            "[l]",
+            "space",
+            "like",
+            "space",
+            "the",
+            "space",
+            "lake",
+            "period",
+            "space",
+            "line",
+            "space",
+            "list",
+            "space",
+            "last",
+            "space",
+            "land"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "tell",
+              "say": "tell"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "doll",
+              "say": "doll"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hill",
+              "say": "hill"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fill",
+              "say": "fill"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fell",
+              "say": "fell"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sell",
+              "say": "sell"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            }
+          ],
+          "display": "tell ␣ the ␣ doll . ␣ hill ␣ fill ␣ fell ␣ sell ␣ l",
+          "keys": [
+            "t",
+            "e",
+            "l",
+            "l",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "d",
+            "o",
+            "l",
+            "l",
+            ".",
+            " ",
+            "h",
+            "i",
+            "l",
+            "l",
+            " ",
+            "f",
+            "i",
+            "l",
+            "l",
+            " ",
+            "f",
+            "e",
+            "l",
+            "l",
+            " ",
+            "s",
+            "e",
+            "l",
+            "l",
+            " ",
+            "l"
+          ],
+          "spoken": [
+            "tell",
+            "space",
+            "the",
+            "space",
+            "doll",
+            "period",
+            "space",
+            "hill",
+            "space",
+            "fill",
+            "space",
+            "fell",
+            "space",
+            "sell",
+            "space",
+            "[l]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sled",
+              "say": "sled"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "slid",
+              "say": "slid"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "left",
+              "say": "left"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "felt",
+              "say": "felt"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "flat",
+              "say": "flat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "lot",
+              "say": "lot"
+            }
+          ],
+          "display": "l ␣ the ␣ sled ␣ slid . ␣ left ␣ felt ␣ flat ␣ lot",
+          "keys": [
+            "l",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "l",
+            "e",
+            "d",
+            " ",
+            "s",
+            "l",
+            "i",
+            "d",
+            ".",
+            " ",
+            "l",
+            "e",
+            "f",
+            "t",
+            " ",
+            "f",
+            "e",
+            "l",
+            "t",
+            " ",
+            "f",
+            "l",
+            "a",
+            "t",
+            " ",
+            "l",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[l]",
+            "space",
+            "the",
+            "space",
+            "sled",
+            "space",
+            "slid",
+            "period",
+            "space",
+            "left",
+            "space",
+            "felt",
+            "space",
+            "flat",
+            "space",
+            "lot"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "still",
+              "say": "still"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "clock",
+              "say": "clock"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ticked",
+              "say": "ticked"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shell",
+              "say": "shell",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "list",
+              "say": "list"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            }
+          ],
+          "display": "still ␣ the ␣ clock ␣ ticked . ␣ shell ␣ list ␣ l",
+          "keys": [
+            "s",
+            "t",
+            "i",
+            "l",
+            "l",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "l",
+            "o",
+            "c",
+            "k",
+            " ",
+            "t",
+            "i",
+            "c",
+            "k",
+            "e",
+            "d",
+            ".",
+            " ",
+            "s",
+            "h",
+            "e",
+            "l",
+            "l",
+            " ",
+            "l",
+            "i",
+            "s",
+            "t",
+            " ",
+            "l"
+          ],
+          "spoken": [
+            "still",
+            "space",
+            "the",
+            "space",
+            "clock",
+            "space",
+            "ticked",
+            "period",
+            "space",
+            "shell",
+            "space",
+            "list",
+            "space",
+            "[l]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "l",
+      "sound": "l",
+      "accept": [
+        "l"
+      ],
+      "pictures": [
+        {
+          "word": "leaf",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L04-leaf.webp",
+          "placeholder": false,
+          "say": "leaf"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "ladder",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L22-ladder.webp",
+          "placeholder": false,
+          "say": "ladder"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "lake",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L16-lake.webp",
+          "placeholder": false,
+          "say": "lake"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "lamp",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L22-lamp.webp",
+          "placeholder": false,
+          "say": "lamp"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "l",
+      "sound": "l",
+      "accept": [
+        "l"
+      ],
+      "pictures": [
+        {
+          "word": "bell",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L03-bell.webp",
+          "placeholder": false,
+          "say": "bell"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "shell",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L18-shell.webp",
+          "placeholder": false,
+          "say": "shell"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "ball",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L28-ball.webp",
+          "placeholder": false,
+          "say": "ball"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "apple",
+          "answer": "l",
+          "file": "operation-override/assets/objects/L02-apple.webp",
+          "placeholder": false,
+          "say": "apple"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "lake",
+              "say": "lake"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "l ␣ the ␣ lake .",
+          "keys": [
+            "l",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "l",
+            "a",
+            "k",
+            "e",
+            "."
+          ],
+          "spoken": [
+            "[l]",
+            "space",
+            "the",
+            "space",
+            "lake",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "shell",
+              "say": "shell",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "clock",
+              "say": "clock"
+            }
+          ],
+          "display": "shell ␣ clock",
+          "keys": [
+            "s",
+            "h",
+            "e",
+            "l",
+            "l",
+            " ",
+            "c",
+            "l",
+            "o",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "shell",
+            "space",
+            "clock"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "l",
+              "n": 1,
+              "say": "[l]",
+              "phon": "sounds/22-l.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hill",
+              "say": "hill"
+            }
+          ],
+          "display": "l ␣ hill",
+          "keys": [
+            "l",
+            " ",
+            "h",
+            "i",
+            "l",
+            "l"
+          ],
+          "spoken": [
+            "[l]",
+            "space",
+            "hill"
+          ]
+        }
+      ]
+    }
+  ]
+}

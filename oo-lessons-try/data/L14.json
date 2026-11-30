@@ -1,0 +1,1225 @@
+{
+  "id": "L14",
+  "n": 14,
+  "kind": "lesson",
+  "place": "Denmark",
+  "friend": "Emma",
+  "sound": "e",
+  "say": "short e /e/ as in bed",
+  "stage_slug": "L14-denmark",
+  "allowed_letters": "acdefhijknrst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the E key, use your left middle finger.",
+  "meet_letters": [
+    "e"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            }
+          ],
+          "display": "e",
+          "keys": [
+            "e"
+          ],
+          "spoken": [
+            "[short e]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 3,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            }
+          ],
+          "display": "eee ␣ e",
+          "keys": [
+            "e",
+            "e",
+            "e",
+            " ",
+            "e"
+          ],
+          "spoken": [
+            "[short e]",
+            "[short e]",
+            "[short e]",
+            "space",
+            "[short e]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            }
+          ],
+          "display": "e ␣ e ␣ e ␣ e",
+          "keys": [
+            "e",
+            " ",
+            "e",
+            " ",
+            "e",
+            " ",
+            "e"
+          ],
+          "spoken": [
+            "[short e]",
+            "space",
+            "[short e]",
+            "space",
+            "[short e]",
+            "space",
+            "[short e]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 2,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 2,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            }
+          ],
+          "display": "ee ␣ ee ␣ e",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            "e",
+            "e",
+            " ",
+            "e"
+          ],
+          "spoken": [
+            "[short e]",
+            "[short e]",
+            "space",
+            "[short e]",
+            "[short e]",
+            "space",
+            "[short e]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 3,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            }
+          ],
+          "display": "e ␣ ␣ e ␣ eee",
+          "keys": [
+            "e",
+            " ",
+            " ",
+            "e",
+            " ",
+            "e",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "[short e]",
+            "space",
+            "space",
+            "[short e]",
+            "space",
+            "[short e]",
+            "[short e]",
+            "[short e]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hen",
+              "say": "hen"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ten",
+              "say": "ten"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "red",
+              "say": "red"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hens",
+              "say": "hens"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nest",
+              "say": "nest"
+            }
+          ],
+          "display": "e ␣ the ␣ hen ␣ sat . ␣ ten ␣ red ␣ hens ␣ nest",
+          "keys": [
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "h",
+            "e",
+            "n",
+            " ",
+            "s",
+            "a",
+            "t",
+            ".",
+            " ",
+            "t",
+            "e",
+            "n",
+            " ",
+            "r",
+            "e",
+            "d",
+            " ",
+            "h",
+            "e",
+            "n",
+            "s",
+            " ",
+            "n",
+            "e",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "[short e]",
+            "space",
+            "the",
+            "space",
+            "hen",
+            "space",
+            "sat",
+            "period",
+            "space",
+            "ten",
+            "space",
+            "red",
+            "space",
+            "hens",
+            "space",
+            "nest"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "set",
+              "say": "set"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tent",
+              "say": "tent"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "test",
+              "say": "test"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rest",
+              "say": "rest"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sent",
+              "say": "sent"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "desk",
+              "say": "desk"
+            }
+          ],
+          "display": "e ␣ set ␣ the ␣ tent . ␣ test ␣ rest ␣ sent ␣ desk",
+          "keys": [
+            "e",
+            " ",
+            "s",
+            "e",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "e",
+            "n",
+            "t",
+            ".",
+            " ",
+            "t",
+            "e",
+            "s",
+            "t",
+            " ",
+            "r",
+            "e",
+            "s",
+            "t",
+            " ",
+            "s",
+            "e",
+            "n",
+            "t",
+            " ",
+            "d",
+            "e",
+            "s",
+            "k"
+          ],
+          "spoken": [
+            "[short e]",
+            "space",
+            "set",
+            "space",
+            "the",
+            "space",
+            "tent",
+            "period",
+            "space",
+            "test",
+            "space",
+            "rest",
+            "space",
+            "sent",
+            "space",
+            "desk"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "jet",
+              "say": "jet"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "then",
+              "say": "then",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fed",
+              "say": "fed"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "den",
+              "say": "den"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "neck",
+              "say": "neck"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rent",
+              "say": "rent"
+            }
+          ],
+          "display": "jet ␣ then ␣ fed ␣ the ␣ den . ␣ neck ␣ rent",
+          "keys": [
+            "j",
+            "e",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            "n",
+            " ",
+            "f",
+            "e",
+            "d",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "d",
+            "e",
+            "n",
+            ".",
+            " ",
+            "n",
+            "e",
+            "c",
+            "k",
+            " ",
+            "r",
+            "e",
+            "n",
+            "t"
+          ],
+          "spoken": [
+            "jet",
+            "space",
+            "then",
+            "space",
+            "fed",
+            "space",
+            "the",
+            "space",
+            "den",
+            "period",
+            "space",
+            "neck",
+            "space",
+            "rent"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "net",
+              "say": "net"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ten",
+              "say": "ten"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hen",
+              "say": "hen"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "end",
+              "say": "end"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "red",
+              "say": "red"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nest",
+              "say": "nest"
+            }
+          ],
+          "display": "e ␣ net ␣ ten ␣ hen ␣ end . ␣ the ␣ red ␣ nest",
+          "keys": [
+            "e",
+            " ",
+            "n",
+            "e",
+            "t",
+            " ",
+            "t",
+            "e",
+            "n",
+            " ",
+            "h",
+            "e",
+            "n",
+            " ",
+            "e",
+            "n",
+            "d",
+            ".",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "r",
+            "e",
+            "d",
+            " ",
+            "n",
+            "e",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "[short e]",
+            "space",
+            "net",
+            "space",
+            "ten",
+            "space",
+            "hen",
+            "space",
+            "end",
+            "period",
+            "space",
+            "the",
+            "space",
+            "red",
+            "space",
+            "nest"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tent",
+              "say": "tent"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stand",
+              "say": "stand"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rest",
+              "say": "rest"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "test",
+              "say": "test"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sent",
+              "say": "sent"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            }
+          ],
+          "display": "the ␣ tent ␣ stand . ␣ rest ␣ test ␣ sent ␣ e",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "e",
+            "n",
+            "t",
+            " ",
+            "s",
+            "t",
+            "a",
+            "n",
+            "d",
+            ".",
+            " ",
+            "r",
+            "e",
+            "s",
+            "t",
+            " ",
+            "t",
+            "e",
+            "s",
+            "t",
+            " ",
+            "s",
+            "e",
+            "n",
+            "t",
+            " ",
+            "e"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "tent",
+            "space",
+            "stand",
+            "period",
+            "space",
+            "rest",
+            "space",
+            "test",
+            "space",
+            "sent",
+            "space",
+            "[short e]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "e",
+      "sound": "short-e",
+      "accept": [
+        "e"
+      ],
+      "pictures": [
+        {
+          "word": "egg",
+          "answer": "e",
+          "file": "operation-override/assets/objects/L09-egg.webp",
+          "placeholder": false,
+          "say": "egg"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "elephant",
+          "answer": "e",
+          "file": "operation-override/assets/objects/L14-elephant.webp",
+          "placeholder": false,
+          "say": "elephant"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "elbow",
+          "answer": "e",
+          "file": "pictures/elbow.webp",
+          "placeholder": true,
+          "say": "elbow"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "engine",
+          "answer": "e",
+          "file": "pictures/engine.webp",
+          "placeholder": true,
+          "say": "engine"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "e",
+      "sound": "short-e",
+      "accept": [
+        "e"
+      ],
+      "pictures": [
+        {
+          "word": "bed",
+          "answer": "e",
+          "file": "operation-override/assets/objects/L02-bed.webp",
+          "placeholder": false,
+          "say": "bed"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "net",
+          "answer": "e",
+          "file": "operation-override/assets/objects/L12-net.webp",
+          "placeholder": false,
+          "say": "net"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "tent",
+          "answer": "e",
+          "file": "operation-override/assets/objects/L03-tent.webp",
+          "placeholder": false,
+          "say": "tent"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "bell",
+          "answer": "e",
+          "file": "operation-override/assets/objects/L03-bell.webp",
+          "placeholder": false,
+          "say": "bell"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hen",
+              "say": "hen"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "e ␣ the ␣ hen .",
+          "keys": [
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "h",
+            "e",
+            "n",
+            "."
+          ],
+          "spoken": [
+            "[short e]",
+            "space",
+            "the",
+            "space",
+            "hen",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "ten",
+              "say": "ten"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "red",
+              "say": "red"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nets",
+              "say": "nets"
+            }
+          ],
+          "display": "ten ␣ red ␣ nets",
+          "keys": [
+            "t",
+            "e",
+            "n",
+            " ",
+            "r",
+            "e",
+            "d",
+            " ",
+            "n",
+            "e",
+            "t",
+            "s"
+          ],
+          "spoken": [
+            "ten",
+            "space",
+            "red",
+            "space",
+            "nets"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "e",
+              "n": 1,
+              "say": "[short e]",
+              "phon": "sounds/14-short-e.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nest",
+              "say": "nest"
+            }
+          ],
+          "display": "e ␣ nest",
+          "keys": [
+            "e",
+            " ",
+            "n",
+            "e",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "[short e]",
+            "space",
+            "nest"
+          ]
+        }
+      ]
+    }
+  ]
+}

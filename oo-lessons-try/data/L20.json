@@ -1,0 +1,1150 @@
+{
+  "id": "L20",
+  "n": 20,
+  "kind": "lesson",
+  "place": "Oslo, Norway",
+  "friend": "Otto",
+  "sound": "o",
+  "say": "short o /o/ as in pot",
+  "stage_slug": "L20-oslo",
+  "allowed_letters": "acdefhijknorst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the O key, use your right ring finger.",
+  "meet_letters": [
+    "o"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "o",
+          "keys": [
+            "o"
+          ],
+          "spoken": [
+            "[short o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 3,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "ooo ␣ o",
+          "keys": [
+            "o",
+            "o",
+            "o",
+            " ",
+            "o"
+          ],
+          "spoken": [
+            "[short o]",
+            "[short o]",
+            "[short o]",
+            "space",
+            "[short o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "o ␣ o ␣ o ␣ o",
+          "keys": [
+            "o",
+            " ",
+            "o",
+            " ",
+            "o",
+            " ",
+            "o"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "[short o]",
+            "space",
+            "[short o]",
+            "space",
+            "[short o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 2,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 2,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "oo ␣ oo ␣ o",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "o",
+            "o",
+            " ",
+            "o"
+          ],
+          "spoken": [
+            "[short o]",
+            "[short o]",
+            "space",
+            "[short o]",
+            "[short o]",
+            "space",
+            "[short o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 3,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "o ␣ ␣ o ␣ ooo",
+          "keys": [
+            "o",
+            " ",
+            " ",
+            "o",
+            " ",
+            "o",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "space",
+            "[short o]",
+            "space",
+            "[short o]",
+            "[short o]",
+            "[short o]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jot",
+              "say": "jot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "not",
+              "say": "not"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rot",
+              "say": "rot"
+            }
+          ],
+          "display": "o ␣ hot ␣ j ␣ jot ␣ d ␣ dot ␣ not ␣ rot",
+          "keys": [
+            "o",
+            " ",
+            "h",
+            "o",
+            "t",
+            " ",
+            "j",
+            " ",
+            "j",
+            "o",
+            "t",
+            " ",
+            "d",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "t",
+            " ",
+            "r",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "hot",
+            "space",
+            "the letter J",
+            "space",
+            "jot",
+            "space",
+            "the letter D",
+            "space",
+            "dot",
+            "space",
+            "not",
+            "space",
+            "rot"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "not",
+              "say": "not"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jot",
+              "say": "jot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nod",
+              "say": "nod"
+            }
+          ],
+          "display": "o ␣ not ␣ dot ␣ hot ␣ o ␣ jot ␣ o ␣ nod",
+          "keys": [
+            "o",
+            " ",
+            "n",
+            "o",
+            "t",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "h",
+            "o",
+            "t",
+            " ",
+            "o",
+            " ",
+            "j",
+            "o",
+            "t",
+            " ",
+            "o",
+            " ",
+            "n",
+            "o",
+            "d"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "not",
+            "space",
+            "dot",
+            "space",
+            "hot",
+            "space",
+            "[short o]",
+            "space",
+            "jot",
+            "space",
+            "[short o]",
+            "space",
+            "nod"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "not",
+              "say": "not"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jot",
+              "say": "jot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rot",
+              "say": "rot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nod",
+              "say": "nod"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "hot ␣ not ␣ dot ␣ jot ␣ rot ␣ nod ␣ o",
+          "keys": [
+            "h",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "t",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "j",
+            "o",
+            "t",
+            " ",
+            "r",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "d",
+            " ",
+            "o"
+          ],
+          "spoken": [
+            "hot",
+            "space",
+            "not",
+            "space",
+            "dot",
+            "space",
+            "jot",
+            "space",
+            "rot",
+            "space",
+            "nod",
+            "space",
+            "[short o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shot",
+              "say": "shot",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "not",
+              "say": "not"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rot",
+              "say": "rot"
+            }
+          ],
+          "display": "o ␣ shot ␣ o ␣ hot ␣ not ␣ dot ␣ rot",
+          "keys": [
+            "o",
+            " ",
+            "s",
+            "h",
+            "o",
+            "t",
+            " ",
+            "o",
+            " ",
+            "h",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "t",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "r",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "shot",
+            "space",
+            "[short o]",
+            "space",
+            "hot",
+            "space",
+            "not",
+            "space",
+            "dot",
+            "space",
+            "rot"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jot",
+              "say": "jot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "d",
+              "n": 1,
+              "say": "the letter D",
+              "id": "letter-d"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "odd",
+              "say": "odd"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "off",
+              "say": "off"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "on",
+              "say": "on"
+            }
+          ],
+          "display": "j ␣ jot ␣ d ␣ dot ␣ o ␣ odd ␣ off ␣ on",
+          "keys": [
+            "j",
+            " ",
+            "j",
+            "o",
+            "t",
+            " ",
+            "d",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "o",
+            " ",
+            "o",
+            "d",
+            "d",
+            " ",
+            "o",
+            "f",
+            "f",
+            " ",
+            "o",
+            "n"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "jot",
+            "space",
+            "the letter D",
+            "space",
+            "dot",
+            "space",
+            "[short o]",
+            "space",
+            "odd",
+            "space",
+            "off",
+            "space",
+            "on"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "o",
+      "sound": "short-o",
+      "accept": [
+        "o"
+      ],
+      "pictures": [
+        {
+          "word": "ox",
+          "answer": "o",
+          "file": "pictures/ox.webp",
+          "placeholder": false,
+          "say": "ox"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "pictures/fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        },
+        {
+          "word": "otter",
+          "answer": "o",
+          "file": "pictures/otter.svg",
+          "placeholder": true,
+          "say": "otter"
+        },
+        {
+          "word": "sun",
+          "answer": "Enter",
+          "file": "pictures/sun.webp",
+          "placeholder": false,
+          "say": "sun"
+        },
+        {
+          "word": "octopus",
+          "answer": "o",
+          "file": "pictures/octopus.webp",
+          "placeholder": false,
+          "say": "octopus"
+        },
+        {
+          "word": "cat",
+          "answer": "Enter",
+          "file": "pictures/cat.svg",
+          "placeholder": true,
+          "say": "cat"
+        },
+        {
+          "word": "on",
+          "answer": "o",
+          "file": "pictures/on.svg",
+          "placeholder": true,
+          "say": "on"
+        },
+        {
+          "word": "dog",
+          "answer": "Enter",
+          "file": "pictures/dog.svg",
+          "placeholder": true,
+          "say": "dog"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "o",
+      "sound": "short-o",
+      "accept": [
+        "o"
+      ],
+      "pictures": [
+        {
+          "word": "dog",
+          "answer": "o",
+          "file": "pictures/dog.svg",
+          "placeholder": true,
+          "say": "dog"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "pictures/fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        },
+        {
+          "word": "rock",
+          "answer": "o",
+          "file": "pictures/rock.webp",
+          "placeholder": false,
+          "say": "rock"
+        },
+        {
+          "word": "sun",
+          "answer": "Enter",
+          "file": "pictures/sun.webp",
+          "placeholder": false,
+          "say": "sun"
+        },
+        {
+          "word": "sock",
+          "answer": "o",
+          "file": "pictures/sock.webp",
+          "placeholder": false,
+          "say": "sock"
+        },
+        {
+          "word": "cat",
+          "answer": "Enter",
+          "file": "pictures/cat.svg",
+          "placeholder": true,
+          "say": "cat"
+        },
+        {
+          "word": "pot",
+          "answer": "o",
+          "file": "pictures/pot.webp",
+          "placeholder": false,
+          "say": "pot"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "pictures/hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "not",
+              "say": "not"
+            }
+          ],
+          "display": "o ␣ hot ␣ not",
+          "keys": [
+            "o",
+            " ",
+            "h",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "hot",
+            "space",
+            "not"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jot",
+              "say": "jot"
+            }
+          ],
+          "display": "hot ␣ dot ␣ jot",
+          "keys": [
+            "h",
+            "o",
+            "t",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "j",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "hot",
+            "space",
+            "dot",
+            "space",
+            "jot"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            }
+          ],
+          "display": "o ␣ dot ␣ hot",
+          "keys": [
+            "o",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "h",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "dot",
+            "space",
+            "hot"
+          ]
+        }
+      ]
+    }
+  ]
+}

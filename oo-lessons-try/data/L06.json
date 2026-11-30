@@ -1,0 +1,919 @@
+{
+  "id": "L06",
+  "n": 6,
+  "kind": "lesson",
+  "place": "Haiti",
+  "friend": "Henri",
+  "sound": "h",
+  "say": "/h/ as in hat",
+  "stage_slug": "L06-haiti",
+  "allowed_letters": "acfhjt",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the H key, use your right pointer finger.",
+  "meet_letters": [
+    "h"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "h",
+          "keys": [
+            "h"
+          ],
+          "spoken": [
+            "[h]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 3,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "hhh ␣ h",
+          "keys": [
+            "h",
+            "h",
+            "h",
+            " ",
+            "h"
+          ],
+          "spoken": [
+            "[h]",
+            "[h]",
+            "[h]",
+            "space",
+            "[h]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "h ␣ h ␣ h ␣ h",
+          "keys": [
+            "h",
+            " ",
+            "h",
+            " ",
+            "h",
+            " ",
+            "h"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "[h]",
+            "space",
+            "[h]",
+            "space",
+            "[h]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 2,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 2,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "hh ␣ hh ␣ h",
+          "keys": [
+            "h",
+            "h",
+            " ",
+            "h",
+            "h",
+            " ",
+            "h"
+          ],
+          "spoken": [
+            "[h]",
+            "[h]",
+            "space",
+            "[h]",
+            "[h]",
+            "space",
+            "[h]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 3,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "h ␣ ␣ h ␣ hhh",
+          "keys": [
+            "h",
+            " ",
+            " ",
+            "h",
+            " ",
+            "h",
+            "h",
+            "h"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "space",
+            "[h]",
+            "space",
+            "[h]",
+            "[h]",
+            "[h]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            }
+          ],
+          "display": "h ␣ hat ␣ cat ␣ fact ␣ hat",
+          "keys": [
+            "h",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "h",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "hat",
+            "space",
+            "cat",
+            "space",
+            "fact",
+            "space",
+            "hat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            }
+          ],
+          "display": "h ␣ fat ␣ hat ␣ act ␣ cat",
+          "keys": [
+            "h",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "fat",
+            "space",
+            "hat",
+            "space",
+            "act",
+            "space",
+            "cat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            }
+          ],
+          "display": "hat ␣ cat ␣ h ␣ fact ␣ at",
+          "keys": [
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "h",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "hat",
+            "space",
+            "cat",
+            "space",
+            "[h]",
+            "space",
+            "fact",
+            "space",
+            "at"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            }
+          ],
+          "display": "h ␣ hat ␣ h ␣ cat ␣ fat",
+          "keys": [
+            "h",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "h",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "hat",
+            "space",
+            "[h]",
+            "space",
+            "cat",
+            "space",
+            "fat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "fact ␣ hat ␣ cat ␣ act ␣ h",
+          "keys": [
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "h"
+          ],
+          "spoken": [
+            "fact",
+            "space",
+            "hat",
+            "space",
+            "cat",
+            "space",
+            "act",
+            "space",
+            "[h]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "h",
+      "sound": "h",
+      "accept": [
+        "h"
+      ],
+      "pictures": [
+        {
+          "word": "hat",
+          "answer": "h",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "hand",
+          "answer": "h",
+          "file": "operation-override/assets/objects/L06-hand.webp",
+          "placeholder": false,
+          "say": "hand"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "hill",
+          "answer": "h",
+          "file": "operation-override/assets/objects/L06-hill.webp",
+          "placeholder": false,
+          "say": "hill"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "horse",
+          "answer": "h",
+          "file": "operation-override/assets/objects/L06-horse.webp",
+          "placeholder": false,
+          "say": "horse"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "h",
+      "sound": "h",
+      "accept": [
+        "h"
+      ],
+      "pictures": [
+        {
+          "word": "beehive",
+          "answer": "h",
+          "file": "pictures/beehive.webp",
+          "placeholder": true,
+          "say": "beehive"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "fishhook",
+          "answer": "h",
+          "file": "pictures/fishhook.webp",
+          "placeholder": true,
+          "say": "fishhook"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "dollhouse",
+          "answer": "h",
+          "file": "pictures/dollhouse.webp",
+          "placeholder": true,
+          "say": "dollhouse"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "keyhole",
+          "answer": "h",
+          "file": "pictures/keyhole.webp",
+          "placeholder": true,
+          "say": "keyhole"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            }
+          ],
+          "display": "h ␣ hat ␣ cat",
+          "keys": [
+            "h",
+            " ",
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "hat",
+            "space",
+            "cat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            }
+          ],
+          "display": "h ␣ fat",
+          "keys": [
+            "h",
+            " ",
+            "f",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[h]",
+            "space",
+            "fat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "h",
+              "n": 1,
+              "say": "[h]",
+              "phon": "sounds/06-h.mp3"
+            }
+          ],
+          "display": "hat ␣ h",
+          "keys": [
+            "h",
+            "a",
+            "t",
+            " ",
+            "h"
+          ],
+          "spoken": [
+            "hat",
+            "space",
+            "[h]"
+          ]
+        }
+      ]
+    }
+  ]
+}

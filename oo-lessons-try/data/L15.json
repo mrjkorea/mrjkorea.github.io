@@ -1,0 +1,1472 @@
+{
+  "id": "L15",
+  "n": 15,
+  "kind": "lesson",
+  "place": "Freeport, the Bahamas",
+  "friend": "Lee",
+  "sound": "ee",
+  "say": "long e, spelled ee, as in see",
+  "stage_slug": "L15-freeport",
+  "allowed_letters": "acdefhijknrst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For ee, type E then E.",
+  "meet_letters": [
+    "e"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            }
+          ],
+          "display": "ee",
+          "keys": [
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "[ee]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            }
+          ],
+          "display": "ee ee ee ␣ ee",
+          "keys": [
+            "e",
+            "e",
+            "e",
+            "e",
+            "e",
+            "e",
+            " ",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "[ee]",
+            "[ee]",
+            "[ee]",
+            "space",
+            "[ee]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            }
+          ],
+          "display": "ee ␣ ee ␣ ee ␣ ee",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            "e",
+            "e",
+            " ",
+            "e",
+            "e",
+            " ",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "[ee]",
+            "space",
+            "[ee]",
+            "space",
+            "[ee]",
+            "space",
+            "[ee]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            }
+          ],
+          "display": "ee ee ␣ ee ee ␣ ee",
+          "keys": [
+            "e",
+            "e",
+            "e",
+            "e",
+            " ",
+            "e",
+            "e",
+            "e",
+            "e",
+            " ",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "[ee]",
+            "[ee]",
+            "space",
+            "[ee]",
+            "[ee]",
+            "space",
+            "[ee]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            }
+          ],
+          "display": "ee ␣ ␣ ee ␣ ee ee",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            " ",
+            "e",
+            "e",
+            " ",
+            "e",
+            "e",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "[ee]",
+            "space",
+            "space",
+            "[ee]",
+            "space",
+            "[ee]",
+            "[ee]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "see",
+              "say": "see",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tree",
+              "say": "tree",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "three",
+              "say": "three",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                },
+                {
+                  "at": 3,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "deer",
+              "say": "deer",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "feed",
+              "say": "feed",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "ee ␣ see ␣ the ␣ tree . ␣ three ␣ deer ␣ feed",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            "s",
+            "e",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "r",
+            "e",
+            "e",
+            ".",
+            " ",
+            "t",
+            "h",
+            "r",
+            "e",
+            "e",
+            " ",
+            "d",
+            "e",
+            "e",
+            "r",
+            " ",
+            "f",
+            "e",
+            "e",
+            "d"
+          ],
+          "spoken": [
+            "[ee]",
+            "space",
+            "see",
+            "space",
+            "the",
+            "space",
+            "tree",
+            "period",
+            "space",
+            "three",
+            "space",
+            "deer",
+            "space",
+            "feed"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "need",
+              "say": "need",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "feet",
+              "say": "feet",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "seek",
+              "say": "seek",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "creek",
+              "say": "creek",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "screen",
+              "say": "screen",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "ee ␣ need ␣ the ␣ feet . ␣ seek ␣ creek ␣ screen",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            "n",
+            "e",
+            "e",
+            "d",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "e",
+            "e",
+            "t",
+            ".",
+            " ",
+            "s",
+            "e",
+            "e",
+            "k",
+            " ",
+            "c",
+            "r",
+            "e",
+            "e",
+            "k",
+            " ",
+            "s",
+            "c",
+            "r",
+            "e",
+            "e",
+            "n"
+          ],
+          "spoken": [
+            "[ee]",
+            "space",
+            "need",
+            "space",
+            "the",
+            "space",
+            "feet",
+            "period",
+            "space",
+            "seek",
+            "space",
+            "creek",
+            "space",
+            "screen"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "free",
+              "say": "free",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "trees",
+              "say": "trees",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "need",
+              "say": "need",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "feed",
+              "say": "feed",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "teeth",
+              "say": "teeth",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "th"
+                },
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "three",
+              "say": "three",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                },
+                {
+                  "at": 3,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            }
+          ],
+          "display": "free ␣ trees ␣ need ␣ feed . ␣ teeth ␣ three ␣ ee",
+          "keys": [
+            "f",
+            "r",
+            "e",
+            "e",
+            " ",
+            "t",
+            "r",
+            "e",
+            "e",
+            "s",
+            " ",
+            "n",
+            "e",
+            "e",
+            "d",
+            " ",
+            "f",
+            "e",
+            "e",
+            "d",
+            ".",
+            " ",
+            "t",
+            "e",
+            "e",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "r",
+            "e",
+            "e",
+            " ",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "free",
+            "space",
+            "trees",
+            "space",
+            "need",
+            "space",
+            "feed",
+            "period",
+            "space",
+            "teeth",
+            "space",
+            "three",
+            "space",
+            "[ee]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "reef",
+              "say": "reef",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "see",
+              "say": "see",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "keen",
+              "say": "keen",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "seed",
+              "say": "seed",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "need",
+              "say": "need",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tree",
+              "say": "tree",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "ee ␣ the ␣ reef . ␣ see ␣ keen ␣ seed ␣ need ␣ tree",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "r",
+            "e",
+            "e",
+            "f",
+            ".",
+            " ",
+            "s",
+            "e",
+            "e",
+            " ",
+            "k",
+            "e",
+            "e",
+            "n",
+            " ",
+            "s",
+            "e",
+            "e",
+            "d",
+            " ",
+            "n",
+            "e",
+            "e",
+            "d",
+            " ",
+            "t",
+            "r",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "[ee]",
+            "space",
+            "the",
+            "space",
+            "reef",
+            "period",
+            "space",
+            "see",
+            "space",
+            "keen",
+            "space",
+            "seed",
+            "space",
+            "need",
+            "space",
+            "tree"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "three",
+              "say": "three",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                },
+                {
+                  "at": 3,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "deer",
+              "say": "deer",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "see",
+              "say": "see",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "creek",
+              "say": "creek",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "feed",
+              "say": "feed",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            }
+          ],
+          "display": "three ␣ deer ␣ see ␣ the ␣ creek . ␣ feed ␣ ee",
+          "keys": [
+            "t",
+            "h",
+            "r",
+            "e",
+            "e",
+            " ",
+            "d",
+            "e",
+            "e",
+            "r",
+            " ",
+            "s",
+            "e",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "r",
+            "e",
+            "e",
+            "k",
+            ".",
+            " ",
+            "f",
+            "e",
+            "e",
+            "d",
+            " ",
+            "e",
+            "e"
+          ],
+          "spoken": [
+            "three",
+            "space",
+            "deer",
+            "space",
+            "see",
+            "space",
+            "the",
+            "space",
+            "creek",
+            "period",
+            "space",
+            "feed",
+            "space",
+            "[ee]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "ee",
+      "sound": "ee",
+      "accept": [
+        "ee"
+      ],
+      "pictures": [
+        {
+          "word": "sheep",
+          "answer": "ee",
+          "file": "operation-override/assets/objects/L15-sheep.webp",
+          "placeholder": false,
+          "say": "sheep"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "cheese",
+          "answer": "ee",
+          "file": "operation-override/assets/objects/L19-cheese.webp",
+          "placeholder": false,
+          "say": "cheese"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "wheel",
+          "answer": "ee",
+          "file": "operation-override/assets/objects/L30-wheel.webp",
+          "placeholder": false,
+          "say": "wheel"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "queen",
+          "answer": "ee",
+          "file": "operation-override/assets/objects/L32-queen.webp",
+          "placeholder": false,
+          "say": "queen"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ee",
+      "sound": "ee",
+      "accept": [
+        "ee"
+      ],
+      "pictures": [
+        {
+          "word": "tree",
+          "answer": "ee",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "bee",
+          "answer": "ee",
+          "file": "operation-override/assets/objects/L15-bee.webp",
+          "placeholder": false,
+          "say": "bee"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "three",
+          "answer": "ee",
+          "file": "operation-override/assets/objects/L10-three.webp",
+          "placeholder": false,
+          "say": "three"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "see",
+          "answer": "ee",
+          "file": "pictures/see.webp",
+          "placeholder": true,
+          "say": "see"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "see",
+              "say": "see",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tree",
+              "say": "tree",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "ee ␣ see ␣ the ␣ tree .",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            "s",
+            "e",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "r",
+            "e",
+            "e",
+            "."
+          ],
+          "spoken": [
+            "[ee]",
+            "space",
+            "see",
+            "space",
+            "the",
+            "space",
+            "tree",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "three",
+              "say": "three",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                },
+                {
+                  "at": 3,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "deer",
+              "say": "deer",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "three ␣ deer",
+          "keys": [
+            "t",
+            "h",
+            "r",
+            "e",
+            "e",
+            " ",
+            "d",
+            "e",
+            "e",
+            "r"
+          ],
+          "spoken": [
+            "three",
+            "space",
+            "deer"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ee",
+              "n": 1,
+              "say": "[ee]",
+              "phon": "sounds/15-ee.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "feed",
+              "say": "feed",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "ee ␣ feed",
+          "keys": [
+            "e",
+            "e",
+            " ",
+            "f",
+            "e",
+            "e",
+            "d"
+          ],
+          "spoken": [
+            "[ee]",
+            "space",
+            "feed"
+          ]
+        }
+      ]
+    }
+  ]
+}

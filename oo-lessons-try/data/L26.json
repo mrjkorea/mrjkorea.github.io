@@ -1,0 +1,1244 @@
+{
+  "id": "L26",
+  "n": 26,
+  "kind": "lesson",
+  "place": "Cuba",
+  "friend": "Hugo",
+  "sound": "u-e",
+  "say": "long u, spelled u-e, as in cube",
+  "stage_slug": "L26-cuba",
+  "allowed_letters": "acdefghijklnoprstu",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For u-e, type U, then a quiet E.",
+  "meet_letters": [
+    "u",
+    "e"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            }
+          ],
+          "display": "ue",
+          "keys": [
+            "u",
+            "e"
+          ],
+          "spoken": [
+            "[long u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            }
+          ],
+          "display": "ue ue ue ␣ ue",
+          "keys": [
+            "u",
+            "e",
+            "u",
+            "e",
+            "u",
+            "e",
+            " ",
+            "u",
+            "e"
+          ],
+          "spoken": [
+            "[long u]",
+            "[long u]",
+            "[long u]",
+            "space",
+            "[long u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            }
+          ],
+          "display": "ue ␣ ue ␣ ue ␣ ue",
+          "keys": [
+            "u",
+            "e",
+            " ",
+            "u",
+            "e",
+            " ",
+            "u",
+            "e",
+            " ",
+            "u",
+            "e"
+          ],
+          "spoken": [
+            "[long u]",
+            "space",
+            "[long u]",
+            "space",
+            "[long u]",
+            "space",
+            "[long u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            }
+          ],
+          "display": "ue ue ␣ ue ue ␣ ue",
+          "keys": [
+            "u",
+            "e",
+            "u",
+            "e",
+            " ",
+            "u",
+            "e",
+            "u",
+            "e",
+            " ",
+            "u",
+            "e"
+          ],
+          "spoken": [
+            "[long u]",
+            "[long u]",
+            "space",
+            "[long u]",
+            "[long u]",
+            "space",
+            "[long u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            }
+          ],
+          "display": "ue ␣ ␣ ue ␣ ue ue",
+          "keys": [
+            "u",
+            "e",
+            " ",
+            " ",
+            "u",
+            "e",
+            " ",
+            "u",
+            "e",
+            "u",
+            "e"
+          ],
+          "spoken": [
+            "[long u]",
+            "space",
+            "space",
+            "[long u]",
+            "space",
+            "[long u]",
+            "[long u]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "use",
+              "say": "use"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cute",
+              "say": "cute"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fuse",
+              "say": "fuse"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "refuse",
+              "say": "refuse"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tune",
+              "say": "tune"
+            }
+          ],
+          "display": "use ␣ the ␣ cute ␣ fuse . ␣ refuse ␣ the ␣ tune",
+          "keys": [
+            "u",
+            "s",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "u",
+            "t",
+            "e",
+            " ",
+            "f",
+            "u",
+            "s",
+            "e",
+            ".",
+            " ",
+            "r",
+            "e",
+            "f",
+            "u",
+            "s",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "u",
+            "n",
+            "e"
+          ],
+          "spoken": [
+            "use",
+            "space",
+            "the",
+            "space",
+            "cute",
+            "space",
+            "fuse",
+            "period",
+            "space",
+            "refuse",
+            "space",
+            "the",
+            "space",
+            "tune"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cute",
+              "say": "cute"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "duck",
+              "say": "duck"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "use",
+              "say": "use"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fuse",
+              "say": "fuse"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ue",
+              "n": 1,
+              "say": "[long u]",
+              "phon": "sounds/26-long-u.mp3"
+            }
+          ],
+          "display": "the ␣ cute ␣ duck ␣ can ␣ use ␣ it . ␣ fuse ␣ ue",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "u",
+            "t",
+            "e",
+            " ",
+            "d",
+            "u",
+            "c",
+            "k",
+            " ",
+            "c",
+            "a",
+            "n",
+            " ",
+            "u",
+            "s",
+            "e",
+            " ",
+            "i",
+            "t",
+            ".",
+            " ",
+            "f",
+            "u",
+            "s",
+            "e",
+            " ",
+            "u",
+            "e"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "cute",
+            "space",
+            "duck",
+            "space",
+            "can",
+            "space",
+            "use",
+            "space",
+            "it",
+            "period",
+            "space",
+            "fuse",
+            "space",
+            "[long u]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "refuse",
+              "say": "refuse"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cute",
+              "say": "cute"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "use",
+              "say": "use"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fuse",
+              "say": "fuse"
+            }
+          ],
+          "display": "refuse ␣ the ␣ cute ␣ hat . ␣ use ␣ the ␣ fuse",
+          "keys": [
+            "r",
+            "e",
+            "f",
+            "u",
+            "s",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "u",
+            "t",
+            "e",
+            " ",
+            "h",
+            "a",
+            "t",
+            ".",
+            " ",
+            "u",
+            "s",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "u",
+            "s",
+            "e"
+          ],
+          "spoken": [
+            "refuse",
+            "space",
+            "the",
+            "space",
+            "cute",
+            "space",
+            "hat",
+            "period",
+            "space",
+            "use",
+            "space",
+            "the",
+            "space",
+            "fuse"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "duke",
+              "say": "duke"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "use",
+              "say": "use"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fuse",
+              "say": "fuse"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cute",
+              "say": "cute"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tune",
+              "say": "tune"
+            }
+          ],
+          "display": "duke ␣ can ␣ use ␣ the ␣ fuse . ␣ cute ␣ tune",
+          "keys": [
+            "d",
+            "u",
+            "k",
+            "e",
+            " ",
+            "c",
+            "a",
+            "n",
+            " ",
+            "u",
+            "s",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "u",
+            "s",
+            "e",
+            ".",
+            " ",
+            "c",
+            "u",
+            "t",
+            "e",
+            " ",
+            "t",
+            "u",
+            "n",
+            "e"
+          ],
+          "spoken": [
+            "duke",
+            "space",
+            "can",
+            "space",
+            "use",
+            "space",
+            "the",
+            "space",
+            "fuse",
+            "period",
+            "space",
+            "cute",
+            "space",
+            "tune"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fuse",
+              "say": "fuse"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cute",
+              "say": "cute"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "refuse",
+              "say": "refuse"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "use",
+              "say": "use"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            }
+          ],
+          "display": "the ␣ fuse ␣ is ␣ cute . ␣ refuse ␣ use ␣ it",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "u",
+            "s",
+            "e",
+            " ",
+            "i",
+            "s",
+            " ",
+            "c",
+            "u",
+            "t",
+            "e",
+            ".",
+            " ",
+            "r",
+            "e",
+            "f",
+            "u",
+            "s",
+            "e",
+            " ",
+            "u",
+            "s",
+            "e",
+            " ",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "fuse",
+            "space",
+            "is",
+            "space",
+            "cute",
+            "period",
+            "space",
+            "refuse",
+            "space",
+            "use",
+            "space",
+            "it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "u",
+      "sound": "long-u",
+      "accept": [
+        "u"
+      ],
+      "pictures": [
+        {
+          "word": "unicorn",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L26-unicorn.webp",
+          "placeholder": false,
+          "say": "unicorn"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "ukulele",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L26-ukulele.webp",
+          "placeholder": false,
+          "say": "ukulele"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "uniform",
+          "answer": "u",
+          "file": "pictures/uniform.webp",
+          "placeholder": true,
+          "say": "uniform"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "unit",
+          "answer": "u",
+          "file": "pictures/unit.webp",
+          "placeholder": true,
+          "say": "unit"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "u",
+      "sound": "long-u",
+      "accept": [
+        "u"
+      ],
+      "pictures": [
+        {
+          "word": "cube",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L26-cube.webp",
+          "placeholder": false,
+          "say": "cube"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "mule",
+          "answer": "u",
+          "file": "operation-override/assets/objects/L26-mule.webp",
+          "placeholder": false,
+          "say": "mule"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "flute",
+          "answer": "u",
+          "file": "pictures/flute.webp",
+          "placeholder": true,
+          "say": "flute"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "bugle",
+          "answer": "u",
+          "file": "pictures/bugle.webp",
+          "placeholder": true,
+          "say": "bugle"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "use",
+              "say": "use"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fuse",
+              "say": "fuse"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "use ␣ the ␣ fuse .",
+          "keys": [
+            "u",
+            "s",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "u",
+            "s",
+            "e",
+            "."
+          ],
+          "spoken": [
+            "use",
+            "space",
+            "the",
+            "space",
+            "fuse",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cute",
+              "say": "cute"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            }
+          ],
+          "display": "cute ␣ hat",
+          "keys": [
+            "c",
+            "u",
+            "t",
+            "e",
+            " ",
+            "h",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "cute",
+            "space",
+            "hat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "refuse",
+              "say": "refuse"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "it",
+              "say": "it"
+            }
+          ],
+          "display": "refuse ␣ it",
+          "keys": [
+            "r",
+            "e",
+            "f",
+            "u",
+            "s",
+            "e",
+            " ",
+            "i",
+            "t"
+          ],
+          "spoken": [
+            "refuse",
+            "space",
+            "it"
+          ]
+        }
+      ]
+    }
+  ]
+}

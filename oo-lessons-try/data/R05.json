@@ -1,0 +1,1428 @@
+{
+  "id": "R05",
+  "n": 5,
+  "kind": "review",
+  "place": "Inside the drone",
+  "friend": "Ida, Shan, Nacho, Otto",
+  "sound": "i-e, sh, ch, o",
+  "say": "Review of i-e, sh, ch, o. No new key.",
+  "stage_slug": "review-inside-drone",
+  "allowed_letters": "acdefhijknorst",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": null,
+  "meet_letters": [
+    "a",
+    "c",
+    "d",
+    "e",
+    "f",
+    "h",
+    "i",
+    "j",
+    "k",
+    "n",
+    "o",
+    "r",
+    "s",
+    "t"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "ie ␣ sh ␣ ch ␣ o",
+          "keys": [
+            "i",
+            "e",
+            " ",
+            "s",
+            "h",
+            " ",
+            "c",
+            "h",
+            " ",
+            "o"
+          ],
+          "spoken": [
+            "[long i]",
+            "space",
+            "[sh]",
+            "space",
+            "[ch]",
+            "space",
+            "[short o]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            }
+          ],
+          "display": "o ␣ ch ␣ sh ␣ ie",
+          "keys": [
+            "o",
+            " ",
+            "c",
+            "h",
+            " ",
+            "s",
+            "h",
+            " ",
+            "i",
+            "e"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "[ch]",
+            "space",
+            "[sh]",
+            "space",
+            "[long i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            }
+          ],
+          "display": "sh ␣ o ␣ ch ␣ ie",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "o",
+            " ",
+            "c",
+            "h",
+            " ",
+            "i",
+            "e"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "[short o]",
+            "space",
+            "[ch]",
+            "space",
+            "[long i]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            }
+          ],
+          "display": "ch ␣ ie ␣ o ␣ sh",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "i",
+            "e",
+            " ",
+            "o",
+            " ",
+            "s",
+            "h"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "[long i]",
+            "space",
+            "[short o]",
+            "space",
+            "[sh]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ie",
+              "n": 1,
+              "say": "[long i]",
+              "phon": "sounds/17-long-i.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "o ␣ sh ␣ ie ␣ ch ␣ o",
+          "keys": [
+            "o",
+            " ",
+            "s",
+            "h",
+            " ",
+            "i",
+            "e",
+            " ",
+            "c",
+            "h",
+            " ",
+            "o"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "[sh]",
+            "space",
+            "[long i]",
+            "space",
+            "[ch]",
+            "space",
+            "[short o]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shot",
+              "say": "shot",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "not",
+              "say": "not"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fish",
+              "say": "fish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hid",
+              "say": "hid"
+            }
+          ],
+          "display": "o ␣ hot ␣ shot ␣ not . ␣ the ␣ fish ␣ hid",
+          "keys": [
+            "o",
+            " ",
+            "h",
+            "o",
+            "t",
+            " ",
+            "s",
+            "h",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "t",
+            ".",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "i",
+            "s",
+            "h",
+            " ",
+            "h",
+            "i",
+            "d"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "hot",
+            "space",
+            "shot",
+            "space",
+            "not",
+            "period",
+            "space",
+            "the",
+            "space",
+            "fish",
+            "space",
+            "hid"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "ride",
+              "say": "ride"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kite",
+              "say": "kite"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nine",
+              "say": "nine"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fine",
+              "say": "fine"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dice",
+              "say": "dice"
+            }
+          ],
+          "display": "ride ␣ the ␣ kite . ␣ nine ␣ fine ␣ dice",
+          "keys": [
+            "r",
+            "i",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "t",
+            "e",
+            ".",
+            " ",
+            "n",
+            "i",
+            "n",
+            "e",
+            " ",
+            "f",
+            "i",
+            "n",
+            "e",
+            " ",
+            "d",
+            "i",
+            "c",
+            "e"
+          ],
+          "spoken": [
+            "ride",
+            "space",
+            "the",
+            "space",
+            "kite",
+            "period",
+            "space",
+            "nine",
+            "space",
+            "fine",
+            "space",
+            "dice"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "ch",
+              "n": 1,
+              "say": "[ch]",
+              "phon": "sounds/19-ch.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chick",
+              "say": "chick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ate",
+              "say": "ate"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cheese",
+              "say": "cheese",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chat",
+              "say": "chat",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "chin",
+              "say": "chin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "ch"
+                }
+              ]
+            }
+          ],
+          "display": "ch ␣ the ␣ chick ␣ ate ␣ cheese . ␣ chat ␣ chin",
+          "keys": [
+            "c",
+            "h",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "c",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "a",
+            "t",
+            "e",
+            " ",
+            "c",
+            "h",
+            "e",
+            "e",
+            "s",
+            "e",
+            ".",
+            " ",
+            "c",
+            "h",
+            "a",
+            "t",
+            " ",
+            "c",
+            "h",
+            "i",
+            "n"
+          ],
+          "spoken": [
+            "[ch]",
+            "space",
+            "the",
+            "space",
+            "chick",
+            "space",
+            "ate",
+            "space",
+            "cheese",
+            "period",
+            "space",
+            "chat",
+            "space",
+            "chin"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "sh",
+              "n": 1,
+              "say": "[sh]",
+              "phon": "sounds/18-sh.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fresh",
+              "say": "fresh",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dish",
+              "say": "dish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "crash",
+              "say": "crash",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shed",
+              "say": "shed",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "shin",
+              "say": "shin",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            }
+          ],
+          "display": "sh ␣ fresh ␣ dish ␣ and ␣ crash . ␣ shed ␣ shin",
+          "keys": [
+            "s",
+            "h",
+            " ",
+            "f",
+            "r",
+            "e",
+            "s",
+            "h",
+            " ",
+            "d",
+            "i",
+            "s",
+            "h",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "c",
+            "r",
+            "a",
+            "s",
+            "h",
+            ".",
+            " ",
+            "s",
+            "h",
+            "e",
+            "d",
+            " ",
+            "s",
+            "h",
+            "i",
+            "n"
+          ],
+          "spoken": [
+            "[sh]",
+            "space",
+            "fresh",
+            "space",
+            "dish",
+            "space",
+            "and",
+            "space",
+            "crash",
+            "period",
+            "space",
+            "shed",
+            "space",
+            "shin"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "jot",
+              "say": "jot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dot",
+              "say": "dot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "rot",
+              "say": "rot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "nod",
+              "say": "nod"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "odd",
+              "say": "odd"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "off",
+              "say": "off"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "on",
+              "say": "on"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            }
+          ],
+          "display": "jot ␣ dot ␣ rot ␣ nod . ␣ odd ␣ off ␣ on ␣ o",
+          "keys": [
+            "j",
+            "o",
+            "t",
+            " ",
+            "d",
+            "o",
+            "t",
+            " ",
+            "r",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "d",
+            ".",
+            " ",
+            "o",
+            "d",
+            "d",
+            " ",
+            "o",
+            "f",
+            "f",
+            " ",
+            "o",
+            "n",
+            " ",
+            "o"
+          ],
+          "spoken": [
+            "jot",
+            "space",
+            "dot",
+            "space",
+            "rot",
+            "space",
+            "nod",
+            "period",
+            "space",
+            "odd",
+            "space",
+            "off",
+            "space",
+            "on",
+            "space",
+            "[short o]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "sh",
+      "sound": "sh",
+      "accept": [
+        "sh"
+      ],
+      "pictures": [
+        {
+          "word": "ship",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L18-ship.webp",
+          "placeholder": false,
+          "say": "ship"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "shell",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L18-shell.webp",
+          "placeholder": false,
+          "say": "shell"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "shoe",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L18-shoe.webp",
+          "placeholder": false,
+          "say": "shoe"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "sheep",
+          "answer": "sh",
+          "file": "operation-override/assets/objects/L15-sheep.webp",
+          "placeholder": false,
+          "say": "sheep"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "o",
+      "sound": "short-o",
+      "accept": [
+        "o"
+      ],
+      "pictures": [
+        {
+          "word": "rock",
+          "answer": "o",
+          "file": "operation-override/assets/objects/L20-rock.webp",
+          "placeholder": false,
+          "say": "rock"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        },
+        {
+          "word": "sock",
+          "answer": "o",
+          "file": "operation-override/assets/objects/L08-sock.webp",
+          "placeholder": false,
+          "say": "sock"
+        },
+        {
+          "word": "sun",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false,
+          "say": "sun"
+        },
+        {
+          "word": "pot",
+          "answer": "o",
+          "file": "operation-override/assets/objects/L20-pot.webp",
+          "placeholder": false,
+          "say": "pot"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "dog",
+          "answer": "o",
+          "file": "pictures/dog.webp",
+          "placeholder": true,
+          "say": "dog"
+        },
+        {
+          "word": "cat",
+          "answer": "Enter",
+          "file": "pictures/cat.webp",
+          "placeholder": true,
+          "say": "cat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "o",
+              "n": 1,
+              "say": "[short o]",
+              "phon": "sounds/20-short-o.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hot",
+              "say": "hot"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "not",
+              "say": "not"
+            }
+          ],
+          "display": "o ␣ hot ␣ not",
+          "keys": [
+            "o",
+            " ",
+            "h",
+            "o",
+            "t",
+            " ",
+            "n",
+            "o",
+            "t"
+          ],
+          "spoken": [
+            "[short o]",
+            "space",
+            "hot",
+            "space",
+            "not"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "ride",
+              "say": "ride"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kite",
+              "say": "kite"
+            }
+          ],
+          "display": "ride ␣ the ␣ kite",
+          "keys": [
+            "r",
+            "i",
+            "d",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "k",
+            "i",
+            "t",
+            "e"
+          ],
+          "spoken": [
+            "ride",
+            "space",
+            "the",
+            "space",
+            "kite"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fish",
+              "say": "fish",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "sh"
+                }
+              ],
+              "sh": true
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hid",
+              "say": "hid"
+            }
+          ],
+          "display": "the ␣ fish ␣ hid",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "i",
+            "s",
+            "h",
+            " ",
+            "h",
+            "i",
+            "d"
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "fish",
+            "space",
+            "hid"
+          ]
+        }
+      ]
+    }
+  ],
+  "after_lesson": 20,
+  "sounds": [
+    "i-e",
+    "sh",
+    "ch",
+    "o"
+  ],
+  "friends": [
+    "Ida",
+    "Shan",
+    "Nacho",
+    "Otto"
+  ],
+  "review_story": [
+    {
+      "id": "zap",
+      "text": "The drone zaps the boy and transfers him into itself."
+    },
+    {
+      "id": "inside",
+      "text": "The review is inside the drone. The boy stands on the left. The drone interior is the stage."
+    },
+    {
+      "id": "explode",
+      "text": "When Challenge is finished, the drone explodes and the boy pops out."
+    },
+    {
+      "id": "reassemble",
+      "text": "The drone puts itself back together."
+    }
+  ]
+}

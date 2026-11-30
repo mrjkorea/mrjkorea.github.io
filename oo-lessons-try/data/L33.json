@@ -1,0 +1,1205 @@
+{
+  "id": "L33",
+  "n": 33,
+  "kind": "lesson",
+  "place": "Yemen",
+  "friend": "Yusuf",
+  "sound": "y",
+  "say": "/y/ as in yes",
+  "stage_slug": "L33-yemen",
+  "allowed_letters": "abcdefghijklmnopqrstuvwy",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the Y key, use your right pointer finger.",
+  "meet_letters": [
+    "y"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            }
+          ],
+          "display": "y",
+          "keys": [
+            "y"
+          ],
+          "spoken": [
+            "the letter Y"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 3,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            }
+          ],
+          "display": "yyy ␣ y",
+          "keys": [
+            "y",
+            "y",
+            "y",
+            " ",
+            "y"
+          ],
+          "spoken": [
+            "the letter Y",
+            "the letter Y",
+            "the letter Y",
+            "space",
+            "the letter Y"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            }
+          ],
+          "display": "y ␣ y ␣ y ␣ y",
+          "keys": [
+            "y",
+            " ",
+            "y",
+            " ",
+            "y",
+            " ",
+            "y"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "the letter Y",
+            "space",
+            "the letter Y",
+            "space",
+            "the letter Y"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 2,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 2,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            }
+          ],
+          "display": "yy ␣ yy ␣ y",
+          "keys": [
+            "y",
+            "y",
+            " ",
+            "y",
+            "y",
+            " ",
+            "y"
+          ],
+          "spoken": [
+            "the letter Y",
+            "the letter Y",
+            "space",
+            "the letter Y",
+            "the letter Y",
+            "space",
+            "the letter Y"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 3,
+              "say": "the letter Y",
+              "id": "letter-y"
+            }
+          ],
+          "display": "y ␣ ␣ y ␣ yyy",
+          "keys": [
+            "y",
+            " ",
+            " ",
+            "y",
+            " ",
+            "y",
+            "y",
+            "y"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "space",
+            "the letter Y",
+            "space",
+            "the letter Y",
+            "the letter Y",
+            "the letter Y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yes",
+              "say": "yes"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yak",
+              "say": "yak"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yet",
+              "say": "yet"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yam",
+              "say": "yam"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yell",
+              "say": "yell"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yelp",
+              "say": "yelp"
+            }
+          ],
+          "display": "y ␣ yes ␣ the ␣ yak ␣ yet . ␣ yam ␣ yell ␣ yelp",
+          "keys": [
+            "y",
+            " ",
+            "y",
+            "e",
+            "s",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "y",
+            "a",
+            "k",
+            " ",
+            "y",
+            "e",
+            "t",
+            ".",
+            " ",
+            "y",
+            "a",
+            "m",
+            " ",
+            "y",
+            "e",
+            "l",
+            "l",
+            " ",
+            "y",
+            "e",
+            "l",
+            "p"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "yes",
+            "space",
+            "the",
+            "space",
+            "yak",
+            "space",
+            "yet",
+            "period",
+            "space",
+            "yam",
+            "space",
+            "yell",
+            "space",
+            "yelp"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "happy",
+              "say": "happy"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "funny",
+              "say": "funny"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "puppy",
+              "say": "puppy"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "candy",
+              "say": "candy"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sunny",
+              "say": "sunny"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sky",
+              "say": "sky"
+            }
+          ],
+          "display": "y ␣ happy ␣ funny ␣ puppy . ␣ candy ␣ sunny ␣ sky",
+          "keys": [
+            "y",
+            " ",
+            "h",
+            "a",
+            "p",
+            "p",
+            "y",
+            " ",
+            "f",
+            "u",
+            "n",
+            "n",
+            "y",
+            " ",
+            "p",
+            "u",
+            "p",
+            "p",
+            "y",
+            ".",
+            " ",
+            "c",
+            "a",
+            "n",
+            "d",
+            "y",
+            " ",
+            "s",
+            "u",
+            "n",
+            "n",
+            "y",
+            " ",
+            "s",
+            "k",
+            "y"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "happy",
+            "space",
+            "funny",
+            "space",
+            "puppy",
+            "period",
+            "space",
+            "candy",
+            "space",
+            "sunny",
+            "space",
+            "sky"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "my",
+              "say": "my"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dry",
+              "say": "dry"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fly",
+              "say": "fly"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "can",
+              "say": "can"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "try",
+              "say": "try"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cry",
+              "say": "cry"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yank",
+              "say": "yank"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yolk",
+              "say": "yolk"
+            }
+          ],
+          "display": "my ␣ dry ␣ fly ␣ can ␣ try . ␣ cry ␣ yank ␣ yolk",
+          "keys": [
+            "m",
+            "y",
+            " ",
+            "d",
+            "r",
+            "y",
+            " ",
+            "f",
+            "l",
+            "y",
+            " ",
+            "c",
+            "a",
+            "n",
+            " ",
+            "t",
+            "r",
+            "y",
+            ".",
+            " ",
+            "c",
+            "r",
+            "y",
+            " ",
+            "y",
+            "a",
+            "n",
+            "k",
+            " ",
+            "y",
+            "o",
+            "l",
+            "k"
+          ],
+          "spoken": [
+            "my",
+            "space",
+            "dry",
+            "space",
+            "fly",
+            "space",
+            "can",
+            "space",
+            "try",
+            "period",
+            "space",
+            "cry",
+            "space",
+            "yank",
+            "space",
+            "yolk"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "happy",
+              "say": "happy"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "puppy",
+              "say": "puppy"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sat",
+              "say": "sat"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yes",
+              "say": "yes"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yet",
+              "say": "yet"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yam",
+              "say": "yam"
+            }
+          ],
+          "display": "y ␣ the ␣ happy ␣ puppy ␣ sat . ␣ yes ␣ yet ␣ yam",
+          "keys": [
+            "y",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "h",
+            "a",
+            "p",
+            "p",
+            "y",
+            " ",
+            "p",
+            "u",
+            "p",
+            "p",
+            "y",
+            " ",
+            "s",
+            "a",
+            "t",
+            ".",
+            " ",
+            "y",
+            "e",
+            "s",
+            " ",
+            "y",
+            "e",
+            "t",
+            " ",
+            "y",
+            "a",
+            "m"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "the",
+            "space",
+            "happy",
+            "space",
+            "puppy",
+            "space",
+            "sat",
+            "period",
+            "space",
+            "yes",
+            "space",
+            "yet",
+            "space",
+            "yam"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "yell",
+              "say": "yell"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yelp",
+              "say": "yelp"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sunny",
+              "say": "sunny"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sky",
+              "say": "sky"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "dry",
+              "say": "dry"
+            }
+          ],
+          "display": "yell ␣ and ␣ yelp . ␣ the ␣ sunny ␣ sky ␣ is ␣ dry",
+          "keys": [
+            "y",
+            "e",
+            "l",
+            "l",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "y",
+            "e",
+            "l",
+            "p",
+            ".",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "u",
+            "n",
+            "n",
+            "y",
+            " ",
+            "s",
+            "k",
+            "y",
+            " ",
+            "i",
+            "s",
+            " ",
+            "d",
+            "r",
+            "y"
+          ],
+          "spoken": [
+            "yell",
+            "space",
+            "and",
+            "space",
+            "yelp",
+            "period",
+            "space",
+            "the",
+            "space",
+            "sunny",
+            "space",
+            "sky",
+            "space",
+            "is",
+            "space",
+            "dry"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "y",
+      "sound": "y",
+      "accept": [
+        "y"
+      ],
+      "pictures": [
+        {
+          "word": "yak",
+          "answer": "y",
+          "file": "operation-override/assets/objects/L33-yak.webp",
+          "placeholder": false,
+          "say": "yak"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "yam",
+          "answer": "y",
+          "file": "operation-override/assets/objects/R09-yam.webp",
+          "placeholder": false,
+          "say": "yam"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "yarn",
+          "answer": "y",
+          "file": "operation-override/assets/objects/L33-yarn.webp",
+          "placeholder": false,
+          "say": "yarn"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "yogurt",
+          "answer": "y",
+          "file": "operation-override/assets/objects/L33-yogurt.webp",
+          "placeholder": false,
+          "say": "yogurt"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "y",
+      "sound": "y",
+      "accept": [
+        "y"
+      ],
+      "pictures": [
+        {
+          "word": "kayak",
+          "answer": "y",
+          "file": "pictures/kayak.webp",
+          "placeholder": true,
+          "say": "kayak"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "canyon",
+          "answer": "y",
+          "file": "pictures/canyon.webp",
+          "placeholder": true,
+          "say": "canyon"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "papaya",
+          "answer": "y",
+          "file": "pictures/papaya.webp",
+          "placeholder": true,
+          "say": "papaya"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "backyard",
+          "answer": "y",
+          "file": "pictures/backyard.webp",
+          "placeholder": true,
+          "say": "backyard"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yes",
+              "say": "yes"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yet",
+              "say": "yet"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "y ␣ yes ␣ yet .",
+          "keys": [
+            "y",
+            " ",
+            "y",
+            "e",
+            "s",
+            " ",
+            "y",
+            "e",
+            "t",
+            "."
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "yes",
+            "space",
+            "yet",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "happy",
+              "say": "happy"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "puppy",
+              "say": "puppy"
+            }
+          ],
+          "display": "happy ␣ puppy",
+          "keys": [
+            "h",
+            "a",
+            "p",
+            "p",
+            "y",
+            " ",
+            "p",
+            "u",
+            "p",
+            "p",
+            "y"
+          ],
+          "spoken": [
+            "happy",
+            "space",
+            "puppy"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "my",
+              "say": "my"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sky",
+              "say": "sky"
+            }
+          ],
+          "display": "my ␣ sky",
+          "keys": [
+            "m",
+            "y",
+            " ",
+            "s",
+            "k",
+            "y"
+          ],
+          "spoken": [
+            "my",
+            "space",
+            "sky"
+          ]
+        }
+      ]
+    }
+  ]
+}

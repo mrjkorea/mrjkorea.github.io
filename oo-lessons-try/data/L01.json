@@ -1,0 +1,935 @@
+{
+  "id": "L01",
+  "n": 1,
+  "kind": "lesson",
+  "place": "France",
+  "friend": "François",
+  "sound": "f",
+  "say": "/f/ as in fan",
+  "stage_slug": "L01-france",
+  "allowed_letters": "f",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the F key, use your left pointer finger.",
+  "meet_letters": [
+    "f"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "f",
+          "keys": [
+            "f"
+          ],
+          "spoken": [
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "fff ␣ f",
+          "keys": [
+            "f",
+            "f",
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "f ␣ f ␣ f ␣ f",
+          "keys": [
+            "f",
+            " ",
+            "f",
+            " ",
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "[f]",
+            "space",
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "ff ␣ ff ␣ f",
+          "keys": [
+            "f",
+            "f",
+            " ",
+            "f",
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "f ␣ ␣ f ␣ fff",
+          "keys": [
+            "f",
+            " ",
+            " ",
+            "f",
+            " ",
+            "f",
+            "f",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "space",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "[f]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "fff ␣ ff ␣ fff ␣ ff",
+          "keys": [
+            "f",
+            "f",
+            "f",
+            " ",
+            "f",
+            "f",
+            " ",
+            "f",
+            "f",
+            "f",
+            " ",
+            "f",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "f ␣ fff ␣ f ␣ ff ␣ f",
+          "keys": [
+            "f",
+            " ",
+            "f",
+            "f",
+            "f",
+            " ",
+            "f",
+            " ",
+            "f",
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "ff ␣ f ␣ ff ␣ fff ␣ f",
+          "keys": [
+            "f",
+            "f",
+            " ",
+            "f",
+            " ",
+            "f",
+            "f",
+            " ",
+            "f",
+            "f",
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "fff ␣ f ␣ ff ␣ f ␣ fff",
+          "keys": [
+            "f",
+            "f",
+            "f",
+            " ",
+            "f",
+            " ",
+            "f",
+            "f",
+            " ",
+            "f",
+            " ",
+            "f",
+            "f",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 3,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "f ␣ ff ␣ fff ␣ ff ␣ f",
+          "keys": [
+            "f",
+            " ",
+            "f",
+            "f",
+            " ",
+            "f",
+            "f",
+            "f",
+            " ",
+            "f",
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]",
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "f",
+      "sound": "f",
+      "accept": [
+        "f"
+      ],
+      "pictures": [
+        {
+          "word": "fan",
+          "answer": "f",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false,
+          "say": "boat"
+        },
+        {
+          "word": "feather",
+          "answer": "f",
+          "file": "operation-override/assets/objects/L01-feather.webp",
+          "placeholder": false,
+          "say": "feather"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "fork",
+          "answer": "f",
+          "file": "operation-override/assets/objects/L01-fork.webp",
+          "placeholder": false,
+          "say": "fork"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "fountain",
+          "answer": "f",
+          "file": "operation-override/assets/objects/L01-fountain.webp",
+          "placeholder": false,
+          "say": "fountain"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "f",
+      "sound": "f",
+      "accept": [
+        "f"
+      ],
+      "pictures": [
+        {
+          "word": "leaf",
+          "answer": "f",
+          "file": "operation-override/assets/objects/L04-leaf.webp",
+          "placeholder": false,
+          "say": "leaf"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "cliff",
+          "answer": "f",
+          "file": "operation-override/assets/objects/R06-cliff.webp",
+          "placeholder": false,
+          "say": "cliff"
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false,
+          "say": "boat"
+        },
+        {
+          "word": "roof",
+          "answer": "f",
+          "file": "pictures/roof.webp",
+          "placeholder": true,
+          "say": "roof"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "wolf",
+          "answer": "f",
+          "file": "pictures/wolf.webp",
+          "placeholder": true,
+          "say": "wolf"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "f ␣ f",
+          "keys": [
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "ff ␣ f",
+          "keys": [
+            "f",
+            "f",
+            " ",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "[f]",
+            "space",
+            "[f]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 1,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "f",
+              "n": 2,
+              "say": "[f]",
+              "phon": "sounds/01-f.mp3"
+            }
+          ],
+          "display": "f ␣ ff",
+          "keys": [
+            "f",
+            " ",
+            "f",
+            "f"
+          ],
+          "spoken": [
+            "[f]",
+            "space",
+            "[f]",
+            "[f]"
+          ]
+        }
+      ]
+    }
+  ]
+}

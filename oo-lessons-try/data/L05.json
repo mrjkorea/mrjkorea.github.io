@@ -1,0 +1,920 @@
+{
+  "id": "L05",
+  "n": 5,
+  "kind": "lesson",
+  "place": "Japan",
+  "friend": "Jun",
+  "sound": "j",
+  "say": "/j/ as in jam",
+  "stage_slug": "L05-japan",
+  "allowed_letters": "acfjt",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For the J key, use your right pointer finger.",
+  "meet_letters": [
+    "j"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "j",
+          "keys": [
+            "j"
+          ],
+          "spoken": [
+            "the letter J"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 3,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "jjj ␣ j",
+          "keys": [
+            "j",
+            "j",
+            "j",
+            " ",
+            "j"
+          ],
+          "spoken": [
+            "the letter J",
+            "the letter J",
+            "the letter J",
+            "space",
+            "the letter J"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "j ␣ j ␣ j ␣ j",
+          "keys": [
+            "j",
+            " ",
+            "j",
+            " ",
+            "j",
+            " ",
+            "j"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "the letter J",
+            "space",
+            "the letter J",
+            "space",
+            "the letter J"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 2,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 2,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "jj ␣ jj ␣ j",
+          "keys": [
+            "j",
+            "j",
+            " ",
+            "j",
+            "j",
+            " ",
+            "j"
+          ],
+          "spoken": [
+            "the letter J",
+            "the letter J",
+            "space",
+            "the letter J",
+            "the letter J",
+            "space",
+            "the letter J"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 3,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "j ␣ ␣ j ␣ jjj",
+          "keys": [
+            "j",
+            " ",
+            " ",
+            "j",
+            " ",
+            "j",
+            "j",
+            "j"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "space",
+            "the letter J",
+            "space",
+            "the letter J",
+            "the letter J",
+            "the letter J"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            }
+          ],
+          "display": "j ␣ cat ␣ j ␣ fact ␣ act",
+          "keys": [
+            "j",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "j",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "cat",
+            "space",
+            "the letter J",
+            "space",
+            "fact",
+            "space",
+            "act"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            }
+          ],
+          "display": "j ␣ fat ␣ cat ␣ at ␣ fact",
+          "keys": [
+            "j",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "fat",
+            "space",
+            "cat",
+            "space",
+            "at",
+            "space",
+            "fact"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "tat",
+              "say": "tat"
+            }
+          ],
+          "display": "cat ␣ j ␣ act ␣ fat ␣ tat",
+          "keys": [
+            "c",
+            "a",
+            "t",
+            " ",
+            "j",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "t",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "cat",
+            "space",
+            "the letter J",
+            "space",
+            "act",
+            "space",
+            "fat",
+            "space",
+            "tat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            }
+          ],
+          "display": "j ␣ act ␣ j ␣ cat ␣ fact",
+          "keys": [
+            "j",
+            " ",
+            "a",
+            "c",
+            "t",
+            " ",
+            "j",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "act",
+            "space",
+            "the letter J",
+            "space",
+            "cat",
+            "space",
+            "fact"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "fact",
+              "say": "fact"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            }
+          ],
+          "display": "fact ␣ cat ␣ j ␣ fat ␣ act",
+          "keys": [
+            "f",
+            "a",
+            "c",
+            "t",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "j",
+            " ",
+            "f",
+            "a",
+            "t",
+            " ",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "fact",
+            "space",
+            "cat",
+            "space",
+            "the letter J",
+            "space",
+            "fat",
+            "space",
+            "act"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "j",
+      "sound": "j",
+      "accept": [
+        "j"
+      ],
+      "pictures": [
+        {
+          "word": "jacket",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-jacket.webp",
+          "placeholder": false,
+          "say": "jacket"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "jar",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-jar.webp",
+          "placeholder": false,
+          "say": "jar"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "jellyfish",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-jellyfish.webp",
+          "placeholder": false,
+          "say": "jellyfish"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "juice",
+          "answer": "j",
+          "file": "operation-override/assets/objects/L05-juice.webp",
+          "placeholder": false,
+          "say": "juice"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "j",
+      "sound": "j",
+      "accept": [
+        "j"
+      ],
+      "pictures": [
+        {
+          "word": "banjo",
+          "answer": "j",
+          "file": "pictures/banjo.webp",
+          "placeholder": true,
+          "say": "banjo"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "ninja",
+          "answer": "j",
+          "file": "pictures/ninja.webp",
+          "placeholder": true,
+          "say": "ninja"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "pajamas",
+          "answer": "j",
+          "file": "pictures/pajamas.webp",
+          "placeholder": true,
+          "say": "pajamas"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "enjoy",
+          "answer": "j",
+          "file": "pictures/enjoy.webp",
+          "placeholder": true,
+          "say": "enjoy"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fat",
+              "say": "fat"
+            }
+          ],
+          "display": "j ␣ cat ␣ fat",
+          "keys": [
+            "j",
+            " ",
+            "c",
+            "a",
+            "t",
+            " ",
+            "f",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "cat",
+            "space",
+            "fat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "act",
+              "say": "act"
+            }
+          ],
+          "display": "j ␣ act",
+          "keys": [
+            "j",
+            " ",
+            "a",
+            "c",
+            "t"
+          ],
+          "spoken": [
+            "the letter J",
+            "space",
+            "act"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "cat",
+              "say": "cat"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "j",
+              "n": 1,
+              "say": "the letter J",
+              "id": "letter-j"
+            }
+          ],
+          "display": "cat ␣ j",
+          "keys": [
+            "c",
+            "a",
+            "t",
+            " ",
+            "j"
+          ],
+          "spoken": [
+            "cat",
+            "space",
+            "the letter J"
+          ]
+        }
+      ]
+    }
+  ]
+}

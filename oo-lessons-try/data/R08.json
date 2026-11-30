@@ -1,0 +1,1436 @@
+{
+  "id": "R08",
+  "n": 8,
+  "kind": "review",
+  "place": "Inside the drone",
+  "friend": "Wendy, Whitney, Vinh, Quinn",
+  "sound": "w, wh, v, qu",
+  "say": "Review of w, wh, v, qu. No new key.",
+  "stage_slug": "review-inside-drone",
+  "allowed_letters": "abcdefghijklmnopqrstuvw",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": null,
+  "meet_letters": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "v",
+              "n": 1,
+              "say": "[v]",
+              "phon": "sounds/31-v.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "qu",
+              "keys": "qu",
+              "n": 1,
+              "say": "the letter Q",
+              "id": "letter-q"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            }
+          ],
+          "display": "w ␣ v ␣ qu ␣ w",
+          "keys": [
+            "w",
+            " ",
+            "v",
+            " ",
+            "q",
+            "u",
+            " ",
+            "w"
+          ],
+          "spoken": [
+            "the letter W",
+            "space",
+            "[v]",
+            "space",
+            "the letter Q",
+            "space",
+            "the letter W"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "v",
+              "n": 1,
+              "say": "[v]",
+              "phon": "sounds/31-v.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "qu",
+              "keys": "qu",
+              "n": 1,
+              "say": "the letter Q",
+              "id": "letter-q"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "v",
+              "n": 1,
+              "say": "[v]",
+              "phon": "sounds/31-v.mp3"
+            }
+          ],
+          "display": "v ␣ qu ␣ w ␣ v",
+          "keys": [
+            "v",
+            " ",
+            "q",
+            "u",
+            " ",
+            "w",
+            " ",
+            "v"
+          ],
+          "spoken": [
+            "[v]",
+            "space",
+            "the letter Q",
+            "space",
+            "the letter W",
+            "space",
+            "[v]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "qu",
+              "keys": "qu",
+              "n": 1,
+              "say": "the letter Q",
+              "id": "letter-q"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "v",
+              "n": 1,
+              "say": "[v]",
+              "phon": "sounds/31-v.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "qu",
+              "keys": "qu",
+              "n": 1,
+              "say": "the letter Q",
+              "id": "letter-q"
+            }
+          ],
+          "display": "qu ␣ w ␣ v ␣ qu",
+          "keys": [
+            "q",
+            "u",
+            " ",
+            "w",
+            " ",
+            "v",
+            " ",
+            "q",
+            "u"
+          ],
+          "spoken": [
+            "the letter Q",
+            "space",
+            "the letter W",
+            "space",
+            "[v]",
+            "space",
+            "the letter Q"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "qu",
+              "keys": "qu",
+              "n": 1,
+              "say": "the letter Q",
+              "id": "letter-q"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "v",
+              "n": 1,
+              "say": "[v]",
+              "phon": "sounds/31-v.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            }
+          ],
+          "display": "w ␣ qu ␣ v ␣ w",
+          "keys": [
+            "w",
+            " ",
+            "q",
+            "u",
+            " ",
+            "v",
+            " ",
+            "w"
+          ],
+          "spoken": [
+            "the letter W",
+            "space",
+            "the letter Q",
+            "space",
+            "[v]",
+            "space",
+            "the letter W"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "v",
+              "n": 1,
+              "say": "[v]",
+              "phon": "sounds/31-v.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "qu",
+              "keys": "qu",
+              "n": 1,
+              "say": "the letter Q",
+              "id": "letter-q"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "v",
+              "n": 1,
+              "say": "[v]",
+              "phon": "sounds/31-v.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            }
+          ],
+          "display": "v ␣ w ␣ qu ␣ v ␣ w",
+          "keys": [
+            "v",
+            " ",
+            "w",
+            " ",
+            "q",
+            "u",
+            " ",
+            "v",
+            " ",
+            "w"
+          ],
+          "spoken": [
+            "[v]",
+            "space",
+            "the letter W",
+            "space",
+            "the letter Q",
+            "space",
+            "[v]",
+            "space",
+            "the letter W"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "when",
+              "say": "when",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "wh"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "whale",
+              "say": "whale",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "wh"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "swam",
+              "say": "swam"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "which",
+              "say": "which",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "ch"
+                },
+                {
+                  "at": 0,
+                  "letters": "wh"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "white",
+              "say": "white",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "wh"
+                }
+              ]
+            }
+          ],
+          "display": "when ␣ the ␣ whale ␣ swam . ␣ which ␣ white",
+          "keys": [
+            "w",
+            "h",
+            "e",
+            "n",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "w",
+            "h",
+            "a",
+            "l",
+            "e",
+            " ",
+            "s",
+            "w",
+            "a",
+            "m",
+            ".",
+            " ",
+            "w",
+            "h",
+            "i",
+            "c",
+            "h",
+            " ",
+            "w",
+            "h",
+            "i",
+            "t",
+            "e"
+          ],
+          "spoken": [
+            "when",
+            "space",
+            "the",
+            "space",
+            "whale",
+            "space",
+            "swam",
+            "period",
+            "space",
+            "which",
+            "space",
+            "white"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "quick",
+              "say": "quick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "queen",
+              "say": "queen",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "quit",
+              "say": "quit",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "quest",
+              "say": "quest",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "the ␣ quick ␣ queen ␣ quit ␣ the ␣ quest .",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "q",
+            "u",
+            "i",
+            "c",
+            "k",
+            " ",
+            "q",
+            "u",
+            "e",
+            "e",
+            "n",
+            " ",
+            "q",
+            "u",
+            "i",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "q",
+            "u",
+            "e",
+            "s",
+            "t",
+            "."
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "quick",
+            "space",
+            "queen",
+            "space",
+            "quit",
+            "space",
+            "the",
+            "space",
+            "quest",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "drive",
+              "say": "drive"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "van",
+              "say": "van"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "five",
+              "say": "five"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "vests",
+              "say": "vests"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "save",
+              "say": "save"
+            }
+          ],
+          "display": "drive ␣ the ␣ van . ␣ five ␣ vests ␣ save",
+          "keys": [
+            "d",
+            "r",
+            "i",
+            "v",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "v",
+            "a",
+            "n",
+            ".",
+            " ",
+            "f",
+            "i",
+            "v",
+            "e",
+            " ",
+            "v",
+            "e",
+            "s",
+            "t",
+            "s",
+            " ",
+            "s",
+            "a",
+            "v",
+            "e"
+          ],
+          "spoken": [
+            "drive",
+            "space",
+            "the",
+            "space",
+            "van",
+            "period",
+            "space",
+            "five",
+            "space",
+            "vests",
+            "space",
+            "save"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "w",
+              "n": 1,
+              "say": "the letter W",
+              "id": "letter-w"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "twin",
+              "say": "twin"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "will",
+              "say": "will"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "swim",
+              "say": "swim"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sweet",
+              "say": "sweet",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "west",
+              "say": "west"
+            }
+          ],
+          "display": "w ␣ the ␣ twin ␣ will ␣ swim . ␣ sweet ␣ west",
+          "keys": [
+            "w",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "t",
+            "w",
+            "i",
+            "n",
+            " ",
+            "w",
+            "i",
+            "l",
+            "l",
+            " ",
+            "s",
+            "w",
+            "i",
+            "m",
+            ".",
+            " ",
+            "s",
+            "w",
+            "e",
+            "e",
+            "t",
+            " ",
+            "w",
+            "e",
+            "s",
+            "t"
+          ],
+          "spoken": [
+            "the letter W",
+            "space",
+            "the",
+            "space",
+            "twin",
+            "space",
+            "will",
+            "space",
+            "swim",
+            "period",
+            "space",
+            "sweet",
+            "space",
+            "west"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "squid",
+              "say": "squid",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "quilt",
+              "say": "quilt",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "quote",
+              "say": "quote",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "queen",
+              "say": "queen",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "squid ␣ and ␣ quilt . ␣ quote ␣ the ␣ queen",
+          "keys": [
+            "s",
+            "q",
+            "u",
+            "i",
+            "d",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "q",
+            "u",
+            "i",
+            "l",
+            "t",
+            ".",
+            " ",
+            "q",
+            "u",
+            "o",
+            "t",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "q",
+            "u",
+            "e",
+            "e",
+            "n"
+          ],
+          "spoken": [
+            "squid",
+            "space",
+            "and",
+            "space",
+            "quilt",
+            "period",
+            "space",
+            "quote",
+            "space",
+            "the",
+            "space",
+            "queen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "wh",
+      "sound": "wh",
+      "accept": [
+        "wh"
+      ],
+      "pictures": [
+        {
+          "word": "whale",
+          "answer": "wh",
+          "file": "operation-override/assets/objects/L30-whale.webp",
+          "placeholder": false,
+          "say": "whale"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "wheat",
+          "answer": "wh",
+          "file": "operation-override/assets/objects/L30-wheat.webp",
+          "placeholder": false,
+          "say": "wheat"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "wheel",
+          "answer": "wh",
+          "file": "operation-override/assets/objects/L30-wheel.webp",
+          "placeholder": false,
+          "say": "wheel"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "whisk",
+          "answer": "wh",
+          "file": "operation-override/assets/objects/L30-whisk.webp",
+          "placeholder": false,
+          "say": "whisk"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "v",
+      "sound": "v",
+      "accept": [
+        "v"
+      ],
+      "pictures": [
+        {
+          "word": "wave",
+          "answer": "v",
+          "file": "operation-override/assets/objects/L16-wave.webp",
+          "placeholder": false,
+          "say": "wave"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "cave",
+          "answer": "v",
+          "file": "operation-override/assets/objects/L16-cave.webp",
+          "placeholder": false,
+          "say": "cave"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "hive",
+          "answer": "v",
+          "file": "pictures/hive.webp",
+          "placeholder": true,
+          "say": "hive"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "glove",
+          "answer": "v",
+          "file": "pictures/glove.webp",
+          "placeholder": true,
+          "say": "glove"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "when",
+              "say": "when",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "wh"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "whale",
+              "say": "whale",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "wh"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "when ␣ the ␣ whale .",
+          "keys": [
+            "w",
+            "h",
+            "e",
+            "n",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "w",
+            "h",
+            "a",
+            "l",
+            "e",
+            "."
+          ],
+          "spoken": [
+            "when",
+            "space",
+            "the",
+            "space",
+            "whale",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "quick",
+              "say": "quick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "queen",
+              "say": "queen",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "qu"
+                },
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            }
+          ],
+          "display": "quick ␣ queen",
+          "keys": [
+            "q",
+            "u",
+            "i",
+            "c",
+            "k",
+            " ",
+            "q",
+            "u",
+            "e",
+            "e",
+            "n"
+          ],
+          "spoken": [
+            "quick",
+            "space",
+            "queen"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "drive",
+              "say": "drive"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "van",
+              "say": "van"
+            }
+          ],
+          "display": "drive ␣ the ␣ van",
+          "keys": [
+            "d",
+            "r",
+            "i",
+            "v",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "v",
+            "a",
+            "n"
+          ],
+          "spoken": [
+            "drive",
+            "space",
+            "the",
+            "space",
+            "van"
+          ]
+        }
+      ]
+    }
+  ],
+  "after_lesson": 32,
+  "sounds": [
+    "w",
+    "wh",
+    "v",
+    "qu"
+  ],
+  "friends": [
+    "Wendy",
+    "Whitney",
+    "Vinh",
+    "Quinn"
+  ],
+  "review_story": [
+    {
+      "id": "zap",
+      "text": "The drone zaps the boy and transfers him into itself."
+    },
+    {
+      "id": "inside",
+      "text": "The review is inside the drone. The boy stands on the left. The drone interior is the stage."
+    },
+    {
+      "id": "explode",
+      "text": "When Challenge is finished, the drone explodes and the boy pops out."
+    },
+    {
+      "id": "reassemble",
+      "text": "The drone puts itself back together."
+    }
+  ]
+}

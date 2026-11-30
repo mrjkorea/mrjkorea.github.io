@@ -1,0 +1,1116 @@
+{
+  "id": "L10",
+  "n": 10,
+  "kind": "lesson",
+  "place": "Athens, Greece",
+  "friend": "Thea",
+  "sound": "th",
+  "say": "th as in thin",
+  "stage_slug": "L10-athens",
+  "allowed_letters": "acfhijkst",
+  "allowed_other": [
+    "space"
+  ],
+  "father_line": "For th, type T then H.",
+  "meet_letters": [
+    "t",
+    "h"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            }
+          ],
+          "display": "th",
+          "keys": [
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "[th]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            }
+          ],
+          "display": "th th th ␣ th",
+          "keys": [
+            "t",
+            "h",
+            "t",
+            "h",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "[th]",
+            "[th]",
+            "[th]",
+            "space",
+            "[th]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            }
+          ],
+          "display": "th ␣ th ␣ th ␣ th",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "[th]",
+            "space",
+            "[th]",
+            "space",
+            "[th]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            }
+          ],
+          "display": "th th ␣ th th ␣ th",
+          "keys": [
+            "t",
+            "h",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "[th]",
+            "[th]",
+            "space",
+            "[th]",
+            "[th]",
+            "space",
+            "[th]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            }
+          ],
+          "display": "th ␣ ␣ th ␣ th th",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            " ",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "space",
+            "[th]",
+            "space",
+            "[th]",
+            "[th]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "this",
+              "say": "this",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hat",
+              "say": "hat"
+            }
+          ],
+          "display": "th ␣ thick ␣ that ␣ this ␣ hat",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "t",
+            "h",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "i",
+            "s",
+            " ",
+            "h",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "thick",
+            "space",
+            "that",
+            "space",
+            "this",
+            "space",
+            "hat"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fifth",
+              "say": "fifth",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kick",
+              "say": "kick"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stick",
+              "say": "stick"
+            }
+          ],
+          "display": "th ␣ fifth ␣ thick ␣ kick ␣ stick",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            "f",
+            "i",
+            "f",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "k",
+            "i",
+            "c",
+            "k",
+            " ",
+            "s",
+            "t",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "fifth",
+            "space",
+            "thick",
+            "space",
+            "kick",
+            "space",
+            "stick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "this",
+              "say": "this",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ask",
+              "say": "ask"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jack",
+              "say": "jack"
+            }
+          ],
+          "display": "that ␣ this ␣ th ␣ ask ␣ jack",
+          "keys": [
+            "t",
+            "h",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "i",
+            "s",
+            " ",
+            "t",
+            "h",
+            " ",
+            "a",
+            "s",
+            "k",
+            " ",
+            "j",
+            "a",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "that",
+            "space",
+            "this",
+            "space",
+            "[th]",
+            "space",
+            "ask",
+            "space",
+            "jack"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fifth",
+              "say": "fifth",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "kit",
+              "say": "kit"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            }
+          ],
+          "display": "thick ␣ fifth ␣ that ␣ kit ␣ th",
+          "keys": [
+            "t",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "f",
+            "i",
+            "f",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "a",
+            "t",
+            " ",
+            "k",
+            "i",
+            "t",
+            " ",
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "thick",
+            "space",
+            "fifth",
+            "space",
+            "that",
+            "space",
+            "kit",
+            "space",
+            "[th]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "this",
+              "say": "this",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stack",
+              "say": "stack"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "fifth",
+              "say": "fifth",
+              "pairs": [
+                {
+                  "at": 3,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "this ␣ thick ␣ stack ␣ fifth ␣ that",
+          "keys": [
+            "t",
+            "h",
+            "i",
+            "s",
+            " ",
+            "t",
+            "h",
+            "i",
+            "c",
+            "k",
+            " ",
+            "s",
+            "t",
+            "a",
+            "c",
+            "k",
+            " ",
+            "f",
+            "i",
+            "f",
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "a",
+            "t"
+          ],
+          "spoken": [
+            "this",
+            "space",
+            "thick",
+            "space",
+            "stack",
+            "space",
+            "fifth",
+            "space",
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "th",
+      "sound": "th",
+      "accept": [
+        "th"
+      ],
+      "pictures": [
+        {
+          "word": "thumb",
+          "answer": "th",
+          "file": "operation-override/assets/objects/L10-thumb.webp",
+          "placeholder": false,
+          "say": "thumb"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "three",
+          "answer": "th",
+          "file": "operation-override/assets/objects/L10-three.webp",
+          "placeholder": false,
+          "say": "three"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "thimble",
+          "answer": "th",
+          "file": "pictures/thimble.webp",
+          "placeholder": true,
+          "say": "thimble"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "thunder",
+          "answer": "th",
+          "file": "pictures/thunder.webp",
+          "placeholder": true,
+          "say": "thunder"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "th",
+      "sound": "th",
+      "accept": [
+        "th"
+      ],
+      "pictures": [
+        {
+          "word": "tooth",
+          "answer": "th",
+          "file": "operation-override/assets/objects/L10-tooth.webp",
+          "placeholder": false,
+          "say": "tooth"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "bath",
+          "answer": "th",
+          "file": "operation-override/assets/objects/L10-bath.webp",
+          "placeholder": false,
+          "say": "bath"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "moth",
+          "answer": "th",
+          "file": "operation-override/assets/objects/L10-moth.webp",
+          "placeholder": false,
+          "say": "moth"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "path",
+          "answer": "th",
+          "file": "pictures/path.webp",
+          "placeholder": true,
+          "say": "path"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "this",
+              "say": "this",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "th ␣ that ␣ this",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "i",
+            "s"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "that",
+            "space",
+            "this"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "thick",
+              "say": "thick",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            }
+          ],
+          "display": "th ␣ thick",
+          "keys": [
+            "t",
+            "h",
+            " ",
+            "t",
+            "h",
+            "i",
+            "c",
+            "k"
+          ],
+          "spoken": [
+            "[th]",
+            "space",
+            "thick"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "that",
+              "say": "that",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "th",
+              "n": 1,
+              "say": "[th]",
+              "phon": "sounds/10-th.mp3"
+            }
+          ],
+          "display": "that ␣ th",
+          "keys": [
+            "t",
+            "h",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h"
+          ],
+          "spoken": [
+            "that",
+            "space",
+            "[th]"
+          ]
+        }
+      ]
+    }
+  ]
+}

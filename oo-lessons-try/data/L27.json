@@ -1,0 +1,1209 @@
+{
+  "id": "L27",
+  "n": 27,
+  "kind": "lesson",
+  "place": "Mexico",
+  "friend": "Miguel",
+  "sound": "m",
+  "say": "/m/ as in moon",
+  "stage_slug": "L27-mexico",
+  "allowed_letters": "acdefghijklmnoprstu",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": "For the M key, use your right pointer finger.",
+  "meet_letters": [
+    "m"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            }
+          ],
+          "display": "m",
+          "keys": [
+            "m"
+          ],
+          "spoken": [
+            "[m]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 3,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            }
+          ],
+          "display": "mmm ␣ m",
+          "keys": [
+            "m",
+            "m",
+            "m",
+            " ",
+            "m"
+          ],
+          "spoken": [
+            "[m]",
+            "[m]",
+            "[m]",
+            "space",
+            "[m]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            }
+          ],
+          "display": "m ␣ m ␣ m ␣ m",
+          "keys": [
+            "m",
+            " ",
+            "m",
+            " ",
+            "m",
+            " ",
+            "m"
+          ],
+          "spoken": [
+            "[m]",
+            "space",
+            "[m]",
+            "space",
+            "[m]",
+            "space",
+            "[m]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 2,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 2,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            }
+          ],
+          "display": "mm ␣ mm ␣ m",
+          "keys": [
+            "m",
+            "m",
+            " ",
+            "m",
+            "m",
+            " ",
+            "m"
+          ],
+          "spoken": [
+            "[m]",
+            "[m]",
+            "space",
+            "[m]",
+            "[m]",
+            "space",
+            "[m]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 3,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            }
+          ],
+          "display": "m ␣ ␣ m ␣ mmm",
+          "keys": [
+            "m",
+            " ",
+            " ",
+            "m",
+            " ",
+            "m",
+            "m",
+            "m"
+          ],
+          "spoken": [
+            "[m]",
+            "space",
+            "space",
+            "[m]",
+            "space",
+            "[m]",
+            "[m]",
+            "[m]"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "man",
+              "say": "man"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "must",
+              "say": "must"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jump",
+              "say": "jump"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "milk",
+              "say": "milk"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "map",
+              "say": "map"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "camp",
+              "say": "camp"
+            }
+          ],
+          "display": "m ␣ the ␣ man ␣ must ␣ jump . ␣ milk ␣ map ␣ camp",
+          "keys": [
+            "m",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "a",
+            "n",
+            " ",
+            "m",
+            "u",
+            "s",
+            "t",
+            " ",
+            "j",
+            "u",
+            "m",
+            "p",
+            ".",
+            " ",
+            "m",
+            "i",
+            "l",
+            "k",
+            " ",
+            "m",
+            "a",
+            "p",
+            " ",
+            "c",
+            "a",
+            "m",
+            "p"
+          ],
+          "spoken": [
+            "[m]",
+            "space",
+            "the",
+            "space",
+            "man",
+            "space",
+            "must",
+            "space",
+            "jump",
+            "period",
+            "space",
+            "milk",
+            "space",
+            "map",
+            "space",
+            "camp"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "mom",
+              "say": "mom"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "mop",
+              "say": "mop"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "mud",
+              "say": "mud"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jam",
+              "say": "jam"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ham",
+              "say": "ham"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "drum",
+              "say": "drum"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stamp",
+              "say": "stamp"
+            }
+          ],
+          "display": "m ␣ mom ␣ mop ␣ mud . ␣ jam ␣ ham ␣ drum ␣ stamp",
+          "keys": [
+            "m",
+            " ",
+            "m",
+            "o",
+            "m",
+            " ",
+            "m",
+            "o",
+            "p",
+            " ",
+            "m",
+            "u",
+            "d",
+            ".",
+            " ",
+            "j",
+            "a",
+            "m",
+            " ",
+            "h",
+            "a",
+            "m",
+            " ",
+            "d",
+            "r",
+            "u",
+            "m",
+            " ",
+            "s",
+            "t",
+            "a",
+            "m",
+            "p"
+          ],
+          "spoken": [
+            "[m]",
+            "space",
+            "mom",
+            "space",
+            "mop",
+            "space",
+            "mud",
+            "period",
+            "space",
+            "jam",
+            "space",
+            "ham",
+            "space",
+            "drum",
+            "space",
+            "stamp"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "smile",
+              "say": "smile"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "smell",
+              "say": "smell"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "smoke",
+              "say": "smoke"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "much",
+              "say": "much",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ch"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            }
+          ],
+          "display": "smile ␣ and ␣ smell ␣ the ␣ smoke . ␣ much ␣ m",
+          "keys": [
+            "s",
+            "m",
+            "i",
+            "l",
+            "e",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "s",
+            "m",
+            "e",
+            "l",
+            "l",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "m",
+            "o",
+            "k",
+            "e",
+            ".",
+            " ",
+            "m",
+            "u",
+            "c",
+            "h",
+            " ",
+            "m"
+          ],
+          "spoken": [
+            "smile",
+            "space",
+            "and",
+            "space",
+            "smell",
+            "space",
+            "the",
+            "space",
+            "smoke",
+            "period",
+            "space",
+            "much",
+            "space",
+            "[m]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "lamp",
+              "say": "lamp"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "damp",
+              "say": "damp"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "stem",
+              "say": "stem"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sum",
+              "say": "sum"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hum",
+              "say": "hum"
+            }
+          ],
+          "display": "m ␣ the ␣ lamp ␣ is ␣ damp . ␣ stem ␣ sum ␣ hum",
+          "keys": [
+            "m",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "l",
+            "a",
+            "m",
+            "p",
+            " ",
+            "i",
+            "s",
+            " ",
+            "d",
+            "a",
+            "m",
+            "p",
+            ".",
+            " ",
+            "s",
+            "t",
+            "e",
+            "m",
+            " ",
+            "s",
+            "u",
+            "m",
+            " ",
+            "h",
+            "u",
+            "m"
+          ],
+          "spoken": [
+            "[m]",
+            "space",
+            "the",
+            "space",
+            "lamp",
+            "space",
+            "is",
+            "space",
+            "damp",
+            "period",
+            "space",
+            "stem",
+            "space",
+            "sum",
+            "space",
+            "hum"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "mitten",
+              "say": "mitten"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "and",
+              "say": "and"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "music",
+              "say": "music"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "man",
+              "say": "man"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "made",
+              "say": "made"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jam",
+              "say": "jam"
+            }
+          ],
+          "display": "mitten ␣ and ␣ music . ␣ the ␣ man ␣ made ␣ jam",
+          "keys": [
+            "m",
+            "i",
+            "t",
+            "t",
+            "e",
+            "n",
+            " ",
+            "a",
+            "n",
+            "d",
+            " ",
+            "m",
+            "u",
+            "s",
+            "i",
+            "c",
+            ".",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "a",
+            "n",
+            " ",
+            "m",
+            "a",
+            "d",
+            "e",
+            " ",
+            "j",
+            "a",
+            "m"
+          ],
+          "spoken": [
+            "mitten",
+            "space",
+            "and",
+            "space",
+            "music",
+            "period",
+            "space",
+            "the",
+            "space",
+            "man",
+            "space",
+            "made",
+            "space",
+            "jam"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "m",
+      "sound": "m",
+      "accept": [
+        "m"
+      ],
+      "pictures": [
+        {
+          "word": "moon",
+          "answer": "m",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "map",
+          "answer": "m",
+          "file": "operation-override/assets/objects/L02-map.webp",
+          "placeholder": false,
+          "say": "map"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "mop",
+          "answer": "m",
+          "file": "operation-override/assets/objects/L20-mop.webp",
+          "placeholder": false,
+          "say": "mop"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "mitten",
+          "answer": "m",
+          "file": "operation-override/assets/objects/L07-mitten.webp",
+          "placeholder": false,
+          "say": "mitten"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "m",
+      "sound": "m",
+      "accept": [
+        "m"
+      ],
+      "pictures": [
+        {
+          "word": "drum",
+          "answer": "m",
+          "file": "operation-override/assets/objects/L07-drum.webp",
+          "placeholder": false,
+          "say": "drum"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "jam",
+          "answer": "m",
+          "file": "operation-override/assets/objects/L02-jam.webp",
+          "placeholder": false,
+          "say": "jam"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "broom",
+          "answer": "m",
+          "file": "operation-override/assets/objects/L36-broom.webp",
+          "placeholder": false,
+          "say": "broom"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        },
+        {
+          "word": "yam",
+          "answer": "m",
+          "file": "operation-override/assets/objects/R09-yam.webp",
+          "placeholder": false,
+          "say": "yam"
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false,
+          "say": "fish"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "m",
+              "n": 1,
+              "say": "[m]",
+              "phon": "sounds/27-m.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "man",
+              "say": "man"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "m ␣ the ␣ man .",
+          "keys": [
+            "m",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "a",
+            "n",
+            "."
+          ],
+          "spoken": [
+            "[m]",
+            "space",
+            "the",
+            "space",
+            "man",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "must",
+              "say": "must"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "jump",
+              "say": "jump"
+            }
+          ],
+          "display": "must ␣ jump",
+          "keys": [
+            "m",
+            "u",
+            "s",
+            "t",
+            " ",
+            "j",
+            "u",
+            "m",
+            "p"
+          ],
+          "spoken": [
+            "must",
+            "space",
+            "jump"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "jam",
+              "say": "jam"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "ham",
+              "say": "ham"
+            }
+          ],
+          "display": "jam ␣ ham",
+          "keys": [
+            "j",
+            "a",
+            "m",
+            " ",
+            "h",
+            "a",
+            "m"
+          ],
+          "spoken": [
+            "jam",
+            "space",
+            "ham"
+          ]
+        }
+      ]
+    }
+  ]
+}

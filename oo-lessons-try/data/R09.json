@@ -1,0 +1,1453 @@
+{
+  "id": "R09",
+  "n": 9,
+  "kind": "review",
+  "place": "Inside the drone",
+  "friend": "Yusuf, Zoe, Brook, Joost",
+  "sound": "y, z, oo, oo",
+  "say": "Review of y, z, oo, oo. No new key.",
+  "stage_slug": "review-inside-drone",
+  "allowed_letters": "abcdefghijklmnopqrstuvwyz",
+  "allowed_other": [
+    "space",
+    "."
+  ],
+  "father_line": null,
+  "meet_letters": [
+    "a",
+    "b",
+    "c",
+    "d",
+    "e",
+    "f",
+    "g",
+    "h",
+    "i",
+    "j",
+    "k",
+    "l",
+    "m",
+    "n",
+    "o",
+    "p",
+    "q",
+    "r",
+    "s",
+    "t",
+    "u",
+    "v",
+    "w",
+    "y",
+    "z"
+  ],
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[short oo]",
+              "phon": "sounds/35-short-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            }
+          ],
+          "display": "y ␣ z ␣ oo ␣ oo",
+          "keys": [
+            "y",
+            " ",
+            "z",
+            " ",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "[z]",
+            "space",
+            "[short oo]",
+            "space",
+            "[long oo]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[short oo]",
+              "phon": "sounds/35-short-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            }
+          ],
+          "display": "oo ␣ oo ␣ z ␣ y",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "o",
+            "o",
+            " ",
+            "z",
+            " ",
+            "y"
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "[short oo]",
+            "space",
+            "[z]",
+            "space",
+            "the letter Y"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[short oo]",
+              "phon": "sounds/35-short-oo.mp3"
+            }
+          ],
+          "display": "z ␣ y ␣ oo ␣ oo",
+          "keys": [
+            "z",
+            " ",
+            "y",
+            " ",
+            "o",
+            "o",
+            " ",
+            "o",
+            "o"
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "the letter Y",
+            "space",
+            "[long oo]",
+            "space",
+            "[short oo]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[short oo]",
+              "phon": "sounds/35-short-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            }
+          ],
+          "display": "oo ␣ oo ␣ y ␣ z",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "o",
+            "o",
+            " ",
+            "y",
+            " ",
+            "z"
+          ],
+          "spoken": [
+            "[short oo]",
+            "space",
+            "[long oo]",
+            "space",
+            "the letter Y",
+            "space",
+            "[z]"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[short oo]",
+              "phon": "sounds/35-short-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            }
+          ],
+          "display": "y ␣ oo ␣ z ␣ oo ␣ y",
+          "keys": [
+            "y",
+            " ",
+            "o",
+            "o",
+            " ",
+            "z",
+            " ",
+            "o",
+            "o",
+            " ",
+            "y"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "[short oo]",
+            "space",
+            "[z]",
+            "space",
+            "[long oo]",
+            "space",
+            "the letter Y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "hidden": false,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "letter",
+              "ch": "y",
+              "n": 1,
+              "say": "the letter Y",
+              "id": "letter-y"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "happy",
+              "say": "happy"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "puppy",
+              "say": "puppy"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yes",
+              "say": "yes"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sky",
+              "say": "sky"
+            }
+          ],
+          "display": "y ␣ the ␣ happy ␣ puppy . ␣ yes ␣ the ␣ sky",
+          "keys": [
+            "y",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "h",
+            "a",
+            "p",
+            "p",
+            "y",
+            " ",
+            "p",
+            "u",
+            "p",
+            "p",
+            "y",
+            ".",
+            " ",
+            "y",
+            "e",
+            "s",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "k",
+            "y"
+          ],
+          "spoken": [
+            "the letter Y",
+            "space",
+            "the",
+            "space",
+            "happy",
+            "space",
+            "puppy",
+            "period",
+            "space",
+            "yes",
+            "space",
+            "the",
+            "space",
+            "sky"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "z",
+              "n": 1,
+              "say": "[z]",
+              "phon": "sounds/34-z.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zebra",
+              "say": "zebra"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zoo",
+              "say": "zoo",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zip",
+              "say": "zip"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "buzz",
+              "say": "buzz"
+            }
+          ],
+          "display": "z ␣ the ␣ zebra ␣ at ␣ the ␣ zoo . ␣ zip ␣ buzz",
+          "keys": [
+            "z",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "e",
+            "b",
+            "r",
+            "a",
+            " ",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "o",
+            "o",
+            ".",
+            " ",
+            "z",
+            "i",
+            "p",
+            " ",
+            "b",
+            "u",
+            "z",
+            "z"
+          ],
+          "spoken": [
+            "[z]",
+            "space",
+            "the",
+            "space",
+            "zebra",
+            "space",
+            "at",
+            "space",
+            "the",
+            "space",
+            "zoo",
+            "period",
+            "space",
+            "zip",
+            "space",
+            "buzz"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[short oo]",
+              "phon": "sounds/35-short-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "look",
+              "say": "look",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "at",
+              "say": "at"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "good",
+              "say": "good",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "book",
+              "say": "book",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "wood",
+              "say": "wood",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "hook",
+              "say": "hook",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "oo ␣ look ␣ at ␣ the ␣ good ␣ book . ␣ wood ␣ hook",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "l",
+            "o",
+            "o",
+            "k",
+            " ",
+            "a",
+            "t",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "g",
+            "o",
+            "o",
+            "d",
+            " ",
+            "b",
+            "o",
+            "o",
+            "k",
+            ".",
+            " ",
+            "w",
+            "o",
+            "o",
+            "d",
+            " ",
+            "h",
+            "o",
+            "o",
+            "k"
+          ],
+          "spoken": [
+            "[short oo]",
+            "space",
+            "look",
+            "space",
+            "at",
+            "space",
+            "the",
+            "space",
+            "good",
+            "space",
+            "book",
+            "period",
+            "space",
+            "wood",
+            "space",
+            "hook"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "phon",
+              "keys": "oo",
+              "n": 1,
+              "say": "[long oo]",
+              "phon": "sounds/36-long-oo.mp3"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "moon",
+              "say": "moon",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "is",
+              "say": "is"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "cool",
+              "say": "cool",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "spoon",
+              "say": "spoon",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "food",
+              "say": "food",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "oo ␣ the ␣ moon ␣ is ␣ cool . ␣ spoon ␣ food",
+          "keys": [
+            "o",
+            "o",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "m",
+            "o",
+            "o",
+            "n",
+            " ",
+            "i",
+            "s",
+            " ",
+            "c",
+            "o",
+            "o",
+            "l",
+            ".",
+            " ",
+            "s",
+            "p",
+            "o",
+            "o",
+            "n",
+            " ",
+            "f",
+            "o",
+            "o",
+            "d"
+          ],
+          "spoken": [
+            "[long oo]",
+            "space",
+            "the",
+            "space",
+            "moon",
+            "space",
+            "is",
+            "space",
+            "cool",
+            "period",
+            "space",
+            "spoon",
+            "space",
+            "food"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "my",
+              "say": "my"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "funny",
+              "say": "funny"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "yak",
+              "say": "yak"
+            },
+            {
+              "t": "period",
+              "say": "period"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "freeze",
+              "say": "freeze",
+              "pairs": [
+                {
+                  "at": 2,
+                  "letters": "ee"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "food",
+              "say": "food",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "my ␣ funny ␣ yak . ␣ freeze ␣ the ␣ food",
+          "keys": [
+            "m",
+            "y",
+            " ",
+            "f",
+            "u",
+            "n",
+            "n",
+            "y",
+            " ",
+            "y",
+            "a",
+            "k",
+            ".",
+            " ",
+            "f",
+            "r",
+            "e",
+            "e",
+            "z",
+            "e",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "f",
+            "o",
+            "o",
+            "d"
+          ],
+          "spoken": [
+            "my",
+            "space",
+            "funny",
+            "space",
+            "yak",
+            "period",
+            "space",
+            "freeze",
+            "space",
+            "the",
+            "space",
+            "food"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "y",
+      "sound": "y",
+      "accept": [
+        "y"
+      ],
+      "pictures": [
+        {
+          "word": "yak",
+          "answer": "y",
+          "file": "operation-override/assets/objects/L33-yak.webp",
+          "placeholder": false,
+          "say": "yak"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "yam",
+          "answer": "y",
+          "file": "operation-override/assets/objects/R09-yam.webp",
+          "placeholder": false,
+          "say": "yam"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "yarn",
+          "answer": "y",
+          "file": "operation-override/assets/objects/L33-yarn.webp",
+          "placeholder": false,
+          "say": "yarn"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        },
+        {
+          "word": "yogurt",
+          "answer": "y",
+          "file": "operation-override/assets/objects/L33-yogurt.webp",
+          "placeholder": false,
+          "say": "yogurt"
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false,
+          "say": "hat"
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "oo",
+      "sound": "oo-short",
+      "accept": [
+        "oo"
+      ],
+      "pictures": [
+        {
+          "word": "book",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L09-book.webp",
+          "placeholder": false,
+          "say": "book"
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false,
+          "say": "moon"
+        },
+        {
+          "word": "foot",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L35-foot.webp",
+          "placeholder": false,
+          "say": "foot"
+        },
+        {
+          "word": "zoo",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L34-zoo.webp",
+          "placeholder": false,
+          "say": "zoo"
+        },
+        {
+          "word": "hook",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L35-hook.webp",
+          "placeholder": false,
+          "say": "hook"
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false,
+          "say": "fan"
+        },
+        {
+          "word": "wool",
+          "answer": "oo",
+          "file": "operation-override/assets/objects/L35-wool.webp",
+          "placeholder": false,
+          "say": "wool"
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false,
+          "say": "tree"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "yes",
+              "say": "yes"
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "sky",
+              "say": "sky"
+            }
+          ],
+          "display": "yes ␣ the ␣ sky",
+          "keys": [
+            "y",
+            "e",
+            "s",
+            " ",
+            "t",
+            "h",
+            "e",
+            " ",
+            "s",
+            "k",
+            "y"
+          ],
+          "spoken": [
+            "yes",
+            "space",
+            "the",
+            "space",
+            "sky"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "the",
+              "say": "the",
+              "pairs": [
+                {
+                  "at": 0,
+                  "letters": "th"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "zoo",
+              "say": "zoo",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "period",
+              "say": "period"
+            }
+          ],
+          "display": "the ␣ zoo .",
+          "keys": [
+            "t",
+            "h",
+            "e",
+            " ",
+            "z",
+            "o",
+            "o",
+            "."
+          ],
+          "spoken": [
+            "the",
+            "space",
+            "zoo",
+            "period"
+          ]
+        },
+        {
+          "items": [
+            {
+              "t": "word",
+              "w": "good",
+              "say": "good",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            },
+            {
+              "t": "space",
+              "say": "space"
+            },
+            {
+              "t": "word",
+              "w": "book",
+              "say": "book",
+              "pairs": [
+                {
+                  "at": 1,
+                  "letters": "oo"
+                }
+              ]
+            }
+          ],
+          "display": "good ␣ book",
+          "keys": [
+            "g",
+            "o",
+            "o",
+            "d",
+            " ",
+            "b",
+            "o",
+            "o",
+            "k"
+          ],
+          "spoken": [
+            "good",
+            "space",
+            "book"
+          ]
+        }
+      ]
+    }
+  ],
+  "after_lesson": 36,
+  "sounds": [
+    "y",
+    "z",
+    "oo",
+    "oo"
+  ],
+  "friends": [
+    "Yusuf",
+    "Zoe",
+    "Brook",
+    "Joost"
+  ],
+  "review_story": [
+    {
+      "id": "zap",
+      "text": "The drone zaps the boy and transfers him into itself."
+    },
+    {
+      "id": "inside",
+      "text": "The review is inside the drone. The boy stands on the left. The drone interior is the stage."
+    },
+    {
+      "id": "explode",
+      "text": "When Challenge is finished, the drone explodes and the boy pops out."
+    },
+    {
+      "id": "reassemble",
+      "text": "The drone puts itself back together."
+    }
+  ]
+}
