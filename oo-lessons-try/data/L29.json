@@ -1,0 +1,465 @@
+{
+  "id": "L29",
+  "kind": "lesson",
+  "title": "Lesson 29 · Wellington · Wendy · w",
+  "done": "Lesson 29 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "w",
+  "isolated": "",
+  "allowedLetters": "abcdefghijklmnoprstuw",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L29.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the W key, use your left ring finger.",
+    "url": "voice/dad/father-l29.mp3",
+    "demoKey": "w",
+    "finger": "left ring finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "w"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "w"
+          },
+          " ",
+          "w"
+        ],
+        [
+          "w",
+          " ",
+          "w",
+          " ",
+          "w",
+          " ",
+          "w"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "w"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "w"
+          },
+          " ",
+          "w"
+        ],
+        [
+          "w",
+          " ",
+          " ",
+          "w",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "w"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "w",
+          " ",
+          "the",
+          " ",
+          "twin",
+          " ",
+          "will",
+          " ",
+          "swim",
+          ".",
+          " ",
+          "sweet",
+          " ",
+          "west",
+          " ",
+          "web"
+        ],
+        [
+          "w",
+          " ",
+          "wish",
+          " ",
+          "and",
+          " ",
+          "twist",
+          ".",
+          " ",
+          "twig",
+          " ",
+          "twin",
+          " ",
+          "twine"
+        ],
+        [
+          "went",
+          " ",
+          "well",
+          " ",
+          "with",
+          " ",
+          "the",
+          " ",
+          "wind",
+          ".",
+          " ",
+          "wig",
+          " ",
+          "wit",
+          " ",
+          "w"
+        ],
+        [
+          "w",
+          " ",
+          "sweep",
+          " ",
+          "the",
+          " ",
+          "web",
+          ".",
+          " ",
+          "swift",
+          " ",
+          "swell",
+          " ",
+          "swim"
+        ],
+        [
+          "the",
+          " ",
+          "wagon",
+          " ",
+          "went",
+          " ",
+          "west",
+          ".",
+          " ",
+          "win",
+          " ",
+          "the",
+          " ",
+          "twist"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "w",
+      "pictures": [
+        {
+          "word": "web",
+          "answer": "w",
+          "file": "../operation-override/assets/objects/L29-web.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "watermelon",
+          "answer": "w",
+          "file": "pictures/watermelon.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "wagon",
+          "answer": "w",
+          "file": "../operation-override/assets/objects/L32-wagon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "window",
+          "answer": "w",
+          "file": "../operation-override/assets/objects/L29-window.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "w",
+      "pictures": [
+        {
+          "word": "sandwich",
+          "answer": "w",
+          "file": "../operation-override/assets/objects/L08-sandwich.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "kiwi",
+          "answer": "w",
+          "file": "pictures/kiwi.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sidewalk",
+          "answer": "w",
+          "file": "pictures/sidewalk.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "homework",
+          "answer": "w",
+          "file": "pictures/homework.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "w",
+          " ",
+          "the",
+          " ",
+          "web",
+          "."
+        ],
+        [
+          "twin",
+          " ",
+          "swim"
+        ],
+        [
+          "wish",
+          " ",
+          "well"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "w": {
+      "url": "../oslo-try/harper/the-letter-w.mp3",
+      "text": "the letter W"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "w": {
+      "id": "letter-w",
+      "text": "the letter W"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "twin": {},
+    "will": {},
+    "swim": {},
+    "sweet": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "west": {},
+    "web": {},
+    "wish": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "and": {},
+    "twist": {},
+    "twig": {},
+    "twine": {},
+    "went": {},
+    "well": {},
+    "with": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "wind": {},
+    "wig": {},
+    "wit": {},
+    "sweep": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "swift": {},
+    "swell": {},
+    "wagon": {},
+    "win": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the w sound, press w. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the w sound, press w. If it does not, press Enter."
+  }
+}

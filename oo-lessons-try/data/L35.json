@@ -1,0 +1,658 @@
+{
+  "id": "L35",
+  "kind": "lesson",
+  "title": "Lesson 35 · Cook Islands · Brook · oo",
+  "done": "Lesson 35 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "oo",
+  "isolated": "",
+  "allowedLetters": "abcdefghijklmnopqrstuvwyz",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w",
+    "y",
+    "q"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L35.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For short oo, type O then O.",
+    "url": "voice/dad/father-l35.mp3",
+    "demoKey": "o",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "b",
+          " ",
+          "book",
+          " ",
+          "w",
+          " ",
+          "wood",
+          " ",
+          "g",
+          " ",
+          "good",
+          " ",
+          "look"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "the",
+          " ",
+          "good",
+          " ",
+          "book",
+          ".",
+          " ",
+          "look",
+          " ",
+          "at",
+          " ",
+          "the",
+          " ",
+          "hook"
+        ],
+        [
+          "foot",
+          " ",
+          "hood",
+          " ",
+          "wool",
+          ".",
+          " ",
+          "cook",
+          " ",
+          "took",
+          " ",
+          "the",
+          " ",
+          "cookie"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "stood",
+          " ",
+          "and",
+          " ",
+          "shook",
+          ".",
+          " ",
+          "brook",
+          " ",
+          "foot",
+          " ",
+          "wood"
+        ],
+        [
+          "look",
+          " ",
+          "at",
+          " ",
+          "the",
+          " ",
+          "good",
+          " ",
+          "wool",
+          " ",
+          "hood",
+          ".",
+          " ",
+          "book",
+          " ",
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "middle-a",
+      "name": "Pictures middle A",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "oo",
+      "pictures": [
+        {
+          "word": "book",
+          "answer": "oo",
+          "file": "../operation-override/assets/objects/L09-book.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "foot",
+          "answer": "oo",
+          "file": "../operation-override/assets/objects/L35-foot.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hook",
+          "answer": "oo",
+          "file": "../operation-override/assets/objects/L35-hook.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "wool",
+          "answer": "oo",
+          "file": "../operation-override/assets/objects/L35-wool.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle-b",
+      "name": "Pictures middle B",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "oo",
+      "pictures": [
+        {
+          "word": "cookie",
+          "answer": "oo",
+          "file": "../operation-override/assets/objects/L35-cookie.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sun",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hood",
+          "answer": "oo",
+          "file": "../operation-override/assets/objects/R09-hood.webp",
+          "placeholder": false
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cook",
+          "answer": "oo",
+          "file": "pictures/cook.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "cat",
+          "answer": "Enter",
+          "file": "pictures/cat.webp",
+          "placeholder": false,
+          "painted": "new"
+        },
+        {
+          "word": "wood",
+          "answer": "oo",
+          "file": "pictures/wood.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "dog",
+          "answer": "Enter",
+          "file": "pictures/dog.webp",
+          "placeholder": false,
+          "painted": "new"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "b",
+          " ",
+          "book",
+          " ",
+          "look"
+        ],
+        [
+          "good",
+          " ",
+          "wood"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "oo",
+            "digraphs": [
+              "oo"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "hook"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "v": {
+      "url": "../oslo-try/sounds/31-v.mp3",
+      "text": "[v]"
+    },
+    "z": {
+      "url": "../oslo-try/sounds/34-z.mp3",
+      "text": "[z]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "oo": {
+      "url": "../oslo-try/sounds/35-short-oo.mp3",
+      "text": "[short oo]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "b": {
+      "id": "letter-b",
+      "text": "the letter B"
+    },
+    "w": {
+      "id": "letter-w",
+      "text": "the letter W"
+    },
+    "g": {
+      "id": "letter-g",
+      "text": "the letter G"
+    }
+  },
+  "words": {
+    "book": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "wood": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "good": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "look": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "at": {},
+    "hook": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "foot": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "hood": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "wool": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "cook": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "took": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "cookie": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "stood": {
+      "digraphs": [
+        "oo"
+      ]
+    },
+    "and": {},
+    "shook": {
+      "digraphs": [
+        "sh",
+        "oo"
+      ]
+    },
+    "brook": {
+      "digraphs": [
+        "oo"
+      ]
+    }
+  },
+  "pictureAsk": {
+    "middle": "Hear the word. Do not type the word. If it has in the middle the oo sound, press o, then o. If it does not, press Enter."
+  }
+}

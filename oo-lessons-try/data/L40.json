@@ -1,0 +1,492 @@
+{
+  "id": "L40",
+  "kind": "lesson",
+  "title": "Lesson 40 · Phoenix · Max · x",
+  "done": "Lesson 40 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "x",
+  "isolated": "x",
+  "allowedLetters": "abcdefghijklmnopqrstuvwxyz",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w",
+    "y",
+    "q"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L40.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the X key, use your left ring finger.",
+    "url": "voice/dad/father-l40.mp3",
+    "demoKey": "x",
+    "finger": "left ring finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "x"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "x"
+          },
+          " ",
+          "x"
+        ],
+        [
+          "x",
+          " ",
+          "x",
+          " ",
+          "x",
+          " ",
+          "x"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "x"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "x"
+          },
+          " ",
+          "x"
+        ],
+        [
+          "x",
+          " ",
+          " ",
+          "x",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "x"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "x",
+          " ",
+          "the",
+          " ",
+          "fox",
+          " ",
+          "sat",
+          " ",
+          "in",
+          " ",
+          "the",
+          " ",
+          "box",
+          ".",
+          " ",
+          "six",
+          " ",
+          "ox"
+        ],
+        [
+          "Shift",
+          "fix",
+          " ",
+          "the",
+          " ",
+          "next",
+          " ",
+          "box",
+          ".",
+          " ",
+          "mix",
+          " ",
+          "wax",
+          " ",
+          "and",
+          " ",
+          "tax"
+        ],
+        [
+          "Shift",
+          "can",
+          " ",
+          "the",
+          " ",
+          "fox",
+          " ",
+          "exit",
+          " ",
+          "the",
+          " ",
+          "box",
+          "Shift",
+          "?"
+        ],
+        [
+          "Shift",
+          "taxi",
+          " ",
+          "and",
+          " ",
+          "extra",
+          " ",
+          "text",
+          ".",
+          " ",
+          "ax",
+          " ",
+          "six",
+          " ",
+          "fox",
+          " ",
+          "x"
+        ],
+        [
+          "Shift",
+          "the",
+          " ",
+          "next",
+          " ",
+          "fox",
+          " ",
+          "is",
+          " ",
+          "in",
+          " ",
+          "the",
+          " ",
+          "box",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "x",
+      "pictures": [
+        {
+          "word": "taxi",
+          "answer": "x",
+          "file": "../operation-override/assets/objects/L40-taxi.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "exit",
+          "answer": "x",
+          "file": "pictures/exit.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "next",
+          "answer": "x",
+          "file": "pictures/next.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "exam",
+          "answer": "x",
+          "file": "pictures/exam.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "x",
+      "pictures": [
+        {
+          "word": "box",
+          "answer": "x",
+          "file": "../operation-override/assets/objects/L40-box.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fox",
+          "answer": "x",
+          "file": "../operation-override/assets/objects/L40-fox.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ox",
+          "answer": "x",
+          "file": "../operation-override/assets/objects/L40-ox.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "six",
+          "answer": "x",
+          "file": "../operation-override/assets/objects/L40-six.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "Shift",
+          "the",
+          " ",
+          "fox",
+          " ",
+          "sat",
+          "."
+        ],
+        [
+          "Shift",
+          "fix",
+          " ",
+          "the",
+          " ",
+          "box",
+          "."
+        ],
+        [
+          "Shift",
+          "can",
+          " ",
+          "six",
+          " ",
+          "exit",
+          "Shift",
+          "?"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "v": {
+      "url": "../oslo-try/sounds/31-v.mp3",
+      "text": "[v]"
+    },
+    "x": {
+      "url": "../oslo-try/sounds/40-x.mp3",
+      "text": "[x]"
+    },
+    "z": {
+      "url": "../oslo-try/sounds/34-z.mp3",
+      "text": "[z]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "oo": {
+      "url": "../oslo-try/sounds/35-short-oo.mp3",
+      "text": "[oo]"
+    },
+    "aw": {
+      "url": "../oslo-try/sounds/37-aw.mp3",
+      "text": "[aw]"
+    },
+    "ou": {
+      "url": "../oslo-try/sounds/38-ou.mp3",
+      "text": "[ou]"
+    },
+    "ow": {
+      "url": "../oslo-try/sounds/38-ow.mp3",
+      "text": "[ow]"
+    },
+    "ng": {
+      "url": "../oslo-try/sounds/39-ng.mp3",
+      "text": "[ng]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "?": {
+      "id": "question-mark",
+      "text": "question mark"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "fox": {},
+    "sat": {},
+    "in": {},
+    "box": {},
+    "six": {},
+    "ox": {},
+    "fix": {},
+    "next": {},
+    "mix": {},
+    "wax": {},
+    "and": {},
+    "tax": {},
+    "can": {},
+    "exit": {},
+    "taxi": {},
+    "extra": {},
+    "text": {},
+    "ax": {},
+    "is": {}
+  },
+  "pictureAsk": {
+    "middle": "Hear the word. Do not type the word. If it has in the middle the x sound, press x. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the x sound, press x. If it does not, press Enter."
+  }
+}

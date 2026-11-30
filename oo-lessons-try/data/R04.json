@@ -1,0 +1,494 @@
+{
+  "id": "R04",
+  "kind": "review",
+  "title": "Review 4 · inside the drone · r, e, ee, a-e",
+  "done": "Review 4 is done. The drone put itself back together.",
+  "gateHint": "One tap starts the music. The drone zaps the boy and takes him inside. The review plays there. No new key.",
+  "answerKey": "r",
+  "isolated": "reat",
+  "allowedLetters": "acdefhijknrst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/R04.json (local converter, not reviewed by Jay)",
+  "father": null,
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "r",
+          " ",
+          "e",
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "e",
+          " ",
+          "r",
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          }
+        ],
+        [
+          "a",
+          " ",
+          "t",
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "r",
+          " ",
+          "e"
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "e",
+          " ",
+          "r"
+        ],
+        [
+          "e",
+          " ",
+          "r",
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "a",
+          " ",
+          "t"
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "e",
+          " ",
+          "the",
+          " ",
+          "red",
+          " ",
+          "hen",
+          " ",
+          "sat",
+          ".",
+          " ",
+          "three",
+          " ",
+          "trees",
+          " ",
+          "need"
+        ],
+        [
+          "take",
+          " ",
+          "the",
+          " ",
+          "cake",
+          ".",
+          " ",
+          "rake",
+          " ",
+          "the",
+          " ",
+          "snake",
+          " ",
+          "safe"
+        ],
+        [
+          "r",
+          " ",
+          "rat",
+          " ",
+          "ran",
+          " ",
+          "fast",
+          ".",
+          " ",
+          "track",
+          " ",
+          "craft",
+          " ",
+          "drink"
+        ],
+        [
+          "see",
+          " ",
+          "the",
+          " ",
+          "tree",
+          ".",
+          " ",
+          "feed",
+          " ",
+          "the",
+          " ",
+          "deer",
+          " ",
+          "seed"
+        ],
+        [
+          "the",
+          " ",
+          "snake",
+          " ",
+          "ate",
+          " ",
+          "cake",
+          ".",
+          " ",
+          "skate",
+          " ",
+          "the",
+          " ",
+          "state"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "r",
+      "pictures": [
+        {
+          "word": "ring",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L13-ring.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "river",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L13-river.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rocket",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L13-rocket.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rainbow",
+          "answer": "r",
+          "file": "pictures/rainbow.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ee",
+      "pictures": [
+        {
+          "word": "tree",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bee",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L15-bee.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "three",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L10-three.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "see",
+          "answer": "ee",
+          "file": "pictures/see.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "the",
+          " ",
+          "red",
+          " ",
+          "hen",
+          "."
+        ],
+        [
+          "take",
+          " ",
+          "the",
+          " ",
+          "cake",
+          "."
+        ],
+        [
+          "see",
+          " ",
+          "the",
+          " ",
+          "tree"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "long-a": {
+      "url": "../oslo-try/sounds/16-long-a.mp3",
+      "text": "[long a]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "red": {},
+    "hen": {},
+    "sat": {},
+    "three": {
+      "digraphs": [
+        "th",
+        "ee"
+      ]
+    },
+    "trees": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "need": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "take": {},
+    "cake": {},
+    "rake": {},
+    "snake": {},
+    "safe": {},
+    "rat": {},
+    "ran": {},
+    "fast": {},
+    "track": {},
+    "craft": {},
+    "drink": {},
+    "see": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "tree": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "feed": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "deer": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "seed": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "ate": {},
+    "skate": {},
+    "state": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the r sound, press r. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the ee sound, press e, then e. If it does not, press Enter."
+  }
+}

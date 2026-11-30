@@ -170,11 +170,17 @@
     function partForToken(tok) {
       if (tok.t === "space") return { kind: "harper", id: "space", text: "space" };
       if (tok.t === "sound" || tok.t === "os") {
-        const phon = phonOf(tok.key);
+        const phon = phonOf(tok.phon || tok.key);
         return { kind: "phonetic", url: phon ? phon.url : "", text: phon ? phon.text : tok.key };
       }
       if (tok.t === "letter") return { kind: "harper", id: tok.id, text: tok.text };
+      if (tok.t === "word" && tok.loneDigraph) {
+        if (tok.w === "qu") return { kind: "harper", id: "letter-q", text: "the letter Q" };
+        const phon = phonOf(tok.w);
+        return { kind: "phonetic", url: phon ? phon.url : "", text: phon ? phon.text : tok.w };
+      }
       if (tok.t === "word") return { kind: "harper", id: tok.w, text: tok.w };
+      if (tok.t === "key" && tok.key === "Shift") return { kind: "harper", id: "shift", text: "shift" };
       if (tok.t === "key" && lesson.letters[tok.key]) {
         const letter = lesson.letters[tok.key];
         return { kind: "harper", id: letter.id, text: letter.text };
@@ -224,16 +230,22 @@
       const tok = step.tok;
       if (tok.t === "space") return { kind: "none", reason: "space-once", text: "space" };
       if (tok.t === "sound" || tok.t === "os") {
-        const phon = phonOf(tok.key);
+        const phon = phonOf(tok.phon || tok.key);
         return phon
           ? { kind: "phonetic", url: phon.url, text: phon.text }
           : { kind: "none", reason: "no-approved-sound", text: tok.key };
       }
       if (tok.t === "letter") return { kind: "harper", id: tok.id, text: tok.text };
+      if (tok.t === "key" && tok.key === "Shift") return { kind: "harper", id: "shift", text: "shift" };
+      if (tok.t === "key" && lesson.letters[tok.key]) {
+        const named = lesson.letters[tok.key];
+        return { kind: "harper", id: named.id, text: named.text };
+      }
       if (tok.t === "word") {
         const digraph = digraphAt(tok, step.i);
         if (digraph && digraph.offset === 0) return { kind: "none", reason: "sh-wait", text: digraph.spell.charAt(0) + " of " + digraph.spell };
         if (digraph && digraph.offset === digraph.spell.length - 1) {
+          if (digraph.spell === "qu") return { kind: "harper", id: "letter-q", text: "the letter Q" };
           const phon = phonOf(digraph.spell);
           return phon
             ? { kind: "phonetic", url: phon.url, text: phon.text }
@@ -302,6 +314,7 @@
         film: "",
         beat: "",
         showKeyboard: false,
+        picturePrefix: "",
         fatherHeard: !!c.fatherHeard,
         teaseIndex: c.teaseIndex || 0,
         happyIndex: c.happyIndex || 0,
@@ -322,6 +335,7 @@
         film: "",
         beat: "",
         showKeyboard: false,
+        picturePrefix: "",
         fatherHeard: false,
         teaseIndex: 0,
         happyIndex: 0,
@@ -624,29 +638,40 @@
       };
     }
 
-    function applyPicture(state, stage, key) {
-      const picture = stage.pictures[state.itemIndex];
-      const yes = lesson.answerKey;
-      if (key !== picture.answer) {
-        let message = "Wrong key. It waits. Press the right key.";
-        if (key === " ") message = "Space is not the answer. Press " + yes + ", or press Enter.";
-        else if (key === "Enter") message = "Not Enter for this picture. Press " + yes + ".";
-        else if (key === yes) message = "Not " + yes + " for this picture. Press Enter.";
-        return {
-          state: Object.assign({}, state, {
-            showKeyboard: false,
-            teaseIndex: (state.teaseIndex || 0) + 1,
-            message: message,
-            messageKind: "bad"
-          }),
-          effects: [
-            { type: "shake" },
-            { type: "pose", boy: "lose", drone: "angry" },
-            droneTeaseEffect(state.teaseIndex || 0),
-            { type: "replay-item" }
-          ]
-        };
+    function spellingsFor(picture, stage) {
+      const answer = picture ? picture.answer : "";
+      if (answer === "Enter") return ["Enter"];
+      const target = stage && stage.target ? String(stage.target) : "";
+      if (answer === "ou" || answer === "ow" || target === "ou/ow") {
+        if (answer === "ou" || answer === "ow") return ["ou", "ow"];
       }
+      return [String(answer || "")];
+    }
+
+    function wrongPicture(state, key, yes) {
+      let message = "Wrong key. It waits. Press the right key.";
+      if (key === " ") message = "Space is not the answer. Press " + yes + ", or press Enter.";
+      else if (key === "Enter") message = "Not Enter for this picture. Press " + yes + ".";
+      else if (key === yes) message = "Not " + yes + " for this picture. Press Enter.";
+      return {
+        state: Object.assign({}, state, {
+          keyIndex: 0,
+          picturePrefix: "",
+          showKeyboard: false,
+          teaseIndex: (state.teaseIndex || 0) + 1,
+          message: message,
+          messageKind: "bad"
+        }),
+        effects: [
+          { type: "shake" },
+          { type: "pose", boy: "lose", drone: "angry" },
+          droneTeaseEffect(state.teaseIndex || 0),
+          { type: "replay-item" }
+        ]
+      };
+    }
+
+    function acceptPicture(state, stage) {
       const completed = state.completed + 1;
       const stageClear = state.itemIndex + 1 >= stage.pictures.length;
       const effects = [];
@@ -656,6 +681,8 @@
         return {
           state: Object.assign({}, state, voices, {
             completed: completed,
+            keyIndex: 0,
+            picturePrefix: "",
             phase: "stage-clear",
             showKeyboard: false,
             message: stage.name + " is done.",
@@ -669,12 +696,75 @@
         state: Object.assign({}, state, voices, {
           completed: completed,
           itemIndex: state.itemIndex + 1,
+          keyIndex: 0,
+          picturePrefix: "",
           showKeyboard: false,
           message: "",
           messageKind: "good"
         }),
         effects: effects
       };
+    }
+
+    function applyPicture(state, stage, key) {
+      const picture = stage.pictures[state.itemIndex];
+      const spells = spellingsFor(picture, stage);
+      const yes = spells[0] === "Enter" ? (lesson.answerKey || "the sound") : spells.join(" or ");
+      if (spells[0] === "Enter") {
+        if (key !== "Enter") return wrongPicture(state, key, yes);
+        return acceptPicture(state, stage);
+      }
+      const multi = spells.some(function (spell) { return spell.length > 1; });
+      if (!multi) {
+        if (key !== spells[0]) return wrongPicture(state, key, yes);
+        return acceptPicture(state, stage);
+      }
+      const at = state.keyIndex || 0;
+      const prefix = state.picturePrefix || "";
+      const live = spells.filter(function (spell) { return spell.length > at && spell.slice(0, at) === prefix; });
+      const nexts = [];
+      live.forEach(function (spell) {
+        const ch = spell.charAt(at);
+        if (nexts.indexOf(ch) === -1) nexts.push(ch);
+      });
+      if (nexts.indexOf(key) === -1) return wrongPicture(state, key, yes);
+      const nextPrefix = prefix + key;
+      if (spells.indexOf(nextPrefix) === -1) {
+        return {
+          state: Object.assign({}, state, {
+            keyIndex: at + 1,
+            picturePrefix: nextPrefix,
+            showKeyboard: false,
+            message: "",
+            messageKind: ""
+          }),
+          effects: []
+        };
+      }
+      return acceptPicture(Object.assign({}, state, { keyIndex: 0, picturePrefix: "" }), stage);
+    }
+
+    function pictureChoices(state) {
+      const stage = stageOf(state);
+      if (!stage || stage.kind !== "picture") return [];
+      const picture = stage.pictures[state.itemIndex];
+      if (!picture) return [];
+      if (picture.answer === "Enter") {
+        const target = String(stage.target || lesson.answerKey || "");
+        const decoy = (target === "ou" || target === "ow" || target === "ou/ow") ? "o" : target.charAt(0);
+        return decoy ? [decoy] : [];
+      }
+      const spells = spellingsFor(picture, stage);
+      const at = state.keyIndex || 0;
+      const prefix = state.picturePrefix || "";
+      const keys = [];
+      spells.forEach(function (spell) {
+        if (spell.length > at && spell.slice(0, at) === prefix) {
+          const ch = spell.charAt(at);
+          if (keys.indexOf(ch) === -1) keys.push(ch);
+        }
+      });
+      return keys;
     }
 
     return {
@@ -701,6 +791,7 @@
       boyAtDrone: boyAtDrone,
       canReplay: canReplay,
       applyKey: applyKey,
+      pictureChoices: pictureChoices,
       nextStage: nextStage,
       progressOf: progressOf,
       lineHidden: lineHidden,

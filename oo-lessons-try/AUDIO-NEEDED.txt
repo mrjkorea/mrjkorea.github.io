@@ -1,37 +1,800 @@
 Audio for the shared lesson player
-This page does not call Fish. It reuses oslo-try recordings where they already match.
+This page does not call Fish. There is no Fish key on this machine.
+Voices already locked. Do not record anyone else, and never use Jay's voice a79698cbbba6435d86ee335fbd999c41.
+Harper (Miss Harper) 736de7d32d7949469ba4664bce9f3f32
+Father 811060e4f28a411da6e3cd92e0a40a6e
+Drone and AI HAL 9cb0315c0f084aa1befa4f3afe46d23d
+Boy 60098e44a13341a496ee9b28612f5977
 
-Lesson 20 and the Review 5 sample
-None of their spoken lines are still missing. They use the Oslo Harper clips, the father line, the phonetic files, and the shared boy / drone lines.
+The player asks for a lone B as harper/the-letter-b.mp3. It builds that name from the letter id. The same pattern is used for the other letter names.
+The same pattern is used for g, q, w, and y. j and d are already recorded as harper/the-letter-j.mp3 and harper/the-letter-d.mp3.
+Shift is harper/shift.mp3. The period is harper/period.mp3. The question mark is harper/question-mark.mp3.
+A missing clip still shows the line. The page says it is not recorded yet.
+Phonetic files used here are CC BY-NC (margo_heston, Freesound, English Phonemes, 2013). Fine for this test. Not cleared for the finished game.
 
-Reused, present, do not record again
-Father, text: For the O key, use your right ring finger.
-  file: oslo-try/voice/dad/father-o.mp3
-Harper "space", once, as the prompt. Typing space does not say it again.
-  file: oslo-try/harper/space.mp3
-Harper letter names already recorded: the letter J, the letter D.
-Harper words already recorded for these two files: hot, jot, dot, not, rot, nod, shot, odd, off, on, ox, fish, otter, sun, octopus, cat, dog, hat, net, leaf, foot, rock, sock, pot.
-Phonetic, CC BY-NC, test only, not cleared for the finished game:
-  sounds/20-short-o.mp3, 18-sh.mp3, 01-f.mp3, 03-t.mp3, 06-h.mp3, 08-s.mp3, 12-n.mp3, 13-r.mp3
-Boy happy: voice/boy/happy-01.mp3 through happy-05.mp3
-Drone tease (HAL voice 3): voice/drone/tease-01.mp3 through tease-10.mp3
-Drone upset when the student is winning: voice/drone/upset-01.mp3 through upset-10.mp3
-Key clicks and the stage sting: oslo-try/sfx/click.mp3, wrong.mp3, right.mp3, blip.mp3, step.mp3, win.mp3
-Country tunes and the inside-drone tune: original WebAudio in catalog.js. No files. Not real songs.
-Review cinematic: original WebAudio in the player (zap, transfer, inside chime, explode, pop, rebuild). No files.
+Already recorded, do not record again
+Father, Lesson 20: For the O key, use your right ring finger.
+  oslo-try/voice/dad/father-o.mp3
+Harper words already in oslo-try/harper for Lesson 20: space, hot, jot, dot, not, rot, nod, shot, odd, off, on, ox, fish, otter, sun, octopus, cat, dog, hat, net, leaf, foot, rock, sock, pot.
+Phonetic files already in oslo-try/sounds: 01-f, 03-t, 06-h, 08-s, 12-n, 13-r, 18-sh, 20-short-o.
+Boy happy voice/boy/happy-01.mp3 through happy-05.mp3.
+Drone tease voice/drone/tease-01.mp3 through tease-10.mp3.
+Drone upset voice/drone/upset-01.mp3 through upset-10.mp3.
+Key clicks and the stage sting: sfx/click.mp3, wrong.mp3, right.mp3, blip.mp3, step.mp3, win.mp3.
+Country tunes, the inside-drone pulse, and the review film sounds are original WebAudio in the page. No files. Not real songs.
 
-Still needed when the other lesson files land
-One father line per new letter lesson, father voice only, one short sentence.
-  Pattern: "For the F key, use your left pointer finger."
-  Digraph pattern: "For th, type T then H."
-  Do not record a father line for a review.
-Harper, Miss Harper only, for every new real word, for "space" if a lesson cannot reuse the Oslo file, and for "the letter X" when the letter is alone.
-  Letter-name when alone: b, d, g, w, y, qu. j and d are already recorded.
-  p, c, k, and ch stay phonetic, not letter names.
-  Do not put a bare "wh" on a line. wh is w then h and sounds like w.
-Phonetic files still missing for sounds that are not in the Oslo set:
-  short a, hard c /k/, short i, k, th, short e, ee, a-e, i-e, ch, o-e, l, p, short u, hard g, u-e, m, b, w, wh, v, qu, y, z, short oo (book), long oo (moon), aw, ou/ow, ng, x.
-  Period, Shift, and the question mark need a spoken form only if a lesson prompt says them. Period is allowed from L13. Shift and ? are allowed from L37, and in R10 only among the reviews.
-The exact Harper sentences cannot be listed until each data/Lxx.json and data/Rxx.json file is in this folder. Those files are being written on another branch. When a clip is missing, the page says "Not recorded yet" and still shows the line.
+Father lines still needed, one short sentence each, father voice only. No second sentence. No review has a father line.
+L01: For the F key, use your left pointer finger.
+  oslo-try/voice/dad/father-l01.mp3
+L02: For the A key, use your left little finger.
+  oslo-try/voice/dad/father-l02.mp3
+L03: For the T key, use your left pointer finger.
+  oslo-try/voice/dad/father-l03.mp3
+L04: For the C key, use your left middle finger.
+  oslo-try/voice/dad/father-l04.mp3
+L05: For the J key, use your right pointer finger.
+  oslo-try/voice/dad/father-l05.mp3
+L06: For the H key, use your right pointer finger.
+  oslo-try/voice/dad/father-l06.mp3
+L07: For the I key, use your right middle finger.
+  oslo-try/voice/dad/father-l07.mp3
+L08: For the S key, use your left ring finger.
+  oslo-try/voice/dad/father-l08.mp3
+L09: For the K key, use your right middle finger.
+  oslo-try/voice/dad/father-l09.mp3
+L10: For th, type T then H.
+  oslo-try/voice/dad/father-l10.mp3
+L11: For the D key, use your left middle finger.
+  oslo-try/voice/dad/father-l11.mp3
+L12: For the N key, use your right pointer finger.
+  oslo-try/voice/dad/father-l12.mp3
+L13: For the R key, use your left pointer finger.
+  oslo-try/voice/dad/father-l13.mp3
+L14: For the E key, use your left middle finger.
+  oslo-try/voice/dad/father-l14.mp3
+L15: For ee, type E then E.
+  oslo-try/voice/dad/father-l15.mp3
+L16: For a-e, type A, then a quiet E.
+  oslo-try/voice/dad/father-l16.mp3
+L17: For i-e, type I, then a quiet E.
+  oslo-try/voice/dad/father-l17.mp3
+L18: For sh, type S then H.
+  oslo-try/voice/dad/father-l18.mp3
+L19: For ch, type C then H.
+  oslo-try/voice/dad/father-l19.mp3
+L21: For o-e, type O, then a quiet E.
+  oslo-try/voice/dad/father-l21.mp3
+L22: For the L key, use your right ring finger.
+  oslo-try/voice/dad/father-l22.mp3
+L23: For the P key, use your right little finger.
+  oslo-try/voice/dad/father-l23.mp3
+L24: For the U key, use your right pointer finger.
+  oslo-try/voice/dad/father-l24.mp3
+L25: For the G key, use your left pointer finger.
+  oslo-try/voice/dad/father-l25.mp3
+L26: For u-e, type U, then a quiet E.
+  oslo-try/voice/dad/father-l26.mp3
+L27: For the M key, use your right pointer finger.
+  oslo-try/voice/dad/father-l27.mp3
+L28: For the B key, use your left pointer finger.
+  oslo-try/voice/dad/father-l28.mp3
+L29: For the W key, use your left ring finger.
+  oslo-try/voice/dad/father-l29.mp3
+L30: For wh, type W then H.
+  oslo-try/voice/dad/father-l30.mp3
+L31: For the V key, use your left pointer finger.
+  oslo-try/voice/dad/father-l31.mp3
+L32: For qu, type Q then U.
+  oslo-try/voice/dad/father-l32.mp3
+L33: For the Y key, use your right pointer finger.
+  oslo-try/voice/dad/father-l33.mp3
+L34: For the Z key, use your left little finger.
+  oslo-try/voice/dad/father-l34.mp3
+L35: For short oo, type O then O.
+  oslo-try/voice/dad/father-l35.mp3
+L36: For long oo, type O then O.
+  oslo-try/voice/dad/father-l36.mp3
+L37: For aw, type A then W.
+  oslo-try/voice/dad/father-l37.mp3
+L38: For ou or ow, type O then U, or O then W.
+  oslo-try/voice/dad/father-l38.mp3
+L39: For ng, type N then G.
+  oslo-try/voice/dad/father-l39.mp3
+L40: For the X key, use your left ring finger.
+  oslo-try/voice/dad/father-l40.mp3
 
-Jay's ear still decides if jot is short o (not jote).
+Phonetic clips still needed. The player looks in oslo-try/sounds/ unless the line says harper/.
+harper/the-letter-b.mp3  the letter B
+harper/the-letter-g.mp3  the letter G
+harper/the-letter-w.mp3  the letter W
+harper/the-letter-y.mp3  the letter Y
+sounds/02-short-a.mp3  [a]
+sounds/04-c.mp3  [c]
+sounds/07-short-i.mp3  [i]
+sounds/09-k.mp3  [k]
+sounds/10-th.mp3  [th]
+sounds/14-short-e.mp3  [e]
+sounds/15-ee.mp3  [ee]
+sounds/16-long-a.mp3  [long a]
+sounds/17-long-i.mp3  [long i]
+sounds/19-ch.mp3  [ch]
+sounds/21-long-o.mp3  [long o]
+sounds/22-l.mp3  [l]
+sounds/23-p.mp3  [p]
+sounds/24-short-u.mp3  [u]
+sounds/26-long-u.mp3  [long u]
+sounds/27-m.mp3  [m]
+sounds/30-wh.mp3  [w]
+sounds/31-v.mp3  [v]
+sounds/34-z.mp3  [z]
+sounds/35-short-oo.mp3  [short oo]
+sounds/36-long-oo.mp3  [long oo]
+sounds/37-aw.mp3  [aw]
+sounds/38-ou.mp3  [ou]
+sounds/38-ow.mp3  [ow]
+sounds/39-ng.mp3  [ng]
+sounds/40-x.mp3  [x]
+
+Harper clips still needed. Each file is oslo-try/harper/<name>.mp3, where <name> is the id below.
+Letter-name files use the-letter- prefix. A word with a space keeps the space in the file name.
+harper/ace.mp3
+harper/acorn.mp3
+harper/act.mp3
+harper/add.mp3
+harper/alligator.mp3
+harper/and.mp3
+harper/ant.mp3
+harper/ape.mp3
+harper/apple.mp3
+harper/apron.mp3
+harper/ash.mp3
+harper/ask.mp3
+harper/at.mp3
+harper/ate.mp3
+harper/attic.mp3
+harper/awesome.mp3
+harper/awful.mp3
+harper/awhile.mp3
+harper/awkward.mp3
+harper/awning.mp3
+harper/ax.mp3
+harper/back.mp3
+harper/backyard.mp3
+harper/bacon.mp3
+harper/bag.mp3
+harper/ball.mp3
+harper/balloon.mp3
+harper/bamboo.mp3
+harper/banjo.mp3
+harper/bath.mp3
+harper/beach.mp3
+harper/bear.mp3
+harper/bed.mp3
+harper/bee.mp3
+harper/beef.mp3
+harper/beehive.mp3
+harper/beet.mp3
+harper/bell.mp3
+harper/bench.mp3
+harper/best.mp3
+harper/big.mp3
+harper/bike.mp3
+harper/bird.mp3
+harper/bit.mp3
+harper/black.mp3
+harper/block.mp3
+harper/boat.mp3
+harper/bone.mp3
+harper/book.mp3
+harper/boom.mp3
+harper/boot.mp3
+harper/box.mp3
+harper/bring.mp3
+harper/brook.mp3
+harper/broom.mp3
+harper/brown.mp3
+harper/brush.mp3
+harper/bug.mp3
+harper/bugle.mp3
+harper/bun.mp3
+harper/bus.mp3
+harper/buzz.mp3
+harper/cab.mp3
+harper/cabin.mp3
+harper/cake.mp3
+harper/camp.mp3
+harper/can.mp3
+harper/candy.mp3
+harper/canyon.mp3
+harper/carrot.mp3
+harper/cartwheel.mp3
+harper/cash.mp3
+harper/cast.mp3
+harper/cave.mp3
+harper/chair.mp3
+harper/chat.mp3
+harper/check.mp3
+harper/cheek.mp3
+harper/cheer.mp3
+harper/cheese.mp3
+harper/cherry.mp3
+harper/chess.mp3
+harper/chest.mp3
+harper/chick.mp3
+harper/chili pepper.mp3
+harper/chin.mp3
+harper/choose.mp3
+harper/chunk.mp3
+harper/claw.mp3
+harper/cliff.mp3
+harper/clock.mp3
+harper/cloud.mp3
+harper/clouds.mp3
+harper/code.mp3
+harper/cone.mp3
+harper/cook.mp3
+harper/cookie.mp3
+harper/cool.mp3
+harper/corn.mp3
+harper/count.mp3
+harper/cow.mp3
+harper/crab.mp3
+harper/crack.mp3
+harper/craft.mp3
+harper/crane.mp3
+harper/crash.mp3
+harper/crate.mp3
+harper/crawl.mp3
+harper/creek.mp3
+harper/crowd.mp3
+harper/crown.mp3
+harper/crush.mp3
+harper/cry.mp3
+harper/cube.mp3
+harper/cup.mp3
+harper/cut.mp3
+harper/cute.mp3
+harper/dad.mp3
+harper/damp.mp3
+harper/dash.mp3
+harper/date.mp3
+harper/dates.mp3
+harper/dawn.mp3
+harper/deck.mp3
+harper/deer.mp3
+harper/den.mp3
+harper/desert.mp3
+harper/desk.mp3
+harper/dice.mp3
+harper/did.mp3
+harper/dig.mp3
+harper/dish.mp3
+harper/disk.mp3
+harper/doctor.mp3
+harper/doll.mp3
+harper/dollhouse.mp3
+harper/door.mp3
+harper/draft.mp3
+harper/drag.mp3
+harper/drank.mp3
+harper/draw.mp3
+harper/drink.mp3
+harper/drip.mp3
+harper/drive.mp3
+harper/drop.mp3
+harper/drum.mp3
+harper/dry.mp3
+harper/duck.mp3
+harper/dust.mp3
+harper/egg.mp3
+harper/elbow.mp3
+harper/elephant.mp3
+harper/end.mp3
+harper/engine.mp3
+harper/enjoy.mp3
+harper/equal.mp3
+harper/ever.mp3
+harper/exam.mp3
+harper/exit.mp3
+harper/extra.mp3
+harper/eyebrow.mp3
+harper/face.mp3
+harper/fact.mp3
+harper/fake.mp3
+harper/fall.mp3
+harper/fan.mp3
+harper/fast.mp3
+harper/fat.mp3
+harper/fate.mp3
+harper/fawn.mp3
+harper/feather.mp3
+harper/fed.mp3
+harper/feed.mp3
+harper/feet.mp3
+harper/fell.mp3
+harper/felt.mp3
+harper/fifth.mp3
+harper/fig.mp3
+harper/fill.mp3
+harper/fine.mp3
+harper/finger.mp3
+harper/fire.mp3
+harper/fishhook.mp3
+harper/fist.mp3
+harper/fit.mp3
+harper/five.mp3
+harper/fix.mp3
+harper/fizz.mp3
+harper/flag.mp3
+harper/flat.mp3
+harper/flute.mp3
+harper/fly.mp3
+harper/food.mp3
+harper/fork.mp3
+harper/fountain.mp3
+harper/fox.mp3
+harper/free.mp3
+harper/freeze.mp3
+harper/fresh.mp3
+harper/frog.mp3
+harper/fun.mp3
+harper/funny.mp3
+harper/fuse.mp3
+harper/fuzz.mp3
+harper/gas.mp3
+harper/gate.mp3
+harper/gave.mp3
+harper/gaze.mp3
+harper/get.mp3
+harper/gift.mp3
+harper/glove.mp3
+harper/goat.mp3
+harper/gold.mp3
+harper/gong.mp3
+harper/good.mp3
+harper/goose.mp3
+harper/got.mp3
+harper/grab.mp3
+harper/grass.mp3
+harper/green.mp3
+harper/grin.mp3
+harper/growl.mp3
+harper/guitar.mp3
+harper/had.mp3
+harper/ham.mp3
+harper/hand.mp3
+harper/hang.mp3
+harper/happy.mp3
+harper/hate.mp3
+harper/hawk.mp3
+harper/he.mp3
+harper/held.mp3
+harper/help.mp3
+harper/hen.mp3
+harper/hens.mp3
+harper/hid.mp3
+harper/hide.mp3
+harper/hill.mp3
+harper/hit.mp3
+harper/hive.mp3
+harper/hog.mp3
+harper/homework.mp3
+harper/hood.mp3
+harper/hook.mp3
+harper/hoop.mp3
+harper/hope.mp3
+harper/horse.mp3
+harper/house.mp3
+harper/how.mp3
+harper/howl.mp3
+harper/hug.mp3
+harper/hum.mp3
+harper/hut.mp3
+harper/ice.mp3
+harper/icicle.mp3
+harper/if.mp3
+harper/igloo.mp3
+harper/in.mp3
+harper/inch.mp3
+harper/infant.mp3
+harper/ink.mp3
+harper/inn.mp3
+harper/insect.mp3
+harper/iron.mp3
+harper/is.mp3
+harper/it.mp3
+harper/its.mp3
+harper/ivy.mp3
+harper/jack.mp3
+harper/jacket.mp3
+harper/jam.mp3
+harper/jar.mp3
+harper/jaw.mp3
+harper/jazz.mp3
+harper/jellyfish.mp3
+harper/jet.mp3
+harper/job.mp3
+harper/joke.mp3
+harper/jokes.mp3
+harper/juice.mp3
+harper/jump.mp3
+harper/just.mp3
+harper/kangaroo.mp3
+harper/kayak.mp3
+harper/keen.mp3
+harper/kettle.mp3
+harper/key.mp3
+harper/keyhole.mp3
+harper/kick.mp3
+harper/kid.mp3
+harper/kimchi.mp3
+harper/king.mp3
+harper/kiss.mp3
+harper/kit.mp3
+harper/kite.mp3
+harper/kites.mp3
+harper/kiwi.mp3
+harper/ladder.mp3
+harper/lake.mp3
+harper/lamp.mp3
+harper/land.mp3
+harper/last.mp3
+harper/lawn.mp3
+harper/lazy.mp3
+harper/left.mp3
+harper/lemon.mp3
+harper/let.mp3
+harper/the-letter-b.mp3
+harper/the-letter-g.mp3
+harper/the-letter-q.mp3
+harper/the-letter-w.mp3
+harper/the-letter-y.mp3
+harper/like.mp3
+harper/line.mp3
+harper/lips.mp3
+harper/liquid.mp3
+harper/list.mp3
+harper/log.mp3
+harper/long.mp3
+harper/look.mp3
+harper/loop.mp3
+harper/lot.mp3
+harper/loud.mp3
+harper/luck.mp3
+harper/lunch.mp3
+harper/made.mp3
+harper/man.mp3
+harper/mango.mp3
+harper/map.mp3
+harper/maze.mp3
+harper/meow.mp3
+harper/milk.mp3
+harper/mitten.mp3
+harper/mix.mp3
+harper/mom.mp3
+harper/moon.mp3
+harper/mop.mp3
+harper/moth.mp3
+harper/mouse.mp3
+harper/much.mp3
+harper/mud.mp3
+harper/mule.mp3
+harper/music.mp3
+harper/must.mp3
+harper/my.mp3
+harper/neck.mp3
+harper/need.mp3
+harper/nest.mp3
+harper/nets.mp3
+harper/never.mp3
+harper/next.mp3
+harper/nice.mp3
+harper/nine.mp3
+harper/ninja.mp3
+harper/ninth.mp3
+harper/noon.mp3
+harper/nose.mp3
+harper/note.mp3
+harper/now.mp3
+harper/nut.mp3
+harper/ogre.mp3
+harper/opal.mp3
+harper/open.mp3
+harper/ostrich.mp3
+harper/ouch.mp3
+harper/out.mp3
+harper/outfit.mp3
+harper/oval.mp3
+harper/over.mp3
+harper/owl.mp3
+harper/pajamas.mp3
+harper/pan.mp3
+harper/papaya.mp3
+harper/path.mp3
+harper/pear.mp3
+harper/pen.mp3
+harper/penguin.mp3
+harper/period.mp3
+harper/pie.mp3
+harper/pig.mp3
+harper/pin.mp3
+harper/pinwheel.mp3
+harper/plan.mp3
+harper/plant.mp3
+harper/plow.mp3
+harper/pool.mp3
+harper/pop.mp3
+harper/punch.mp3
+harper/pup.mp3
+harper/puppet.mp3
+harper/puppy.mp3
+harper/quack.mp3
+harper/quail.mp3
+harper/queen.mp3
+harper/quest.mp3
+harper/question-mark.mp3
+harper/quick.mp3
+harper/quill.mp3
+harper/quilt.mp3
+harper/quit.mp3
+harper/quiz.mp3
+harper/quote.mp3
+harper/race.mp3
+harper/raft.mp3
+harper/rag.mp3
+harper/rainbow.mp3
+harper/rake.mp3
+harper/ran.mp3
+harper/rat.mp3
+harper/red.mp3
+harper/reef.mp3
+harper/refuse.mp3
+harper/rent.mp3
+harper/rest.mp3
+harper/rice.mp3
+harper/rich.mp3
+harper/rid.mp3
+harper/ride.mp3
+harper/ring.mp3
+harper/river.mp3
+harper/rocket.mp3
+harper/rode.mp3
+harper/roof.mp3
+harper/room.mp3
+harper/rope.mp3
+harper/rose.mp3
+harper/roses.mp3
+harper/rub.mp3
+harper/run.mp3
+harper/rush.mp3
+harper/sack.mp3
+harper/sad.mp3
+harper/safe.mp3
+harper/sand.mp3
+harper/sandwich.mp3
+harper/sang.mp3
+harper/sat.mp3
+harper/save.mp3
+harper/saw.mp3
+harper/scan.mp3
+harper/scoop.mp3
+harper/screen.mp3
+harper/see.mp3
+harper/seed.mp3
+harper/seek.mp3
+harper/sell.mp3
+harper/sent.mp3
+harper/set.mp3
+harper/seven.mp3
+harper/shade.mp3
+harper/shake.mp3
+harper/shed.mp3
+harper/sheep.mp3
+harper/sheet.mp3
+harper/shell.mp3
+harper/shift.mp3
+harper/shin.mp3
+harper/shine.mp3
+harper/ship.mp3
+harper/shoe.mp3
+harper/shook.mp3
+harper/shop.mp3
+harper/shout.mp3
+harper/shut.mp3
+harper/sick.mp3
+harper/side.mp3
+harper/sidewalk.mp3
+harper/sift.mp3
+harper/sing.mp3
+harper/singer.mp3
+harper/sink.mp3
+harper/sip.mp3
+harper/sit.mp3
+harper/six.mp3
+harper/size.mp3
+harper/skate.mp3
+harper/skid.mp3
+harper/skin.mp3
+harper/skit.mp3
+harper/sky.mp3
+harper/sled.mp3
+harper/sleep.mp3
+harper/sleeve.mp3
+harper/slid.mp3
+harper/smell.mp3
+harper/smile.mp3
+harper/smoke.mp3
+harper/smooth.mp3
+harper/snack.mp3
+harper/snake.mp3
+harper/snap.mp3
+harper/sneeze.mp3
+harper/somewhere.mp3
+harper/song.mp3
+harper/soon.mp3
+harper/spin.mp3
+harper/splash.mp3
+harper/spoon.mp3
+harper/spot.mp3
+harper/spring.mp3
+harper/spun.mp3
+harper/squid.mp3
+harper/squirrel.mp3
+harper/stack.mp3
+harper/staff.mp3
+harper/stake.mp3
+harper/stamp.mp3
+harper/stand.mp3
+harper/star.mp3
+harper/state.mp3
+harper/stem.mp3
+harper/step.mp3
+harper/stick.mp3
+harper/stiff.mp3
+harper/still.mp3
+harper/stone.mp3
+harper/stood.mp3
+harper/stop.mp3
+harper/strand.mp3
+harper/straw.mp3
+harper/strike.mp3
+harper/string.mp3
+harper/strong.mp3
+harper/stuck.mp3
+harper/such.mp3
+harper/sum.mp3
+harper/sunny.mp3
+harper/swam.mp3
+harper/sweep.mp3
+harper/sweet.mp3
+harper/swell.mp3
+harper/swift.mp3
+harper/swim.mp3
+harper/swing.mp3
+harper/tack.mp3
+harper/taco.mp3
+harper/tag.mp3
+harper/take.mp3
+harper/task.mp3
+harper/tax.mp3
+harper/taxi.mp3
+harper/tea.mp3
+harper/teeth.mp3
+harper/tell.mp3
+harper/ten.mp3
+harper/tent.mp3
+harper/test.mp3
+harper/text.mp3
+harper/that.mp3
+harper/the.mp3
+harper/then.mp3
+harper/thick.mp3
+harper/thimble.mp3
+harper/thin.mp3
+harper/this.mp3
+harper/those.mp3
+harper/three.mp3
+harper/thumb.mp3
+harper/thunder.mp3
+harper/tick.mp3
+harper/ticked.mp3
+harper/tide.mp3
+harper/tie.mp3
+harper/tin.mp3
+harper/tip.mp3
+harper/tomato.mp3
+harper/tone.mp3
+harper/too.mp3
+harper/took.mp3
+harper/tool.mp3
+harper/tooth.mp3
+harper/top.mp3
+harper/town.mp3
+harper/trace.mp3
+harper/track.mp3
+harper/trade.mp3
+harper/trap.mp3
+harper/trash.mp3
+harper/tree.mp3
+harper/trees.mp3
+harper/trick.mp3
+harper/trip.mp3
+harper/truck.mp3
+harper/trust.mp3
+harper/try.mp3
+harper/tub.mp3
+harper/tune.mp3
+harper/turtle.mp3
+harper/twig.mp3
+harper/twin.mp3
+harper/twine.mp3
+harper/twist.mp3
+harper/ukulele.mp3
+harper/umbrella.mp3
+harper/umpire.mp3
+harper/uncle.mp3
+harper/unicorn.mp3
+harper/uniform.mp3
+harper/unit.mp3
+harper/up.mp3
+harper/upset.mp3
+harper/us.mp3
+harper/use.mp3
+harper/van.mp3
+harper/vans.mp3
+harper/vase.mp3
+harper/vest.mp3
+harper/vests.mp3
+harper/vet.mp3
+harper/vine.mp3
+harper/vines.mp3
+harper/violin.mp3
+harper/visit.mp3
+harper/vivid.mp3
+harper/vote.mp3
+harper/wagon.mp3
+harper/watermelon.mp3
+harper/wave.mp3
+harper/wax.mp3
+harper/web.mp3
+harper/well.mp3
+harper/went.mp3
+harper/west.mp3
+harper/whale.mp3
+harper/wheat.mp3
+harper/wheel.mp3
+harper/when.mp3
+harper/which.mp3
+harper/while.mp3
+harper/whisk.mp3
+harper/white.mp3
+harper/wig.mp3
+harper/will.mp3
+harper/win.mp3
+harper/wind.mp3
+harper/window.mp3
+harper/wing.mp3
+harper/wish.mp3
+harper/wit.mp3
+harper/with.mp3
+harper/wolf.mp3
+harper/wood.mp3
+harper/wool.mp3
+harper/yak.mp3
+harper/yam.mp3
+harper/yank.mp3
+harper/yarn.mp3
+harper/yawn.mp3
+harper/yell.mp3
+harper/yelp.mp3
+harper/yes.mp3
+harper/yet.mp3
+harper/yogurt.mp3
+harper/yolk.mp3
+harper/zap.mp3
+harper/zebra.mp3
+harper/zero.mp3
+harper/zip.mp3
+harper/zipper.mp3
+harper/zone.mp3
+harper/zoo.mp3

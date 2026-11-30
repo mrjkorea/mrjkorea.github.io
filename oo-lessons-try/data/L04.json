@@ -1,0 +1,313 @@
+{
+  "id": "L04",
+  "kind": "lesson",
+  "title": "Lesson 4 · Canada · Carl · c",
+  "done": "Lesson 4 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "c",
+  "isolated": "ctaf",
+  "allowedLetters": "acft",
+  "letterNameAlone": [],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L04.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the C key, use your left middle finger.",
+    "url": "voice/dad/father-l04.mp3",
+    "demoKey": "c",
+    "finger": "left middle finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "c"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "c"
+          },
+          " ",
+          "c"
+        ],
+        [
+          "c",
+          " ",
+          "c",
+          " ",
+          "c",
+          " ",
+          "c"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "c"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "c"
+          },
+          " ",
+          "c"
+        ],
+        [
+          "c",
+          " ",
+          " ",
+          "c",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "c"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "c",
+          " ",
+          "cat",
+          " ",
+          "act",
+          " ",
+          "fact",
+          " ",
+          "at"
+        ],
+        [
+          "t",
+          " ",
+          "fact",
+          " ",
+          "cat",
+          " ",
+          "act",
+          " ",
+          "fat"
+        ],
+        [
+          "a",
+          " ",
+          "act",
+          " ",
+          "cat",
+          " ",
+          "fact",
+          " ",
+          "fat"
+        ],
+        [
+          "cat",
+          " ",
+          "fact",
+          " ",
+          "act",
+          " ",
+          "fat",
+          " ",
+          "at"
+        ],
+        [
+          "f",
+          " ",
+          "fact",
+          " ",
+          "c",
+          " ",
+          "cat",
+          " ",
+          "act"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "c",
+      "pictures": [
+        {
+          "word": "cup",
+          "answer": "c",
+          "file": "../operation-override/assets/objects/L04-cup.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "corn",
+          "answer": "c",
+          "file": "../operation-override/assets/objects/L04-corn.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tent",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-tent.webp",
+          "placeholder": false
+        },
+        {
+          "word": "carrot",
+          "answer": "c",
+          "file": "../operation-override/assets/objects/L04-carrot.webp",
+          "placeholder": false
+        },
+        {
+          "word": "apple",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-apple.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cabin",
+          "answer": "c",
+          "file": "../operation-override/assets/objects/L04-cabin.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "c",
+      "pictures": [
+        {
+          "word": "octopus",
+          "answer": "c",
+          "file": "../operation-override/assets/objects/L20-octopus.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "doctor",
+          "answer": "c",
+          "file": "pictures/doctor.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "taco",
+          "answer": "c",
+          "file": "pictures/taco.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bacon",
+          "answer": "c",
+          "file": "pictures/bacon.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "c",
+          " ",
+          "cat",
+          " ",
+          "act"
+        ],
+        [
+          "cat",
+          " ",
+          "fact"
+        ],
+        [
+          "c",
+          " ",
+          "at"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    }
+  },
+  "letters": {},
+  "words": {
+    "cat": {},
+    "act": {},
+    "fact": {},
+    "at": {},
+    "fat": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the c sound, press c. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the c sound, press c. If it does not, press Enter."
+  }
+}

@@ -717,6 +717,14 @@
             n += 1;
             return;
           }
+          if (tok.t === "key" && (tok.key === "Shift" || tok.key === "." || tok.key === "?")) {
+            const cls = n < keyIndex ? "done" : n === keyIndex ? "now" : "";
+            const label = tok.key === "Shift" ? "Shift" : tok.key;
+            if (n === keyIndex) html += '<button type="button" class="chip now live" data-key="' + esc(tok.key) + '">' + esc(label) + "</button>";
+            else html += '<span class="chip ' + cls + live + '">' + esc(label) + "</span>";
+            n += 1;
+            return;
+          }
           const chars = tok.t === "sound" ? tok.key : tok.t === "os" ? tok.key.repeat(tok.n) : tok.t === "letter" ? tok.ch : tok.t === "word" ? tok.w : tok.key || "";
           html += '<span class="chunk' + live + '">';
           for (let i = 0; i < chars.length; i += 1) {
@@ -751,7 +759,12 @@
           html += "</div>";
         });
         const spaceOn = showNext && nextKey === " ";
-        html += '<div class="row"><button type="button" class="key spacebar' + (spaceOn ? " next" : "") + '" data-key=" ">space</button></div></div>';
+        html += '<div class="row"><button type="button" class="key spacebar' + (spaceOn ? " next" : "") + '" data-key=" ">space</button></div>';
+        if (nextKey === "Shift" || nextKey === "." || nextKey === "?") {
+          const label = nextKey === "Shift" ? "Shift" : nextKey;
+          html += '<div class="row"><button type="button" class="key next" data-key="' + esc(nextKey) + '">' + esc(label) + "</button></div>";
+        }
+        html += "</div>";
         return html;
       }
 
@@ -924,7 +937,9 @@
           const wordUrl = harperUrl(picture.word);
           if (have[wordUrl] !== false) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
           body += '<div class="choices">';
-          body += '<button type="button" class="choice o" data-key="' + esc(lesson.answerKey) + '">' + esc(lesson.answerKey) + "</button>";
+          api.pictureChoices(state).forEach(function (choice) {
+            body += '<button type="button" class="choice o" data-key="' + esc(choice) + '">' + esc(choice) + "</button>";
+          });
           body += '<button type="button" class="choice enter" data-key="Enter">Enter</button></div>';
         }
         if (state.message) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";

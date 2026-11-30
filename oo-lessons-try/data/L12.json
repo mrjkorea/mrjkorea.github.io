@@ -1,0 +1,382 @@
+{
+  "id": "L12",
+  "kind": "lesson",
+  "title": "Lesson 12 · Nigeria · Ngozi · n",
+  "done": "Lesson 12 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "n",
+  "isolated": "n",
+  "allowedLetters": "acdfhijknst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L12.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the N key, use your right pointer finger.",
+    "url": "voice/dad/father-l12.mp3",
+    "demoKey": "n",
+    "finger": "right pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "n"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "n"
+          },
+          " ",
+          "n"
+        ],
+        [
+          "n",
+          " ",
+          "n",
+          " ",
+          "n",
+          " ",
+          "n"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "n"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "n"
+          },
+          " ",
+          "n"
+        ],
+        [
+          "n",
+          " ",
+          " ",
+          "n",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "n"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "n",
+          " ",
+          "and",
+          " ",
+          "hand",
+          " ",
+          "sand",
+          " ",
+          "stand",
+          " ",
+          "can",
+          " ",
+          "fan"
+        ],
+        [
+          "n",
+          " ",
+          "ant",
+          " ",
+          "tin",
+          " ",
+          "fan",
+          " ",
+          "skin",
+          " ",
+          "sink",
+          " ",
+          "ink"
+        ],
+        [
+          "thin",
+          " ",
+          "ninth",
+          " ",
+          "snack",
+          " ",
+          "scan",
+          " ",
+          "hand",
+          " ",
+          "n"
+        ],
+        [
+          "n",
+          " ",
+          "stand",
+          " ",
+          "and",
+          " ",
+          "dad",
+          " ",
+          "did",
+          " ",
+          "stick",
+          " ",
+          "fan"
+        ],
+        [
+          "sand",
+          " ",
+          "hand",
+          " ",
+          "can",
+          " ",
+          "tin",
+          " ",
+          "ask",
+          " ",
+          "thick",
+          " ",
+          "n"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "n",
+      "pictures": [
+        {
+          "word": "nest",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L12-nest.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "net",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L12-net.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "nose",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L12-nose.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "nut",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L12-nut.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "n",
+      "pictures": [
+        {
+          "word": "fan",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sun",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "lemon",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L12-lemon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "n",
+          " ",
+          "and",
+          " ",
+          "can"
+        ],
+        [
+          "hand",
+          " ",
+          "sand"
+        ],
+        [
+          "n",
+          " ",
+          "fan"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    }
+  },
+  "letters": {},
+  "words": {
+    "and": {},
+    "hand": {},
+    "sand": {},
+    "stand": {},
+    "can": {},
+    "fan": {},
+    "ant": {},
+    "tin": {},
+    "skin": {},
+    "sink": {},
+    "ink": {},
+    "thin": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "ninth": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "snack": {},
+    "scan": {},
+    "dad": {},
+    "did": {},
+    "stick": {},
+    "ask": {},
+    "thick": {
+      "digraphs": [
+        "th"
+      ]
+    }
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the n sound, press n. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the n sound, press n. If it does not, press Enter."
+  }
+}

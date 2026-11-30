@@ -1,0 +1,322 @@
+{
+  "id": "L07",
+  "kind": "lesson",
+  "title": "Lesson 7 · India · Indira · i",
+  "done": "Lesson 7 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "i",
+  "isolated": "i",
+  "allowedLetters": "acfhijt",
+  "letterNameAlone": [
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L07.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the I key, use your right middle finger.",
+    "url": "voice/dad/father-l07.mp3",
+    "demoKey": "i",
+    "finger": "right middle finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "i"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "i"
+          },
+          " ",
+          "i"
+        ],
+        [
+          "i",
+          " ",
+          "i",
+          " ",
+          "i",
+          " ",
+          "i"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "i"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "i"
+          },
+          " ",
+          "i"
+        ],
+        [
+          "i",
+          " ",
+          " ",
+          "i",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "i"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "i",
+          " ",
+          "it",
+          " ",
+          "if",
+          " ",
+          "fit",
+          " ",
+          "hit"
+        ],
+        [
+          "i",
+          " ",
+          "hit",
+          " ",
+          "fit",
+          " ",
+          "cat",
+          " ",
+          "it"
+        ],
+        [
+          "fit",
+          " ",
+          "hit",
+          " ",
+          "it",
+          " ",
+          "hat",
+          " ",
+          "if"
+        ],
+        [
+          "i",
+          " ",
+          "hit",
+          " ",
+          "fit",
+          " ",
+          "hat",
+          " ",
+          "it"
+        ],
+        [
+          "hit",
+          " ",
+          "if",
+          " ",
+          "fit",
+          " ",
+          "it",
+          " ",
+          "i"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "i",
+      "pictures": [
+        {
+          "word": "insect",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L07-insect.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "igloo",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/R09-igloo.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "inn",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/R03-inn.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "infant",
+          "answer": "i",
+          "file": "pictures/infant.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "i",
+      "pictures": [
+        {
+          "word": "pig",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L02-pig.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "six",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L40-six.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "lips",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L07-lips.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "i",
+          " ",
+          "it",
+          " ",
+          "fit"
+        ],
+        [
+          "if",
+          " ",
+          "hit"
+        ],
+        [
+          "i",
+          " ",
+          "it"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    }
+  },
+  "letters": {},
+  "words": {
+    "it": {},
+    "if": {},
+    "fit": {},
+    "hit": {},
+    "cat": {},
+    "hat": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the i sound, press i. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the i sound, press i. If it does not, press Enter."
+  }
+}

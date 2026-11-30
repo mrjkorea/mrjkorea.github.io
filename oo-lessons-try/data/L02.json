@@ -1,0 +1,338 @@
+{
+  "id": "L02",
+  "kind": "lesson",
+  "title": "Lesson 2 · Amsterdam · Alice · a",
+  "done": "Lesson 2 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "a",
+  "isolated": "af",
+  "allowedLetters": "af",
+  "letterNameAlone": [],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L02.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the A key, use your left little finger.",
+    "url": "voice/dad/father-l02.mp3",
+    "demoKey": "a",
+    "finger": "left little finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "a"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "a"
+          },
+          " ",
+          "a"
+        ],
+        [
+          "a",
+          " ",
+          "a",
+          " ",
+          "a",
+          " ",
+          "a"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          },
+          " ",
+          "a"
+        ],
+        [
+          "a",
+          " ",
+          " ",
+          "a",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "a"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "a",
+          " ",
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "a"
+        ],
+        [
+          "f",
+          " ",
+          "a",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "a",
+          " ",
+          "f"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          },
+          " ",
+          "f",
+          " ",
+          "a",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          }
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          },
+          " ",
+          "f",
+          " ",
+          "a",
+          " ",
+          "f"
+        ],
+        [
+          "a",
+          " ",
+          "a",
+          " ",
+          "f",
+          " ",
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "a",
+      "pictures": [
+        {
+          "word": "apple",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L02-apple.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "attic",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/R02-attic.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ant",
+          "answer": "a",
+          "file": "pictures/ant.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "alligator",
+          "answer": "a",
+          "file": "pictures/alligator.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "a",
+      "pictures": [
+        {
+          "word": "hat",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bag",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L02-bag.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "map",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L02-map.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "jam",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L02-jam.webp",
+          "placeholder": false
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "a",
+          " ",
+          "f"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "a"
+          },
+          " ",
+          "f"
+        ],
+        [
+          "f",
+          " ",
+          "a",
+          " ",
+          "f"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    }
+  },
+  "letters": {},
+  "words": {},
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the a sound, press a. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the a sound, press a. If it does not, press Enter."
+  }
+}

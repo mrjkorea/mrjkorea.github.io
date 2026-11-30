@@ -1,0 +1,459 @@
+{
+  "id": "L16",
+  "kind": "lesson",
+  "title": "Lesson 16 · Lake Titicaca · Abel · a-e",
+  "done": "Lesson 16 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "a",
+  "isolated": "",
+  "allowedLetters": "acdefhijknrst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L16.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For a-e, type A, then a quiet E.",
+    "url": "voice/dad/father-l16.mp3",
+    "demoKey": "a",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          },
+          {
+            "t": "sound",
+            "key": "a",
+            "phon": "long-a"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "take",
+          " ",
+          "the",
+          " ",
+          "cake",
+          ".",
+          " ",
+          "safe",
+          " ",
+          "dates",
+          " ",
+          "hate"
+        ],
+        [
+          "hate",
+          " ",
+          "the",
+          " ",
+          "fake",
+          " ",
+          "snake",
+          ".",
+          " ",
+          "skate",
+          " ",
+          "state"
+        ],
+        [
+          "ate",
+          " ",
+          "the",
+          " ",
+          "date",
+          ".",
+          " ",
+          "face",
+          " ",
+          "race",
+          " ",
+          "crate"
+        ],
+        [
+          "stake",
+          " ",
+          "the",
+          " ",
+          "cake",
+          ".",
+          " ",
+          "trade",
+          " ",
+          "trace",
+          " ",
+          "fate"
+        ],
+        [
+          "the",
+          " ",
+          "crane",
+          " ",
+          "can",
+          " ",
+          "take",
+          " ",
+          "the",
+          " ",
+          "cake",
+          "."
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "a",
+      "pictures": [
+        {
+          "word": "ape",
+          "answer": "a",
+          "file": "pictures/ape.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ace",
+          "answer": "a",
+          "file": "pictures/ace.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "apron",
+          "answer": "a",
+          "file": "pictures/apron.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "acorn",
+          "answer": "a",
+          "file": "pictures/acorn.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "a",
+      "pictures": [
+        {
+          "word": "cake",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L07-cake.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "gate",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L16-gate.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "lake",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L16-lake.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cave",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L16-cave.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "take",
+          " ",
+          "the",
+          " ",
+          "cake",
+          "."
+        ],
+        [
+          "safe",
+          " ",
+          "date"
+        ],
+        [
+          "ate",
+          " ",
+          "cake"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "long-a": {
+      "url": "../oslo-try/sounds/16-long-a.mp3",
+      "text": "[long a]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "take": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "cake": {},
+    "safe": {},
+    "dates": {},
+    "hate": {},
+    "fake": {},
+    "snake": {},
+    "skate": {},
+    "state": {},
+    "ate": {},
+    "date": {},
+    "face": {},
+    "race": {},
+    "crate": {},
+    "stake": {},
+    "trade": {},
+    "trace": {},
+    "fate": {},
+    "crane": {},
+    "can": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the a sound, press a. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the a sound, press a. If it does not, press Enter."
+  }
+}

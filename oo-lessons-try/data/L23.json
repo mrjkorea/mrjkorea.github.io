@@ -1,0 +1,455 @@
+{
+  "id": "L23",
+  "kind": "lesson",
+  "title": "Lesson 23 · Prague · Petra · p",
+  "done": "Lesson 23 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "p",
+  "isolated": "p",
+  "allowedLetters": "acdefhijklnoprst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L23.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the P key, use your right little finger.",
+    "url": "voice/dad/father-l23.mp3",
+    "demoKey": "p",
+    "finger": "right little finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "p"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "p"
+          },
+          " ",
+          "p"
+        ],
+        [
+          "p",
+          " ",
+          "p",
+          " ",
+          "p",
+          " ",
+          "p"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "p"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "p"
+          },
+          " ",
+          "p"
+        ],
+        [
+          "p",
+          " ",
+          " ",
+          "p",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "p"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "p",
+          " ",
+          "stop",
+          " ",
+          "the",
+          " ",
+          "ship",
+          ".",
+          " ",
+          "sheep",
+          " ",
+          "sleep",
+          " ",
+          "spot"
+        ],
+        [
+          "p",
+          " ",
+          "plan",
+          " ",
+          "the",
+          " ",
+          "trip",
+          ".",
+          " ",
+          "drop",
+          " ",
+          "step",
+          " ",
+          "plant"
+        ],
+        [
+          "pot",
+          " ",
+          "pan",
+          " ",
+          "pin",
+          " ",
+          "pen",
+          ".",
+          " ",
+          "top",
+          " ",
+          "sip",
+          " ",
+          "tip",
+          " ",
+          "pop"
+        ],
+        [
+          "p",
+          " ",
+          "hope",
+          " ",
+          "the",
+          " ",
+          "rope",
+          " ",
+          "can",
+          " ",
+          "stop",
+          ".",
+          " ",
+          "pie",
+          " ",
+          "shop"
+        ],
+        [
+          "snap",
+          " ",
+          "the",
+          " ",
+          "trap",
+          ".",
+          " ",
+          "spin",
+          " ",
+          "drip",
+          " ",
+          "trip",
+          " ",
+          "help",
+          " ",
+          "p"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "p",
+      "pictures": [
+        {
+          "word": "pot",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L20-pot.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "pig",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L02-pig.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "pear",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L23-pear.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "puppet",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L23-puppet.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "p",
+      "pictures": [
+        {
+          "word": "cup",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L04-cup.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "map",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L02-map.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ship",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L18-ship.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sheep",
+          "answer": "p",
+          "file": "../operation-override/assets/objects/L15-sheep.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "p",
+          " ",
+          "stop",
+          " ",
+          "the",
+          " ",
+          "ship",
+          "."
+        ],
+        [
+          "hope",
+          " ",
+          "the",
+          " ",
+          "rope"
+        ],
+        [
+          "p",
+          " ",
+          "pot"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "stop": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "ship": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "sheep": {
+      "digraphs": [
+        "sh",
+        "ee"
+      ]
+    },
+    "sleep": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "spot": {},
+    "plan": {},
+    "trip": {},
+    "drop": {},
+    "step": {},
+    "plant": {},
+    "pot": {},
+    "pan": {},
+    "pin": {},
+    "pen": {},
+    "top": {},
+    "sip": {},
+    "tip": {},
+    "pop": {},
+    "hope": {},
+    "rope": {},
+    "can": {},
+    "pie": {},
+    "shop": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "snap": {},
+    "trap": {},
+    "spin": {},
+    "drip": {},
+    "help": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the p sound, press p. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the p sound, press p. If it does not, press Enter."
+  }
+}

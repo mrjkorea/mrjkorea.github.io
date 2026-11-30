@@ -1,8 +1,10 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
+import zlib from "node:zlib";
 import vm from "node:vm";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { soundForStage, soundMatches } from "./places.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const repo = path.resolve(root, "..");
@@ -229,7 +231,11 @@ function playStage(api, s) {
   let guard = 0;
   while (s.phase === "play" && guard < 500) {
     if (stage.kind === "type") s = api.applyKey(s, api.flatten(stage.lines[s.itemIndex])[s.keyIndex].key).state;
-    else s = api.applyKey(s, stage.pictures[s.itemIndex].answer).state;
+    else {
+      const answer = stage.pictures[s.itemIndex].answer;
+      const key = answer === "Enter" ? "Enter" : answer.charAt(s.keyIndex || 0);
+      s = api.applyKey(s, key).state;
+    }
     guard += 1;
   }
   assert.equal(s.phase, "stage-clear");
@@ -348,7 +354,7 @@ for (const stage of review.STAGES) {
   if (stage.kind !== "type") continue;
   for (const line of stage.lines) {
     for (const step of review.flatten(line)) {
-      if (step.key === " ") continue;
+      if (step.key === " " || step.key === ".") continue;
       assert.equal(review.lesson.allowedLetters.includes(step.key), true, step.key);
     }
   }
@@ -388,5 +394,152 @@ const html = fs.readFileSync(path.join(root, "play.html"), "utf8");
 assert.equal(html.includes("This is a test") || player.includes("This is a test"), true);
 assert.equal(player.includes("CC BY-NC"), true);
 assert.equal(player.includes("Not cleared for the finished game"), true);
+
+const DICT = new Set(zlib.gunzipSync(fs.readFileSync(path.join(root, "test", "words-2-15.txt.gz"))).toString("utf8").split("\n").map((word) => word.trim().toLowerCase()).filter(Boolean));
+const FOLLOW = { R01: "L04", R02: "L08", R03: "L12", R04: "L16", R05: "L20", R06: "L24", R07: "L28", R08: "L32", R09: "L36", R10: "L40" };
+const BITS = new Set(["ae", "ie", "oe", "ue"]);
+function lessonNumber(id) { return Number(id.slice(1)); }
+function allowsPeriod(id) { return id.startsWith("L") ? lessonNumber(id) >= 13 : lessonNumber(id) >= 4; }
+function allowsShift(id) { return id.startsWith("L") ? lessonNumber(id) >= 37 : id === "R10"; }
+
+const loaded = {};
+for (const id of Catalog.sequence) {
+  const raw = JSON.parse(fs.readFileSync(path.join(root, "data", id + ".json"), "utf8"));
+  const api = load(id + ".json");
+  loaded[id] = { raw, api };
+  assert.equal(api.STAGES.length, 5, id);
+  assert.equal(api.STAGES.filter((stage) => stage.kind === "picture").length, 2, id);
+  if (id.startsWith("R")) {
+    assert.equal(raw.father, null, id);
+    assert.equal(api.FATHER_LINE, "", id);
+    for (const ch of raw.allowedLetters) assert.equal(loaded[FOLLOW[id]].raw.allowedLetters.includes(ch), true, id + " " + ch);
+  } else {
+    assert.equal(typeof raw.father.text, "string");
+    assert.equal(raw.father.text.includes("\n"), false);
+  }
+  let state = api.beginLesson(api.startLesson()).state;
+  if (state.phase === "father") state = api.continueLesson(state).state;
+  let guard = 0;
+  while (state.phase !== "all-clear") {
+    assert.equal(guard++ < 30, true, id + " did not finish");
+    if (state.phase === "play") state = playStage(api, state);
+    else if (state.phase === "stage-clear") state = api.continueLesson(state).state;
+    else if (state.phase === "film") state = api.advanceFilm(state).state;
+    else assert.fail(id + " " + state.phase);
+  }
+  for (const stage of api.STAGES) {
+    if (stage.kind === "picture") {
+      const answers = stage.pictures.map((picture) => picture.answer);
+      assert.equal(answers.every((answer) => answer === "Enter"), false, id + " " + stage.name);
+      assert.equal(answers.includes("Enter"), true, id + " " + stage.name);
+      const sound = id === "L20" ? "" : soundForStage(id, stage);
+      for (const picture of stage.pictures) {
+        if (sound) assert.equal(soundMatches(picture.word, sound, stage.ask, picture.answer), true, id + " " + stage.ask + " " + picture.word + " " + picture.answer);
+        if (!picture.placeholder) {
+          const rel = picture.file.startsWith("../") ? picture.file.slice(3) : path.join("oo-lessons-try", picture.file);
+          assert.equal(fs.existsSync(path.join(repo, rel)), true, picture.file);
+        }
+      }
+      continue;
+    }
+    stage.lines.forEach((line, index) => {
+      const steps = api.flatten(line);
+      if ((raw.allowedLetters.length >= 10 || id === "L10") && stage.id === "practice") {
+        assert.equal(steps.length >= 24 && steps.length <= 36, true, id + " practice " + (index + 1) + " has " + steps.length);
+      }
+      let prev = "";
+      for (const step of steps) {
+        if (step.key === " ") { prev = step.key; continue; }
+        if (step.key === ".") assert.equal(allowsPeriod(id), true, id);
+        else if (step.key === "Shift" || step.key === "?") assert.equal(allowsShift(id), true, id + " " + step.key);
+        else assert.equal(raw.allowedLetters.includes(step.key), true, id + " " + step.key);
+        if (step.key === "?") assert.equal(prev, "Shift", id);
+        prev = step.key;
+      }
+      for (let i = 0; i < steps.length; i += 1) {
+        if (steps[i].key !== "Shift") continue;
+        const next = steps[i + 1] && steps[i + 1].key;
+        assert.equal(next === "?" || /^[a-z]$/.test(next || ""), true, id);
+      }
+      for (const item of api.spokenItems(line)) assert.notEqual(item.part.text, "a", id);
+      for (const tok of line) {
+        const word = typeof tok === "string" ? tok : tok && tok.t === "word" ? tok.w : "";
+        if (tok && tok.t === "word") assert.equal(BITS.has(tok.w), false, id + " " + tok.w);
+        if (!word || word.length < 2 || word === "Shift" || (tok && tok.loneDigraph)) continue;
+        assert.equal(DICT.has(word), true, id + " invented " + word);
+      }
+    });
+  }
+  assert.equal(JSON.stringify(raw.stages).includes('"ae"'), false, id);
+  assert.equal(JSON.stringify(raw.stages).includes('"ie"'), false, id);
+  assert.equal(JSON.stringify(raw.stages).includes('"oe"'), false, id);
+  assert.equal(JSON.stringify(raw.stages).includes('"ue"'), false, id);
+}
+
+const l16 = loaded.L16.api;
+assert.equal(l16.FATHER_LINE, "For a-e, type A, then a quiet E.");
+assert.equal(l16.flatten(l16.STAGES[0].lines[0]).map((step) => step.key).join(","), "a");
+assert.equal(l16.currentSpeech(l16.newState(0)).text, "[long a]");
+assert.equal(l16.soundForStep(l16.flatten(l16.STAGES[0].lines[0])[0]).url.endsWith("16-long-a.mp3"), true);
+assert.equal(loaded.L17.api.currentSpeech(loaded.L17.api.newState(0)).text, "[long i]");
+assert.equal(loaded.L21.api.currentSpeech(loaded.L21.api.newState(0)).text, "[long o]");
+assert.equal(loaded.L26.api.currentSpeech(loaded.L26.api.newState(0)).text, "[long u]");
+assert.equal(loaded.L21.api.STAGES[1].lines.some((line) => line.some((tok) => tok && tok.w === "oe")), false);
+assert.equal(loaded.L26.api.STAGES[1].lines.some((line) => line.some((tok) => tok && tok.w === "ue")), false);
+
+const l30 = loaded.L30.api;
+assert.equal(l30.FATHER_LINE, "For wh, type W then H.");
+assert.equal(l30.flatten(l30.STAGES[0].lines[0]).map((step) => step.key).join(","), "w,h");
+assert.equal(l30.currentSpeech(l30.newState(0)).text, "[w]");
+assert.equal(l30.currentSpeech(l30.newState(0)).kind, "phonetic");
+const l10 = loaded.L10.api;
+assert.equal(l10.currentSpeech(l10.newState(0)).kind, "phonetic");
+assert.notEqual(l10.currentSpeech(l10.newState(0)).text, "th");
+
+assert.equal(loaded.L13.api.FATHER_LINE, "For the R key, use your left pointer finger.");
+assert.equal(loaded.L32.api.FATHER_LINE, "For qu, type Q then U.");
+assert.equal(loaded.L37.api.FATHER_LINE, "For aw, type A then W.");
+assert.equal(loaded.L37.api.currentSpeech(loaded.L37.api.newState(1)).text, "shift");
+
+const l35 = loaded.L35.api;
+assert.deepEqual(Array.from(l35.STAGES.map((stage) => stage.name)), ["Meet the key", "Practice", "Pictures middle A", "Pictures middle B", "Challenge"]);
+for (const stage of l35.STAGES.filter((item) => item.kind === "picture")) {
+  assert.equal(stage.ask, "middle");
+  const yes = stage.pictures.filter((picture) => picture.answer === "oo").map((picture) => picture.word);
+  assert.equal(yes.includes("moon") || yes.includes("zoo") || yes.includes("oops"), false);
+  assert.equal(yes.length >= 4, true);
+}
+
+const l18 = loaded.L18.api;
+const picAt = l18.STAGES.findIndex((stage) => stage.kind === "picture");
+let picture = l18.newState(picAt);
+assert.equal(picture.itemIndex, 0);
+const whole = l18.applyKey(picture, "sh");
+assert.equal(whole.state.itemIndex, 0);
+assert.equal(whole.state.phase, "play");
+assert.deepEqual(Array.from(l18.pictureChoices(picture)), ["s"]);
+picture = l18.applyKey(picture, "s").state;
+assert.equal(picture.itemIndex, 0);
+assert.equal(picture.keyIndex, 1);
+assert.deepEqual(Array.from(l18.pictureChoices(picture)), ["h"]);
+picture = l18.applyKey(picture, "h").state;
+assert.equal(picture.itemIndex, 1);
+
+const l38 = loaded.L38.api;
+const ouStage = l38.STAGES.findIndex((stage) => stage.kind === "picture");
+const ouPicture = l38.STAGES[ouStage].pictures.findIndex((picture) => picture.answer === "ou" || picture.answer === "ow");
+let either = l38.newState(ouStage);
+while (either.itemIndex < ouPicture) either = l38.applyKey(either, "Enter").state;
+const listed = l38.STAGES[ouStage].pictures[ouPicture].answer;
+const other = listed === "ou" ? "w" : "u";
+either = l38.applyKey(either, "o").state;
+either = l38.applyKey(either, other).state;
+assert.equal(either.itemIndex, ouPicture + 1);
+
+assert.equal(player.includes('tok.key === "Shift"'), true);
+const needed = fs.readFileSync(path.join(root, "AUDIO-NEEDED.txt"), "utf8");
+assert.equal(needed.includes("harper/the-letter-b.mp3"), true);
+assert.equal(needed.includes("harper/letter-b.mp3"), false);
+assert.equal(needed.includes("a79698cbbba6435d86ee335fbd999c41"), true);
 
 console.log("logic tests passed");

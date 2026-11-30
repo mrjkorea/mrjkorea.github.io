@@ -12,17 +12,16 @@ Phonetic recordings used here (short o, sh, f, t, h, s, n, r) are by margo_hesto
 4. Five stages play in order: Meet the key, Practice, Pictures begin, Pictures middle, Challenge. A wrong key in Meet the key sends the boy back to the start of that stage. In Practice and Challenge a wrong key is not accepted, the drone teases, and the right key lights on the keyboard. Pictures use a large picture and the keys o and Enter. Click the picture to hear the word. You never type the word. Enter means the word does not have the sound. Space is spoken once, as the prompt.
 5. At the end of each stage the boy walks all the way to the drone. The next stage puts him back on the left. The stage name stays up for 1.6 seconds.
 6. **Play the review cinematic** runs the review film without typing: the drone zaps the boy, he goes inside, the inside stage shows, the drone explodes, the boy pops out, and the drone puts itself back together. Each beat has its own picture motion and its own sound.
-7. **Play Review 5 sample** is a real review you can finish. There is no father line. After the zap, the five stages play inside the drone. When Challenge is finished, the explode, pop-out, and reassemble play.
-8. **Play in order** walks L01, L02, L03, L04, R01, L05 … L40, R10. A lesson with no JSON file shows a clear not-ready page.
+7. **Play Review 5** is the real review after Lesson 20. There is no father line and no new key. After the zap, the five stages play inside the drone. When Challenge is finished, the explode, pop-out, and reassemble play.
+8. **Play in order** walks L01, L02, L03, L04, R01, L05 … L40, R10. Every one of those files is in `data/` now. A missing file would show a clear not-ready page.
 
 On a phone, tap the lit letter, or tap o or Enter on the picture stages. Music on / Music off is on the stage list after the lesson has started.
 
 ## What is in this folder
 
 - `play.html` is the player. It follows the approved Oslo page. Lesson 20 uses the Oslo stage, the Oslo tune, and the Oslo recordings.
-- `data/L20.json` is that lesson.
-- `data/R05.json` is a playable sample review so the film can be finished. Another branch may replace it.
-- `data/SAMPLE.json` and `data/schema.json` show the file shape. Copy `SAMPLE.json` to `data/L03.json` (or whichever id) and fill the lines. The index lists L01–L40 and R01–R10. A missing file is "not ready", not a broken page.
+- `data/L01.json` through `data/L40.json` and `data/R01.json` through `data/R10.json` are the lessons. `data/L20.json` is the locked Oslo lesson, byte for byte, including the painted otter, cat, on, and dog pictures.
+- `data/SAMPLE.json` and `data/schema.json` still show the file shape. The index lists L01–L40 and R01–R10. A missing file is "not ready", not a broken page.
 - Country stages are the live game's stills and loops (`operation-override/assets/stages/`). They are not copied and they are not edited. Each letter lesson uses its own quiet original chip tune from `catalog.js`. These are short loops on scales, not real songs. Reviews use a low inside-drone pulse.
 - Boy, drone, and father sprites, Harper clips, phonetic files, and the shared tease / upset / happy lines are reused from `oslo-try/`. This folder does not call Fish.
 
@@ -31,6 +30,8 @@ On a phone, tap the lit letter, or tap o or Enter on the picture stages. Music o
 ox, fish, sun, octopus, rock, sock, pot, and hat are this game's own pictures from the Oslo try.
 
 otter, cat, dog, and on were placeholder drawings. They are now large paintings in the same soft storybook style, made for this test. They are not Read, Write and Type art. They were not in the live game's object set, so a finished object file can replace `pictures/otter.webp`, `pictures/cat.webp`, `pictures/dog.webp`, and `pictures/on.webp` later. The lesson data does not mark them as placeholders.
+
+Other picture words use `../operation-override/assets/objects/` when that file exists, or `../oslo-try/pictures/` for the Oslo set. A word with no file stays `placeholder: true`. Those words are ace, acorn, alligator, ant, ape, apron, awesome, awful, awhile, awkward, awning, backyard, bacon, bamboo, banjo, beehive, bugle, buzz, canyon, cartwheel, cook, dish, doctor, dollhouse, elbow, engine, enjoy, equal, exam, exit, eyebrow, finger, fishhook, flute, fuzz, glove, hive, homework, icicle, infant, iron, ivy, jazz, kangaroo, kayak, keyhole, kiwi, liquid, mango, meow, mouse, next, ninja, ogre, opal, open, ouch, out, outfit, oval, pajamas, papaya, path, penguin, pinwheel, plow, quail, quiz, rainbow, roof, see, sidewalk, singer, somewhere, splash, taco, thimble, thunder, tub, umpire, uncle, uniform, unit, upset, watermelon, wolf, and wood. No new paintings were added for them.
 
 ## Review film
 

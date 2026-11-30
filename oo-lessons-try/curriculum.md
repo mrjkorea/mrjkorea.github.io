@@ -1,88 +1,49 @@
-# Lines in plain English
+# Lessons in this folder
 
-This is the test player. Lesson 20 matches the approved Oslo try. Review 5 is a sample so the inside-drone film can be played. The other lessons are not written in this folder yet. When their JSON files arrive, they use the same five stages.
+`data/L01.json` through `data/L40.json` and `data/R01.json` through `data/R10.json` are the lines the player speaks and the keys a child types. Lesson 20 is the locked Oslo lesson and was not rewritten. Reviews have the same five stages and no father line. They add no new letter.
 
-## Lesson 20 · Oslo · Otto · short o
+A practice line in a lesson with 10 or more letters, and in Lesson 10, is 24 to 36 keys. Space is said once. A lone th, sh, ch, wh, ee, oo, aw, ou, ow, or ng is the sound, typed as two keys. A lone qu is "the letter Q", typed Q then U. Shift is the Shift key, said as "shift", and it comes before a capital and before ?. The period is said as "period". Harper says those key names. The player looks for `harper/the-letter-b.mp3`, and the same pattern for g, q, w, and y.
 
-Father, once: For the O key, use your right ring finger.
+## Lines changed from the first full draft
 
-Meet the key
+Lesson 3. Practice and Challenge no longer use tat or aft. The lines use fat and at.
 
-- o
-- ooo, space, o
-- o, space, o, space, o, space, o
-- oo, space, oo, space, o
-- o, space, space, o, space, ooo
+Lesson 4. tat in Practice became fat.
 
-Practice
+Lesson 5. tat in Practice became fact.
 
-- o, space, hot, space, j, space, jot, space, d, space, dot, space, not, space, rot
-- o, space, not, space, dot, space, hot, space, o, space, jot, space, o, space, nod
-- hot, space, not, space, dot, space, jot, space, rot, space, nod, space, o
-- o, space, shot, space, o, space, hot, space, not, space, dot, space, rot
-- j, space, jot, space, d, space, dot, space, o, space, odd, space, off, space, on
+Lesson 7. tic in Practice became hat in one line and hit in the other.
 
-Pictures begin. Hear the word. Press o if it begins with short o. Press Enter if it does not.
+Lesson 9. hack in Practice became sack.
 
-- ox o
-- fish Enter
-- otter o
-- sun Enter
-- octopus o
-- cat Enter
-- on o
-- dog Enter
+Lesson 10. Three Practice lines were short. They now end with stick, thick, and this.
 
-Pictures middle. Hear the word. Press o if short o is in the middle. Press Enter if it is not.
+Lesson 11. tad became dad, and fad became had.
 
-- dog o
-- fish Enter
-- rock o
-- sun Enter
-- sock o
-- cat Enter
-- pot o
-- hat Enter
+Lesson 12. kin became fan.
 
-Challenge. The line stays hidden until a mistake.
+Lesson 13. The father line is still "For the R key, use your left pointer finger." frank became drank, and rant became ran. Period stays in the lines. Harper says period. There is no second father sentence.
 
-- o, space, hot, space, not
-- hot, space, dot, space, jot
-- o, space, dot, space, hot
+Lesson 16. Meet the key is the long a sound on the letter A alone. The child types a and hears long a. The child does not type ae. Practice stays real words with a quiet e, such as cake. The father line stays "For a-e, type A, then a quiet E."
 
-A lone o is the short o sound. A lone j is "the letter J". A lone d is "the letter D". Space is the word "space", said once. shot is s then h as one /sh/ sound.
+Lesson 17. Meet the key is the long i sound on the letter I alone. The child does not type ie. Practice stays words such as kite.
 
-## Review 5 sample · inside the drone
+Lesson 18. rash became crash, and hash became dish.
 
-No father line. No new key. Letters are only the ones taught through Lesson 20.
+Lesson 21. Meet the key is the long o sound on the letter O alone. The stray oe at the end of a Practice line was removed. Practice stays words such as rose. The father line stays the one short o-e sentence.
 
-Meet the key
+Lesson 26. Meet the key is the long u sound on the letter U alone. The stray ue at the end of a Practice line was removed. "duke can use the fuse" became "the cute tune can use the fuse."
 
-- o
-- o, space, o, space, o
+Lesson 30. Meet the key is wh, W then H, one sound like W. It is not only the letter W. The father line stays "For wh, type W then H." whip became wheel or whale. The picture bobwhite became somewhere.
 
-Practice
+Lesson 32. The father line is exactly "For qu, type Q then U."
 
-- o, space, hot, space, j, space, jot, space, d, space, dot, space, not, space, rot
-- o, space, shot, space, o, space, hot, space, not, space, dot, space, rot
+Lesson 35. Both picture stages ask about the middle of the word. They are named Pictures middle A and Pictures middle B. The yes words are book, foot, hook, wool, cookie, hood, cook, and wood. moon is an Enter answer because it is long oo. soot in Practice became foot.
 
-Pictures begin
+Lesson 37. The father line stays "For aw, type A then W." Shift and ? stay in the typed lines. There is no second father sentence. "Can dawn fall on the lawn?" became "Can the fawn crawl on the lawn?"
 
-- ox o
-- fish Enter
-- otter o
-- cat Enter
+Reviews 4, 5, 6, and 7. Meet the key no longer types ae, ie, oe, or ue. The long-vowel sound is the first letter only.
 
-Pictures middle
+For ou and ow pictures, either spelling is accepted. The child cannot hear which spelling it is. Meet can still show both spellings.
 
-- dog o
-- rock o
-- sock o
-- hat Enter
-
-Challenge
-
-- o, space, hot, space, not
-- hot, space, dot
-
-Before the typing, the drone zaps the boy and the review plays inside the drone. After Challenge, the drone explodes, the boy pops out, and the drone puts itself back together.
+Lesson 20 still says "For the O key, use your right ring finger." jot stays.

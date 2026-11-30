@@ -1,0 +1,465 @@
+{
+  "id": "L17",
+  "kind": "lesson",
+  "title": "Lesson 17 · Iceland · Ida · i-e",
+  "done": "Lesson 17 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "i",
+  "isolated": "",
+  "allowedLetters": "acdefhijknrst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L17.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For i-e, type I, then a quiet E.",
+    "url": "voice/dad/father-l17.mp3",
+    "demoKey": "i",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "ride",
+          " ",
+          "the",
+          " ",
+          "kite",
+          ".",
+          " ",
+          "nine",
+          " ",
+          "fine",
+          " ",
+          "dice",
+          " ",
+          "hide"
+        ],
+        [
+          "side",
+          " ",
+          "the",
+          " ",
+          "tide",
+          ".",
+          " ",
+          "strike",
+          " ",
+          "the",
+          " ",
+          "rice",
+          " ",
+          "fire"
+        ],
+        [
+          "tie",
+          " ",
+          "the",
+          " ",
+          "kite",
+          " ",
+          "side",
+          ".",
+          " ",
+          "nice",
+          " ",
+          "ice"
+        ],
+        [
+          "hide",
+          " ",
+          "the",
+          " ",
+          "nine",
+          " ",
+          "kites",
+          ".",
+          " ",
+          "ride",
+          " ",
+          "the",
+          " ",
+          "tide"
+        ],
+        [
+          "ice",
+          " ",
+          "and",
+          " ",
+          "rice",
+          ".",
+          " ",
+          "the",
+          " ",
+          "fine",
+          " ",
+          "kite",
+          " ",
+          "did",
+          " ",
+          "ride"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "i",
+      "pictures": [
+        {
+          "word": "ice",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L17-ice.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ivy",
+          "answer": "i",
+          "file": "pictures/ivy.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "iron",
+          "answer": "i",
+          "file": "pictures/iron.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "icicle",
+          "answer": "i",
+          "file": "pictures/icicle.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "i",
+      "pictures": [
+        {
+          "word": "bike",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L17-bike.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "kite",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L08-kite.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "nine",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L17-nine.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rice",
+          "answer": "i",
+          "file": "../operation-override/assets/objects/L05-rice.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "ride",
+          " ",
+          "the",
+          " ",
+          "kite",
+          "."
+        ],
+        [
+          "nine",
+          " ",
+          "fine"
+        ],
+        [
+          "tie",
+          " ",
+          "ice"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "long-i": {
+      "url": "../oslo-try/sounds/17-long-i.mp3",
+      "text": "[long i]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "ride": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "kite": {},
+    "nine": {},
+    "fine": {},
+    "dice": {},
+    "hide": {},
+    "side": {},
+    "tide": {},
+    "strike": {},
+    "rice": {},
+    "fire": {},
+    "tie": {},
+    "nice": {},
+    "ice": {},
+    "kites": {},
+    "and": {},
+    "did": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the i sound, press i. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the i sound, press i. If it does not, press Enter."
+  }
+}

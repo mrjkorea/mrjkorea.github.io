@@ -1,0 +1,631 @@
+{
+  "id": "L15",
+  "kind": "lesson",
+  "title": "Lesson 15 · Freeport · Lee · ee",
+  "done": "Lesson 15 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "ee",
+  "isolated": "",
+  "allowedLetters": "acdefhijknrst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L15.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For ee, type E then E.",
+    "url": "voice/dad/father-l15.mp3",
+    "demoKey": "e",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "see",
+          " ",
+          "the",
+          " ",
+          "tree",
+          ".",
+          " ",
+          "three",
+          " ",
+          "deer",
+          " ",
+          "feed"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "need",
+          " ",
+          "the",
+          " ",
+          "feet",
+          ".",
+          " ",
+          "seek",
+          " ",
+          "creek",
+          " ",
+          "screen"
+        ],
+        [
+          "free",
+          " ",
+          "trees",
+          " ",
+          "need",
+          " ",
+          "feed",
+          ".",
+          " ",
+          "teeth",
+          " ",
+          "three",
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "the",
+          " ",
+          "reef",
+          ".",
+          " ",
+          "see",
+          " ",
+          "keen",
+          " ",
+          "seed",
+          " ",
+          "need",
+          " ",
+          "tree"
+        ],
+        [
+          "three",
+          " ",
+          "deer",
+          " ",
+          "see",
+          " ",
+          "the",
+          " ",
+          "creek",
+          ".",
+          " ",
+          "feed",
+          " ",
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "ee",
+      "pictures": [
+        {
+          "word": "sheep",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L15-sheep.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cheese",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L19-cheese.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "wheel",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L30-wheel.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "queen",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L32-queen.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ee",
+      "pictures": [
+        {
+          "word": "tree",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bee",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L15-bee.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "three",
+          "answer": "ee",
+          "file": "../operation-override/assets/objects/L10-three.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "see",
+          "answer": "ee",
+          "file": "pictures/see.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "see",
+          " ",
+          "the",
+          " ",
+          "tree",
+          "."
+        ],
+        [
+          "three",
+          " ",
+          "deer"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ee",
+            "digraphs": [
+              "ee"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "feed"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "see": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "tree": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "three": {
+      "digraphs": [
+        "th",
+        "ee"
+      ]
+    },
+    "deer": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "feed": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "need": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "feet": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "seek": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "creek": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "screen": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "free": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "trees": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "teeth": {
+      "digraphs": [
+        "th",
+        "ee"
+      ]
+    },
+    "reef": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "keen": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "seed": {
+      "digraphs": [
+        "ee"
+      ]
+    }
+  },
+  "pictureAsk": {
+    "middle": "Hear the word. Do not type the word. If it has in the middle the ee sound, press e, then e. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the ee sound, press e, then e. If it does not, press Enter."
+  }
+}

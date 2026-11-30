@@ -15,7 +15,7 @@
     html += "<h1>Operation Override lessons</h1>";
     html += "<p>This is a test. The play screen matches the approved Oslo lesson. CC BY-NC phonetic recordings are not cleared for the finished game.</p>";
     html += '<p><a class="stage-btn" href="play.html?id=L20">Play Lesson 20</a>';
-    html += '<a class="stage-btn" href="play.html?id=R05">Play Review 5 sample</a>';
+    html += '<a class="stage-btn" href="play.html?id=R05">Play Review 5</a>';
     html += '<a class="stage-btn" href="play.html?film=1">Play the review cinematic</a>';
     html += '<a class="stage-btn" href="play.html?id=L01&chain=1">Play in order</a></p>';
     catalog.groups().forEach(function (group) {

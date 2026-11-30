@@ -1,0 +1,484 @@
+{
+  "id": "L26",
+  "kind": "lesson",
+  "title": "Lesson 26 · Cuba · Hugo · u-e",
+  "done": "Lesson 26 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "u",
+  "isolated": "",
+  "allowedLetters": "acdefghijklnoprstu",
+  "letterNameAlone": [
+    "d",
+    "g",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L26.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For u-e, type U, then a quiet E.",
+    "url": "voice/dad/father-l26.mp3",
+    "demoKey": "u",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "use",
+          " ",
+          "the",
+          " ",
+          "cute",
+          " ",
+          "fuse",
+          ".",
+          " ",
+          "refuse",
+          " ",
+          "the",
+          " ",
+          "tune"
+        ],
+        [
+          "the",
+          " ",
+          "cute",
+          " ",
+          "duck",
+          " ",
+          "can",
+          " ",
+          "use",
+          " ",
+          "it",
+          ".",
+          " ",
+          "fuse"
+        ],
+        [
+          "refuse",
+          " ",
+          "the",
+          " ",
+          "cute",
+          " ",
+          "hat",
+          ".",
+          " ",
+          "use",
+          " ",
+          "the",
+          " ",
+          "fuse"
+        ],
+        [
+          "the",
+          " ",
+          "cute",
+          " ",
+          "tune",
+          " ",
+          "can",
+          " ",
+          "use",
+          " ",
+          "the",
+          " ",
+          "fuse",
+          "."
+        ],
+        [
+          "the",
+          " ",
+          "fuse",
+          " ",
+          "is",
+          " ",
+          "cute",
+          ".",
+          " ",
+          "refuse",
+          " ",
+          "use",
+          " ",
+          "it"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "u",
+      "pictures": [
+        {
+          "word": "unicorn",
+          "answer": "u",
+          "file": "../operation-override/assets/objects/L26-unicorn.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ukulele",
+          "answer": "u",
+          "file": "../operation-override/assets/objects/L26-ukulele.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "uniform",
+          "answer": "u",
+          "file": "pictures/uniform.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "unit",
+          "answer": "u",
+          "file": "pictures/unit.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "u",
+      "pictures": [
+        {
+          "word": "cube",
+          "answer": "u",
+          "file": "../operation-override/assets/objects/L26-cube.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "mule",
+          "answer": "u",
+          "file": "../operation-override/assets/objects/L26-mule.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "flute",
+          "answer": "u",
+          "file": "pictures/flute.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bugle",
+          "answer": "u",
+          "file": "pictures/bugle.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "use",
+          " ",
+          "the",
+          " ",
+          "fuse",
+          "."
+        ],
+        [
+          "cute",
+          " ",
+          "hat"
+        ],
+        [
+          "refuse",
+          " ",
+          "it"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "long-u": {
+      "url": "../oslo-try/sounds/26-long-u.mp3",
+      "text": "[long u]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "use": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "cute": {},
+    "fuse": {},
+    "refuse": {},
+    "tune": {},
+    "duck": {},
+    "can": {},
+    "it": {},
+    "hat": {},
+    "is": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the u sound, press u. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the u sound, press u. If it does not, press Enter."
+  }
+}
