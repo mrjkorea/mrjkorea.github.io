@@ -1,0 +1,767 @@
+(function () {
+  "use strict";
+
+  var LANGS = [
+    ["en", "English"], ["ko", "한국어"], ["zh-Hans", "简体中文"], ["ja", "日本語"],
+    ["es", "Español"], ["hi", "हिन्दी"], ["de", "Deutsch"], ["vi", "Tiếng Việt"],
+    ["pt-BR", "Português"], ["id", "Bahasa Indonesia"], ["fr", "Français"],
+    ["ar", "العربية"], ["tr", "Türkçe"], ["it", "Italiano"], ["pl", "Polski"]
+  ];
+
+  var STR = {
+    en: {
+      tag: "Three days. Your ideas first.",
+      how: "How it works",
+      day1: "Day 1", day2: "Day 2", day3: "Day 3",
+      d1: "Pick a topic and fill every box. Then write it on paper for your teacher.",
+      d2: "Your teacher writes a level and a word count. The app rewrites the saved essay.",
+      d3: "Practice reading, then take the 10-word quiz.",
+      notGrade: "This app does not grade the essay. Essay Marker is a different program.",
+      pick: "Choose a topic",
+      search: "Search topics",
+      hover: "Rest on a topic to see it in your language.",
+      more: "Show more",
+      back: "Back",
+      easy: "Easy", medium: "Medium", hard: "Hard",
+      easyB: "8 sentences. Each body has a point and one example or explanation.",
+      medB: "13 sentences. Each body has a point, a real example, and an explanation.",
+      hardB: "18 sentences. Each body also ends by coming back to your opinion.",
+      write: "Write in the boxes. Spelling can be bad. Every box needs your own idea.",
+      help: "?",
+      make: "Make my essay",
+      empty: "This box is still empty. Write your idea, even in rough English.",
+      paper: "Write this on paper",
+      paperNote: "Copy this essay onto scrap paper. Give the paper to your teacher. Your teacher will write the school level and the number of words.",
+      saved: "Saved. Your words stay here for day 2.",
+      yours: "Your essays",
+      none: "You have not finished a day 1 yet.",
+      school: "School level your teacher wrote",
+      count: "Number of words your teacher wrote",
+      rewrite: "Rewrite my essay",
+      working: "Rewriting…",
+      fail: "The rewrite did not come back. Stay on this page and try again.",
+      notebook: "Copy the essay and the word list into your notebook. Write each word in English and in your language.",
+      words: "10 new words",
+      total: "Word count",
+      practice: "Practice reading",
+      practiceNote: "The essay is copied. Open Pronounce, paste it into the box, and read it until you get a score. Then come back for the word quiz.",
+      quiz: "10-word quiz",
+      check: "Check",
+      score: "You got {n} out of 10.",
+      nextQ: "Next",
+      done: "Day 3 is saved.",
+      lang: "My language",
+      samples: "Examples. Copy the shape, not the sentences.",
+      close: "Close",
+      home: "Home",
+      step: "Step",
+      open: "Open",
+      guest: "Sign in so your topic and step are saved for the weekly letter.",
+      opinion: "One sentence. Say your opinion.",
+      topic: "One plain sentence that names the topic.",
+      map: "One sentence that names your three reasons.",
+      point: "One sentence. This is the reason.",
+      support: "One sentence. An example or an explanation. One is enough. It must be true.",
+      example: "One real example from your life, in your own words.",
+      explain: "One sentence that explains how the example supports your opinion.",
+      link: "One sentence that comes back to your opinion.",
+      end: "The same opinion, in new words.",
+      look: "One sentence that looks back at the three reasons.",
+      last: "One last line a reader can remember.",
+      body: "Body"
+    },
+    ko: {
+      tag: "사흘. 처음 생각은 네 생각.",
+      how: "하는 방법",
+      day1: "1일차", day2: "2일차", day3: "3일차",
+      d1: "주제를 고르고 칸을 모두 채워. 그런 다음 종이에 써서 선생님께 드려.",
+      d2: "선생님이 수준과 단어 수를 적어 주셔. 앱이 저장된 글을 다시 써 줘.",
+      d3: "소리 내어 읽고, 새 단어 10개 퀴즈를 풀어.",
+      notGrade: "이 앱은 에세이 점수를 주지 않아. Essay Marker는 다른 프로그램이야.",
+      pick: "주제 고르기",
+      search: "주제 찾기",
+      hover: "주제에 마우스를 올리면 네 언어로 뜻이 나와.",
+      more: "더 보기",
+      back: "뒤로",
+      easy: "쉬움", medium: "보통", hard: "어려움",
+      easyB: "8문장. 각 본론은 이유 하나와 예시 또는 설명 하나.",
+      medB: "13문장. 각 본론은 이유, 진짜 예시, 설명.",
+      hardB: "18문장. 각 본론의 마지막은 네 의견으로 돌아와.",
+      write: "칸을 채워. 철자가 틀려도 돼. 모든 칸에 네 생각이 있어야 해.",
+      help: "?",
+      make: "내 글 만들기",
+      empty: "이 칸이 비어 있어. 서툰 영어라도 네 생각을 써.",
+      paper: "종이에 쓰기",
+      paperNote: "이 글을 연습장에 베껴 써. 선생님께 드려. 선생님이 수준과 단어 수를 적어 주실 거야.",
+      saved: "저장됐어. 이 글은 2일차에 그대로 있어.",
+      yours: "내 에세이",
+      none: "아직 1일차를 끝낸 글이 없어.",
+      school: "선생님이 쓰신 학교 수준",
+      count: "선생님이 쓰신 단어 수",
+      rewrite: "글 다시 쓰기",
+      working: "다시 쓰는 중…",
+      fail: "다시 쓰기가 오지 않았어. 이 페이지에서 한 번 더 눌러.",
+      notebook: "글과 단어 목록을 공책에 베껴. 단어는 영어와 네 언어로 써.",
+      words: "새 단어 10개",
+      total: "단어 수",
+      practice: "읽기 연습",
+      practiceNote: "글이 복사됐어. Pronounce를 열고 칸에 붙여 넣은 다음, 점수가 나올 때까지 읽어. 그리고 돌아와서 단어 퀴즈를 풀어.",
+      quiz: "단어 10개 퀴즈",
+      check: "확인",
+      score: "10개 중 {n}개 맞았어.",
+      nextQ: "다음",
+      done: "3일차가 저장됐어.",
+      lang: "내 언어",
+      samples: "예시야. 모양만 보고, 문장은 베끼지 마.",
+      close: "닫기",
+      home: "처음",
+      step: "단계",
+      open: "열기",
+      guest: "로그인해. 그래야 주간 편지에 주제와 단계가 들어가.",
+      opinion: "한 문장. 네 의견을 말해.",
+      topic: "주제를 말하는 평범한 한 문장.",
+      map: "이유 세 가지의 이름을 말하는 한 문장.",
+      point: "한 문장. 이것이 이유야.",
+      support: "한 문장. 예시나 설명. 하나만 해도 돼. 사실이어야 해.",
+      example: "네 삶에서 온 진짜 예시 한 문장. 네 말로.",
+      explain: "그 예시가 네 의견을 어떻게 돕는지 한 문장.",
+      link: "네 의견으로 돌아오는 한 문장.",
+      end: "같은 의견을 새로운 말로.",
+      look: "이유 세 가지를 돌아보는 한 문장.",
+      last: "독자가 기억할 마지막 한 줄.",
+      body: "본론"
+    }
+  };
+
+  var PLANS = {
+    easy: {
+      intro: [{ id: "opinion", role: "opinion" }],
+      body: [{ id: "point", role: "point" }, { id: "support", role: "example" }],
+      ending: [{ id: "end", role: "end" }]
+    },
+    medium: {
+      intro: [{ id: "opinion", role: "opinion" }, { id: "map", role: "map" }],
+      body: [
+        { id: "point", role: "point" },
+        { id: "example", role: "example" },
+        { id: "explain", role: "explain" }
+      ],
+      ending: [{ id: "end", role: "end" }, { id: "look", role: "look" }]
+    },
+    hard: {
+      intro: [
+        { id: "topic", role: "topic" },
+        { id: "opinion", role: "opinion" },
+        { id: "map", role: "map" }
+      ],
+      body: [
+        { id: "point", role: "point" },
+        { id: "example", role: "example" },
+        { id: "explain", role: "explain" },
+        { id: "link", role: "link" }
+      ],
+      ending: [
+        { id: "end", role: "end" },
+        { id: "look", role: "look" },
+        { id: "last", role: "last" }
+      ]
+    }
+  };
+
+  var SAMPLES = [
+    {
+      title: "Korean food is the best in Asia",
+      opinion: "Korean food is the best food in Asia.",
+      topic: "This essay is about Korean food.",
+      map: "The three reasons are kimchi, barbecue, and side dishes.",
+      bodies: [
+        ["The first reason is kimchi.", "Kimchi comes with almost every meal at my house.", "Because I eat it every day, it feels like the taste of home.", "That daily taste is one reason Korean food is the best."],
+        ["The second reason is barbecue.", "My family cooks meat at the table and talks.", "The food and the talk happen together, so the meal feels warm.", "A warm meal is part of why Korean food is the best."],
+        ["The third reason is the side dishes.", "A normal meal has many small plates.", "There is always something each person likes.", "Those plates are another reason Korean food is the best."]
+      ],
+      end: "Because of these foods, Korean food is the best in Asia.",
+      look: "Kimchi, barbecue, and side dishes all do that job.",
+      last: "If you eat one real Korean meal, you will see it."
+    },
+    {
+      title: "We should help homeless cats",
+      opinion: "People should help homeless cats.",
+      topic: "This essay is about cats that have no home.",
+      map: "The three reasons are safety, kindness, and the street near my school.",
+      bodies: [
+        ["The first reason is safety.", "A cat by the market runs from cars.", "A small shelter or a feeding spot keeps it off the road.", "Helping that cat makes the street safer."],
+        ["The second reason is kindness.", "My class once left water out on a hot day.", "The cat drank it, and we saw that a small act mattered.", "Kindness is a reason to help."],
+        ["The third reason is our own street.", "Students walk past the same cat every week.", "If we ignore it, the problem stays.", "Our street is a reason this is our job."]
+      ],
+      end: "For these reasons, we should help homeless cats.",
+      look: "Safety, kindness, and our own street all point the same way.",
+      last: "A bowl of water is a start."
+    },
+    {
+      title: "Bike riders should wear a helmet",
+      opinion: "People on bikes should wear a helmet.",
+      topic: "This essay is about helmets for bike riders.",
+      map: "The three reasons are falls, traffic, and a habit that is easy to keep.",
+      bodies: [
+        ["The first reason is falls.", "I fell off my bike near the harbor and hit my knee.", "My head stayed safe because I had a helmet on.", "That fall is a reason to wear one."],
+        ["The second reason is traffic.", "Cars pass close to the school gate.", "A helmet does not stop a car, but it protects the head.", "Traffic is a reason the rule is fair."],
+        ["The third reason is habit.", "Putting on a helmet takes a few seconds.", "Once it is a habit, you do not argue with it.", "An easy habit is a reason to start now."]
+      ],
+      end: "So bike riders should wear a helmet.",
+      look: "Falls, traffic, and habit are the three reasons.",
+      last: "Clip it on before you leave."
+    }
+  ];
+
+  var SCHOOLS = ["kindergarten", "elementary", "middle school", "high school", "university"];
+  var COUNTS = [100, 150, 200, 250, 300, 350, 400];
+  var app = document.getElementById("app");
+  var view = { name: "home", shown: 48, help: null, busy: false, q: 0 };
+
+  function student() {
+    try {
+      if (window.MRJ_AUTH && MRJ_AUTH.student) return String(MRJ_AUTH.student() || "").trim();
+    } catch (e) {}
+    return "";
+  }
+
+  function key() {
+    return "mrj-essay-v1:" + (student() || "guest");
+  }
+
+  function load() {
+    try { return JSON.parse(localStorage.getItem(key()) || "{}"); }
+    catch (e) { return {}; }
+  }
+
+  function save(data) {
+    data.lang = data.lang || "ko";
+    localStorage.setItem(key(), JSON.stringify(data));
+  }
+
+  function data() {
+    var d = load();
+    d.essays = d.essays || {};
+    d.lang = d.lang || "ko";
+    d.gloss = d.gloss || {};
+    return d;
+  }
+
+  function t(name) {
+    var lang = data().lang;
+    var pack = STR[lang] || STR.en;
+    return pack[name] || STR.en[name] || name;
+  }
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+    });
+  }
+
+  function boxesOf(level) {
+    var plan = PLANS[level] || PLANS.easy;
+    var out = [];
+    plan.intro.forEach(function (b) { out.push({ id: "i-" + b.id, role: b.role, group: "intro" }); });
+    for (var n = 1; n <= 3; n++) {
+      plan.body.forEach(function (b) {
+        out.push({ id: "b" + n + "-" + b.id, role: b.role, group: "body", n: n });
+      });
+    }
+    plan.ending.forEach(function (b) { out.push({ id: "e-" + b.id, role: b.role, group: "end" }); });
+    return out;
+  }
+
+  function essayList(d) {
+    return Object.keys(d.essays).map(function (id) { return d.essays[id]; })
+      .sort(function (a, b) { return (b.updated || 0) - (a.updated || 0); });
+  }
+
+  function current() {
+    var d = data();
+    return d.essays[view.id] || null;
+  }
+
+  function postStep(essay, step, scoreValue, scoreMax) {
+    if (!window.MRJ_SCORES || !student()) return;
+    var opts = {
+      courseName: "Essay",
+      itemId: "essay:" + essay.topicId + ":day" + step,
+      metadata: { title: essay.title, step: step, level: essay.level || "", words: essay.words || "", school: essay.school || "" }
+    };
+    if (scoreMax) { opts.scoreValue = scoreValue; opts.scoreMax = scoreMax; }
+    MRJ_SCORES.post(opts);
+  }
+
+  function api(body) {
+    return fetch(window.ESSAY_CONFIG.rewriteUrl, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        "X-Essay-Token": window.ESSAY_CONFIG.token,
+        "ngrok-skip-browser-warning": "1"
+      },
+      body: JSON.stringify(body)
+    }).then(function (r) { return r.json(); });
+  }
+
+  function gloss(topic, el) {
+    var d = data();
+    var lang = d.lang;
+    if (lang === "en") { el.textContent = topic.title; return; }
+    var hit = d.gloss[lang + ":" + topic.id];
+    if (hit) { el.textContent = hit; return; }
+    el.textContent = "…";
+    api({ kind: "translate", lang: lang, texts: [topic.title] }).then(function (res) {
+      var text = (res.texts && res.texts[0]) || topic.title;
+      var fresh = data();
+      fresh.gloss[lang + ":" + topic.id] = text;
+      save(fresh);
+      el.textContent = text;
+    }).catch(function () { el.textContent = topic.title; });
+  }
+
+  function confetti() {
+    var box = document.createElement("div");
+    box.className = "confetti";
+    var colors = ["#ff5a36", "#ffc14d", "#128a86", "#2f9e62", "#1d2430"];
+    for (var i = 0; i < 28; i++) {
+      var bit = document.createElement("i");
+      bit.style.left = Math.random() * 100 + "%";
+      bit.style.background = colors[i % colors.length];
+      bit.style.animationDelay = (Math.random() * 0.3) + "s";
+      box.appendChild(bit);
+    }
+    document.body.appendChild(box);
+    setTimeout(function () { box.remove(); }, 1600);
+  }
+
+  function header() {
+    var lang = data().lang;
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    var options = LANGS.map(function (pair) {
+      return '<option value="' + pair[0] + '"' + (pair[0] === lang ? " selected" : "") + ">" + pair[1] + "</option>";
+    }).join("");
+    return '<header class="top"><div class="brand"><div class="nib" aria-hidden="true">' +
+      '<svg width="40" height="40" viewBox="0 0 64 64"><rect x="28" y="6" width="8" height="30" rx="3" fill="#1d2430"/><polygon points="26,36 38,36 32,52" fill="#ff5a36"/><rect x="28" y="8" width="8" height="6" fill="#fff6e8"/></svg>' +
+      '</div><div><h1>Essay Maker</h1><p class="tag">' + esc(t("tag")) + '</p></div></div>' +
+      '<div class="row"><label>' + esc(t("lang")) + ' <select id="lang">' + options + '</select></label>' +
+      '<button class="ghost" id="how">' + esc(t("how")) + '</button>' +
+      (view.name === "home" ? "" : '<button class="gold" id="gohome">' + esc(t("home")) + '</button>') +
+      '</div></header>' +
+      (student() ? "" : '<p class="note">' + esc(t("guest")) + '</p>');
+  }
+
+  function bindBase() {
+    var lang = document.getElementById("lang");
+    if (lang) lang.onchange = function () {
+      var d = data(); d.lang = lang.value; save(d); render();
+    };
+    var how = document.getElementById("how");
+    if (how) how.onclick = function () { view.name = "how"; render(); };
+    var home = document.getElementById("gohome");
+    if (home) home.onclick = function () { view.name = "home"; render(); };
+  }
+
+  function renderHome() {
+    var d = data();
+    var mine = essayList(d);
+    app.innerHTML = header() +
+      '<section class="days">' +
+      '<button class="day on" id="go1"><span class="stamp">1</span><b>' + esc(t("day1")) + '</b><small>' + esc(t("d1")) + '</small></button>' +
+      '<button class="day" id="go2"><span class="stamp">2</span><b>' + esc(t("day2")) + '</b><small>' + esc(t("d2")) + '</small></button>' +
+      '<button class="day" id="go3"><span class="stamp">3</span><b>' + esc(t("day3")) + '</b><small>' + esc(t("d3")) + '</small></button>' +
+      '</section><p class="note">' + esc(t("notGrade")) + '</p>' +
+      '<section class="card"><h2>' + esc(t("yours")) + '</h2>' +
+      (mine.length ? mine.slice(0, 12).map(function (e) {
+        return '<p><button class="ghost open-essay" data-id="' + esc(e.topicId) + '">' + esc(t("open")) + '</button> ' +
+          esc(e.title) + ' · ' + esc(t("step")) + ' ' + (e.step || 1) +
+          (e.quizScore != null ? " · " + e.quizScore + "/10" : "") + '</p>';
+      }).join("") : '<p>' + esc(t("none")) + '</p>') +
+      '</section>';
+    bindBase();
+    document.getElementById("go1").onclick = function () { view.name = "topics"; view.shown = 48; render(); };
+    document.getElementById("go2").onclick = function () { openLatest(2); };
+    document.getElementById("go3").onclick = function () { openLatest(3); };
+    Array.prototype.forEach.call(document.querySelectorAll(".open-essay"), function (btn) {
+      btn.onclick = function () {
+        view.id = btn.getAttribute("data-id");
+        var e = current();
+        view.name = e && e.rewrite ? "speak" : e && e.day1 ? "rewrite" : "write";
+        render();
+      };
+    });
+  }
+
+  function openLatest(day) {
+    var list = essayList(data()).filter(function (e) { return e.day1; });
+    if (!list.length) { view.name = "topics"; render(); return; }
+    view.id = list[0].topicId;
+    view.name = day === 3 && list[0].rewrite ? "speak" : "rewrite";
+    render();
+  }
+
+  function renderTopics() {
+    var d = data();
+    var q = (view.query || "").toLowerCase();
+    var all = (window.ESSAY_TOPICS || []).filter(function (topic) {
+      return !q || topic.title.toLowerCase().indexOf(q) >= 0;
+    });
+    var slice = all.slice(0, view.shown || 48);
+    app.innerHTML = header() + '<section class="card"><h2>' + esc(t("pick")) + '</h2>' +
+      '<p>' + esc(t("hover")) + '</p>' +
+      '<input id="q" type="search" placeholder="' + esc(t("search")) + '" value="' + esc(view.query || "") + '">' +
+      '<div class="topics">' + slice.map(function (topic) {
+        var done = d.essays[topic.id] && d.essays[topic.id].day1;
+        return '<button class="topic' + (done ? " done" : "") + '" data-id="' + esc(topic.id) + '">' +
+          (done ? '<span class="check">✓</span>' : "") +
+          '<b>' + esc(topic.title) + '</b><span class="bubble" hidden></span></button>';
+      }).join("") + '</div>' +
+      (slice.length < all.length ? '<p><button class="gold" id="more">' + esc(t("more")) + ' (' + all.length + ')</button></p>' : '<p>' + all.length + '</p>') +
+      '</section>';
+    bindBase();
+    var box = document.getElementById("q");
+    box.oninput = function () { view.query = box.value; view.shown = 48; render(); box.focus(); };
+    var more = document.getElementById("more");
+    if (more) more.onclick = function () { view.shown = (view.shown || 48) + 48; render(); };
+    Array.prototype.forEach.call(document.querySelectorAll(".topic"), function (btn) {
+      var id = btn.getAttribute("data-id");
+      var topic = (window.ESSAY_TOPICS || []).filter(function (item) { return item.id === id; })[0];
+      var bubble = btn.querySelector(".bubble");
+      btn.onmouseenter = function () { bubble.hidden = false; gloss(topic, bubble); };
+      btn.onmouseleave = function () { bubble.hidden = true; };
+      btn.onfocus = btn.onmouseenter;
+      btn.onclick = function () {
+        var fresh = data();
+        if (!fresh.essays[id]) {
+          fresh.essays[id] = { topicId: id, title: topic.title, level: "easy", boxes: {}, step: 1, updated: Date.now() };
+          save(fresh);
+        }
+        view.id = id;
+        view.name = fresh.essays[id].day1 ? "paper" : "write";
+        render();
+      };
+    });
+  }
+
+  function renderWrite() {
+    var e = current();
+    if (!e) { view.name = "topics"; render(); return; }
+    var level = e.level || "easy";
+    var fields = boxesOf(level);
+    app.innerHTML = header() + '<section class="card"><h2>' + esc(e.title) + '</h2>' +
+      '<div class="levels">' + ["easy", "medium", "hard"].map(function (name) {
+        return '<button class="' + (name === level ? "gold on" : "ghost") + '" data-level="' + name + '"><b>' +
+          esc(t(name)) + '</b><br><small>' + esc(t(name === "easy" ? "easyB" : name === "medium" ? "medB" : "hardB")) + '</small></button>';
+      }).join("") + '</div><p>' + esc(t("write")) + '</p>' +
+      fields.map(function (field, index) {
+        var label = (field.group === "body" ? t("body") + " " + field.n + " · " : "") + t(field.role);
+        return '<div class="box" style="animation-delay:' + (index * 30) + 'ms"><div class="head"><label class="lbl" for="' + field.id + '">' +
+          esc(label) + '</label><button class="q" data-role="' + field.role + '" type="button">' + esc(t("help")) + '</button></div>' +
+          '<p>' + esc(t(field.role)) + '</p><textarea id="' + field.id + '">' + esc(e.boxes[field.id] || "") + '</textarea></div>';
+      }).join("") +
+      '<p id="warn" class="warn" hidden></p><p><button class="coral" id="make">' + esc(t("make")) + '</button></p></section>';
+    bindBase();
+    Array.prototype.forEach.call(document.querySelectorAll("[data-level]"), function (btn) {
+      btn.onclick = function () {
+        keepBoxes();
+        var fresh = data();
+        fresh.essays[e.topicId].level = btn.getAttribute("data-level");
+        fresh.essays[e.topicId].updated = Date.now();
+        save(fresh);
+        render();
+      };
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".q"), function (btn) {
+      btn.onclick = function () { view.help = btn.getAttribute("data-role"); render(); };
+    });
+    document.getElementById("make").onclick = function () {
+      var missing = keepBoxes();
+      if (missing) {
+        var warn = document.getElementById("warn");
+        warn.hidden = false;
+        warn.textContent = t("empty");
+        var el = document.getElementById(missing);
+        el.parentNode.classList.add("need");
+        el.focus();
+        return;
+      }
+      finishDay1();
+    };
+    if (view.help) showHelp(view.help);
+  }
+
+  function keepBoxes() {
+    var e = current();
+    var fields = boxesOf(e.level || "easy");
+    var fresh = data();
+    var row = fresh.essays[e.topicId];
+    var missing = "";
+    fields.forEach(function (field) {
+      var el = document.getElementById(field.id);
+      if (!el) return;
+      row.boxes[field.id] = el.value;
+      if (!missing && !el.value.trim()) missing = field.id;
+    });
+    row.updated = Date.now();
+    save(fresh);
+    return missing;
+  }
+
+  function joined(e) {
+    var fields = boxesOf(e.level || "easy");
+    var paras = [];
+    var buf = [];
+    var group = "";
+    fields.forEach(function (field) {
+      var g = field.group + (field.n || "");
+      if (g !== group && buf.length) { paras.push(buf.join(" ")); buf = []; }
+      group = g;
+      buf.push((e.boxes[field.id] || "").trim());
+    });
+    if (buf.length) paras.push(buf.join(" "));
+    return paras.filter(Boolean).join("\n\n");
+  }
+
+  function finishDay1() {
+    var fresh = data();
+    var e = fresh.essays[view.id];
+    e.joined = joined(e);
+    e.day1 = true;
+    e.step = Math.max(e.step || 1, 1);
+    e.updated = Date.now();
+    save(fresh);
+    postStep(e, 1);
+    view.name = "paper";
+    confetti();
+    render();
+  }
+
+  function showHelp(role) {
+    var samples = SAMPLES.map(function (sample) {
+      var line = sampleLine(sample, role);
+      return "<p><b>" + esc(sample.title) + "</b><br>" + esc(line) + "</p>";
+    }).join("");
+    var sheet = document.createElement("div");
+    sheet.className = "modal";
+    sheet.innerHTML = '<div class="sheet"><h2>' + esc(t(role)) + '</h2><p>' + esc(t("samples")) + '</p>' +
+      samples + '<p id="ko-samples"></p><button class="gold" id="close-help">' + esc(t("close")) + '</button></div>';
+    document.body.appendChild(sheet);
+    document.getElementById("close-help").onclick = function () { view.help = null; sheet.remove(); };
+    if (data().lang !== "en") {
+      api({ kind: "translate", lang: data().lang, texts: SAMPLES.map(function (s) { return sampleLine(s, role); }) })
+        .then(function (res) {
+          var node = document.getElementById("ko-samples");
+          if (!node || !res.texts) return;
+          node.innerHTML = res.texts.map(function (line, i) {
+            return "<p><b>" + esc(SAMPLES[i].title) + "</b><br>" + esc(line) + "</p>";
+          }).join("");
+        }).catch(function () {});
+    }
+  }
+
+  function sampleLine(sample, role) {
+    if (role === "point") return sample.bodies[0][0];
+    if (role === "example") return sample.bodies[0][1];
+    if (role === "explain") return sample.bodies[0][2];
+    if (role === "link") return sample.bodies[0][3];
+    return sample[role] || sample.opinion;
+  }
+
+  function renderPaper() {
+    var e = current();
+    app.innerHTML = header() + '<section class="card"><h2>' + esc(t("paper")) + '</h2>' +
+      '<p class="note">' + esc(t("paperNote")) + '</p><div class="essay">' + esc(e.joined || joined(e)) + '</div>' +
+      '<p>' + esc(t("saved")) + '</p><p><button class="ghost" id="edit">' + esc(t("back")) + '</button> <button class="teal" id="today2">' + esc(t("day2")) + '</button></p></section>';
+    bindBase();
+    document.getElementById("edit").onclick = function () { view.name = "write"; render(); };
+    document.getElementById("today2").onclick = function () { view.name = "rewrite"; render(); };
+  }
+
+  function renderRewrite() {
+    var e = current();
+    if (!e || !e.day1) { view.name = "topics"; render(); return; }
+    var school = e.school || "middle school";
+    var words = e.words || 200;
+    app.innerHTML = header() + '<section class="card"><h2>' + esc(e.title) + '</h2>' +
+      '<div class="essay">' + esc(e.joined) + '</div>' +
+      '<p><label class="lbl">' + esc(t("school")) + '</label><select id="school">' +
+      SCHOOLS.map(function (name) { return '<option' + (name === school ? " selected" : "") + '>' + name + '</option>'; }).join("") +
+      '</select></p><p><label class="lbl">' + esc(t("count")) + '</label><select id="words">' +
+      COUNTS.map(function (n) { return '<option' + (n === words ? " selected" : "") + '>' + n + '</option>'; }).join("") +
+      '</select></p><p><button class="coral" id="go-rewrite"' + (view.busy ? " disabled" : "") + '>' +
+      esc(view.busy ? t("working") : t("rewrite")) + '</button></p>' +
+      '<p id="fail" class="warn" hidden></p>' + resultHtml(e) + '</section>';
+    bindBase();
+    document.getElementById("go-rewrite").onclick = doRewrite;
+    wireMarks();
+  }
+
+  function resultHtml(e) {
+    if (!e.rewrite) return "";
+    return '<h3>' + esc(t("notebook")) + '</h3><div class="essay" id="pretty">' + pretty(e) + '</div>' +
+      '<p><b>' + esc(t("total")) + ':</b> ' + esc(e.wordCount) + '</p>' +
+      '<h3>' + esc(t("words")) + '</h3><div class="words">' + (e.newWords || []).map(function (w) {
+        return '<div><b>' + esc(w.word) + '</b><br>' + esc(w.meaning) + '</div>';
+      }).join("") + '</div><p><button class="teal" id="today3">' + esc(t("day3")) + '</button></p>';
+  }
+
+  function pretty(e) {
+    var html = esc(e.rewrite);
+    (e.newWords || []).forEach(function (w) {
+      var safe = esc(w.word);
+      var re = new RegExp("\\b" + safe.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "i");
+      html = html.replace(re, '<mark class="word" tabindex="0">' + safe + '<span class="tip">' + esc(w.meaning) + '</span></mark>');
+    });
+    return html;
+  }
+
+  function wireMarks() {
+    var next = document.getElementById("today3");
+    if (next) next.onclick = function () { view.name = "speak"; view.q = 0; view.hits = []; view.finished = false; render(); };
+    Array.prototype.forEach.call(document.querySelectorAll("mark.word"), function (mark) {
+      mark.onclick = function () { mark.classList.toggle("show"); };
+    });
+  }
+
+  function doRewrite() {
+    var fresh = data();
+    var e = fresh.essays[view.id];
+    e.school = document.getElementById("school").value;
+    e.words = Number(document.getElementById("words").value);
+    save(fresh);
+    view.busy = true;
+    render();
+    api({ draft: e.joined, school: e.school, words: e.words, lang: data().lang }).then(function (res) {
+      view.busy = false;
+      if (!res.essay) throw new Error("empty");
+      var again = data();
+      var row = again.essays[view.id];
+      row.rewrite = res.essay;
+      row.wordCount = res.wordCount;
+      row.newWords = res.words || [];
+      row.step = Math.max(row.step || 1, 2);
+      row.updated = Date.now();
+      save(again);
+      postStep(row, 2);
+      confetti();
+      render();
+    }).catch(function () {
+      view.busy = false;
+      render();
+      var fail = document.getElementById("fail");
+      if (fail) { fail.hidden = false; fail.textContent = t("fail"); }
+    });
+  }
+
+  function renderSpeak() {
+    var e = current();
+    if (!e || !e.rewrite) { view.name = "rewrite"; render(); return; }
+    var words = e.newWords || [];
+    var q = Math.min(view.q || 0, Math.max(words.length - 1, 0));
+    app.innerHTML = header() + '<section class="card"><h2>' + esc(t("day3")) + '</h2>' +
+      '<div class="essay">' + esc(e.rewrite) + '</div>' +
+      '<p class="note">' + esc(t("practiceNote")) + '</p>' +
+      '<p><button class="teal" id="speak">' + esc(t("practice")) + '</button></p>' +
+      quizHtml(e, words, q) + '</section>';
+    bindBase();
+    document.getElementById("speak").onclick = function () {
+      var text = e.rewrite;
+      localStorage.setItem("mrj-essay-speak", text);
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function () {});
+      window.open("https://mrjkorea.github.io/pronounce/practice/", "_blank", "noopener");
+    };
+    var check = document.getElementById("check");
+    if (check) check.onclick = function () { grade(words, q); };
+  }
+
+  function quizHtml(e, words, q) {
+    if (!words.length) return "<p>" + esc(t("fail")) + "</p>";
+    if (view.finished) {
+      return '<h3>' + esc(t("quiz")) + '</h3><p>' + esc(t("score").replace("{n}", e.quizScore)) + '</p><p>' + esc(t("done")) + '</p>';
+    }
+    var item = words[q];
+    var choices = shuffle(choicesFor(words, q));
+    return '<div class="quiz"><h3>' + esc(t("quiz")) + ' ' + (q + 1) + '/' + words.length + '</h3>' +
+      '<p><b>' + esc(item.word) + '</b></p>' +
+      choices.map(function (choice) {
+        return '<button class="choice" data-choice="' + esc(choice) + '">' + esc(choice) + '</button>';
+      }).join("") + '</div>';
+  }
+
+  function choicesFor(words, q) {
+    var right = words[q].meaning;
+    var pool = words.map(function (w) { return w.meaning; }).filter(function (m) { return m !== right; });
+    var picks = [right];
+    pool.forEach(function (m) { if (picks.length < 4 && picks.indexOf(m) < 0) picks.push(m); });
+    while (picks.length < 4) picks.push(right + " ");
+    return picks;
+  }
+
+  function shuffle(list) {
+    var a = list.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var tmp = a[i]; a[i] = a[j]; a[j] = tmp;
+    }
+    return a;
+  }
+
+  function grade(words, q) {
+    /* choices are the buttons; click one to answer */
+  }
+
+  function renderHow() {
+    app.innerHTML = header() + '<section class="card"><h2>' + esc(t("how")) + '</h2>' +
+      '<p><b>1.</b> ' + esc(t("d1")) + '</p><p><b>2.</b> ' + esc(t("d2")) + '</p><p><b>3.</b> ' + esc(t("d3")) + '</p>' +
+      '<p class="note">' + esc(t("notGrade")) + '</p></section>';
+    bindBase();
+  }
+
+  function render() {
+    if (view.name === "topics") return renderTopics();
+    if (view.name === "write") return renderWrite();
+    if (view.name === "paper") return renderPaper();
+    if (view.name === "rewrite") return renderRewrite();
+    if (view.name === "speak") return renderSpeak();
+    if (view.name === "how") return renderHow();
+    renderHome();
+  }
+
+  document.addEventListener("click", function (event) {
+    var btn = event.target.closest ? event.target.closest(".choice") : null;
+    if (!btn || view.name !== "speak") return;
+    var e = current();
+    var words = e.newWords || [];
+    var q = view.q || 0;
+    var right = words[q] && words[q].meaning;
+    var ok = btn.getAttribute("data-choice") === right;
+    btn.classList.add(ok ? "right" : "wrong");
+    if (!ok) {
+      Array.prototype.forEach.call(document.querySelectorAll(".choice"), function (choice) {
+        if (choice.getAttribute("data-choice") === right) choice.classList.add("right");
+      });
+    }
+    view.hits = view.hits || [];
+    view.hits[q] = ok ? 1 : 0;
+    setTimeout(function () {
+      view.q = q + 1;
+      if (view.q >= words.length) {
+        var score = view.hits.reduce(function (sum, n) { return sum + (n || 0); }, 0);
+        var fresh = data();
+        var row = fresh.essays[e.topicId];
+        row.quizScore = score;
+        row.step = 3;
+        row.updated = Date.now();
+        save(fresh);
+        postStep(row, 3, score, 10);
+        view.finished = true;
+        confetti();
+      }
+      render();
+    }, 700);
+  });
+
+  render();
+})();
