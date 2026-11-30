@@ -1,6 +1,48 @@
 Operation Override — phonics sound check: SOURCES
-Built 2026-11-30 (KST). No text-to-speech was used for any letter sound or letter combination.
+Built 2026-11-30 (KST). Letter sounds and joined phonetic files were not made with text-to-speech.
 Read, Write and Type disc audio was NOT used.
+Read the Miss Harper update below before the older Dolly notes. Dolly is no longer played.
+
+===== UPDATE 30 Nov 2026 — Miss Harper (read this first) =====
+Keyboard voice for the spoken word "space" and for real three-letter words: Miss Harper.
+Fish reference_id: 736de7d32d7949469ba4664bce9f3f32
+Model header: s2.1-pro-free ONLY. No other model.
+Request: POST https://api.fish.audio/v1/tts
+JSON fields: text, reference_id, format "mp3".
+Jay's voice a79698cbbba6435d86ee335fbd999c41 was not used.
+Dolly Parton (reference_id 234e60f891c1414dabf5737c98190e1c) is not played. She has an accent.
+The old files in dolly/ are still on disk. index.html does not link them.
+
+FISH
+This page was rebuilt where no Fish API key was in the environment.
+No request was sent. If a response had been HTTP 402 or any payment or credit error, work would have stopped with no retry.
+No audio was invented. The Miss Harper buttons are empty on purpose.
+The clips must be made on Jay's Mac.
+
+CLIPS THAT WERE NOT RECORDED (two takes each would have been kept if both were needed; neither take exists)
+1. space
+2. fat
+3. tat
+4. aft
+5. bat
+6. the line, text exactly: fat space tat space aft
+
+b-from-bat
+Not cut. No timestamps. There is no start time and no end time.
+Reason: there is no Miss Harper "bat" recording to cut the "at" off of.
+There is no file b-from-bat.mp3.
+This is not a bare /b/, and it is not the letter name "bee".
+When a real "bat" exists, keep only the opening /b/, write the start and end times here, and do not keep any of the "at".
+If that cut is still not a true bare /b/, say so. Do not pretend.
+
+PAGE
+Isolated f, short a, and t stay the approved phonetic recordings:
+  sounds/01-f.mp3, sounds/02-short-a.mp3, sounds/03-t.mp3.
+The phonetic "fat" beside the empty Harper "fat" is the existing join combos/L3-fat.mp3 (f + short a + t).
+Two-letter blends (fa, af, ta, at, afa, and the rest of that kind) are not shown.
+Same-letter repeats (ff, fff, aa, aaa, tt) are still linked. They are one sound repeated, not a blend.
+Combo files that include Dolly saying "space" are not linked.
+Source A (margo_heston) stays CC BY-NC 4.0. That set is not cleared for the game.
 
 HOW EACH SOUND WAS CHECKED (honest note)
 I (Grok Bot) cannot listen with human ears. Each file was checked by machine:
@@ -86,8 +128,13 @@ then loudnorm. "space" in a line = Dolly Parton's "space" clip. No TTS for any l
 L1: f ff fff  f_f  fff_f  f_f_f_f
 L2: a aa aaa fa af faf afa fa_af
 L3: t tt at ta tat fat aft taf fat_at_tat      ( _ = space key )
+30 Nov 2026: index.html no longer links two-letter blends (fa, af, ta, at, afa, and the rest of that kind)
+or any combo that contains Dolly's "space". Files were not deleted.
+Still linked: isolated f, a, t; same-letter repeats ff, fff, aa, aaa, tt;
+and the real three-letter joins tat, fat, aft (plus their slow versions).
 
-===== DOLLY PARTON / KEYBOARD VOICE (dolly/) =====
+===== DOLLY PARTON / OLD KEYBOARD VOICE (dolly/) — RETIRED, NOT PLAYED =====
+Retired 30 Nov 2026. Accent. index.html does not link these files. Left on disk.
 Fish Audio, reference_id 234e60f891c1414dabf5737c98190e1c, model header s2.1-pro-free only,
 generated on Jay's Mac with the existing gen.py (key never printed). Real words only:
 space, fan, fish, fat, at, tat, ant, apple, "Fat. At. Tat." ; take 2 (lowercase, no full stop) for fan, fat, tat, at, ant.
