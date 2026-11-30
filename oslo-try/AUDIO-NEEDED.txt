@@ -102,3 +102,15 @@ source: phonics-test/practice-lines/items/harper-leaf.mp3
 foot.mp3
 text: foot
 source: phonics-test/practice-lines/items/harper-foot.mp3
+
+rock.mp3
+text: rock
+source: t93/harper/rock.mp3
+
+sock.mp3
+text: sock
+source: t93/harper/sock.mp3
+
+pot.mp3
+text: pot
+source: t93/harper/pot.mp3

@@ -2,17 +2,17 @@ Lesson 20 try page — Oslo, friend Otto, short o as in hot
 This folder is a test. It does not change the live game.
 
 How to open it
-Open oslo-try/index.html in a browser. The lesson plays itself from the father through all five stages. The stage names at the top are for replay. On a phone, tap the letter that is marked, or tap o or Enter on the picture stages. On a computer, use the keyboard. There is no timer and no speed score. The full keyboard appears only after a mistake, with the right key lit.
+Open oslo-try/index.html in a browser. Tap Start the lesson. That tap starts the quiet Oslo music and the father. The stage names stay locked until the father line has been heard. After that they replay a part. On a phone, tap the letter that is marked, or tap o or Enter on the picture stages. On a computer, use the keyboard. There is no timer and no speed score. During the father the keyboard is on screen and a holographic hand types O. Then the keyboard hides. It comes back only after a mistake, with the right key lit, and hides again after the correct key.
 
 How it looks
-The page is the live game's Oslo typing stage. The still picture is stages/L20-oslo.webp. The moving picture is stages/L20-oslo-loop.mp4, played full-bleed, muted, and looping. If the moving picture cannot play, the still picture stays. The boy stands on the left, feet on the wooden dock. The drone stays on the right and may hover. A finished correct line, or a correct picture, steps the boy toward the drone along the dock. The boy goes back only in Meet the key.
+The page is the live game's Oslo typing stage. The still picture is stages/L20-oslo.webp. The moving picture is stages/L20-oslo-loop.mp4, played full-bleed, muted, and looping. If the moving picture cannot play, the still picture stays. The boy stands on the left, feet on the wooden dock. The drone stays on the right and may hover. Each finished line walks the boy closer. At the end of a stage he walks all the way to the drone, then the next stage puts him back on the left. The boy goes back for a wrong key only in Meet the key.
 
-The lesson opens with the father. He stands on the dock and the line is shown as text: "For the O key, use your right ring finger." A holographic hand types that O with the right ring finger. There is no father recording of that sentence. After the show, Meet the key starts on its own.
+The lesson opens with the father on the dock. He says, in his own recording, "For the O key, use your right ring finger." While he says it, the keyboard is on screen and a holographic hand types O with the right ring finger. Meet the key starts only after that recording and the hand have both finished. A wrong key plays the next drone tease. A finished line plays a boy happy line. Reaching the drone also plays a boy happy line, a drone upset line, and a short stage sting. Music is a quiet original chip tune with a Music on / Music off button.
 
 The stage picture, the loop, and the boy and drone sprites were copied from the live game's own Oslo stage and stage sprites. The originals were not edited. This page does not use Street Fighter characters or Read, Write and Type art.
 
 The five stages
-The lesson order is father, Meet the key, Practice, Pictures begin, Pictures end, and Challenge. When a stage is finished the next one starts on its own. You can tap a name to replay that part.
+The lesson order is father, Meet the key, Practice, Pictures begin, Pictures middle, and Challenge. When a stage is finished there is a clear stage name and a sting, then the next one starts. After the father has been heard, you can tap a name to replay that part.
 
 How speech works
 The page never plays a whole line at once. It speaks only the item you are about to type, then it waits.
@@ -29,9 +29,9 @@ Meet the key, Practice, and Challenge:
 - A wrong key in Meet the key sends the boy back to the start of Meet the key and speaks only the first item of line 1.
 - Challenge hides the line until a mistake, then shows the exact line. It does not play the rest of the line as a prompt. The current item may be spoken again. No timer.
 
-Pictures begin and Pictures end already speak one word. You never type the word. If it begins with short o, press o. If it does not, press Enter. Space is not the no key. Pictures end is Enter only. The page says: "Short o does not end these words, so every answer is Enter."
+Pictures begin and Pictures middle speak one word. You never type the word. Pictures begin: if it begins with short o, press o, otherwise Enter. Pictures middle: if short o is in the middle, press o, otherwise Enter. The middle words are dog o, fish Enter, rock o, sun Enter, sock o, cat Enter, pot o, hat Enter. Space is not the no key. pot is heard, not typed.
 
-The father line is only at the start, as text: "For the O key, use your right ring finger." It is not the drone voice. During Meet the key, Practice, and Challenge the screen shows the letters of the current line, with the current item marked. The full keyboard is hidden until a wrong key.
+The father line is only at the start, in voice/dad/father-o.mp3: "For the O key, use your right ring finger." It is not the drone voice. During Meet the key, Practice, and Challenge the screen shows the letters of the current line, with the current item marked. The full keyboard is hidden until a wrong key.
 
 Meet the key
 Only o and space. The five lines are:
@@ -62,10 +62,10 @@ The pictures are large. You hear the word.
   dog Enter
 A wrong key is not accepted and the boy does not go back. On a phone, o and Enter are on the screen.
 
-Pictures end
-Same two buttons. Every answer is Enter.
-The eight words are cat, fish, sun, dog, hat, net, leaf, and foot.
-hot, pot, and dot are not used. They end with t. No pictured word that truly ends with short o was found, so none was added.
+Pictures middle
+Same two buttons. Listen for short o in the middle. Press o if it is there. Press Enter if it is not.
+The eight words are dog o, fish Enter, rock o, sun Enter, sock o, cat Enter, pot o, hat Enter.
+pot is heard, not typed.
 
 Challenge
 Shorter. Three lines. You see nothing at first. You hear one item, then you type it, then you hear the next item.
@@ -75,7 +75,7 @@ Shorter. Three lines. You see nothing at first. You hear one item, then you type
 A wrong key shows the exact line at once and lets you start that line over. That can happen three times (the first time, plus a couple more). After that the line stays up and a wrong key waits until the right one. The boy is not sent back.
 
 Pictures that are real game art, copied here
-ox, fish, sun, octopus, hat, net, leaf, foot.
+ox, fish, sun, octopus, hat, net, leaf, foot, rock, sock, pot.
 These are the game's own pictures, copied into this folder. They are not Read, Write and Type pictures.
 
 Placeholder pictures
