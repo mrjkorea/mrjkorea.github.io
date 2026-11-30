@@ -193,9 +193,8 @@
         {
           "word": "watermelon",
           "answer": "w",
-          "file": "pictures/watermelon.webp",
-          "placeholder": true,
-          "missing": true
+          "file": "../operation-override/assets/objects/L29-watermelon.webp",
+          "placeholder": false
         },
         {
           "word": "moon",

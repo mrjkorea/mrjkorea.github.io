@@ -206,9 +206,8 @@
         {
           "word": "rainbow",
           "answer": "r",
-          "file": "pictures/rainbow.webp",
-          "placeholder": true,
-          "missing": true
+          "file": "../operation-override/assets/objects/L13-rainbow.webp",
+          "placeholder": false
         },
         {
           "word": "hat",

@@ -1,0 +1,92 @@
+L01	end	roof	No roof picture. L06-house.webp is a house and L04-cabin.webp is a log cabin.
+L01	end	wolf	No wolf. L28-bear.webp is a bear and L40-fox.webp is a fox.
+L02	begin	ant	L07-insect.webp is a ladybug on a leaf, not an ant.
+L02	begin	alligator	No alligator. L03-turtle.webp is a turtle.
+L04	middle	doctor	No doctor. The people pictures are a queen, a king, and a puppet.
+L04	middle	taco	No taco. L08-sandwich.webp is a sandwich.
+L04	middle	bacon	No bacon. L08-sandwich.webp is a sandwich.
+L05	middle	banjo	L25-guitar.webp is a guitar and L26-ukulele.webp is a ukulele.
+L05	middle	ninja	No ninja. The people pictures are a queen, a king, and a puppet.
+L05	middle	pajamas	No pajamas. L05-jacket.webp is a jacket and L02-bed.webp is a bed.
+L05	middle	enjoy	No picture shows the word enjoy.
+L06	middle	beehive	L15-bee.webp is a bee and L12-nest.webp is a bird nest with eggs.
+L06	middle	fishhook	L35-hook.webp is a coat hook with a scarf, not a fishhook.
+L06	middle	dollhouse	L06-house.webp is a house, not a dollhouse.
+L06	middle	keyhole	L09-key.webp is a key, not a keyhole.
+L07	begin	infant	No infant. The people pictures are a queen, a king, and a puppet.
+L10	begin	thimble	No thimble in the object set.
+L10	begin	thunder	L09-rain.webp is rain and L38-cloud.webp is one cloud, not thunder.
+L10	end	path	No path. L06-hill.webp is a hill. L16-cave.webp is a cave.
+L14	begin	elbow	No elbow. L06-hand.webp is a whole hand.
+L14	begin	engine	L13-rocket.webp is a rocket, not an engine.
+L15	end	see	No picture shows the word see.
+L16	begin	ape	No ape in the object set.
+L16	begin	ace	No ace. No playing card in the object set.
+L16	begin	apron	No apron in the object set.
+L16	begin	acorn	L32-squirrel.webp is a squirrel holding a small acorn. The subject is the squirrel.
+L17	begin	ivy	R08-vine.webp is a thin vine with heart-shaped leaves, not ivy.
+L17	begin	iron	No iron in the object set.
+L17	begin	icicle	L17-ice.webp is three ice cubes, not an icicle.
+L18	end	dish	No dish. L34-zero.webp is an empty plate for the word zero. L04-cup.webp is a cup. L18-shell.webp is a shell.
+L18	end	splash	L16-wave.webp is an ocean wave and L01-fountain.webp is a fountain, not a splash.
+L21	begin	open	L11-door.webp is a closed door, not the word open.
+L21	begin	oval	No oval in the object set.
+L21	begin	opal	No opal. L25-gold.webp is a pile of gold nuggets.
+L21	begin	ogre	No ogre. L23-puppet.webp is a marionette.
+L24	begin	uncle	No uncle. The people pictures are a queen, a king, and a puppet.
+L24	begin	umpire	No umpire. The people pictures are a queen, a king, and a puppet.
+L24	begin	upset	No picture shows the word upset.
+L26	begin	uniform	L05-jacket.webp is a jacket and L31-vest.webp is a sweater vest, not a uniform.
+L26	begin	unit	No picture shows the word unit.
+L26	middle	flute	L31-violin.webp is a violin. No flute.
+L26	middle	bugle	No bugle. L07-drum.webp is a drum and L30-whistle.webp is a whistle.
+L28	end	tub	L10-bath.webp is a bubbly bathtub drawn for the word bath, not the word tub.
+L29	middle	kiwi	No kiwi. The fruit pictures are other fruits.
+L29	middle	sidewalk	No sidewalk. L19-bench.webp is a park bench and L15-beach.webp is a beach.
+L29	middle	homework	L09-book.webp is a closed book, not homework.
+L30	middle	pinwheel	L30-wheel.webp is a wooden wagon wheel, not a pinwheel.
+L30	middle	cartwheel	L30-wheel.webp is a wooden wagon wheel, not a cartwheel.
+L30	middle	somewhere	No picture shows the word somewhere.
+L30	middle	awhile	No picture shows the word awhile.
+L31	end	hive	L15-bee.webp is a bee and L12-nest.webp is a bird nest with eggs.
+L31	end	glove	L07-mitten.webp is a mitten, with one thumb and no fingers.
+L32	begin	quail	L11-bird.webp is a blue songbird, not a quail.
+L32	middle	equal	No picture shows the word equal.
+L32	middle	liquid	No picture shows the word liquid.
+L33	middle	kayak	L04-canoe.webp is an open canoe, not a kayak.
+L33	middle	canyon	L11-desert.webp is sand dunes, L16-cave.webp is a cave, and R06-cliff.webp is a sea stack.
+L33	middle	papaya	No papaya. The fruit pictures are other fruits.
+L33	middle	backyard	No backyard. L06-house.webp is a house by itself.
+L34	end	buzz	No picture shows the word buzz.
+L34	end	jazz	L26-music-notes.webp is two notes, not jazz.
+L34	end	quiz	No picture shows the word quiz.
+L34	end	fuzz	No picture shows the word fuzz.
+L35	middle-b	cook	L35-cookie.webp is a cookie, not a cook.
+L35	middle-b	wood	L35-wool.webp is a ball of wool. Wooden objects in the set are a cube, a chair, a ladder, and a crate.
+L36	end	kangaroo	No kangaroo in the object set.
+L36	end	bamboo	L30-wheat.webp is a bundle of wheat and L01-tree.webp is a tree, not bamboo.
+L37	begin	awful	No picture shows the word awful.
+L37	begin	awesome	No picture shows the word awesome.
+L37	begin	awning	L24-umbrella.webp is an umbrella, not an awning.
+L37	begin	awkward	No picture shows the word awkward.
+L38	begin	out	No picture shows the word out.
+L38	begin	ouch	No picture shows the word ouch.
+L38	begin	outfit	L05-jacket.webp is one jacket, not an outfit.
+L38	end	meow	oo-lessons-try/pictures/cat.webp is a cat. It does not show the word meow.
+L38	end	eyebrow	L12-nose.webp is a boy's face in profile. The subject is the face, not an eyebrow.
+L38	end	plow	No plow in the object set.
+L39	middle	finger	L06-hand.webp is a whole hand and L10-thumb.webp is a thumbs-up, not one finger.
+L39	middle	singer	No singer. The people pictures are a queen, a king, and a puppet.
+L39	middle	penguin	No penguin. R05-ostrich.webp is an ostrich and L11-duck.webp is a duckling.
+L39	middle	mango	No mango. The fruit pictures are other fruits.
+L40	middle	exit	L11-door.webp is a closed door, L16-gate.webp is a gate, and L34-zoo.webp is a zoo. None is an exit.
+L40	middle	next	No picture shows the word next.
+L40	middle	exam	No picture shows the word exam.
+R01	begin	ant	L07-insect.webp is a ladybug on a leaf, not an ant.
+R01	begin	alligator	No alligator. L03-turtle.webp is a turtle.
+R03	begin	thimble	No thimble in the object set.
+R03	begin	thunder	L09-rain.webp is rain and L38-cloud.webp is one cloud, not thunder.
+R04	end	see	No picture shows the word see.
+R08	end	hive	L15-bee.webp is a bee and L12-nest.webp is a bird nest with eggs.
+R08	end	glove	L07-mitten.webp is a mitten, with one thumb and no fingers.
+R10	middle	mouse	No mouse in the object set.
