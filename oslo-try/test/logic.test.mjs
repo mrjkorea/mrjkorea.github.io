@@ -198,16 +198,20 @@ assert.equal(effectTypes(out).includes("hear-item"), true);
 state = out.state;
 assert.equal(state.itemIndex, 1);
 assert.equal(Oslo.currentSpeech(state).text, "fish");
-assert.equal(Oslo.PICTURES_END.every((p) => p.answer === "Enter"), true);
+assert.deepEqual(Array.from(Oslo.PICTURES_MIDDLE, (p) => p.word + " " + p.answer), [
+  "dog o", "fish Enter", "rock o", "sun Enter", "sock o", "cat Enter", "pot o", "hat Enter"
+]);
 state = Oslo.newState(3);
-assert.match(state.message, /^$/);
+assert.equal(Oslo.currentSpeech(state).text, "dog");
 assert.match(Oslo.FATHER_LINE, /For the O key, use your right ring finger\./);
-state = Oslo.applyKey(state, "o").state;
-assert.equal(state.itemIndex, 0);
-assert.match(state.message, /Press Enter/);
-state = Oslo.applyKey(Oslo.newState(3), "Enter").state;
-assert.equal(state.itemIndex, 1);
-assert.equal(Oslo.currentSpeech(state).text, "fish");
+out = Oslo.applyKey(state, "o");
+assert.equal(out.state.itemIndex, 1);
+assert.equal(Oslo.currentSpeech(out.state).text, "fish");
+assert.equal(Oslo.applyKey(out.state, "o").state.itemIndex, 1);
+assert.match(Oslo.applyKey(out.state, "o").state.message, /Press Enter/);
+state = Oslo.applyKey(out.state, "Enter").state;
+assert.equal(state.itemIndex, 2);
+assert.equal(Oslo.currentSpeech(state).text, "rock");
 
 const html = fs.readFileSync(path.join(root, "index.html"), "utf8");
 const embedded = html.match(/<script id="harper-manifest" type="application\/json">([\s\S]*?)<\/script>/)[1].trim();
@@ -235,10 +239,14 @@ for (const clip of manifest.clips) {
   const onDisk = path.join(root, "harper", clip.file);
   assert.equal(fs.existsSync(onDisk), true, clip.file);
   assert.equal(fs.statSync(onDisk).size > 500, true, clip.file);
-  const expected = clip.file.startsWith("the-letter-")
-    ? "phonics-test/practice-lines/items/harper-letter-" + clip.file.slice("the-letter-".length)
-    : "phonics-test/practice-lines/items/harper-" + clip.file;
-  assert.equal(clip.copiedFrom, expected, clip.file);
+  if (clip.copiedFrom.startsWith("t93/")) {
+    assert.equal(clip.copiedFrom, "t93/harper/" + clip.file, clip.file);
+  } else {
+    const expected = clip.file.startsWith("the-letter-")
+      ? "phonics-test/practice-lines/items/harper-letter-" + clip.file.slice("the-letter-".length)
+      : "phonics-test/practice-lines/items/harper-" + clip.file;
+    assert.equal(clip.copiedFrom, expected, clip.file);
+  }
   assert.equal(needed.includes(clip.file), true, clip.file);
   assert.equal(needed.includes("text: " + clip.text), true, clip.text);
 }
@@ -254,7 +262,7 @@ for (const stage of Oslo.STAGES) {
     }
   }
 }
-for (const picture of [...Oslo.PICTURES_BEGIN, ...Oslo.PICTURES_END]) {
+for (const picture of [...Oslo.PICTURES_BEGIN, ...Oslo.PICTURES_MIDDLE]) {
   assert.equal(ids.has(picture.word), true, picture.word);
 }
 const banned = ["speechSynthesis", "fish.audio", "dolly", "234e60f8", "a79698cbbba6435d86ee335fbd999c41", "operation-override", "hear-line", "replay-line", "data-listen"];
@@ -314,16 +322,44 @@ for (const name of ["practice-A-lesson03-taiwan.mp3", "practice-B-lesson20-oslo.
   assert.equal(fs.existsSync(path.join(repo, "phonics-test/practice-lines", name)), false, name);
 }
 
-assert.equal(Oslo.startLesson().phase, "father");
+assert.equal(Oslo.startLesson().phase, "gate");
 assert.equal(Oslo.keyboardVisible(Oslo.startLesson()), false);
+assert.equal(Oslo.canReplay(Oslo.startLesson()), false);
+assert.equal(Oslo.continueLesson(Oslo.startLesson()).state.phase, "gate");
 assert.equal(Oslo.currentSpeech(Oslo.startLesson()), null);
 assert.equal(js.includes("state = startLesson()"), true);
 assert.equal(js.includes("space-once"), true);
-const opened = Oslo.continueLesson(Oslo.startLesson());
+assert.equal(js.includes("voice/dad/father-o.mp3"), true);
+assert.equal(js.includes("Start the lesson"), true);
+assert.equal(js.includes("Pictures middle"), true);
+assert.equal(js.includes("Short o does not end these words"), false);
+assert.equal(js.includes("hot, pot, and dot are not used"), false);
+for (const file of [
+  "voice/dad/father-o.mp3", "sfx/win.mp3", "sfx/blip.mp3", "sfx/click.mp3", "sfx/step.mp3", "sfx/right.mp3", "sfx/wrong.mp3",
+  "pictures/rock.webp", "pictures/sock.webp", "pictures/pot.webp"
+]) {
+  assert.equal(fs.existsSync(path.join(root, file)), true, file);
+}
+for (let i = 1; i <= 10; i += 1) {
+  const n = String(i).padStart(2, "0");
+  assert.equal(fs.existsSync(path.join(root, "voice/drone/tease-" + n + ".mp3")), true, n);
+  assert.equal(fs.existsSync(path.join(root, "voice/drone/upset-" + n + ".mp3")), true, n);
+}
+for (let i = 1; i <= 5; i += 1) {
+  assert.equal(fs.existsSync(path.join(root, "voice/boy/happy-0" + i + ".mp3")), true, "happy-" + i);
+}
+const father = Oslo.beginLesson(Oslo.startLesson());
+assert.equal(father.state.phase, "father");
+assert.equal(Oslo.keyboardVisible(father.state), true);
+assert.equal(father.effects.some((effect) => effect.type === "father-line" && effect.url === "voice/dad/father-o.mp3"), true);
+const opened = Oslo.continueLesson(father.state);
 assert.equal(opened.state.phase, "play");
 assert.equal(Oslo.stageOf(opened.state).id, "meet");
+assert.equal(opened.state.fatherHeard, true);
+assert.equal(Oslo.canReplay(opened.state), true);
 assert.equal(opened.effects.some((effect) => effect.type === "hear-item"), true);
 assert.equal(Oslo.keyboardVisible(opened.state), false);
+assert.equal(Oslo.boyAtDrone(opened.state), false);
 
 let keys = Oslo.newState(0);
 assert.equal(Oslo.keyboardVisible(keys), false);
@@ -371,19 +407,43 @@ function playStage(s) {
   return s;
 }
 
-let lesson = Oslo.startLesson();
+const firstLine = Oslo.applyKey(Oslo.newState(0), "o");
+assert.equal(firstLine.effects.some((effect) => effect.type === "boy-happy" && effect.url === "voice/boy/happy-01.mp3"), true);
+assert.equal(firstLine.effects.some((effect) => effect.type === "drone-tease"), false);
+assert.equal(Oslo.boyAtDrone(firstLine.state), false);
+const teased = Oslo.applyKey(Oslo.newState(1), "x");
+assert.equal(teased.effects.some((effect) => effect.type === "drone-tease" && effect.url === "voice/drone/tease-01.mp3"), true);
+assert.equal(teased.effects.some((effect) => effect.type === "boy-happy"), false);
+const teasedAgain = Oslo.applyKey(teased.state, "x");
+assert.equal(teasedAgain.effects.some((effect) => effect.url === "voice/drone/tease-02.mp3"), true);
+let meetDone = Oslo.newState(0);
+let meetLast = null;
+for (const line of Oslo.STAGES[0].lines) {
+  for (const step of Oslo.flatten(line)) meetLast = Oslo.applyKey(meetDone, step.key), meetDone = meetLast.state;
+}
+assert.equal(meetDone.phase, "stage-clear");
+assert.equal(Oslo.progressOf(meetDone), 1);
+assert.equal(Oslo.boyAtDrone(meetDone), true);
+assert.equal(meetLast.effects.some((effect) => effect.type === "boy-happy"), true);
+assert.equal(meetLast.effects.some((effect) => effect.type === "drone-upset"), true);
+assert.equal(meetLast.effects.some((effect) => effect.type === "stage-sting" && effect.url === "sfx/win.mp3"), true);
+
+let lesson = Oslo.beginLesson(Oslo.startLesson()).state;
 const seen = ["father"];
 lesson = Oslo.continueLesson(lesson).state;
 seen.push(Oslo.stageOf(lesson).id);
 while (lesson.phase !== "all-clear") {
   lesson = playStage(lesson);
+  assert.equal(Oslo.boyAtDrone(lesson), true);
+  assert.equal(Oslo.progressOf(lesson), 1);
   seen.push(Oslo.stageOf(lesson).id + "-clear");
   lesson = Oslo.continueLesson(lesson).state;
+  if (lesson.phase !== "all-clear") assert.equal(Oslo.boyAtDrone(lesson), false);
   seen.push(lesson.phase === "all-clear" ? "done" : Oslo.stageOf(lesson).id);
 }
 assert.deepEqual(seen, [
   "father", "meet", "meet-clear", "practice", "practice-clear",
-  "begin", "begin-clear", "end", "end-clear", "challenge", "challenge-clear", "done"
+  "begin", "begin-clear", "middle", "middle-clear", "challenge", "challenge-clear", "done"
 ]);
 
 console.log("logic tests passed");

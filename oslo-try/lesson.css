@@ -67,12 +67,14 @@ button, .key { touch-action: manipulation; font: inherit; color: inherit; }
   filter: drop-shadow(0 8px 6px rgba(16, 24, 32, 0.35));
 }
 .sprite-boy {
-  left: calc(6px + (var(--p, 0) * 16vw));
+  left: calc(var(--p, 0) * var(--reach, 62vw));
   height: 100%;
-  transition: left 0.55s ease;
+  transition: left 1.15s linear;
 }
+.sprite-boy.reset { transition: none; }
 .sprite-boy.tap { animation: tap 0.32s ease; }
 .sprite-boy.step { animation: step 0.62s ease; }
+.sprite-boy.walk { animation: walkstep 0.28s linear 4; }
 @keyframes tap {
   0% { transform: translateY(0); }
   40% { transform: translateY(-8px); }
@@ -85,6 +87,56 @@ button, .key { touch-action: manipulation; font: inherit; color: inherit; }
   74% { transform: translateY(-6px); }
   100% { transform: translateY(0); }
 }
+@keyframes walkstep {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+.sprite-drone.arrive { animation: swoop 0.9s ease; }
+@keyframes swoop {
+  0% { transform: translateY(-36px) scale(1.12); }
+  100% { transform: translateY(0) scale(1); }
+}
+.start {
+  pointer-events: auto;
+  display: block;
+  margin: 10vh auto 12px;
+  min-width: min(92vw, 560px);
+  min-height: 96px;
+  border: 0;
+  border-radius: 20px;
+  background: #ffd36a;
+  color: #1c2430;
+  font: 800 34px/1.1 "Trebuchet MS", sans-serif;
+  box-shadow: 0 10px 0 #c9861a;
+}
+.stage-banner {
+  position: absolute;
+  left: 50%;
+  top: 86px;
+  z-index: 8;
+  margin: 0;
+  transform: translateX(-50%);
+  padding: 10px 22px;
+  border-radius: 18px;
+  background: #fff4c2;
+  color: #1c2430;
+  font: 800 clamp(26px, 5vw, 48px)/1 "Trebuchet MS", sans-serif;
+  box-shadow: 0 8px 0 #d7a441;
+  pointer-events: none;
+}
+.stage:not(.show-keys):not(.is-father) #hand { display: none !important; }
+.stage-btn:disabled { opacity: 0.4; }
+#hand.over-key {
+  position: fixed;
+  z-index: 9;
+  width: 140px;
+  height: 120px;
+  margin: 0;
+  bottom: auto;
+  animation: none;
+  pointer-events: none;
+}
+#hand.over-key.pressing { animation: handpress 1.05s ease-in-out 3; }
 .sprite-dad {
   left: calc(10px + var(--boy-w, 20vh));
   height: 108%;
@@ -206,27 +258,25 @@ button, .key { touch-action: manipulation; font: inherit; color: inherit; }
 }
 .pic {
   width: min(42vw, 440px);
-  height: min(30vh, 320px);
-  margin: 8px auto 0;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  height: auto;
+  margin: 4px auto 0;
+  text-align: center;
   pointer-events: none;
 }
 .pic img {
   width: auto;
   height: auto;
   max-width: 100%;
-  max-height: 100%;
+  max-height: min(22vh, 210px);
   object-fit: contain;
   background: rgba(255, 250, 243, 0.94);
   border-radius: 22px;
   box-shadow: 0 16px 36px rgba(16, 24, 32, 0.38);
 }
 .cap {
-  margin: 6px 0 0;
-  padding: 4px 8px;
+  display: inline-block;
+  margin: 4px auto 0;
+  padding: 3px 8px;
   border-radius: 8px;
   background: #9b1c1c;
   color: #fffaf3;
@@ -375,20 +425,23 @@ button.ch, button.chip { cursor: pointer; }
   margin: 4px auto 0;
   max-width: 920px;
   color: #e7eef2;
-  font-size: 11px;
+  font-size: 10px;
+  line-height: 1.2;
   text-align: center;
   background: #10202899;
   border-radius: 8px;
-  padding: 4px 8px;
+  padding: 2px 8px;
 }
 @media (max-width: 700px) {
   .kicker { font-size: 13px; }
   .stage-btn { font-size: 13px; padding: 5px 8px; }
   .cast { height: min(46vh, 420px); }
+  .pic img { max-height: 120px; }
+  .cap { font-size: 11px; padding: 2px 6px; }
   .holo { top: 196px; height: 230px; }
   .big-key { width: 88px; height: 88px; margin-left: -44px; font-size: 54px; }
   .hand { width: 190px; height: 160px; margin-left: -104px; bottom: 52px; }
-  .pic { width: min(58vw, 230px); height: min(16vh, 150px); margin-top: 2px; }
+  .pic { width: min(58vw, 230px); height: auto; margin-top: 2px; }
   .endnote { font-size: 1.05rem; padding: 6px 8px; }
   .cap { font-size: 12px; }
   .ch { font-size: clamp(1.5rem, 8vw, 2.3rem); }

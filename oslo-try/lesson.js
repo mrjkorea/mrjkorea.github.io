@@ -60,22 +60,22 @@
     pic("dog", "Enter", "pictures/dog.svg", true)
   ];
 
-  const PICTURES_END = [
-    pic("cat", "Enter", "pictures/cat.svg", true),
+  const PICTURES_MIDDLE = [
+    pic("dog", "o", "pictures/dog.svg", true),
     pic("fish", "Enter", "pictures/fish.webp", false),
+    pic("rock", "o", "pictures/rock.webp", false),
     pic("sun", "Enter", "pictures/sun.webp", false),
-    pic("dog", "Enter", "pictures/dog.svg", true),
-    pic("hat", "Enter", "pictures/hat.webp", false),
-    pic("net", "Enter", "pictures/net.webp", false),
-    pic("leaf", "Enter", "pictures/leaf.webp", false),
-    pic("foot", "Enter", "pictures/foot.webp", false)
+    pic("sock", "o", "pictures/sock.webp", false),
+    pic("cat", "Enter", "pictures/cat.svg", true),
+    pic("pot", "o", "pictures/pot.webp", false),
+    pic("hat", "Enter", "pictures/hat.webp", false)
   ];
 
   const STAGES = [
     { id: "meet", name: "Meet the key", kind: "type", pushback: true, lines: MEET },
     { id: "practice", name: "Practice", kind: "type", pushback: false, lines: PRACTICE },
     { id: "begin", name: "Pictures begin", kind: "picture", pictures: PICTURES_BEGIN, ask: "begin" },
-    { id: "end", name: "Pictures end", kind: "picture", pictures: PICTURES_END, ask: "end" },
+    { id: "middle", name: "Pictures middle", kind: "picture", pictures: PICTURES_MIDDLE, ask: "middle" },
     { id: "challenge", name: "Challenge", kind: "type", pushback: false, hidden: true, lines: CHALLENGE }
   ];
 
@@ -166,7 +166,48 @@
     return { revealed: false, mistakeResets: 0, soft: false };
   }
 
-  function newState(stageIndex) {
+  function pad2(n) {
+    return (n < 10 ? "0" : "") + n;
+  }
+
+  function boyHappyEffect(index) {
+    const n = (index || 0) % 5;
+    return { type: "boy-happy", index: n, url: "voice/boy/happy-" + pad2(n + 1) + ".mp3" };
+  }
+
+  function droneTeaseEffect(index) {
+    const n = (index || 0) % 10;
+    return { type: "drone-tease", index: n, url: "voice/drone/tease-" + pad2(n + 1) + ".mp3" };
+  }
+
+  function droneUpsetEffect(index) {
+    const n = (index || 0) % 10;
+    return { type: "drone-upset", index: n, url: "voice/drone/upset-" + pad2(n + 1) + ".mp3" };
+  }
+
+  function carryOf(state) {
+    return {
+      fatherHeard: !!(state && state.fatherHeard),
+      teaseIndex: (state && state.teaseIndex) || 0,
+      happyIndex: (state && state.happyIndex) || 0,
+      upsetIndex: (state && state.upsetIndex) || 0
+    };
+  }
+
+  function praise(state, effects, stageClear) {
+    const happyIndex = (state.happyIndex || 0) + 1;
+    effects.push(boyHappyEffect(state.happyIndex || 0));
+    let upsetIndex = state.upsetIndex || 0;
+    if (stageClear) {
+      effects.push(droneUpsetEffect(upsetIndex));
+      effects.push({ type: "stage-sting", url: "sfx/win.mp3" });
+      upsetIndex += 1;
+    }
+    return { happyIndex: happyIndex, upsetIndex: upsetIndex };
+  }
+
+  function newState(stageIndex, carry) {
+    const c = carry || {};
     return {
       stageIndex: stageIndex,
       itemIndex: 0,
@@ -175,6 +216,10 @@
       challenge: freshChallenge(),
       phase: "play",
       showKeyboard: false,
+      fatherHeard: !!c.fatherHeard,
+      teaseIndex: c.teaseIndex || 0,
+      happyIndex: c.happyIndex || 0,
+      upsetIndex: c.upsetIndex || 0,
       message: "",
       messageKind: ""
     };
@@ -187,27 +232,59 @@
       keyIndex: 0,
       completed: 0,
       challenge: freshChallenge(),
-      phase: "father",
+      phase: "gate",
       showKeyboard: false,
+      fatherHeard: false,
+      teaseIndex: 0,
+      happyIndex: 0,
+      upsetIndex: 0,
       message: "",
       messageKind: ""
     };
   }
 
+  function beginLesson(state) {
+    if (!state || state.phase !== "gate") return { state: state, effects: [] };
+    return {
+      state: Object.assign({}, state, { phase: "father", showKeyboard: true }),
+      effects: [{ type: "father-line", url: "voice/dad/father-o.mp3", text: FATHER_LINE }]
+    };
+  }
+
   function keyboardVisible(state) {
-    if (!state || !state.showKeyboard || state.phase !== "play") return false;
+    if (!state) return false;
+    if (state.phase === "father") return true;
+    if (!state.showKeyboard || state.phase !== "play") return false;
     const stage = stageOf(state);
     return !!(stage && stage.kind === "type");
+  }
+
+  function boyAtDrone(state) {
+    return progressOf(state) >= 1;
+  }
+
+  function canReplay(state) {
+    return !!(state && state.fatherHeard);
   }
 
   function continueLesson(state) {
     if (!state) return { state: state, effects: [] };
     if (state.phase === "father") {
-      return { state: newState(0), effects: [{ type: "hear-item" }] };
+      const carry = carryOf(state);
+      carry.fatherHeard = true;
+      return {
+        state: newState(0, carry),
+        effects: [{ type: "hear-item" }, { type: "stage-open", name: "Meet the key" }]
+      };
     }
     if (state.phase === "stage-clear") {
       const next = nextStage(state);
-      return { state: next, effects: next.phase === "play" ? [{ type: "hear-item" }] : [] };
+      const effects = [];
+      if (next.phase === "play") {
+        effects.push({ type: "hear-item" });
+        effects.push({ type: "stage-open", name: STAGES[next.stageIndex].name });
+      }
+      return { state: next, effects: effects };
     }
     return { state: state, effects: [] };
   }
@@ -285,10 +362,12 @@
       };
     }
     const completed = state.completed + 1;
-    effects.push({ type: "pose", boy: "happy", drone: "hurt" });
-    if (state.itemIndex + 1 >= stage.lines.length) {
+    const stageClear = state.itemIndex + 1 >= stage.lines.length;
+    const voices = praise(state, effects, stageClear);
+    effects.push({ type: "pose", boy: stageClear ? "win" : "happy", drone: stageClear ? "hurt" : "hover" });
+    if (stageClear) {
       return {
-        state: Object.assign({}, state, {
+        state: Object.assign({}, state, voices, {
           keyIndex: keyIndex,
           completed: completed,
           phase: "stage-clear",
@@ -301,7 +380,7 @@
     }
     effects.push({ type: "hear-item" });
     return {
-      state: Object.assign({}, state, {
+      state: Object.assign({}, state, voices, {
         keyIndex: 0,
         itemIndex: state.itemIndex + 1,
         completed: completed,
@@ -322,12 +401,14 @@
           keyIndex: 0,
           completed: 0,
           showKeyboard: true,
+          teaseIndex: (state.teaseIndex || 0) + 1,
           message: "Wrong key. Back to the start of Meet the key. The keyboard is here for this mistake.",
           messageKind: "bad"
         }),
         effects: [
           { type: "shake" },
           { type: "pose", boy: "lose", drone: "angry" },
+          droneTeaseEffect(state.teaseIndex || 0),
           { type: "hear-item" }
         ]
       };
@@ -346,12 +427,14 @@
           challenge: ch,
           keyIndex: 0,
           showKeyboard: true,
+          teaseIndex: (state.teaseIndex || 0) + 1,
           message: message,
           messageKind: "bad"
         }),
         effects: [
           { type: "shake" },
           { type: "pose", boy: "lose", drone: "angry" },
+          droneTeaseEffect(state.teaseIndex || 0),
           { type: "replay-item" }
         ]
       };
@@ -359,12 +442,14 @@
     return {
       state: Object.assign({}, state, {
         showKeyboard: true,
+        teaseIndex: (state.teaseIndex || 0) + 1,
         message: "Wrong key. It waits. The right key is lit.",
         messageKind: "bad"
       }),
       effects: [
         { type: "shake" },
         { type: "pose", boy: "lose", drone: "angry" },
+        droneTeaseEffect(state.teaseIndex || 0),
         { type: "replay-item" }
       ]
     };
@@ -378,19 +463,28 @@
       else if (key === "Enter") message = "Not Enter for this picture. Press o.";
       else if (key === "o") message = "Not o for this picture. Press Enter.";
       return {
-        state: Object.assign({}, state, { showKeyboard: false, message: message, messageKind: "bad" }),
+        state: Object.assign({}, state, {
+          showKeyboard: false,
+          teaseIndex: (state.teaseIndex || 0) + 1,
+          message: message,
+          messageKind: "bad"
+        }),
         effects: [
           { type: "shake" },
           { type: "pose", boy: "lose", drone: "angry" },
+          droneTeaseEffect(state.teaseIndex || 0),
           { type: "replay-item" }
         ]
       };
     }
     const completed = state.completed + 1;
-    const effects = [{ type: "pose", boy: "happy", drone: "hurt" }];
-    if (state.itemIndex + 1 >= stage.pictures.length) {
+    const stageClear = state.itemIndex + 1 >= stage.pictures.length;
+    const effects = [];
+    const voices = stageClear ? praise(state, effects, true) : { happyIndex: state.happyIndex || 0, upsetIndex: state.upsetIndex || 0 };
+    effects.push({ type: "pose", boy: stageClear ? "win" : "happy", drone: stageClear ? "hurt" : "hover" });
+    if (stageClear) {
       return {
-        state: Object.assign({}, state, {
+        state: Object.assign({}, state, voices, {
           completed: completed,
           phase: "stage-clear",
           showKeyboard: false,
@@ -402,7 +496,7 @@
     }
     effects.push({ type: "hear-item" });
     return {
-      state: Object.assign({}, state, {
+      state: Object.assign({}, state, voices, {
         completed: completed,
         itemIndex: state.itemIndex + 1,
         showKeyboard: false,
@@ -422,7 +516,7 @@
         messageKind: "good"
       });
     }
-    return newState(state.stageIndex + 1);
+    return newState(state.stageIndex + 1, carryOf(state));
   }
 
   const Oslo = {
@@ -431,7 +525,7 @@
     PHON: PHON,
     STAGES: STAGES,
     PICTURES_BEGIN: PICTURES_BEGIN,
-    PICTURES_END: PICTURES_END,
+    PICTURES_MIDDLE: PICTURES_MIDDLE,
     lineSpec: lineSpec,
     flatten: flatten,
     spokenItems: spokenItems,
@@ -441,8 +535,11 @@
     soundForStep: soundForStep,
     newState: newState,
     startLesson: startLesson,
+    beginLesson: beginLesson,
     continueLesson: continueLesson,
     keyboardVisible: keyboardVisible,
+    boyAtDrone: boyAtDrone,
+    canReplay: canReplay,
     applyKey: applyKey,
     nextStage: nextStage,
     progressOf: progressOf,
@@ -608,12 +705,12 @@
 
     function setPose(boy, drone) {
       pose = { boy: boy, drone: drone, dad: pose.dad || "explain" };
-      if (boy === "type" || boy === "happy") bounce = boy === "happy" ? "step" : "tap";
+      if (boy === "type" || boy === "happy" || boy === "win") bounce = boy === "type" ? "tap" : "step";
       window.clearTimeout(poseTimer);
-      if (state.phase === "all-clear" || state.phase === "father") return;
+      if (state.phase === "all-clear" || state.phase === "father" || state.phase === "stage-clear") return;
       if (boy === "idle" && drone === "hover") return;
       poseTimer = window.setTimeout(function () {
-        if (state.phase === "all-clear" || state.phase === "father") return;
+        if (state.phase === "all-clear" || state.phase === "father" || state.phase === "stage-clear") return;
         pose = { boy: "idle", drone: "hover", dad: "idle" };
         render();
       }, 700);
@@ -641,18 +738,185 @@
       }, 1500);
     }
 
+    let fatherAudioDone = false;
+    let fatherHandDone = false;
+    let musicStarted = false;
+    let lastProgress = -1;
+    let bannerTimer = 0;
+    let ducks = 0;
+
+    const music = (function () {
+      let ctx = null;
+      let master = null;
+      let timer = 0;
+      let step = 0;
+      let muted = false;
+      const notes = [220, 247, 262, 294, 330, 294, 262, 247, 196, 220, 247, 220];
+      function context() {
+        if (ctx) return ctx;
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return null;
+        ctx = new AC();
+        master = ctx.createGain();
+        master.gain.value = 0.04;
+        master.connect(ctx.destination);
+        return ctx;
+      }
+      function tone(freq, dur, kind, gain) {
+        const audio = context();
+        if (!audio || muted || !master) return;
+        const osc = audio.createOscillator();
+        const amp = audio.createGain();
+        osc.type = kind;
+        osc.frequency.value = freq;
+        amp.gain.value = 0.001;
+        amp.gain.exponentialRampToValueAtTime(gain, audio.currentTime + 0.02);
+        amp.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + dur);
+        osc.connect(amp);
+        amp.connect(master);
+        osc.start();
+        osc.stop(audio.currentTime + dur + 0.02);
+      }
+      function tick() {
+        if (!musicStarted || muted) return;
+        const note = notes[step % notes.length];
+        tone(note, 0.18, "triangle", 0.05);
+        if (step % 2 === 0) tone(110, 0.22, "square", 0.02);
+        step += 1;
+      }
+      return {
+        start: function () {
+          const audio = context();
+          const stageNode = document.getElementById("stage");
+          function mark() {
+            if (stageNode && audio) stageNode.dataset.audio = audio.state;
+          }
+          if (audio && audio.state === "suspended" && audio.resume) audio.resume().then(mark);
+          else mark();
+          musicStarted = true;
+          if (!timer) timer = window.setInterval(tick, 420);
+          tick();
+        },
+        sting: function () {
+          [392, 494, 587, 784].forEach(function (freq, i) {
+            window.setTimeout(function () { tone(freq, 0.22, "square", 0.07); }, i * 120);
+          });
+        },
+        duck: function (on) {
+          ducks += on ? 1 : -1;
+          if (ducks < 0) ducks = 0;
+          if (!master) return;
+          master.gain.value = muted ? 0 : (ducks ? 0.012 : 0.04);
+        },
+        toggle: function () {
+          muted = !muted;
+          if (master) master.gain.value = muted ? 0 : (ducks ? 0.012 : 0.04);
+          return muted;
+        },
+        muted: function () { return muted; },
+        alive: function () { return !!(ctx && musicStarted && ctx.state === "running"); }
+      };
+    })();
+
+    function playVoice(url) {
+      return new Promise(function (resolve) {
+        if (!url) { resolve("missing"); return; }
+        const audio = new Audio(url);
+        audio.preload = "auto";
+        music.duck(true);
+        let settled = false;
+        function finish(value) {
+          if (settled) return;
+          settled = true;
+          music.duck(false);
+          resolve(value);
+        }
+        audio.addEventListener("ended", function () { finish("ok"); });
+        audio.addEventListener("error", function () { finish("missing"); });
+        const started = audio.play();
+        if (started && started.catch) started.catch(function () { finish("blocked"); });
+      });
+    }
+
+    function showBanner(text) {
+      const banner = document.getElementById("stage-banner");
+      if (!banner) return;
+      banner.textContent = text;
+      banner.hidden = false;
+      window.clearTimeout(bannerTimer);
+      bannerTimer = window.setTimeout(function () { banner.hidden = true; }, 1600);
+      playVoice("sfx/blip.mp3");
+    }
+
+    function placeHand() {
+      const hand = document.getElementById("hand");
+      const key = document.querySelector(".keyboard .key.next");
+      if (!hand) return;
+      if (!key || !keyboardVisible(state)) {
+        hand.hidden = true;
+        return;
+      }
+      const box = key.getBoundingClientRect();
+      hand.hidden = false;
+      const width = 110;
+      hand.style.width = width + "px";
+      hand.style.height = "100px";
+      hand.style.left = Math.round(box.left + box.width / 2 - width * (164 / 260)) + "px";
+      hand.style.top = Math.round(box.top - 70) + "px";
+    }
+
+    function measureReach() {
+      const boy = document.getElementById("boy");
+      const drone = document.getElementById("drone");
+      const cast = document.getElementById("cast");
+      if (!boy || !drone || !cast || !boy.offsetWidth) return;
+      const stageNode = document.getElementById("stage");
+      if (!stageNode) return;
+      const droneBox = drone.getBoundingClientRect();
+      const boyBox = boy.getBoundingClientRect();
+      const target = Math.round(droneBox.left - boyBox.width - 8);
+      if (target > 40) stageNode.style.setProperty("--reach", target + "px");
+      stageNode.style.setProperty("--boy-w", Math.round(boyBox.width) + "px");
+    }
+
+    function maybeLeaveFather() {
+      if (state.phase !== "father") return;
+      if (!fatherAudioDone || !fatherHandDone) return;
+      runAdvance();
+    }
+
+    function playFatherShow() {
+      fatherAudioDone = false;
+      fatherHandDone = false;
+      cueDad();
+      const hand = document.getElementById("hand");
+      if (hand) {
+        hand.classList.remove("pressing");
+        void hand.offsetWidth;
+        hand.classList.add("pressing");
+      }
+      window.setTimeout(function () {
+        fatherHandDone = true;
+        maybeLeaveFather();
+      }, 3400);
+      playVoice("voice/dad/father-o.mp3").then(function (result) {
+        const stageNode = document.getElementById("stage");
+        if (stageNode) stageNode.dataset.fatherAudio = result;
+        fatherAudioDone = true;
+        maybeLeaveFather();
+      });
+    }
+
     function armAdvance() {
-      if (state.phase !== "father" && state.phase !== "stage-clear") {
+      if (state.phase !== "stage-clear") {
         cancelAdvance();
         return;
       }
       const key = state.phase + ":" + state.stageIndex + ":" + state.completed;
       if (advanceKey === key) return;
       advanceKey = key;
-      if (state.phase === "father") cueDad();
       const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-      const wait = state.phase === "father" ? (reduce ? 1200 : 4300) : (reduce ? 400 : 900);
-      advanceTimer = window.setTimeout(runAdvance, wait);
+      advanceTimer = window.setTimeout(runAdvance, reduce ? 1600 : 2800);
     }
 
     function runAdvance() {
@@ -671,18 +935,36 @@
       const token = lineToken;
       let hear = false;
       let sound = null;
+      let tease = "";
+      let happy = "";
+      let upset = "";
+      let sting = false;
+      let opened = "";
       effects.forEach(function (effect) {
         if (effect.type === "shake") shake = true;
         if (effect.type === "pose") setPose(effect.boy, effect.drone);
         if (effect.type === "key-sound") sound = effect.sound;
         if (effect.type === "hear-item" || effect.type === "replay-item") hear = true;
+        if (effect.type === "drone-tease") tease = effect.url;
+        if (effect.type === "boy-happy") happy = effect.url;
+        if (effect.type === "drone-upset") upset = effect.url;
+        if (effect.type === "stage-sting") sting = true;
+        if (effect.type === "stage-open") opened = effect.name;
       });
-      const pending = sound ? playKeySound(sound) : null;
-      if (!hear) return;
-      if (!pending) {
-        hearCurrent();
-        return;
+      if (opened) showBanner(opened);
+      if (sting) {
+        music.sting();
+        playVoice("sfx/win.mp3");
       }
+      if (upset) playVoice(upset);
+      if (tease) playVoice("sfx/wrong.mp3");
+      const chain = [];
+      if (sound) chain.push(function () { return playKeySound(sound) || Promise.resolve(); });
+      if (tease) chain.push(function () { return playVoice(tease); });
+      if (happy) chain.push(function () { return playVoice(happy); });
+      let pending = Promise.resolve();
+      chain.forEach(function (step) { pending = pending.then(step); });
+      if (!hear) return;
       pending.then(function () {
         if (token !== lineToken) return;
         hearCurrent();
@@ -697,35 +979,61 @@
     }
 
     function press(key) {
-      if (state.phase === "father") return;
+      if (state.phase === "father" || state.phase === "gate") return;
       wakeStage();
+      playVoice("sfx/click.mp3");
       stopLine();
       stopKey();
       const out = applyKey(state, key);
       state = out.state;
       if (state.phase === "all-clear") pose = { boy: "win", drone: "hurt", dad: "idle" };
+      if (stageOf(state).kind === "picture" && state.messageKind === "good") playVoice("sfx/right.mp3");
+      if (state.phase === "stage-clear") showBanner(stageOf(state).name);
       handleEffects(out.effects || []);
       render();
     }
 
+    function startFromGate() {
+      if (state.phase !== "gate") return;
+      wakeStage();
+      music.start();
+      const stageNode = document.getElementById("stage");
+      if (stageNode) stageNode.dataset.music = "on";
+      const out = beginLesson(state);
+      state = out.state;
+      pose = { boy: "talk", drone: "talk", dad: "explain" };
+      render();
+      playFatherShow();
+    }
+
     function goFather() {
+      if (!state.fatherHeard) return;
       wakeStage();
       cancelAdvance();
       stopLine();
       stopKey();
-      state = startLesson();
+      state = Object.assign(startLesson(), {
+        phase: "father",
+        showKeyboard: true,
+        fatherHeard: true
+      });
       pose = { boy: "talk", drone: "talk", dad: "explain" };
       render();
+      playFatherShow();
     }
 
     function goStage(index) {
+      if (!canReplay(state)) return;
       wakeStage();
       cancelAdvance();
       stopLine();
       stopKey();
-      state = newState(index);
+      const carry = carryOf(state);
+      carry.fatherHeard = true;
+      state = newState(index, carry);
       pose = { boy: "idle", drone: "hover", dad: "idle" };
       render();
+      showBanner(STAGES[index].name);
       hearCurrent();
     }
 
@@ -825,6 +1133,17 @@
         + '</g>'
         + '</svg>'
         + '</div>'
+        + '<p class="stage-banner" id="stage-banner" hidden></p>'
+        + '<svg class="hand over-key" id="hand" viewBox="0 0 260 240" aria-hidden="true" hidden>'
+        + '<g fill="rgba(186,244,255,0.5)" stroke="#f4feff" stroke-width="4" stroke-linejoin="round">'
+        + '<rect x="86" y="70" width="24" height="86" rx="12"/>'
+        + '<rect x="116" y="52" width="26" height="104" rx="13"/>'
+        + '<rect x="148" y="16" width="32" height="154" rx="16" fill="rgba(255,244,180,0.78)" stroke="#ffe56a"/>'
+        + '<rect x="186" y="84" width="22" height="70" rx="11"/>'
+        + '<path d="M78 148c0-26 24-44 62-44h70c26 0 42 16 42 40 0 38-30 74-80 74s-94-28-94-70z"/>'
+        + '<ellipse cx="64" cy="162" rx="20" ry="32" transform="rotate(-40 64 162)"/>'
+        + '</g>'
+        + '</svg>'
         + '<div class="overlay">'
         + '<header class="top" id="top"></header>'
         + '<div class="arena" id="arena"></div>'
@@ -855,8 +1174,9 @@
     function render() {
       const stage = stageOf(state);
       const father = state.phase === "father";
+      const gate = state.phase === "gate";
       const total = stage.kind === "picture" ? stage.pictures.length : stage.lines.length;
-      const p = father ? 0 : progressOf(state);
+      const p = father || gate ? 0 : progressOf(state);
       const hidden = lineHidden(state);
       const keysOn = keyboardVisible(state);
       const stageEl = document.getElementById("stage");
@@ -870,7 +1190,9 @@
       stageEl.classList.toggle("is-father", father);
       stageEl.classList.toggle("show-keys", keysOn);
       stageEl.dataset.phase = state.phase;
-      stageEl.dataset.stage = father ? "father" : stage.id;
+      stageEl.dataset.stage = father ? "father" : gate ? "gate" : stage.id;
+      stageEl.dataset.fatherHeard = state.fatherHeard ? "yes" : "no";
+      stageEl.dataset.music = musicStarted ? (music.muted() ? "muted" : "on") : "off";
       stageEl.dataset.hidden = hidden ? "yes" : "no";
       stageEl.dataset.keyboard = keysOn ? "yes" : "no";
       stageEl.dataset.progress = String(p);
@@ -880,6 +1202,12 @@
       if (speech && !hidden) stageEl.dataset.speech = speech.text;
       else delete stageEl.dataset.speech;
       stageEl.style.setProperty("--p", String(p));
+      const jumpedBack = lastProgress >= 0 && p < lastProgress;
+      if (p > lastProgress && lastProgress >= 0) {
+        bounce = "walk";
+        playVoice("sfx/step.mp3");
+      }
+      lastProgress = p;
       stageEl.classList.remove("shake");
       if (shake) {
         void stageEl.offsetWidth;
@@ -891,28 +1219,34 @@
       setSrc(boy, spriteSrc("boy", pose.boy));
       setSrc(dad, spriteSrc("dad", pose.dad || "explain"));
       setSrc(document.getElementById("drone"), spriteSrc("drone", pose.drone));
+      if (boy) boy.classList.toggle("reset", jumpedBack);
       if (dad) dad.hidden = !father;
-      if (holo) holo.hidden = !father;
+      if (holo) holo.hidden = true;
       if (boy && bounce) {
-        boy.classList.remove("tap", "step");
+        boy.classList.remove("tap", "step", "walk");
         void boy.offsetWidth;
         boy.classList.add(bounce);
         bounce = "";
       }
-      if (boy) {
-        window.requestAnimationFrame(function () {
-          if (boy.offsetWidth) stageEl.style.setProperty("--boy-w", boy.offsetWidth + "px");
-        });
-      }
+      const droneEl = document.getElementById("drone");
+      if (droneEl && state.phase === "stage-clear") droneEl.classList.add("arrive");
+      else if (droneEl) droneEl.classList.remove("arrive");
+      window.requestAnimationFrame(function () {
+        measureReach();
+        placeHand();
+      });
 
+      const locked = !canReplay(state);
       let topHtml = '<div class="titlebar"><p class="kicker">Lesson 20 · Oslo · Otto · short o as in hot</p></div>';
       topHtml += '<nav class="stages" aria-label="Replay a part">';
-      topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1">Father</button>';
+      topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1"' + (locked ? " disabled" : "") + '>Father</button>';
       STAGES.forEach(function (item, index) {
-        const on = !father && index === state.stageIndex && state.phase !== "all-clear";
-        topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '">' + esc(item.name) + "</button>";
+        const on = !father && !gate && index === state.stageIndex && state.phase !== "all-clear";
+        topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (locked ? " disabled" : "") + '>' + esc(item.name) + "</button>";
       });
+      if (musicStarted) topHtml += '<button type="button" class="stage-btn" id="mute">' + (music.muted() ? "Music off" : "Music on") + "</button>";
       topHtml += "</nav>";
+      topHtml += '<p class="banner">Test only. Short o, sh, f, t, h, s, n, and r are phonetic recordings by margo_heston (Freesound, English Phonemes, 2013), license CC BY-NC 4.0. Fine for this test. Not cleared for the game.</p>';
       top.innerHTML = topHtml;
 
       let arenaHtml = "";
@@ -932,12 +1266,15 @@
       const where = '<p class="where">' + esc(stage.name) + " · " + Math.min(state.completed + (state.phase === "play" ? 1 : 0), total) + " of " + total + "</p>";
       let body = "";
 
-      if (father) {
+      if (gate) {
+        body += '<button type="button" class="start" id="start">Start the lesson</button>';
+        body += '<p class="hint">One tap starts the music, then the father shows the O key. The lesson plays from the beginning to the end.</p>';
+      } else if (father) {
         body += '<div class="linebox father-box">';
         body += '<p class="father">' + esc(FATHER_LINE) + '</p>';
-        body += '<p class="father-note">Shown as text. No father recording of this sentence was available.</p>';
-        body += '<p class="hint">His right ring finger types the O. Then the lesson starts. The full keyboard stays off.</p>';
+        body += '<p class="hint">His right ring finger types the O on the keyboard. The keyboard goes away when he finishes.</p>';
         body += '</div>';
+        body += renderKeyboard("o", true);
       } else if (state.phase === "all-clear") {
         body += '<p class="done">Lesson 20 is done. You can tap a stage name to try it again.</p>';
       } else if (stage.kind === "type") {
@@ -973,8 +1310,7 @@
         if (stage.ask === "begin") {
           body += '<p class="ask">Hear the word. Do not type the word. If it begins with short o, press o. If it does not, press Enter.</p>';
         } else {
-          body += '<p class="endnote">Short o does not end these words, so every answer is Enter.</p>';
-          body += '<p class="ask">Hear the word. Do not type the word. hot, pot, and dot are not used. They end with t.</p>';
+          body += '<p class="ask">Hear the word. Do not type the word. If short o is in the middle, press o. If it is not, press Enter.</p>';
         }
         const wordUrl = "harper/" + (clipById(picture.word) ? clipById(picture.word).file : picture.word + ".mp3");
         if (have[wordUrl] !== false) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
@@ -985,11 +1321,18 @@
       }
 
       if (state.message) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";
-      body += '<p class="banner">Test only. Short o, sh, f, t, h, s, n, and r are phonetic recordings by margo_heston (Freesound, English Phonemes, 2013), license CC BY-NC 4.0. Fine for this test. Not cleared for the game.</p>';
       hud.innerHTML = body;
       shake = false;
       armAdvance();
 
+      const start = document.getElementById("start");
+      if (start) start.addEventListener("click", startFromGate);
+      const mute = document.getElementById("mute");
+      if (mute) mute.addEventListener("click", function () {
+        const off = music.toggle();
+        mute.textContent = off ? "Music off" : "Music on";
+        stageEl.dataset.music = off ? "muted" : "on";
+      });
       app.querySelectorAll("button[data-father]").forEach(function (button) {
         button.addEventListener("click", goFather);
       });
@@ -1064,7 +1407,6 @@
       }));
     }).then(function () {
       render();
-      if (state.phase !== "father") hearCurrent();
     }).catch(function () {
       render();
     });
