@@ -1,8 +1,10 @@
-Miss Harper recordings for this try are now in oslo-try/harper/.
+Miss Harper recordings for this Oslo lesson are in oslo-try/harper/.
 
 None are still missing.
 
-Each file is the chosen take, trimmed and levelled. The source path is phonics-test/practice-lines/items/ plus the name below. Jay's ear still decides if jot is short o (not jote).
+Each file is the chosen take, trimmed and levelled. The page plays one item at a time. It never plays a whole line in one go. Jay's ear still decides if jot is short o (not jote).
+
+These clips are the ones the lesson and the pictures actually speak. Lesson 3 and lesson 35 listen clips are not in this folder.
 
 space.mp3
 text: space
@@ -15,18 +17,6 @@ source: phonics-test/practice-lines/items/harper-letter-j.mp3
 the-letter-d.mp3
 text: the letter D
 source: phonics-test/practice-lines/items/harper-letter-d.mp3
-
-the-letter-b.mp3
-text: the letter B
-source: phonics-test/practice-lines/items/harper-letter-b.mp3
-
-the-letter-w.mp3
-text: the letter W
-source: phonics-test/practice-lines/items/harper-letter-w.mp3
-
-the-letter-g.mp3
-text: the letter G
-source: phonics-test/practice-lines/items/harper-letter-g.mp3
 
 hot.mp3
 text: hot
@@ -112,31 +102,3 @@ source: phonics-test/practice-lines/items/harper-leaf.mp3
 foot.mp3
 text: foot
 source: phonics-test/practice-lines/items/harper-foot.mp3
-
-fat.mp3
-text: fat
-source: phonics-test/practice-lines/items/harper-fat.mp3
-
-at.mp3
-text: at
-source: phonics-test/practice-lines/items/harper-at.mp3
-
-tat.mp3
-text: tat
-source: phonics-test/practice-lines/items/harper-tat.mp3
-
-book.mp3
-text: book
-source: phonics-test/practice-lines/items/harper-book.mp3
-
-wood.mp3
-text: wood
-source: phonics-test/practice-lines/items/harper-wood.mp3
-
-good.mp3
-text: good
-source: phonics-test/practice-lines/items/harper-good.mp3
-
-look.mp3
-text: look
-source: phonics-test/practice-lines/items/harper-look.mp3
