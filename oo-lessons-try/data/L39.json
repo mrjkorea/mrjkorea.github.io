@@ -1,0 +1,663 @@
+{
+  "id": "L39",
+  "kind": "lesson",
+  "title": "Lesson 39 · Bangkok · Pong · ng",
+  "done": "Lesson 39 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "ng",
+  "isolated": "",
+  "allowedLetters": "abcdefghijklmnopqrstuvwyz",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w",
+    "y",
+    "q"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L39.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For ng, type N then G.",
+    "url": "voice/dad/father-l39.mp3",
+    "demoKey": "n",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "the",
+          " ",
+          "king",
+          " ",
+          "sang",
+          " ",
+          "the",
+          " ",
+          "long",
+          " ",
+          "song",
+          "."
+        ],
+        [
+          "Shift",
+          "bring",
+          " ",
+          "the",
+          " ",
+          "string",
+          ".",
+          " ",
+          "swing",
+          " ",
+          "and",
+          " ",
+          "sing",
+          " ",
+          {
+            "t": "word",
+            "w": "ng",
+            "digraphs": [
+              "ng"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          "Shift",
+          "the",
+          " ",
+          "strong",
+          " ",
+          "ring",
+          " ",
+          "is",
+          " ",
+          "on",
+          " ",
+          "the",
+          " ",
+          "gong",
+          "."
+        ],
+        [
+          "Shift",
+          "the",
+          " ",
+          "wing",
+          " ",
+          "and",
+          " ",
+          "the",
+          " ",
+          "spring",
+          ".",
+          " ",
+          "hang",
+          " ",
+          "it"
+        ],
+        [
+          "Shift",
+          "can",
+          " ",
+          "the",
+          " ",
+          "king",
+          " ",
+          "bring",
+          " ",
+          "the",
+          " ",
+          "string",
+          "Shift",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "ng",
+      "pictures": [
+        {
+          "word": "finger",
+          "answer": "ng",
+          "file": "pictures/finger.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "singer",
+          "answer": "ng",
+          "file": "pictures/singer.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "penguin",
+          "answer": "ng",
+          "file": "pictures/penguin.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "mango",
+          "answer": "ng",
+          "file": "pictures/mango.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ng",
+      "pictures": [
+        {
+          "word": "ring",
+          "answer": "ng",
+          "file": "../operation-override/assets/objects/L13-ring.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "king",
+          "answer": "ng",
+          "file": "../operation-override/assets/objects/L39-king.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "wing",
+          "answer": "ng",
+          "file": "../operation-override/assets/objects/L39-wing.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "gong",
+          "answer": "ng",
+          "file": "../operation-override/assets/objects/L39-gong.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "Shift",
+          "the",
+          " ",
+          "king",
+          " ",
+          "sang",
+          "."
+        ],
+        [
+          "Shift",
+          "bring",
+          " ",
+          "the",
+          " ",
+          "string",
+          "."
+        ],
+        [
+          "Shift",
+          "can",
+          " ",
+          "he",
+          " ",
+          "sing",
+          "Shift",
+          "?"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "v": {
+      "url": "../oslo-try/sounds/31-v.mp3",
+      "text": "[v]"
+    },
+    "z": {
+      "url": "../oslo-try/sounds/34-z.mp3",
+      "text": "[z]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "oo": {
+      "url": "../oslo-try/sounds/35-short-oo.mp3",
+      "text": "[oo]"
+    },
+    "aw": {
+      "url": "../oslo-try/sounds/37-aw.mp3",
+      "text": "[aw]"
+    },
+    "ou": {
+      "url": "../oslo-try/sounds/38-ou.mp3",
+      "text": "[ou]"
+    },
+    "ow": {
+      "url": "../oslo-try/sounds/38-ow.mp3",
+      "text": "[ow]"
+    },
+    "ng": {
+      "url": "../oslo-try/sounds/39-ng.mp3",
+      "text": "[ng]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "?": {
+      "id": "question-mark",
+      "text": "question mark"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "king": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "sang": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "long": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "song": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "bring": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "string": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "swing": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "and": {},
+    "sing": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "strong": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "ring": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "is": {},
+    "on": {},
+    "gong": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "wing": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "spring": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "hang": {
+      "digraphs": [
+        "ng"
+      ]
+    },
+    "it": {},
+    "can": {},
+    "he": {}
+  },
+  "pictureAsk": {
+    "middle": "Hear the word. Do not type the word. If it has in the middle the ng sound, press n, then g. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the ng sound, press n, then g. If it does not, press Enter."
+  }
+}

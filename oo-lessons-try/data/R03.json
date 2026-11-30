@@ -1,0 +1,452 @@
+{
+  "id": "R03",
+  "kind": "review",
+  "title": "Review 3 · inside the drone · k, th, d, n",
+  "done": "Review 3 is done. The drone put itself back together.",
+  "gateHint": "One tap starts the music. The drone zaps the boy and takes him inside. The review plays there. No new key.",
+  "answerKey": "th",
+  "isolated": "knsh",
+  "allowedLetters": "acdfhijknst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/R03.json (local converter, not reviewed by Jay)",
+  "father": null,
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "k",
+          " ",
+          {
+            "t": "word",
+            "w": "th",
+            "digraphs": [
+              "th"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "d",
+          " ",
+          "n"
+        ],
+        [
+          "n",
+          " ",
+          "d",
+          " ",
+          {
+            "t": "word",
+            "w": "th",
+            "digraphs": [
+              "th"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "k"
+        ],
+        [
+          "d",
+          " ",
+          "k",
+          " ",
+          "n",
+          " ",
+          {
+            "t": "word",
+            "w": "th",
+            "digraphs": [
+              "th"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "s"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "th",
+            "digraphs": [
+              "th"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "n",
+          " ",
+          "k",
+          " ",
+          "d",
+          " ",
+          "h"
+        ],
+        [
+          "k",
+          " ",
+          "d",
+          " ",
+          "n",
+          " ",
+          {
+            "t": "word",
+            "w": "th",
+            "digraphs": [
+              "th"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "j"
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "d",
+          " ",
+          "dad",
+          " ",
+          "and",
+          " ",
+          "hand",
+          " ",
+          "stand",
+          " ",
+          "stick",
+          " ",
+          "thick"
+        ],
+        [
+          "n",
+          " ",
+          "snack",
+          " ",
+          "scan",
+          " ",
+          "sink",
+          " ",
+          "skin",
+          " ",
+          "ink",
+          " ",
+          "kick"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "th",
+            "digraphs": [
+              "th"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "that",
+          " ",
+          "this",
+          " ",
+          "fifth",
+          " ",
+          "thin",
+          " ",
+          "ninth",
+          " ",
+          "hat"
+        ],
+        [
+          "k",
+          " ",
+          "jack",
+          " ",
+          "ask",
+          " ",
+          "task",
+          " ",
+          "stack",
+          " ",
+          "disk",
+          " ",
+          "did"
+        ],
+        [
+          "hand",
+          " ",
+          "sand",
+          " ",
+          "stand",
+          " ",
+          "and",
+          " ",
+          "dad",
+          " ",
+          "kid",
+          " ",
+          "stick"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "th",
+      "pictures": [
+        {
+          "word": "thumb",
+          "answer": "th",
+          "file": "../operation-override/assets/objects/L10-thumb.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "three",
+          "answer": "th",
+          "file": "../operation-override/assets/objects/L10-three.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "thimble",
+          "answer": "th",
+          "file": "pictures/thimble.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "thunder",
+          "answer": "th",
+          "file": "pictures/thunder.webp",
+          "placeholder": true,
+          "missing": true
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "n",
+      "pictures": [
+        {
+          "word": "fan",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sun",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "lemon",
+          "answer": "n",
+          "file": "../operation-override/assets/objects/L12-lemon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "d",
+          " ",
+          "dad",
+          " ",
+          "and"
+        ],
+        [
+          "thick",
+          " ",
+          "stick"
+        ],
+        [
+          "hand",
+          " ",
+          "sand"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    }
+  },
+  "letters": {
+    "d": {
+      "id": "letter-d",
+      "text": "the letter D"
+    },
+    "j": {
+      "id": "letter-j",
+      "text": "the letter J"
+    }
+  },
+  "words": {
+    "dad": {},
+    "and": {},
+    "hand": {},
+    "stand": {},
+    "stick": {},
+    "thick": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "snack": {},
+    "scan": {},
+    "sink": {},
+    "skin": {},
+    "ink": {},
+    "kick": {},
+    "that": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "this": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "fifth": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "thin": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "ninth": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "hat": {},
+    "jack": {},
+    "ask": {},
+    "task": {},
+    "stack": {},
+    "disk": {},
+    "did": {},
+    "sand": {},
+    "kid": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the th sound, press t, then h. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the n sound, press n. If it does not, press Enter."
+  }
+}

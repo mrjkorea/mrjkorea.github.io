@@ -1,0 +1,268 @@
+Operation Override — phonetic recordings for the oo-lessons-try test
+Prepared 1 Dec 2026, Asia/Seoul (UTC+9).
+
+These 26 isolated speech-sound clips fill the gaps listed in
+oo-lessons-try/AUDIO-NEEDED.txt. They are real human recordings, not TTS.
+
+Source pack (same as the existing oslo-try/sounds files):
+  Recorder / author: margo_heston
+  Pack: English Phonemes, Freesound pack 12249, 2 July 2013
+  Pack URL: https://freesound.org/people/margo_heston/packs/12249/
+  Licence: CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Jay allowed CC BY-NC for this test only. These files are not cleared
+  for the finished game.
+
+Original WAV downloads on Freesound require a login. Each clip here was
+taken from the official Freesound high-quality preview of that same
+recording (44100 Hz), converted to mono, silence-trimmed, and peak-normalised
+to about -5 dB so the loudness matches the existing oslo-try phonetic files
+(those measure about -18 to -22 dB mean, about -2 to -8 dB peak).
+Output format: MP3, 44100 Hz, mono, 128 kb/s.
+
+Shared sources (honest, not faked):
+  04-c.mp3 and 09-k.mp3 are the same file. Hard c and k are the same /k/ sound.
+  38-ou.mp3 and 38-ow.mp3 are the same file. ou and ow are the same /aʊ/ sound.
+
+Not used from the same pack:
+  Aww.wav (193263) is labeled "Schwa", so it was not used for aw.
+  37-aw.mp3 uses Au.wav ("au" as in "tall") instead.
+  Wuh.wav (193326, "wuh" as in "what?") was not used for 30-wh;
+  Hw.wav ("hw" as in "white") matches the WH lesson words (whale, wheat, wheel).
+  The on-screen prompt for that sound is [w].
+
+Each file
+----------
+02-short-a.mp3
+  Sound:    short a /æ/ as in cat
+  Source:   Aah.wav — Short "a"
+  URL:      https://freesound.org/people/margo_heston/sounds/193265/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.549 s
+  Loudness: mean -17.9 dB, max -5.3 dB
+
+04-c.mp3
+  Sound:    hard c /k/ as in cat (same phoneme and same source file as 09-k)
+  Source:   K.wav — aspirated "k" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193283/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.235 s
+  Loudness: mean -22.2 dB, max -5.7 dB
+
+07-short-i.mp3
+  Sound:    short i /ɪ/ as in sit
+  Source:   Ih.wav — short "i" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193277/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.470 s
+  Loudness: mean -19.5 dB, max -5.3 dB
+
+09-k.mp3
+  Sound:    k /k/ (same source file as 04-c)
+  Source:   K.wav — aspirated "k" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193283/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.235 s
+  Loudness: mean -22.2 dB, max -5.7 dB
+
+10-th.mp3
+  Sound:    voiceless th /θ/ as in thanks
+  Source:   Th.wav — "th" as in "thanks"
+  URL:      https://freesound.org/people/margo_heston/sounds/193320/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.340 s
+  Loudness: mean -22.5 dB, max -5.3 dB
+
+14-short-e.mp3
+  Sound:    short e /ɛ/ as in bed
+  Source:   Eh.wav — Short "e" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193266/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.549 s
+  Loudness: mean -19.2 dB, max -5.5 dB
+
+15-ee.mp3
+  Sound:    ee /i/ as in see
+  Source:   Ee.wav — Long "e" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193267/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.679 s
+  Loudness: mean -18.7 dB, max -5.5 dB
+
+16-long-a.mp3
+  Sound:    long a /eɪ/ as in cake
+  Source:   Ay.wav — Long "a"
+  URL:      https://freesound.org/people/margo_heston/sounds/193262/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.549 s
+  Loudness: mean -19.7 dB, max -5.5 dB
+
+17-long-i.mp3
+  Sound:    long i /aɪ/ as in kite
+  Source:   Aye.wav — Long "i" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193269/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.627 s
+  Loudness: mean -18.4 dB, max -5.3 dB
+
+19-ch.mp3
+  Sound:    ch /tʃ/ as in Charlie
+  Source:   Ch.wav — "ch" as in Charlie
+  URL:      https://freesound.org/people/margo_heston/sounds/193305/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.261 s
+  Loudness: mean -21.7 dB, max -5.5 dB
+
+21-long-o.mp3
+  Sound:    long o /oʊ/ as in bone
+  Source:   Ohh.wav — long "o" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193285/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.679 s
+  Loudness: mean -16.9 dB, max -5.4 dB
+
+22-l.mp3
+  Sound:    l /l/
+  Source:   Ll.wav — "l" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193282/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.862 s
+  Loudness: mean -19.5 dB, max -5.4 dB
+
+23-p.mp3
+  Sound:    p /p/
+  Source:   Pp.wav — aspirated "p" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193284/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.235 s
+  Loudness: mean -24.7 dB, max -5.5 dB
+
+24-short-u.mp3
+  Sound:    short u /ʌ/ as in cup (recorder: "uh" as in "Uhhh, no.")
+  Source:   Uh.wav — "uh" as in "Uhhh, no."
+  URL:      https://freesound.org/people/margo_heston/sounds/193318/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.392 s
+  Loudness: mean -18.6 dB, max -5.4 dB
+
+26-long-u.mp3
+  Sound:    long u /ju/ as in use, unicorn, cube (recorder: "A Liquid u" / Ewe.wav)
+  Source:   Ewe.wav — A Liquid "u"
+  URL:      https://freesound.org/people/margo_heston/sounds/193271/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.758 s
+  Loudness: mean -19.4 dB, max -5.4 dB
+
+27-m.mp3
+  Sound:    m /m/
+  Source:   Mm.wav — "m" sound
+  URL:      https://freesound.org/people/margo_heston/sounds/193281/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.940 s
+  Loudness: mean -16.9 dB, max -5.4 dB
+
+30-wh.mp3
+  Sound:    wh as in white/whale (recorder: "hw" as in "white"). Lesson prompt text is [w]. The same pack also has Wuh.wav ("wuh" as in "what?") if a plain /w/ is preferred.
+  Source:   Hw.wav — "hw" as in "white"
+  URL:      https://freesound.org/people/margo_heston/sounds/193311/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.235 s
+  Loudness: mean -20.0 dB, max -5.4 dB
+
+31-v.mp3
+  Sound:    v /v/ as in very
+  Source:   Vvv.wav — "vvv" as in "very"
+  URL:      https://freesound.org/people/margo_heston/sounds/193322/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.601 s
+  Loudness: mean -16.4 dB, max -6.4 dB
+
+34-z.mp3
+  Sound:    z /z/ as in wizard
+  Source:   Zzz.wav — "zzz" as in "wizard"
+  URL:      https://freesound.org/people/margo_heston/sounds/193321/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.601 s
+  Loudness: mean -18.1 dB, max -5.4 dB
+
+35-short-oo.mp3
+  Sound:    short oo /ʊ/ as in book
+  Source:   oo.wav — "oo" as in "book"
+  URL:      https://freesound.org/people/margo_heston/sounds/193319/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.470 s
+  Loudness: mean -17.5 dB, max -5.5 dB
+
+36-long-oo.mp3
+  Sound:    long oo /u/ as in cool, moon
+  Source:   Ooo.wav — "ooo" as in "cool"
+  URL:      https://freesound.org/people/margo_heston/sounds/193309/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.601 s
+  Loudness: mean -16.4 dB, max -7.2 dB
+
+37-aw.mp3
+  Sound:    aw /ɔ/ as in saw, tall. Used Au.wav ("au" as in "tall"). Aww.wav in the same pack is labeled Schwa and was not used.
+  Source:   Au.wav — "au" as in "tall"
+  URL:      https://freesound.org/people/margo_heston/sounds/193306/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.522 s
+  Loudness: mean -17.7 dB, max -5.4 dB
+
+38-ou.mp3
+  Sound:    ou /aʊ/ as in ouch, out (same source file as 38-ow)
+  Source:   Oww.wav — "oww" as in "ouch"
+  URL:      https://freesound.org/people/margo_heston/sounds/193308/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.522 s
+  Loudness: mean -20.3 dB, max -5.5 dB
+
+38-ow.mp3
+  Sound:    ow /aʊ/ as in owl, cow (same source file as 38-ou)
+  Source:   Oww.wav — "oww" as in "ouch"
+  URL:      https://freesound.org/people/margo_heston/sounds/193308/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.522 s
+  Loudness: mean -20.3 dB, max -5.5 dB
+
+39-ng.mp3
+  Sound:    ng /ŋ/ as in sing
+  Source:   Nng.wav — "ng" as in "sing"
+  URL:      https://freesound.org/people/margo_heston/sounds/193310/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.470 s
+  Loudness: mean -16.4 dB, max -7.6 dB
+
+40-x.mp3
+  Sound:    x /ks/ as in box
+  Source:   kss.wav — "kss" as in "box"
+  URL:      https://freesound.org/people/margo_heston/sounds/193323/
+  Author:   margo_heston
+  Licence:  CC BY-NC 4.0  https://creativecommons.org/licenses/by-nc/4.0/
+  Duration: 0.418 s
+  Loudness: mean -24.6 dB, max -5.4 dB
+

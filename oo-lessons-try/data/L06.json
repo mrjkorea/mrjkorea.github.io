@@ -1,0 +1,317 @@
+{
+  "id": "L06",
+  "kind": "lesson",
+  "title": "Lesson 6 · Haiti · Henri · h",
+  "done": "Lesson 6 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "h",
+  "isolated": "h",
+  "allowedLetters": "acfhjt",
+  "letterNameAlone": [
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L06.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the H key, use your right pointer finger.",
+    "url": "voice/dad/father-l06.mp3",
+    "demoKey": "h",
+    "finger": "right pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "h"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "h"
+          },
+          " ",
+          "h"
+        ],
+        [
+          "h",
+          " ",
+          "h",
+          " ",
+          "h",
+          " ",
+          "h"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "h"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "h"
+          },
+          " ",
+          "h"
+        ],
+        [
+          "h",
+          " ",
+          " ",
+          "h",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "h"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "h",
+          " ",
+          "hat",
+          " ",
+          "cat",
+          " ",
+          "fact",
+          " ",
+          "hat"
+        ],
+        [
+          "h",
+          " ",
+          "fat",
+          " ",
+          "hat",
+          " ",
+          "act",
+          " ",
+          "cat"
+        ],
+        [
+          "hat",
+          " ",
+          "cat",
+          " ",
+          "h",
+          " ",
+          "fact",
+          " ",
+          "at"
+        ],
+        [
+          "h",
+          " ",
+          "hat",
+          " ",
+          "h",
+          " ",
+          "cat",
+          " ",
+          "fat"
+        ],
+        [
+          "fact",
+          " ",
+          "hat",
+          " ",
+          "cat",
+          " ",
+          "act",
+          " ",
+          "h"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "h",
+      "pictures": [
+        {
+          "word": "hat",
+          "answer": "h",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hand",
+          "answer": "h",
+          "file": "../operation-override/assets/objects/L06-hand.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hill",
+          "answer": "h",
+          "file": "../operation-override/assets/objects/L06-hill.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "horse",
+          "answer": "h",
+          "file": "../operation-override/assets/objects/L06-horse.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "h",
+      "pictures": [
+        {
+          "word": "beehive",
+          "answer": "h",
+          "file": "pictures/beehive.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fishhook",
+          "answer": "h",
+          "file": "pictures/fishhook.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "dollhouse",
+          "answer": "h",
+          "file": "pictures/dollhouse.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "keyhole",
+          "answer": "h",
+          "file": "pictures/keyhole.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "h",
+          " ",
+          "hat",
+          " ",
+          "cat"
+        ],
+        [
+          "h",
+          " ",
+          "fat"
+        ],
+        [
+          "hat",
+          " ",
+          "h"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    }
+  },
+  "letters": {},
+  "words": {
+    "hat": {},
+    "cat": {},
+    "fact": {},
+    "fat": {},
+    "act": {},
+    "at": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the h sound, press h. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the h sound, press h. If it does not, press Enter."
+  }
+}

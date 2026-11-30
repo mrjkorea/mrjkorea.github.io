@@ -1,0 +1,356 @@
+{
+  "id": "L01",
+  "kind": "lesson",
+  "title": "Lesson 1 · France · François · f",
+  "done": "Lesson 1 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "f",
+  "isolated": "f",
+  "allowedLetters": "f",
+  "letterNameAlone": [],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L01.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the F key, use your left pointer finger.",
+    "url": "voice/dad/father-l01.mp3",
+    "demoKey": "f",
+    "finger": "left pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "f"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          },
+          " ",
+          "f"
+        ],
+        [
+          "f",
+          " ",
+          "f",
+          " ",
+          "f",
+          " ",
+          "f"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "f"
+        ],
+        [
+          "f",
+          " ",
+          " ",
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          }
+        ],
+        [
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          },
+          " ",
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "f"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          },
+          " ",
+          "f"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          },
+          " ",
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          }
+        ],
+        [
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "f"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "f"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "f",
+      "pictures": [
+        {
+          "word": "fan",
+          "answer": "f",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "feather",
+          "answer": "f",
+          "file": "../operation-override/assets/objects/L01-feather.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fork",
+          "answer": "f",
+          "file": "../operation-override/assets/objects/L01-fork.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fountain",
+          "answer": "f",
+          "file": "../operation-override/assets/objects/L01-fountain.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "f",
+      "pictures": [
+        {
+          "word": "leaf",
+          "answer": "f",
+          "file": "../operation-override/assets/objects/L04-leaf.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cliff",
+          "answer": "f",
+          "file": "../operation-override/assets/objects/R06-cliff.webp",
+          "placeholder": false
+        },
+        {
+          "word": "boat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "roof",
+          "answer": "f",
+          "file": "pictures/roof.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "wolf",
+          "answer": "f",
+          "file": "pictures/wolf.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "f",
+          " ",
+          "f"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          },
+          " ",
+          "f"
+        ],
+        [
+          "f",
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "f"
+          }
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    }
+  },
+  "letters": {},
+  "words": {},
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the f sound, press f. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the f sound, press f. If it does not, press Enter."
+  }
+}

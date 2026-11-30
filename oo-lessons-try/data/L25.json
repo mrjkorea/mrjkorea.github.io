@@ -1,0 +1,449 @@
+{
+  "id": "L25",
+  "kind": "lesson",
+  "title": "Lesson 25 · Ghana · Gifty · g",
+  "done": "Lesson 25 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "g",
+  "isolated": "",
+  "allowedLetters": "acdefghijklnoprstu",
+  "letterNameAlone": [
+    "d",
+    "g",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L25.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the G key, use your left pointer finger.",
+    "url": "voice/dad/father-l25.mp3",
+    "demoKey": "g",
+    "finger": "left pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "g"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "g"
+          },
+          " ",
+          "g"
+        ],
+        [
+          "g",
+          " ",
+          "g",
+          " ",
+          "g",
+          " ",
+          "g"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "g"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "g"
+          },
+          " ",
+          "g"
+        ],
+        [
+          "g",
+          " ",
+          " ",
+          "g",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "g"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "g",
+          " ",
+          "the",
+          " ",
+          "green",
+          " ",
+          "frog",
+          ".",
+          " ",
+          "flag",
+          " ",
+          "dog",
+          " ",
+          "got",
+          " ",
+          "gift"
+        ],
+        [
+          "g",
+          " ",
+          "dig",
+          " ",
+          "the",
+          " ",
+          "log",
+          ".",
+          " ",
+          "pig",
+          " ",
+          "egg",
+          " ",
+          "grass",
+          " ",
+          "grin"
+        ],
+        [
+          "tag",
+          " ",
+          "rag",
+          " ",
+          "fig",
+          " ",
+          "and",
+          " ",
+          "hog",
+          ".",
+          " ",
+          "hug",
+          " ",
+          "the",
+          " ",
+          "dog"
+        ],
+        [
+          "g",
+          " ",
+          "get",
+          " ",
+          "the",
+          " ",
+          "gas",
+          ".",
+          " ",
+          "drag",
+          " ",
+          "the",
+          " ",
+          "green",
+          " ",
+          "flag"
+        ],
+        [
+          "the",
+          " ",
+          "dog",
+          " ",
+          "got",
+          " ",
+          "the",
+          " ",
+          "stick",
+          ".",
+          " ",
+          "frog",
+          " ",
+          "gift",
+          " ",
+          "g"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "g",
+      "pictures": [
+        {
+          "word": "goat",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L25-goat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "gold",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L25-gold.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "guitar",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L25-guitar.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "gate",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L16-gate.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "g",
+      "pictures": [
+        {
+          "word": "flag",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L25-flag.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "frog",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L01-frog.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "egg",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L09-egg.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bag",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L02-bag.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "g",
+          " ",
+          "the",
+          " ",
+          "frog",
+          "."
+        ],
+        [
+          "green",
+          " ",
+          "flag"
+        ],
+        [
+          "dog",
+          " ",
+          "got"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "g": {
+      "url": "../oslo-try/harper/the-letter-g.mp3",
+      "text": "the letter G"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "g": {
+      "id": "letter-g",
+      "text": "the letter G"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "green": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "frog": {},
+    "flag": {},
+    "dog": {},
+    "got": {},
+    "gift": {},
+    "dig": {},
+    "log": {},
+    "pig": {},
+    "egg": {},
+    "grass": {},
+    "grin": {},
+    "tag": {},
+    "rag": {},
+    "fig": {},
+    "and": {},
+    "hog": {},
+    "hug": {},
+    "get": {},
+    "gas": {},
+    "drag": {},
+    "stick": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the g sound, press g. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the g sound, press g. If it does not, press Enter."
+  }
+}

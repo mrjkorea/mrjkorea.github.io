@@ -1,0 +1,487 @@
+{
+  "id": "R07",
+  "kind": "review",
+  "title": "Review 7 · inside the drone · g, u-e, m, b",
+  "done": "Review 7 is done. The drone put itself back together.",
+  "gateHint": "One tap starts the music. The drone zaps the boy and takes him inside. The review plays there. No new key.",
+  "answerKey": "m",
+  "isolated": "mue",
+  "allowedLetters": "abcdefghijklmnoprstu",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/R07.json (local converter, not reviewed by Jay)",
+  "father": null,
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "g",
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          "m",
+          " ",
+          "b"
+        ],
+        [
+          "b",
+          " ",
+          "m",
+          " ",
+          "g",
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          }
+        ],
+        [
+          "m",
+          " ",
+          "b",
+          " ",
+          "g",
+          " ",
+          "u",
+          " ",
+          "e"
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          "g",
+          " ",
+          "b",
+          " ",
+          "m"
+        ],
+        [
+          "b",
+          " ",
+          "g",
+          " ",
+          "m",
+          " ",
+          {
+            "t": "sound",
+            "key": "u",
+            "phon": "long-u"
+          },
+          " ",
+          "b"
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "the",
+          " ",
+          "green",
+          " ",
+          "frog",
+          " ",
+          "sat",
+          ".",
+          " ",
+          "flag",
+          " ",
+          "dog",
+          " ",
+          "got",
+          " ",
+          "it"
+        ],
+        [
+          "use",
+          " ",
+          "the",
+          " ",
+          "cute",
+          " ",
+          "fuse",
+          ".",
+          " ",
+          "the",
+          " ",
+          "bee",
+          " ",
+          "is",
+          " ",
+          "best"
+        ],
+        [
+          "the",
+          " ",
+          "man",
+          " ",
+          "must",
+          " ",
+          "jump",
+          ".",
+          " ",
+          "milk",
+          " ",
+          "jam",
+          " ",
+          "and",
+          " ",
+          "ham"
+        ],
+        [
+          "grab",
+          " ",
+          "the",
+          " ",
+          "crab",
+          ".",
+          " ",
+          "cube",
+          " ",
+          "bone",
+          " ",
+          "bike",
+          " ",
+          "bell",
+          " ",
+          "b"
+        ],
+        [
+          "mom",
+          " ",
+          "mop",
+          " ",
+          "mud",
+          ".",
+          " ",
+          "drum",
+          " ",
+          "stamp",
+          " ",
+          "camp",
+          " ",
+          "much"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "m",
+      "pictures": [
+        {
+          "word": "moon",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "map",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L02-map.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "mop",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L20-mop.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "mitten",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L07-mitten.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "g",
+      "pictures": [
+        {
+          "word": "flag",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L25-flag.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "frog",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L01-frog.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "egg",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L09-egg.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bag",
+          "answer": "g",
+          "file": "../operation-override/assets/objects/L02-bag.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "the",
+          " ",
+          "green",
+          " ",
+          "frog",
+          "."
+        ],
+        [
+          "must",
+          " ",
+          "jump"
+        ],
+        [
+          "cute",
+          " ",
+          "bee"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "long-u": {
+      "url": "../oslo-try/sounds/26-long-u.mp3",
+      "text": "[long u]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "g": {
+      "id": "letter-g",
+      "text": "the letter G"
+    },
+    "b": {
+      "id": "letter-b",
+      "text": "the letter B"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "green": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "frog": {},
+    "sat": {},
+    "flag": {},
+    "dog": {},
+    "got": {},
+    "it": {},
+    "use": {},
+    "cute": {},
+    "fuse": {},
+    "bee": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "is": {},
+    "best": {},
+    "man": {},
+    "must": {},
+    "jump": {},
+    "milk": {},
+    "jam": {},
+    "and": {},
+    "ham": {},
+    "grab": {},
+    "crab": {},
+    "cube": {},
+    "bone": {},
+    "bike": {},
+    "bell": {},
+    "mom": {},
+    "mop": {},
+    "mud": {},
+    "drum": {},
+    "stamp": {},
+    "camp": {},
+    "much": {
+      "digraphs": [
+        "ch"
+      ]
+    }
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the m sound, press m. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the g sound, press g. If it does not, press Enter."
+  }
+}

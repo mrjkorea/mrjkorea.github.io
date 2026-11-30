@@ -1,0 +1,446 @@
+{
+  "id": "L27",
+  "kind": "lesson",
+  "title": "Lesson 27 · Mexico · Miguel · m",
+  "done": "Lesson 27 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "m",
+  "isolated": "m",
+  "allowedLetters": "acdefghijklmnoprstu",
+  "letterNameAlone": [
+    "d",
+    "g",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L27.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the M key, use your right pointer finger.",
+    "url": "voice/dad/father-l27.mp3",
+    "demoKey": "m",
+    "finger": "right pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "m"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "m"
+          },
+          " ",
+          "m"
+        ],
+        [
+          "m",
+          " ",
+          "m",
+          " ",
+          "m",
+          " ",
+          "m"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "m"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "m"
+          },
+          " ",
+          "m"
+        ],
+        [
+          "m",
+          " ",
+          " ",
+          "m",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "m"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "m",
+          " ",
+          "the",
+          " ",
+          "man",
+          " ",
+          "must",
+          " ",
+          "jump",
+          ".",
+          " ",
+          "milk",
+          " ",
+          "map",
+          " ",
+          "camp"
+        ],
+        [
+          "m",
+          " ",
+          "mom",
+          " ",
+          "mop",
+          " ",
+          "mud",
+          ".",
+          " ",
+          "jam",
+          " ",
+          "ham",
+          " ",
+          "drum",
+          " ",
+          "stamp"
+        ],
+        [
+          "smile",
+          " ",
+          "and",
+          " ",
+          "smell",
+          " ",
+          "the",
+          " ",
+          "smoke",
+          ".",
+          " ",
+          "much",
+          " ",
+          "m"
+        ],
+        [
+          "m",
+          " ",
+          "the",
+          " ",
+          "lamp",
+          " ",
+          "is",
+          " ",
+          "damp",
+          ".",
+          " ",
+          "stem",
+          " ",
+          "sum",
+          " ",
+          "hum"
+        ],
+        [
+          "mitten",
+          " ",
+          "and",
+          " ",
+          "music",
+          ".",
+          " ",
+          "the",
+          " ",
+          "man",
+          " ",
+          "made",
+          " ",
+          "jam"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "m",
+      "pictures": [
+        {
+          "word": "moon",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "map",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L02-map.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "mop",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L20-mop.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "mitten",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L07-mitten.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "m",
+      "pictures": [
+        {
+          "word": "drum",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L07-drum.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "jam",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L02-jam.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "broom",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/L36-broom.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "yam",
+          "answer": "m",
+          "file": "../operation-override/assets/objects/R09-yam.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "m",
+          " ",
+          "the",
+          " ",
+          "man",
+          "."
+        ],
+        [
+          "must",
+          " ",
+          "jump"
+        ],
+        [
+          "jam",
+          " ",
+          "ham"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "man": {},
+    "must": {},
+    "jump": {},
+    "milk": {},
+    "map": {},
+    "camp": {},
+    "mom": {},
+    "mop": {},
+    "mud": {},
+    "jam": {},
+    "ham": {},
+    "drum": {},
+    "stamp": {},
+    "smile": {},
+    "and": {},
+    "smell": {},
+    "smoke": {},
+    "much": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "lamp": {},
+    "is": {},
+    "damp": {},
+    "stem": {},
+    "sum": {},
+    "hum": {},
+    "mitten": {},
+    "music": {},
+    "made": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the m sound, press m. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the m sound, press m. If it does not, press Enter."
+  }
+}
