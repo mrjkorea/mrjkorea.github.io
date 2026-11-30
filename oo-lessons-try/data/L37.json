@@ -306,8 +306,7 @@
           "word": "awl",
           "answer": "aw",
           "file": "pictures/awl.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -319,8 +318,7 @@
           "word": "awning",
           "answer": "aw",
           "file": "pictures/awning.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -366,8 +364,7 @@
           "word": "jaw",
           "answer": "aw",
           "file": "pictures/jaw.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",

@@ -245,8 +245,7 @@
           "word": "kayak",
           "answer": "y",
           "file": "pictures/kayak.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -258,8 +257,7 @@
           "word": "canyon",
           "answer": "y",
           "file": "pictures/canyon.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -271,8 +269,7 @@
           "word": "papaya",
           "answer": "y",
           "file": "pictures/papaya.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -284,8 +281,7 @@
           "word": "backyard",
           "answer": "y",
           "file": "pictures/backyard.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

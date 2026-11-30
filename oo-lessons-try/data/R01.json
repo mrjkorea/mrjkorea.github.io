@@ -163,8 +163,7 @@
           "word": "ant",
           "answer": "a",
           "file": "pictures/ant.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -176,8 +175,7 @@
           "word": "alligator",
           "answer": "a",
           "file": "pictures/alligator.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fish",

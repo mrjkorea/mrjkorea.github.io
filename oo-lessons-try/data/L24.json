@@ -210,8 +210,7 @@
           "word": "umpire",
           "answer": "u",
           "file": "pictures/umpire.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -223,8 +222,7 @@
           "word": "usher",
           "answer": "u",
           "file": "pictures/usher.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

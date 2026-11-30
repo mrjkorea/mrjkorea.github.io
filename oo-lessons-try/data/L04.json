@@ -216,8 +216,7 @@
           "word": "doctor",
           "answer": "c",
           "file": "pictures/doctor.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -229,8 +228,7 @@
           "word": "taco",
           "answer": "c",
           "file": "pictures/taco.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -242,8 +240,7 @@
           "word": "bacon",
           "answer": "c",
           "file": "pictures/bacon.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

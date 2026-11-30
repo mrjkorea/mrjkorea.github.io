@@ -282,8 +282,7 @@
           "word": "tub",
           "answer": "b",
           "file": "pictures/tub.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

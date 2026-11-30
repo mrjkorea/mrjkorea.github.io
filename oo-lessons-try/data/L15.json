@@ -420,8 +420,7 @@
           "word": "knee",
           "answer": "ee",
           "file": "pictures/knee.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fish",

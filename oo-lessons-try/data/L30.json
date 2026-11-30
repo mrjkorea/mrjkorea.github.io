@@ -350,8 +350,7 @@
           "word": "pinwheel",
           "answer": "wh",
           "file": "pictures/pinwheel.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -363,8 +362,7 @@
           "word": "cartwheel",
           "answer": "wh",
           "file": "pictures/cartwheel.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -376,8 +374,7 @@
           "word": "cogwheel",
           "answer": "wh",
           "file": "pictures/cogwheel.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -389,8 +386,7 @@
           "word": "eggwhisk",
           "answer": "wh",
           "file": "pictures/eggwhisk.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

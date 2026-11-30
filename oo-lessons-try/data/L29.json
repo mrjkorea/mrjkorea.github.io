@@ -251,8 +251,7 @@
           "word": "kiwi",
           "answer": "w",
           "file": "pictures/kiwi.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -264,8 +263,7 @@
           "word": "sidewalk",
           "answer": "w",
           "file": "pictures/sidewalk.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",

@@ -288,8 +288,7 @@
           "word": "hive",
           "answer": "v",
           "file": "pictures/hive.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -301,8 +300,7 @@
           "word": "glove",
           "answer": "v",
           "file": "pictures/glove.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

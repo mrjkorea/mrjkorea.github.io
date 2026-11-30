@@ -399,8 +399,7 @@
           "word": "dish",
           "answer": "sh",
           "file": "pictures/dish.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -412,8 +411,7 @@
           "word": "splash",
           "answer": "sh",
           "file": "pictures/splash.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

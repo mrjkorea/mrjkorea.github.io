@@ -234,8 +234,7 @@
           "word": "ocean",
           "answer": "o",
           "file": "pictures/ocean.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -247,8 +246,7 @@
           "word": "oval",
           "answer": "o",
           "file": "pictures/oval.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -260,8 +258,7 @@
           "word": "opal",
           "answer": "o",
           "file": "pictures/opal.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -273,8 +270,7 @@
           "word": "ogre",
           "answer": "o",
           "file": "pictures/ogre.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

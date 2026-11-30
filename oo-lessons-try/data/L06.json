@@ -206,8 +206,7 @@
           "word": "beehive",
           "answer": "h",
           "file": "pictures/beehive.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",
@@ -219,8 +218,7 @@
           "word": "fishhook",
           "answer": "h",
           "file": "pictures/fishhook.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -232,8 +230,7 @@
           "word": "dollhouse",
           "answer": "h",
           "file": "pictures/dollhouse.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -245,8 +242,7 @@
           "word": "keyhole",
           "answer": "h",
           "file": "pictures/keyhole.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",

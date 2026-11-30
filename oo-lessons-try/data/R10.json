@@ -361,8 +361,7 @@
           "word": "mouse",
           "answer": "ou",
           "file": "pictures/mouse.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

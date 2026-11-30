@@ -406,8 +406,7 @@
           "word": "kangaroo",
           "answer": "oo",
           "file": "pictures/kangaroo.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -419,8 +418,7 @@
           "word": "bamboo",
           "answer": "oo",
           "file": "pictures/bamboo.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

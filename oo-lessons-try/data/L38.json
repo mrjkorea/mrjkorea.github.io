@@ -289,8 +289,7 @@
           "word": "outlet",
           "answer": "ou",
           "file": "pictures/outlet.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -302,8 +301,7 @@
           "word": "owlet",
           "answer": "ow",
           "file": "pictures/owlet.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -315,8 +313,7 @@
           "word": "outfit",
           "answer": "ou",
           "file": "pictures/outfit.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",
@@ -349,8 +346,7 @@
           "word": "prow",
           "answer": "ow",
           "file": "pictures/prow.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -362,8 +358,7 @@
           "word": "eyebrow",
           "answer": "ow",
           "file": "pictures/eyebrow.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -375,8 +370,7 @@
           "word": "plow",
           "answer": "ow",
           "file": "pictures/plow.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

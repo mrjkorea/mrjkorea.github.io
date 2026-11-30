@@ -322,8 +322,7 @@
           "word": "thimble",
           "answer": "th",
           "file": "pictures/thimble.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -393,8 +392,7 @@
           "word": "path",
           "answer": "th",
           "file": "pictures/path.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

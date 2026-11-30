@@ -400,8 +400,7 @@
           "word": "cook",
           "answer": "oo",
           "file": "pictures/cook.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "cat",
@@ -414,8 +413,7 @@
           "word": "wood",
           "answer": "oo",
           "file": "pictures/wood.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "dog",

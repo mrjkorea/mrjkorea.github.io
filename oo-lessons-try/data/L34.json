@@ -239,8 +239,7 @@
           "word": "blaze",
           "answer": "z",
           "file": "pictures/blaze.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -252,8 +251,7 @@
           "word": "prize",
           "answer": "z",
           "file": "pictures/prize.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -265,8 +263,7 @@
           "word": "maze",
           "answer": "z",
           "file": "pictures/maze.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -278,8 +275,7 @@
           "word": "topaz",
           "answer": "z",
           "file": "pictures/topaz.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

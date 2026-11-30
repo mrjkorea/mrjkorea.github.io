@@ -185,8 +185,7 @@
           "word": "infant",
           "answer": "i",
           "file": "pictures/infant.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

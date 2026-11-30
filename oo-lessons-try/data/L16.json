@@ -226,8 +226,7 @@
           "word": "ape",
           "answer": "a",
           "file": "pictures/ape.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -239,8 +238,7 @@
           "word": "ace",
           "answer": "a",
           "file": "pictures/ace.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -252,8 +250,7 @@
           "word": "apron",
           "answer": "a",
           "file": "pictures/apron.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -265,8 +262,7 @@
           "word": "acorn",
           "answer": "a",
           "file": "pictures/acorn.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

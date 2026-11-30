@@ -347,8 +347,7 @@
           "word": "quail",
           "answer": "qu",
           "file": "pictures/quail.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",
@@ -393,8 +392,7 @@
           "word": "square",
           "answer": "qu",
           "file": "pictures/square.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -406,8 +404,7 @@
           "word": "squash",
           "answer": "qu",
           "file": "pictures/squash.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

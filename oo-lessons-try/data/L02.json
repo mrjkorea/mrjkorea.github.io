@@ -207,8 +207,7 @@
           "word": "ant",
           "answer": "a",
           "file": "pictures/ant.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -220,8 +219,7 @@
           "word": "alligator",
           "answer": "a",
           "file": "pictures/alligator.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "boat",

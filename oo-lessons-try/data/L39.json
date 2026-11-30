@@ -312,8 +312,7 @@
           "word": "finger",
           "answer": "ng",
           "file": "pictures/finger.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -325,8 +324,7 @@
           "word": "singer",
           "answer": "ng",
           "file": "pictures/singer.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -338,8 +336,7 @@
           "word": "penguin",
           "answer": "ng",
           "file": "pictures/penguin.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -351,8 +348,7 @@
           "word": "mango",
           "answer": "ng",
           "file": "pictures/mango.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

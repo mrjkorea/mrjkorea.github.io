@@ -248,8 +248,7 @@
           "word": "ivy",
           "answer": "i",
           "file": "pictures/ivy.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -261,8 +260,7 @@
           "word": "iron",
           "answer": "i",
           "file": "pictures/iron.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -274,8 +272,7 @@
           "word": "icicle",
           "answer": "i",
           "file": "pictures/icicle.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",

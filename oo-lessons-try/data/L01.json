@@ -286,8 +286,7 @@
           "word": "roof",
           "answer": "f",
           "file": "pictures/roof.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -299,8 +298,7 @@
           "word": "wolf",
           "answer": "f",
           "file": "pictures/wolf.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",

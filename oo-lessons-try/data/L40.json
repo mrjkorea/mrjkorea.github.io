@@ -203,8 +203,7 @@
           "word": "exit",
           "answer": "x",
           "file": "pictures/exit.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "moon",
@@ -216,8 +215,7 @@
           "word": "mixer",
           "answer": "x",
           "file": "pictures/mixer.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "tree",
@@ -229,8 +227,7 @@
           "word": "boxer",
           "answer": "x",
           "file": "pictures/boxer.webp",
-          "placeholder": true,
-          "missing": true
+          "placeholder": false
         },
         {
           "word": "hat",
