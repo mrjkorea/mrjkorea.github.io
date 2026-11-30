@@ -64,15 +64,9 @@ otter, cat, on, and dog. The game had no picture for those words. Each one is a 
 Sounds that are already in this folder
 Phonetic, copied from phonics-test/sounds (Source A, CC BY-NC 4.0, test only, not cleared for the game):
   20-short-o.mp3, 18-sh.mp3, 01-f.mp3, 03-t.mp3, 06-h.mp3, 08-s.mp3, 12-n.mp3, 13-r.mp3
-Miss Harper, already recorded, copied into harper/:
-  space.mp3 from phonics-test/harper/harper-space-t1.mp3
-  fat.mp3 from phonics-test/harper/harper-fat-t1.mp3 (listen example A only)
-  tat.mp3 from phonics-test/harper/harper-tat-t1.mp3 (listen example A only)
-Jay's ear still decides if those takes are right. If a take is wrong, do not keep it.
-
-What is not here yet
-Most Miss Harper files. The page reads harper/manifest.json (and a copy of that same list inside the page, so opening the file directly still works). Each clip has the exact text. Missing files are listed in AUDIO-NEEDED.txt.
-The page does not invent speech, does not call Fish, and does not use letter-name text-to-speech. If a file is missing, the Hear button is omitted when nothing can play, or it plays only the files that exist and says the rest are not recorded yet. During Challenge, before a mistake, it does not print the missing words.
+Miss Harper clips are all in harper/. They are the trimmed, levelled takes. space.mp3, fat.mp3, and tat.mp3 replace the older take-1 copies. The source path recorded for each one is phonics-test/practice-lines/items/harper-<name>.mp3 (letter clips use harper-letter-j.mp3 and the same pattern). The page reads harper/manifest.json, and the same list is copied inside the page. Jay's ear still decides if jot is short o (not jote).
+AUDIO-NEEDED.txt says these Harper files are in the folder. None are still missing.
+The page checks each file with a HEAD request before the first play, so a file that is present is not called missing. The page does not invent speech and does not call Fish.
 Dolly is not used. Jay's voice is not used. The drone voice is not used for keys, letter names, or words.
 
 Hear three practice lines

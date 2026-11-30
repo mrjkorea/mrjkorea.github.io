@@ -2,41 +2,314 @@
   "voice": "Miss Harper",
   "model": "s2.1-pro-free",
   "referenceId": "736de7d32d7949469ba4664bce9f3f32",
-  "note": "Keyboard voice and real words are Miss Harper only. Do not use Dolly, Jay's voice, or the drone voice. The page never calls Fish. Another process records the missing files.",
+  "note": "Keyboard voice and real words are Miss Harper only. Do not use Dolly, Jay's voice, or the drone voice. The page never calls Fish. These are the trimmed, levelled takes. Jay's ear still decides if jot is short o (not jote).",
   "clips": [
-    {"id": "space", "file": "space.mp3", "text": "space", "copiedFrom": "phonics-test/harper/harper-space-t1.mp3"},
-    {"id": "letter-j", "file": "the-letter-j.mp3", "text": "the letter J"},
-    {"id": "letter-d", "file": "the-letter-d.mp3", "text": "the letter D"},
-    {"id": "letter-b", "file": "the-letter-b.mp3", "text": "the letter B"},
-    {"id": "letter-w", "file": "the-letter-w.mp3", "text": "the letter W"},
-    {"id": "letter-g", "file": "the-letter-g.mp3", "text": "the letter G"},
-    {"id": "hot", "file": "hot.mp3", "text": "hot"},
-    {"id": "jot", "file": "jot.mp3", "text": "jot"},
-    {"id": "dot", "file": "dot.mp3", "text": "dot"},
-    {"id": "not", "file": "not.mp3", "text": "not"},
-    {"id": "rot", "file": "rot.mp3", "text": "rot"},
-    {"id": "nod", "file": "nod.mp3", "text": "nod"},
-    {"id": "shot", "file": "shot.mp3", "text": "shot"},
-    {"id": "odd", "file": "odd.mp3", "text": "odd"},
-    {"id": "off", "file": "off.mp3", "text": "off"},
-    {"id": "on", "file": "on.mp3", "text": "on"},
-    {"id": "ox", "file": "ox.mp3", "text": "ox"},
-    {"id": "fish", "file": "fish.mp3", "text": "fish"},
-    {"id": "otter", "file": "otter.mp3", "text": "otter"},
-    {"id": "sun", "file": "sun.mp3", "text": "sun"},
-    {"id": "octopus", "file": "octopus.mp3", "text": "octopus"},
-    {"id": "cat", "file": "cat.mp3", "text": "cat"},
-    {"id": "dog", "file": "dog.mp3", "text": "dog"},
-    {"id": "hat", "file": "hat.mp3", "text": "hat"},
-    {"id": "net", "file": "net.mp3", "text": "net"},
-    {"id": "leaf", "file": "leaf.mp3", "text": "leaf"},
-    {"id": "foot", "file": "foot.mp3", "text": "foot"},
-    {"id": "fat", "file": "fat.mp3", "text": "fat", "copiedFrom": "phonics-test/harper/harper-fat-t1.mp3"},
-    {"id": "at", "file": "at.mp3", "text": "at"},
-    {"id": "tat", "file": "tat.mp3", "text": "tat", "copiedFrom": "phonics-test/harper/harper-tat-t1.mp3"},
-    {"id": "book", "file": "book.mp3", "text": "book"},
-    {"id": "wood", "file": "wood.mp3", "text": "wood"},
-    {"id": "good", "file": "good.mp3", "text": "good"},
-    {"id": "look", "file": "look.mp3", "text": "look"}
+    {
+      "id": "space",
+      "file": "space.mp3",
+      "text": "space",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-space.mp3",
+      "durationSeconds": 0.81,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "letter-j",
+      "file": "the-letter-j.mp3",
+      "text": "the letter J",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-letter-j.mp3",
+      "durationSeconds": 1.176,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "letter-d",
+      "file": "the-letter-d.mp3",
+      "text": "the letter D",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-letter-d.mp3",
+      "durationSeconds": 0.993,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "letter-b",
+      "file": "the-letter-b.mp3",
+      "text": "the letter B",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-letter-b.mp3",
+      "durationSeconds": 1.071,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "letter-w",
+      "file": "the-letter-w.mp3",
+      "text": "the letter W",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-letter-w.mp3",
+      "durationSeconds": 1.202,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "letter-g",
+      "file": "the-letter-g.mp3",
+      "text": "the letter G",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-letter-g.mp3",
+      "durationSeconds": 0.967,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "hot",
+      "file": "hot.mp3",
+      "text": "hot",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-hot.mp3",
+      "durationSeconds": 0.731,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "jot",
+      "file": "jot.mp3",
+      "text": "jot",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-jot.mp3",
+      "durationSeconds": 0.888,
+      "take": "chosen take, trimmed + levelled",
+      "note": "Jay's ear still decides if jot is short o (not jote)."
+    },
+    {
+      "id": "dot",
+      "file": "dot.mp3",
+      "text": "dot",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-dot.mp3",
+      "durationSeconds": 0.705,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "not",
+      "file": "not.mp3",
+      "text": "not",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-not.mp3",
+      "durationSeconds": 0.888,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "rot",
+      "file": "rot.mp3",
+      "text": "rot",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-rot.mp3",
+      "durationSeconds": 0.888,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "nod",
+      "file": "nod.mp3",
+      "text": "nod",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-nod.mp3",
+      "durationSeconds": 0.836,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "shot",
+      "file": "shot.mp3",
+      "text": "shot",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-shot.mp3",
+      "durationSeconds": 0.653,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "odd",
+      "file": "odd.mp3",
+      "text": "odd",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-odd.mp3",
+      "durationSeconds": 0.731,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "off",
+      "file": "off.mp3",
+      "text": "off",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-off.mp3",
+      "durationSeconds": 0.862,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "on",
+      "file": "on.mp3",
+      "text": "on",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-on.mp3",
+      "durationSeconds": 0.731,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "ox",
+      "file": "ox.mp3",
+      "text": "ox",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-ox.mp3",
+      "durationSeconds": 0.888,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "fish",
+      "file": "fish.mp3",
+      "text": "fish",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-fish.mp3",
+      "durationSeconds": 0.758,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "otter",
+      "file": "otter.mp3",
+      "text": "otter",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-otter.mp3",
+      "durationSeconds": 0.914,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "sun",
+      "file": "sun.mp3",
+      "text": "sun",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-sun.mp3",
+      "durationSeconds": 0.731,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "octopus",
+      "file": "octopus.mp3",
+      "text": "octopus",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-octopus.mp3",
+      "durationSeconds": 1.097,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "cat",
+      "file": "cat.mp3",
+      "text": "cat",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-cat.mp3",
+      "durationSeconds": 0.914,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "dog",
+      "file": "dog.mp3",
+      "text": "dog",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-dog.mp3",
+      "durationSeconds": 0.888,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "hat",
+      "file": "hat.mp3",
+      "text": "hat",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-hat.mp3",
+      "durationSeconds": 0.653,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "net",
+      "file": "net.mp3",
+      "text": "net",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-net.mp3",
+      "durationSeconds": 0.731,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "leaf",
+      "file": "leaf.mp3",
+      "text": "leaf",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-leaf.mp3",
+      "durationSeconds": 0.888,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "foot",
+      "file": "foot.mp3",
+      "text": "foot",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-foot.mp3",
+      "durationSeconds": 0.705,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "fat",
+      "file": "fat.mp3",
+      "text": "fat",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-fat.mp3",
+      "durationSeconds": 0.705,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "at",
+      "file": "at.mp3",
+      "text": "at",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-at.mp3",
+      "durationSeconds": 0.575,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "tat",
+      "file": "tat.mp3",
+      "text": "tat",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-tat.mp3",
+      "durationSeconds": 0.601,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "book",
+      "file": "book.mp3",
+      "text": "book",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-book.mp3",
+      "durationSeconds": 0.679,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "wood",
+      "file": "wood.mp3",
+      "text": "wood",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-wood.mp3",
+      "durationSeconds": 0.705,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "good",
+      "file": "good.mp3",
+      "text": "good",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-good.mp3",
+      "durationSeconds": 0.914,
+      "take": "chosen take, trimmed + levelled"
+    },
+    {
+      "id": "look",
+      "file": "look.mp3",
+      "text": "look",
+      "present": true,
+      "copiedFrom": "phonics-test/practice-lines/items/harper-look.mp3",
+      "durationSeconds": 0.705,
+      "take": "chosen take, trimmed + levelled"
+    }
   ]
 }

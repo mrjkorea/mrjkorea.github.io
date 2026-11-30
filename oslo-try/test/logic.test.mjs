@@ -142,18 +142,39 @@ const fileJson = fs.readFileSync(path.join(root, "harper/manifest.json"), "utf8"
 assert.equal(JSON.stringify(JSON.parse(embedded)), JSON.stringify(JSON.parse(fileJson)));
 const manifest = JSON.parse(fileJson);
 const needed = fs.readFileSync(path.join(root, "AUDIO-NEEDED.txt"), "utf8");
+assert.match(needed, /None are still missing/);
+assert.match(needed, /short o \(not jote\)/);
+assert.match(manifest.note, /not jote/);
+const oldSpace = fs.readFileSync(path.resolve(root, "../phonics-test/harper/harper-space-t1.mp3"));
+assert.equal(fs.readFileSync(path.join(root, "harper/space.mp3")).equals(oldSpace), false);
 for (const clip of manifest.clips) {
+  assert.equal(clip.present, true, clip.file);
   assert.equal(clip.text.length > 0, true);
-  const onDisk = fs.existsSync(path.join(root, "harper", clip.file));
-  if (clip.copiedFrom) {
-    assert.equal(onDisk, true, clip.file);
-    const src = path.resolve(root, "..", clip.copiedFrom);
-    assert.equal(fs.readFileSync(path.join(root, "harper", clip.file)).equals(fs.readFileSync(src)), true);
-  } else {
-    assert.equal(onDisk, false, clip.file);
-    assert.equal(needed.includes(clip.file), true, clip.file);
-    assert.equal(needed.includes("text: " + clip.text), true, clip.text);
+  const onDisk = path.join(root, "harper", clip.file);
+  assert.equal(fs.existsSync(onDisk), true, clip.file);
+  assert.equal(fs.statSync(onDisk).size > 500, true, clip.file);
+  const expected = clip.file.startsWith("the-letter-")
+    ? "phonics-test/practice-lines/items/harper-letter-" + clip.file.slice("the-letter-".length)
+    : "phonics-test/practice-lines/items/harper-" + clip.file;
+  assert.equal(clip.copiedFrom, expected, clip.file);
+  assert.equal(needed.includes(clip.file), true, clip.file);
+  assert.equal(needed.includes("text: " + clip.text), true, clip.text);
+}
+const jotClip = manifest.clips.find((clip) => clip.id === "jot");
+assert.match(jotClip.note, /not jote/);
+const ids = new Set(manifest.clips.map((clip) => clip.id));
+const lines = [
+  ...Oslo.STAGES.filter((stage) => stage.lines).flatMap((stage) => stage.lines),
+  ...Oslo.LISTEN.map((item) => item.line),
+];
+for (const line of lines) {
+  for (const part of Oslo.spokenParts(line)) {
+    if (part.kind === "harper") assert.equal(ids.has(part.id), true, part.id);
+    if (part.kind === "phonetic") assert.equal(fs.existsSync(path.join(root, part.url)), true, part.url);
   }
+}
+for (const picture of [...Oslo.PICTURES_BEGIN, ...Oslo.PICTURES_END]) {
+  assert.equal(ids.has(picture.word), true, picture.word);
 }
 const banned = ["speechSynthesis", "fish.audio", "dolly", "234e60f8", "a79698cbbba6435d86ee335fbd999c41", "operation-override"];
 const js = fs.readFileSync(path.join(root, "lesson.js"), "utf8");

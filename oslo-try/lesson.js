@@ -436,8 +436,9 @@
         function finish(v) {
           if (settled) return;
           settled = true;
-          if (have[url] !== true && v === "ok") have[url] = true;
-          if (v === "missing") have[url] = false;
+          if (v === "ok") have[url] = true;
+          if (v === "missing" && have[url] !== true) have[url] = false;
+          if (v === "missing" && have[url] === true) v = "error";
           resolve(v);
         }
         audio.addEventListener("ended", function () { finish("ok"); });
@@ -787,20 +788,22 @@
       press(key);
     });
 
+    function probeGet(url) {
+      return fetch(url, { method: "GET", cache: "force-cache" }).then(function (response) {
+        if (!response.ok) return false;
+        return response.blob().then(function (blob) { return blob.size > 200; });
+      });
+    }
+
     function probe(url) {
-      return new Promise(function (resolve) {
-        const audio = new Audio();
-        let done = false;
-        function finish(v) {
-          if (done) return;
-          done = true;
-          resolve(v);
-        }
-        audio.addEventListener("loadeddata", function () { finish(true); });
-        audio.addEventListener("error", function () { finish(false); });
-        audio.preload = "auto";
-        audio.src = url;
-        window.setTimeout(function () { finish(false); }, 4000);
+      return fetch(url, { method: "HEAD", cache: "no-store" }).then(function (response) {
+        if (response.status === 405 || response.status === 501) return probeGet(url);
+        if (!response.ok) return false;
+        const len = Number(response.headers.get("content-length") || "0");
+        if (len > 200) return true;
+        return probeGet(url);
+      }).catch(function () {
+        return null;
       });
     }
 
@@ -820,16 +823,18 @@
     loadManifest().then(function (loaded) {
       manifest = loaded.data;
       manifestSource = loaded.source;
-      render();
-      hearCurrent();
       const urls = [];
       manifest.clips.forEach(function (clip) { urls.push("harper/" + clip.file); });
       Object.keys(PHON).forEach(function (key) { urls.push(PHON[key]); });
       return Promise.all(urls.map(function (url) {
-        return probe(url).then(function (ok) { have[url] = ok; });
+        return probe(url).then(function (ok) {
+          if (ok === true) have[url] = true;
+          else if (ok === false) have[url] = false;
+        });
       }));
     }).then(function () {
-      if (manifest) render();
+      render();
+      hearCurrent();
     }).catch(function () {
       render();
     });
