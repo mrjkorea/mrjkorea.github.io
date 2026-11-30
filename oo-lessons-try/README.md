@@ -23,7 +23,7 @@ On a phone, tap the lit letter, or tap o or Enter on the picture stages. Music o
 - `data/L01.json` through `data/L40.json` and `data/R01.json` through `data/R10.json` are the lessons. `data/L20.json` is the locked Oslo lesson, byte for byte, including the painted otter, cat, on, and dog pictures.
 - `data/SAMPLE.json` and `data/schema.json` still show the file shape. The index lists L01–L40 and R01–R10. A missing file is "not ready", not a broken page.
 - Country stages are the live game's stills and loops (`operation-override/assets/stages/`). They are not copied and they are not edited. Each letter lesson uses its own quiet original chip tune from `catalog.js`. These are short loops on scales, not real songs. Reviews use a low inside-drone pulse.
-- Boy, drone, and father sprites, Harper clips, phonetic files, and the shared tease / upset / happy lines are reused from `oslo-try/`. This folder does not call Fish.
+- Boy, drone, and father sprites, and the shared tease / upset / happy lines, are reused from `oslo-try/`. New father lines, Harper words, and phonetic files are requested from this folder first (`voice/`, `harper/`, `sounds/`). The player uses the same path under `oslo-try/` only when the test file is not there. Do not add new recordings to `oslo-try/`. This folder does not call Fish.
 
 ## Pictures
 

@@ -575,5 +575,47 @@ const needed = fs.readFileSync(path.join(root, "AUDIO-NEEDED.txt"), "utf8");
 assert.equal(needed.includes("harper/the-letter-b.mp3"), true);
 assert.equal(needed.includes("harper/letter-b.mp3"), false);
 assert.equal(needed.includes("a79698cbbba6435d86ee335fbd999c41"), true);
+assert.equal(needed.includes("oo-lessons-try/voice/dad/father-l01.mp3"), true);
+assert.equal(needed.includes("oslo-try/voice/dad/father-l01.mp3"), false);
+assert.equal(needed.includes("oslo-try/voice/dad/father-o.mp3"), true);
+assert.equal(needed.includes("oo-lessons-try/sounds/02-short-a.mp3"), true);
+assert.equal(needed.includes("oo-lessons-try/harper/hot.mp3"), false);
+
+vm.runInContext(fs.readFileSync(path.join(root, "player.js"), "utf8"), context);
+const asset = context.OOAsset;
+const asked = (url) => Array.from(asset.assetCandidates(url));
+assert.deepEqual(asked("voice/dad/father-l01.mp3"), [
+  "voice/dad/father-l01.mp3",
+  "../oslo-try/voice/dad/father-l01.mp3"
+]);
+assert.deepEqual(asked("../oslo-try/voice/dad/father-o.mp3"), [
+  "voice/dad/father-o.mp3",
+  "../oslo-try/voice/dad/father-o.mp3"
+]);
+assert.deepEqual(asked("../oslo-try/harper/hot.mp3"), [
+  "harper/hot.mp3",
+  "../oslo-try/harper/hot.mp3"
+]);
+assert.deepEqual(asked("../oslo-try/sounds/02-short-a.mp3"), [
+  "sounds/02-short-a.mp3",
+  "../oslo-try/sounds/02-short-a.mp3"
+]);
+assert.deepEqual(asked("../oslo-try/harper/the-letter-b.mp3"), [
+  "harper/the-letter-b.mp3",
+  "../oslo-try/harper/the-letter-b.mp3"
+]);
+assert.equal(asset.assetUrl("sfx/click.mp3"), "../oslo-try/sfx/click.mp3");
+assert.equal(asset.assetUrl("pictures/otter.webp"), "pictures/otter.webp");
+assert.equal(asset.assetUrl("../oslo-try/pictures/ox.webp"), "../oslo-try/pictures/ox.webp");
+assert.equal(fs.existsSync(path.join(root, "voice/dad/father-o.mp3")), false);
+assert.equal(fs.existsSync(path.join(repo, "oslo-try/voice/dad/father-o.mp3")), true);
+assert.equal(fs.existsSync(path.join(root, "harper/hot.mp3")), false);
+assert.equal(fs.existsSync(path.join(repo, "oslo-try/harper/hot.mp3")), true);
+assert.equal(fs.existsSync(path.join(repo, "oslo-try/sounds/20-short-o.mp3")), true);
+assert.equal(fs.existsSync(path.join(repo, "oslo-try/voice/boy/happy-01.mp3")), true);
+assert.equal(fs.existsSync(path.join(repo, "oslo-try/voice/drone/upset-01.mp3")), true);
+assert.equal(player.includes("bannerTimer = window.setTimeout"), true);
+assert.equal(player.includes("1600"), true);
+assert.equal(player.includes("speech.whenIdle()"), true);
 
 console.log("logic tests passed");
