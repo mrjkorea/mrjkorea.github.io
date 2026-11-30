@@ -36,7 +36,7 @@ Lesson 26. Meet the key is the long u sound on the letter U alone. The stray ue 
 
 Lesson 30. Meet the key is wh, W then H, one sound like W. It is not only the letter W. The father line stays "For wh, type W then H." whip became wheel or whale. The picture bobwhite became somewhere.
 
-Lesson 32. The father line is exactly "For qu, type Q then U."
+Lesson 32. The father line is exactly "For qu, type Q then U." A lone qu is one spoken item, "the letter Q", and the child types Q then U. Inside queen or quick, those letters are part of the word. Review 8 uses the same lone qu.
 
 Lesson 35. Both picture stages ask about the middle of the word. They are named Pictures middle A and Pictures middle B. The yes words are book, foot, hook, wool, cookie, hood, cook, and wood. moon is an Enter answer because it is long oo. soot in Practice became foot.
 

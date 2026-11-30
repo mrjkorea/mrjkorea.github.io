@@ -245,7 +245,7 @@
         const digraph = digraphAt(tok, step.i);
         if (digraph && digraph.offset === 0) return { kind: "none", reason: "sh-wait", text: digraph.spell.charAt(0) + " of " + digraph.spell };
         if (digraph && digraph.offset === digraph.spell.length - 1) {
-          if (digraph.spell === "qu") return { kind: "harper", id: "letter-q", text: "the letter Q" };
+          if (digraph.spell === "qu" && tok.loneDigraph) return { kind: "harper", id: "letter-q", text: "the letter Q" };
           const phon = phonOf(digraph.spell);
           return phon
             ? { kind: "phonetic", url: phon.url, text: phon.text }

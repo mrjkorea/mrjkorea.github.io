@@ -31,14 +31,12 @@
           "v",
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "w"
@@ -47,14 +45,12 @@
           "v",
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "w",
@@ -63,14 +59,12 @@
         ],
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "w",
@@ -78,28 +72,24 @@
           "v",
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           }
         ],
         [
           "w",
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "v",
@@ -112,14 +102,12 @@
           "w",
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "v",

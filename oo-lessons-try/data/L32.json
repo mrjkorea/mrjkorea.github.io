@@ -32,201 +32,165 @@
       "lines": [
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           }
         ],
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
-          },
-          {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           }
         ],
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           }
         ],
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           {
-            "t": "key",
-            "key": "u"
-          },
-          {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           {
-            "t": "key",
-            "key": "u"
-          },
-          {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           }
         ],
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           {
-            "t": "key",
-            "key": "u"
-          },
-          {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           }
         ]
       ]
@@ -239,14 +203,12 @@
       "lines": [
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "the",
@@ -264,14 +226,12 @@
         ],
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "quack",
@@ -300,14 +260,12 @@
           "quick",
           " ",
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           }
         ],
         [
@@ -468,14 +426,12 @@
       "lines": [
         [
           {
-            "t": "letter",
-            "ch": "q",
-            "id": "letter-q",
-            "text": "the letter Q"
-          },
-          {
-            "t": "key",
-            "key": "u"
+            "t": "word",
+            "w": "qu",
+            "digraphs": [
+              "qu"
+            ],
+            "loneDigraph": true
           },
           " ",
           "the",
