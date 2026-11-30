@@ -145,3 +145,64 @@ generated on Jay's Mac with the existing gen.py (key never printed). Real words 
 space, fan, fish, fat, at, tat, ant, apple, "Fat. At. Tat." ; take 2 (lowercase, no full stop) for fan, fat, tat, at, ant.
 Speech-recognition hint: space, fish, apple, "fat at tat" recognised correctly. Single words fan/fat/tat/at/ant
 were mis-heard by the recogniser (it is weak on one-word clips) — Jay must listen to these.
+
+===== UPDATE 30 Nov 2026 ~15:00 KST — b and wh, new tries (folder tries-b-wh/) =====
+Why: Jay said b and wh still do not work. Two methods: (1) downloaded recordings from a different place, (2) Miss Harper says a real word, then only the opening is kept.
+No letter names were recorded or used. No two-letter blends. Old files (sounds/30-wh.mp3, sounds/29-w.mp3, harper/harper-b-from-bat.mp3) kept and still linked lower on the page.
+
+FISH (Miss Harper)
+Voice reference_id 736de7d32d7949469ba4664bce9f3f32 only. Model header s2.1-pro-free only (done-log model_sent column). No 402.
+Recorded 30 Nov 2026 14:55-14:57 KST on Jay's Mac with ~/oo-audio-tmp/gen.py (key read in memory via creds.py, never printed). Jay's voice and Dolly not used.
+Text sent, two takes each: take 1 = capitalised with full stop (e.g. 'Ball.'), take 2 = lowercase, no stop (e.g. 'ball').
+Words: bat bit bus bag bed big box ball bob ; whale white wheel what. (26 requests, all ok.)
+Speech-to-text hint (faster-whisper small.en / medium.en; weak on one-word clips):
+  bat t1/t2 -> 'That' (both models); bit t1 -> 'There', bit t2 -> 'I had'/'And'; bus t1 -> 'BASS', bus t2 -> 'Us'; bed -> 'Bad'.
+  => bat, bit, bus, bed NOT used for cuts (the full word may not sound like the word). Files kept only on the Mac (~/oo-audio-tmp/tries-b-wh/out, out2).
+  big t1/t2 -> 'Big' (both); box -> 'Box'; bob t1 -> 'Bob'; ball t2 -> 'ball' (both); bag t2 -> 'bag'.
+  whale t1/t2 -> 'whale'; white -> 'white'; wheel -> 'wheel'; what -> 'What?'. Wheel was not cut (whale/white/what were enough).
+Acoustic check (5 ms frames: loudness, spectral centroid, voicing; 2 ms high-band >2 kHz for pops):
+  Harper's ball/bob/bag/bat t1 start with a voiced hum with closed lips (low centroid ~500-650 Hz), then a lip pop (high-band burst), then the vowel.
+  ball t2: hum 0.045-0.160, pop ~0.164-0.176, vowel from ~0.177.  bob t1: hum 0.045-0.124, short closure, pop ~0.138-0.148, vowel ~0.150.
+  big t1: no hum, pop/release 0.048-0.076, vowel from ~0.078.
+  whale t2: rounded w (centroid 480-600 Hz, voiced) 0.045-~0.190, vowel rise after ~0.195. No breathy noise: plain American w.
+  whale t1: soft breath (unvoiced) ~0.045-0.090, then w to ~0.185.  what t1: breathy onset 0.04-0.14 (low voicing), w 0.14-~0.20, vowel after.
+  white t1: w 0.055-0.150, vowel rising after ~0.150.
+Speech-to-text on the cut clips only produced 'You' / 'Okay' / 'Oh' / nothing: useless for clips this short. Jay must listen.
+
+DOWNLOADS
+  A) https://commons.wikimedia.org/wiki/File:Voiced_bilabial_plosive.ogg  (file https://upload.wikimedia.org/wikipedia/commons/2/2c/Voiced_bilabial_plosive.ogg)
+     Recorded by Peter Isotalo. GFDL, relicensed; Commons lists CC BY-SA 3.0. Contents: 'ba, aba'. Only the first 'ba' was cut.
+     Faint voicing ~0.15-0.188, pop 0.188-0.205, vowel from ~0.206.
+  B) https://commons.wikimedia.org/wiki/File:Voiceless_labio-velar_fricative.ogg  (file .../a/a7/Voiceless_labio-velar_fricative.ogg)
+     Recorded by Peter Isotalo. CC BY-SA 3.0 (GFDL relicensed). Contents: breathy wh + a, then a + breathy wh + a. First one cut.
+     Breath (unvoiced, centroid ~2 kHz) 0.195-0.412, voice starts ~0.415.
+  C) https://commons.wikimedia.org/wiki/File:Voiceless_labial-velar_approximant.wav  (file .../8/81/Voiceless_labial-velar_approximant.wav)
+     Recorded by Eshaan011, 2024-03-03. CC0. Contents: breathy wh + vowel, a + wh + vowel. Breath very faint 0.43-0.52, voice from ~0.52.
+  Looked at but NOT used: https://commons.wikimedia.org/wiki/File:Voiced_Bilabial_Plosive_Pronunciation_Guide.wav (2.lili34, labelled CC0).
+     It is 10 s of spoken explanation, then 'ba, aba' whose waveform matches Peter Isotalo's file A (correlation 0.996 over 0.45 s), so the CC0 label is doubtful. Not used.
+  Not used: Voiced_labio-velar_approximant.ogg (Isotalo, 'wa awa') — Harper's whale covers plain w.
+
+CUTS (tries-b-wh/). Each: start-end in the source, 8 ms fade-out at the cut end (3 ms fade-in where the cut starts mid-sound),
+gain only (active part ~-18 dBFS RMS, peak capped at -1 dBFS), 0.12 s silence before and 0.15 s after. No time-stretch, no pitch change. mp3 128k.
+  b-ball-pop-short.mp3  <- Harper harper-ball-t2.mp3  kept 0.150-0.176 s (26 ms)  gain +23.2 dB
+  b-ball-hum-pop.mp3  <- Harper harper-ball-t2.mp3  kept 0.045-0.176 s (131 ms)  gain +11.7 dB
+  b-ball-hum-pop-longer.mp3  <- Harper harper-ball-t2.mp3  kept 0.045-0.186 s (141 ms)  gain +11.8 dB
+  b-big-short.mp3  <- Harper harper-big-t1.mp3  kept 0.044-0.076 s (32 ms)  gain +29.7 dB
+  b-big-longer.mp3  <- Harper harper-big-t1.mp3  kept 0.044-0.088 s (44 ms)  gain +19.1 dB
+  b-bob-hum-pop.mp3  <- Harper harper-bob-t1.mp3  kept 0.040-0.149 s (109 ms)  gain +17.3 dB
+  b-dl-isotalo-short.mp3  <- download Voiced_bilabial_plosive.ogg  kept 0.180-0.206 s (26 ms)  gain +36.8 dB
+  b-dl-isotalo-longer.mp3  <- download Voiced_bilabial_plosive.ogg  kept 0.150-0.214 s (64 ms)  gain +21.6 dB (peak-capped)
+  wh-whale-w.mp3  <- Harper harper-whale-t2.mp3  kept 0.035-0.190 s (155 ms)  gain +6.7 dB
+  wh-whale-w-longer.mp3  <- Harper harper-whale-t2.mp3  kept 0.035-0.210 s (175 ms)  gain +6.4 dB
+  wh-what-breath.mp3  <- Harper harper-what-t1.mp3  kept 0.035-0.145 s (110 ms)  gain +18.3 dB
+  wh-what-breath-w.mp3  <- Harper harper-what-t1.mp3  kept 0.035-0.200 s (165 ms)  gain +16.4 dB
+  wh-whale-t1-breath-w.mp3  <- Harper harper-whale-t1.mp3  kept 0.040-0.190 s (150 ms)  gain +18.4 dB
+  wh-white-w.mp3  <- Harper harper-white-t1.mp3  kept 0.050-0.150 s (100 ms)  gain +11.0 dB
+  wh-dl-isotalo-breath.mp3  <- download Voiceless_labio-velar_fricative.ogg  kept 0.190-0.412 s (222 ms)  gain +19.6 dB
+  wh-dl-isotalo-breath-w.mp3  <- download Voiceless_labio-velar_fricative.ogg  kept 0.190-0.445 s (255 ms)  gain +13.0 dB (peak-capped)
+  wh-dl-eshaan-breath.mp3  <- download Voiceless_labial-velar_approximant.wav  kept 0.430-0.520 s (90 ms)  gain +32.7 dB
+Full-word buttons: harper-ball-t2, harper-big-t1, harper-bob-t1, harper-whale-t1, harper-whale-t2, harper-what-t1, harper-white-t1 (loudnorm -18 LUFS),
+  dl-isotalo-b-full, dl-isotalo-wh-full, dl-eshaan-wh-full (whole downloaded files, loudnorm -18 LUFS).
+Licence summary: Harper = same Fish TTS status as the other Harper clips. Isotalo = CC BY-SA 3.0 (free; game use needs a credit line and share-alike on that file).
+  Eshaan011 = CC0 (free for anything). None of these is the CC BY-NC set.
+Short cuts (pop only, ~26-32 ms) may be too short to hear as b. 'a little longer' ones include about 10 ms of the vowel start. Jay's ear decides.
