@@ -1,0 +1,142 @@
+Miss Harper recordings for this try are now in oslo-try/harper/.
+
+None are still missing.
+
+Each file is the chosen take, trimmed and levelled. The source path is phonics-test/practice-lines/items/ plus the name below. Jay's ear still decides if jot is short o (not jote).
+
+space.mp3
+text: space
+source: phonics-test/practice-lines/items/harper-space.mp3
+
+the-letter-j.mp3
+text: the letter J
+source: phonics-test/practice-lines/items/harper-letter-j.mp3
+
+the-letter-d.mp3
+text: the letter D
+source: phonics-test/practice-lines/items/harper-letter-d.mp3
+
+the-letter-b.mp3
+text: the letter B
+source: phonics-test/practice-lines/items/harper-letter-b.mp3
+
+the-letter-w.mp3
+text: the letter W
+source: phonics-test/practice-lines/items/harper-letter-w.mp3
+
+the-letter-g.mp3
+text: the letter G
+source: phonics-test/practice-lines/items/harper-letter-g.mp3
+
+hot.mp3
+text: hot
+source: phonics-test/practice-lines/items/harper-hot.mp3
+
+jot.mp3
+text: jot
+source: phonics-test/practice-lines/items/harper-jot.mp3
+note: Jay's ear still decides if jot is short o (not jote).
+
+dot.mp3
+text: dot
+source: phonics-test/practice-lines/items/harper-dot.mp3
+
+not.mp3
+text: not
+source: phonics-test/practice-lines/items/harper-not.mp3
+
+rot.mp3
+text: rot
+source: phonics-test/practice-lines/items/harper-rot.mp3
+
+nod.mp3
+text: nod
+source: phonics-test/practice-lines/items/harper-nod.mp3
+
+shot.mp3
+text: shot
+source: phonics-test/practice-lines/items/harper-shot.mp3
+
+odd.mp3
+text: odd
+source: phonics-test/practice-lines/items/harper-odd.mp3
+
+off.mp3
+text: off
+source: phonics-test/practice-lines/items/harper-off.mp3
+
+on.mp3
+text: on
+source: phonics-test/practice-lines/items/harper-on.mp3
+
+ox.mp3
+text: ox
+source: phonics-test/practice-lines/items/harper-ox.mp3
+
+fish.mp3
+text: fish
+source: phonics-test/practice-lines/items/harper-fish.mp3
+
+otter.mp3
+text: otter
+source: phonics-test/practice-lines/items/harper-otter.mp3
+
+sun.mp3
+text: sun
+source: phonics-test/practice-lines/items/harper-sun.mp3
+
+octopus.mp3
+text: octopus
+source: phonics-test/practice-lines/items/harper-octopus.mp3
+
+cat.mp3
+text: cat
+source: phonics-test/practice-lines/items/harper-cat.mp3
+
+dog.mp3
+text: dog
+source: phonics-test/practice-lines/items/harper-dog.mp3
+
+hat.mp3
+text: hat
+source: phonics-test/practice-lines/items/harper-hat.mp3
+
+net.mp3
+text: net
+source: phonics-test/practice-lines/items/harper-net.mp3
+
+leaf.mp3
+text: leaf
+source: phonics-test/practice-lines/items/harper-leaf.mp3
+
+foot.mp3
+text: foot
+source: phonics-test/practice-lines/items/harper-foot.mp3
+
+fat.mp3
+text: fat
+source: phonics-test/practice-lines/items/harper-fat.mp3
+
+at.mp3
+text: at
+source: phonics-test/practice-lines/items/harper-at.mp3
+
+tat.mp3
+text: tat
+source: phonics-test/practice-lines/items/harper-tat.mp3
+
+book.mp3
+text: book
+source: phonics-test/practice-lines/items/harper-book.mp3
+
+wood.mp3
+text: wood
+source: phonics-test/practice-lines/items/harper-wood.mp3
+
+good.mp3
+text: good
+source: phonics-test/practice-lines/items/harper-good.mp3
+
+look.mp3
+text: look
+source: phonics-test/practice-lines/items/harper-look.mp3
