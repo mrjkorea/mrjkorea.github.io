@@ -350,6 +350,13 @@ assert.deepEqual(reviewSeen, [
   "inside", "meet-clear", "practice", "practice-clear", "begin", "begin-clear",
   "middle", "middle-clear", "challenge", "challenge-clear", "explode", "pop", "rebuild", "done"
 ]);
+assert.equal(reviewSeen.indexOf("explode") < reviewSeen.indexOf("pop"), true);
+assert.equal(reviewSeen.indexOf("pop") < reviewSeen.indexOf("rebuild"), true);
+assert.equal(reviewSeen.indexOf("rebuild") < reviewSeen.indexOf("done"), true);
+assert.equal(reviewState.phase, "all-clear");
+assert.equal(reviewState.message, "");
+assert.notEqual(review.lesson.done, "");
+assert.notEqual(reviewState.message, review.lesson.done);
 for (const stage of review.STAGES) {
   if (stage.kind !== "type") continue;
   for (const line of stage.lines) {
@@ -386,6 +393,7 @@ for (const name of ["otter.webp", "cat.webp", "on.webp", "dog.webp"]) {
 }
 const player = fs.readFileSync(path.join(root, "player.js"), "utf8");
 assert.equal(player.includes("speech.stopKey"), true);
+assert.equal(player.includes("state.message !== lesson.done"), true);
 assert.equal(player.includes("whenIdle"), true);
 assert.equal(player.includes("speechSynthesis"), false);
 assert.equal(player.includes("fish.audio"), false);

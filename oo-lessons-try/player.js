@@ -163,7 +163,7 @@
       function insideVisual() {
         if (lesson.kind !== "review") return false;
         if (state.phase === "play" || state.phase === "stage-clear") return true;
-        return state.phase === "film" && (state.beat === "inside" || state.beat === "explode");
+        return state.phase === "film" && state.beat === "inside";
       }
 
       const music = (function () {
@@ -688,15 +688,16 @@
       function measureReach() {
         const boy = document.getElementById("boy");
         const cast = document.getElementById("cast");
-        const target = document.getElementById(insideVisual() ? "core" : "drone");
-        if (!boy || !target || !cast || !boy.offsetWidth) return;
+        const drone = document.getElementById("drone");
         const stageNode = document.getElementById("stage");
-        if (!stageNode) return;
-        const droneBox = target.getBoundingClientRect();
-        const boyBox = boy.getBoundingClientRect();
-        const goal = Math.round(droneBox.left - boyBox.width - 8);
+        if (!boy || !drone || !cast || !stageNode || !boy.offsetWidth || !drone.offsetWidth) return;
+        const boyW = boy.offsetWidth;
+        const droneLeft = drone.offsetLeft;
+        const goal = Math.round(droneLeft - boyW - 16);
         if (goal > 40) stageNode.style.setProperty("--reach", goal + "px");
-        stageNode.style.setProperty("--boy-w", Math.round(boyBox.width) + "px");
+        const into = Math.round(droneLeft + drone.offsetWidth / 2 - boyW / 2);
+        stageNode.style.setProperty("--into", Math.max(goal + 8, into) + "px");
+        stageNode.style.setProperty("--boy-w", Math.round(boyW) + "px");
       }
 
       function renderLine(line, keyIndex, hidden) {
@@ -770,16 +771,17 @@
 
       function buildShell() {
         let shards = "";
-        for (let i = 1; i <= 8; i += 1) shards += '<i class="shard s' + i + '"></i>';
+        for (let i = 1; i <= 14; i += 1) shards += '<i class="shard s' + i + '"></i>';
         app.innerHTML = ''
           + '<div class="stage" id="stage">'
           + '<div class="stage-art" aria-hidden="true"><div class="drift" id="drift"></div></div>'
-          + '<div class="film-layer" id="film" aria-hidden="true"><div class="beam"></div><div class="flash"></div>' + shards + "</div>"
+          + '<div class="film-layer" id="film" aria-hidden="true"><div class="flash"></div></div>'
           + '<div class="cast" id="cast" aria-hidden="true">'
           + '<img id="boy" class="sprite sprite-boy" alt="">'
           + '<img id="dad" class="sprite sprite-dad" alt="" hidden>'
           + '<img id="drone" class="sprite sprite-drone" alt="">'
           + '<div id="core" class="sprite-core"></div>'
+          + '<div class="beam"></div><div class="burst"></div>' + shards
           + "</div>"
           + '<p class="stage-banner" id="stage-banner" hidden></p>'
           + '<p class="film-caption" id="film-caption" hidden></p>'
@@ -787,6 +789,10 @@
           + '<div class="overlay"><header class="top" id="top"></header><div class="arena" id="arena"></div><div class="hud" id="hud"></div></div>'
           + "</div>";
         built = true;
+        ["boy", "drone"].forEach(function (id) {
+          const el = document.getElementById(id);
+          if (el) el.addEventListener("load", measureReach);
+        });
       }
 
       function render() {
@@ -841,7 +847,7 @@
         setStageArt();
         const boy = document.getElementById("boy");
         const dad = document.getElementById("dad");
-        const boyPose = film && state.beat === "explode" ? "lose" : film && state.beat === "pop" ? "win" : pose.boy;
+        const boyPose = film && state.beat === "explode" ? "lose" : film && (state.beat === "pop" || state.beat === "rebuild") ? "win" : pose.boy;
         setSrc(boy, spriteSrc("boy", boyPose || "idle"));
         setSrc(dad, spriteSrc("dad", pose.dad || "explain"));
         setSrc(document.getElementById("drone"), spriteSrc("drone", state.phase === "film" && state.beat === "zap" ? "angry" : pose.drone || "hover"));
@@ -942,7 +948,7 @@
           });
           body += '<button type="button" class="choice enter" data-key="Enter">Enter</button></div>';
         }
-        if (state.message) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";
+        if (state.message && state.message !== lesson.done) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";
         hud.innerHTML = body;
         shake = false;
         armAdvance();

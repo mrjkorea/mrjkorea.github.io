@@ -429,8 +429,8 @@
           film: "",
           beat: "",
           showKeyboard: false,
-          message: lesson.done,
-          messageKind: "good"
+          message: "",
+          messageKind: ""
         });
       }
       return newState(state.stageIndex + 1, carryOf(state));
@@ -484,8 +484,8 @@
           film: "",
           beat: "",
           showKeyboard: false,
-          message: lesson.done,
-          messageKind: "good"
+          message: "",
+          messageKind: ""
         }),
         effects: [{ type: "film-done" }]
       };
