@@ -270,11 +270,10 @@
           "placeholder": false
         },
         {
-          "word": "unit",
+          "word": "unicycle",
           "answer": "u",
-          "file": "pictures/unit.webp",
-          "placeholder": true,
-          "missing": true
+          "file": "pictures/unicycle.webp",
+          "placeholder": false
         },
         {
           "word": "hat",

@@ -239,11 +239,10 @@
           "placeholder": false
         },
         {
-          "word": "enjoy",
+          "word": "projector",
           "answer": "j",
-          "file": "pictures/enjoy.webp",
-          "placeholder": true,
-          "missing": true
+          "file": "pictures/projector.webp",
+          "placeholder": false
         },
         {
           "word": "hat",

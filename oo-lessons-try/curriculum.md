@@ -843,7 +843,7 @@ Place: middle
 4. moon | Enter
 5. pajamas | sound's keys: j
 6. tree | Enter
-7. enjoy | sound's keys: j
+7. projector | sound's keys: j
 8. hat | Enter
 
 ### 5. Challenge
@@ -1727,7 +1727,7 @@ Place: begin
 4. moon | Enter
 5. thimble | sound's keys: t, h
 6. tree | Enter
-7. thunder | sound's keys: t, h
+7. thermos | sound's keys: t, h
 8. hat | Enter
 
 ### 4. Pictures end
@@ -2236,7 +2236,7 @@ Place: begin
 4. moon | Enter
 5. thimble | sound's keys: t, h
 6. tree | Enter
-7. thunder | sound's keys: t, h
+7. thermos | sound's keys: t, h
 8. hat | Enter
 
 ### 4. Pictures end
@@ -4680,7 +4680,7 @@ Line 5
 Place: begin
 1. umbrella | sound's keys: u
 2. fan | Enter
-3. uncle | sound's keys: u
+3. udder | sound's keys: u
 4. moon | Enter
 5. umpire | sound's keys: u
 6. tree | Enter
@@ -5226,7 +5226,7 @@ Place: begin
 4. moon | Enter
 5. uniform | sound's keys: u
 6. tree | Enter
-7. unit | sound's keys: u
+7. unicycle | sound's keys: u
 8. hat | Enter
 
 ### 4. Pictures middle
@@ -5957,7 +5957,7 @@ Place: middle
 4. moon | Enter
 5. sidewalk | sound's keys: w
 6. tree | Enter
-7. homework | sound's keys: w
+7. cobweb | sound's keys: w
 8. hat | Enter
 
 ### 5. Challenge

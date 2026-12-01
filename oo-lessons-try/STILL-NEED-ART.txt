@@ -1,8 +1,2 @@
-L05	middle	enjoy	No picture shows the word enjoy.
-L10	begin	thunder	L09-rain.webp is rain and L38-cloud.webp is one cloud, not thunder.
-L24	begin	uncle	No uncle. The people pictures are a queen, a king, and a puppet.
-L26	begin	unit	No picture shows the word unit.
-L29	middle	homework	L09-book.webp is a closed book, not homework.
 L37	begin	awful	awful cannot be one object. Award begins with a short a, not the aw sound. No other aw-begin object is free: awl, awning, and awkward are already on this stage.
 L37	begin	awkward	awkward cannot be one object. awl and awning are already on this stage, and no other word both begins with the aw sound and can be one object.
-R03	begin	thunder	L09-rain.webp is rain and L38-cloud.webp is one cloud, not thunder.

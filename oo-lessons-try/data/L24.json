@@ -194,11 +194,10 @@
           "placeholder": false
         },
         {
-          "word": "uncle",
+          "word": "udder",
           "answer": "u",
-          "file": "pictures/uncle.webp",
-          "placeholder": true,
-          "missing": true
+          "file": "pictures/udder.webp",
+          "placeholder": false
         },
         {
           "word": "moon",

@@ -12,7 +12,7 @@ const NOT_SHORT_A = new Set(("cake gate lake cave wave whale face race made take
   "star car farm arm barn card hard park").split(/\s+/));
 const NOT_SHORT_E = new Set("tree bee see feet feed seed need seen three free teeth cheese sheep wheel queen creek screen sheet green sweet her fern term".split(" "));
 const NOT_SHORT_I = new Set("kite bike nine rice ice tie fire bite dice fine ride side hide tide strike pie die bird dirt girl sir ivy iron icicle".split(" "));
-const NOT_SHORT_U = new Set("cube mule use cute fuse refuse flute bugle unicorn ukulele uniform unit music put push full bull".split(" "));
+const NOT_SHORT_U = new Set("cube mule use cute fuse refuse flute bugle unicorn ukulele uniform unit unicycle music put push full bull".split(" "));
 
 export function spellingPlaces(word, target) {
   const w = String(word).toLowerCase().replace(/[^a-z]/g, "");

@@ -243,11 +243,10 @@
           "placeholder": false
         },
         {
-          "word": "thunder",
+          "word": "thermos",
           "answer": "th",
-          "file": "pictures/thunder.webp",
-          "placeholder": true,
-          "missing": true
+          "file": "pictures/thermos.webp",
+          "placeholder": false
         },
         {
           "word": "hat",

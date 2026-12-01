@@ -31,7 +31,7 @@ ox, fish, sun, octopus, rock, sock, pot, and hat are this game's own pictures fr
 
 otter, cat, dog, and on were placeholder drawings. They are now large paintings in the same soft storybook style, made for this test. They are not Read, Write and Type art. They were not in the live game's object set, so a finished object file can replace `pictures/otter.webp`, `pictures/cat.webp`, `pictures/dog.webp`, and `pictures/on.webp` later. The lesson data does not mark them as placeholders.
 
-Other picture words use `../operation-override/assets/objects/` when that file exists, or `../oslo-try/pictures/` for the Oslo set. Rainbow uses `L13-rainbow.webp`. Watermelon uses `L29-watermelon.webp`. Both were opened and they show those things. 79 accepted stills in `pictures/` are now used, with `placeholder` set to false. Seven words are still placeholders: enjoy, thunder, uncle, unit, homework, awful, and awkward. Thunder is on L10 and R03. The list is `STILL-NEED-ART.txt`.
+Other picture words use `../operation-override/assets/objects/` when that file exists, or `../oslo-try/pictures/` for the Oslo set. Rainbow uses `L13-rainbow.webp`. Watermelon uses `L29-watermelon.webp`. Both were opened and they show those things. 84 accepted stills in `pictures/` are now used, with `placeholder` set to false. Those 84 include thermos, unicycle, cobweb, projector, and udder, which replaced thunder, unit, homework, enjoy, and uncle. Two words are still placeholders: awful and awkward. The list is `STILL-NEED-ART.txt`.
 
 ## Review film
 

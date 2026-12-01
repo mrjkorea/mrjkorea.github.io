@@ -272,11 +272,10 @@
           "placeholder": false
         },
         {
-          "word": "homework",
+          "word": "cobweb",
           "answer": "w",
-          "file": "pictures/homework.webp",
-          "placeholder": true,
-          "missing": true
+          "file": "pictures/cobweb.webp",
+          "placeholder": false
         },
         {
           "word": "hat",
