@@ -22,9 +22,9 @@ These slots now name a real word that can be one object, with the same sound in 
 - L30 middle: somewhere → cogwheel, awhile → eggwhisk
 - L32 middle: equal → square, liquid → squash
 - L34 end pictures only: buzz → blaze, jazz → prize, quiz → maze, fuzz → topaz. Quartz ends with a ts sound, not z. Maze ends with the z sound. The typed words buzz, jazz, quiz, and fuzz stay.
-- L37 begin: awful stays. Award is said a-WARD, so it does not begin with the aw sound. awl, awning, and awkward are already on that stage, and no other taught-key word both begins with the aw sound and can be one object. awesome → awl.
+- L37 begin: awesome → awl. awful and awkward were removed because neither can be one object; those slots are now kite and bed (Enter). Begin has two yes pictures, awl and awning.
 - L38 begin: out → outlet, ouch → owlet
-- L38 end: meow → prow
+- L38 end: meow → prow, then prow → kite (Enter), because the prow recording was not clear.
 - L40 middle: next → mixer, exam → boxer
 
 These still cannot be a picture, and no honest taught-key word was free for that place:
@@ -32,7 +32,6 @@ These still cannot be a picture, and no honest taught-key word was free for that
 - L05 middle enjoy. The only medial j word in f, a, t, c, j is not a word a picture can show.
 - L10 begin and R03 begin thunder. No th-begin object uses only the keys taught by then.
 - L26 begin unit. unicorn and ukulele are already real pictures on that stage, and uniform can be drawn. No other long-u object uses only the taught keys.
-- L37 begin awkward, and awful is only a placeholder. awl and awning are already on that stage. No other word begins with the aw sound, can be one object, and uses only taught keys.
 
 ## Checked, and these hold
 

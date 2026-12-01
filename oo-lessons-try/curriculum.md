@@ -2322,7 +2322,7 @@ Line 1
 5. item: ran | hears: ran | keys: r, a, n
 6. item: . | hears: period | keys: .
 7. item: space | hears: space | keys: space
-8. item: rat | hears: rat | keys: r, a, t
+8. item: cat | hears: cat | keys: c, a, t
 9. item: space | hears: space | keys: space
 10. item: track | hears: track | keys: t, r, a, c, k
 11. item: space | hears: space | keys: space
@@ -2379,7 +2379,7 @@ Line 5
 2. item: space | hears: space | keys: space
 3. item: craft | hears: craft | keys: c, r, a, f, t
 4. item: space | hears: space | keys: space
-5. item: rat | hears: rat | keys: r, a, t
+5. item: cat | hears: cat | keys: c, a, t
 6. item: space | hears: space | keys: space
 7. item: ran | hears: ran | keys: r, a, n
 8. item: space | hears: space | keys: space
@@ -2419,7 +2419,7 @@ Place: end
 Line 1
 1. item: r | hears: r | keys: r
 2. item: space | hears: space | keys: space
-3. item: rat | hears: rat | keys: r, a, t
+3. item: cat | hears: cat | keys: c, a, t
 4. item: space | hears: space | keys: space
 5. item: ran | hears: ran | keys: r, a, n
 6. item: . | hears: period | keys: .
@@ -3049,7 +3049,7 @@ Line 2
 Line 3
 1. item: r | hears: r | keys: r
 2. item: space | hears: space | keys: space
-3. item: rat | hears: rat | keys: r, a, t
+3. item: cat | hears: cat | keys: c, a, t
 4. item: space | hears: space | keys: space
 5. item: ran | hears: ran | keys: r, a, n
 6. item: space | hears: space | keys: space
@@ -5495,7 +5495,7 @@ Line 1
 13. item: space | hears: space | keys: space
 14. item: bug | hears: bug | keys: b, u, g
 15. item: space | hears: space | keys: space
-16. item: best | hears: best | keys: b, e, s, t
+16. item: bell | hears: bell | keys: b, e, l, l
 17. item: space | hears: space | keys: space
 18. item: bath | hears: bath | keys: b, a, t, h
 
@@ -5511,7 +5511,7 @@ Line 2
 9. item: space | hears: space | keys: space
 10. item: cube | hears: cube | keys: c, u, b, e
 11. item: space | hears: space | keys: space
-12. item: bone | hears: bone | keys: b, o, n, e
+12. item: back | hears: back | keys: b, a, c, k
 13. item: space | hears: space | keys: space
 14. item: bike | hears: bike | keys: b, i, k, e
 15. item: space | hears: space | keys: space
@@ -5529,7 +5529,7 @@ Line 3
 9. item: space | hears: space | keys: space
 10. item: rub | hears: rub | keys: r, u, b
 11. item: space | hears: space | keys: space
-12. item: tub | hears: tub | keys: t, u, b
+12. item: bun | hears: bun | keys: b, u, n
 13. item: space | hears: space | keys: space
 14. item: cab | hears: cab | keys: c, a, b
 15. item: space | hears: space | keys: space
@@ -5556,11 +5556,11 @@ Line 4
 Line 5
 1. item: the | hears: the | keys: t, h, e
 2. item: space | hears: space | keys: space
-3. item: big | hears: big | keys: b, i, g
+3. item: fat | hears: fat | keys: f, a, t
 4. item: space | hears: space | keys: space
 5. item: bug | hears: bug | keys: b, u, g
 6. item: space | hears: space | keys: space
-7. item: bit | hears: bit | keys: b, i, t
+7. item: got | hears: got | keys: g, o, t
 8. item: space | hears: space | keys: space
 9. item: the | hears: the | keys: t, h, e
 10. item: space | hears: space | keys: space
@@ -5611,7 +5611,7 @@ Line 2
 3. item: cube | hears: cube | keys: c, u, b, e
 
 Line 3
-1. item: best | hears: best | keys: b, e, s, t
+1. item: bell | hears: bell | keys: b, e, l, l
 2. item: space | hears: space | keys: space
 3. item: bed | hears: bed | keys: b, e, d
 
@@ -5710,7 +5710,7 @@ Line 2
 13. item: space | hears: space | keys: space
 14. item: is | hears: is | keys: i, s
 15. item: space | hears: space | keys: space
-16. item: best | hears: best | keys: b, e, s, t
+16. item: back | hears: back | keys: b, a, c, k
 
 Line 3
 1. item: the | hears: the | keys: t, h, e
@@ -5740,7 +5740,7 @@ Line 4
 7. item: space | hears: space | keys: space
 8. item: cube | hears: cube | keys: c, u, b, e
 9. item: space | hears: space | keys: space
-10. item: bone | hears: bone | keys: b, o, n, e
+10. item: back | hears: back | keys: b, a, c, k
 11. item: space | hears: space | keys: space
 12. item: bike | hears: bike | keys: b, i, k, e
 13. item: space | hears: space | keys: space
@@ -6399,7 +6399,7 @@ Line 2
 9. item: space | hears: space | keys: space
 10. item: quilt | hears: quilt | keys: q, u, i, l, t
 11. item: space | hears: space | keys: space
-12. item: quill | hears: quill | keys: q, u, i, l, l
+12. item: quest | hears: quest | keys: q, u, e, s, t
 
 Line 3
 1. item: the | hears: the | keys: t, h, e
@@ -6436,7 +6436,7 @@ Line 4
 Line 5
 1. item: quick | hears: quick | keys: q, u, i, c, k
 2. item: space | hears: space | keys: space
-3. item: quill | hears: quill | keys: q, u, i, l, l
+3. item: squid | hears: squid | keys: s, q, u, i, d
 4. item: space | hears: space | keys: space
 5. item: quilt | hears: quilt | keys: q, u, i, l, t
 6. item: . | hears: period | keys: .
@@ -6489,7 +6489,7 @@ Line 2
 Line 3
 1. item: quilt | hears: quilt | keys: q, u, i, l, t
 2. item: space | hears: space | keys: space
-3. item: quill | hears: quill | keys: q, u, i, l, l
+3. item: quest | hears: quest | keys: q, u, e, s, t
 
 ## R08
 
@@ -6961,7 +6961,7 @@ Line 5
 4. item: space | hears: space | keys: space
 5. item: is | hears: is | keys: i, s
 6. item: space | hears: space | keys: space
-7. item: big | hears: big | keys: b, i, g
+7. item: fun | hears: fun | keys: f, u, n
 8. item: . | hears: period | keys: .
 9. item: space | hears: space | keys: space
 10. item: buzz | hears: buzz | keys: b, u, z, z
@@ -7991,7 +7991,7 @@ Line 3
 3. item: space | hears: space | keys: space
 4. item: strong | hears: strong | keys: s, t, r, o, n, g
 5. item: space | hears: space | keys: space
-6. item: ring | hears: ring | keys: r, i, n, g
+6. item: king | hears: king | keys: k, i, n, g
 7. item: space | hears: space | keys: space
 8. item: is | hears: is | keys: i, s
 9. item: space | hears: space | keys: space

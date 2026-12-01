@@ -255,7 +255,7 @@
           " ",
           "strong",
           " ",
-          "ring",
+          "king",
           " ",
           "is",
           " ",
@@ -621,11 +621,6 @@
       ]
     },
     "strong": {
-      "digraphs": [
-        "ng"
-      ]
-    },
-    "ring": {
       "digraphs": [
         "ng"
       ]

@@ -243,7 +243,7 @@
           " ",
           "quilt",
           " ",
-          "quill"
+          "quest"
         ],
         [
           "the",
@@ -287,7 +287,7 @@
         [
           "quick",
           " ",
-          "quill",
+          "squid",
           " ",
           "quilt",
           ".",
@@ -444,7 +444,7 @@
         [
           "quilt",
           " ",
-          "quill"
+          "quest"
         ]
       ]
     }
@@ -563,7 +563,6 @@
     "and": {},
     "quote": {},
     "quilt": {},
-    "quill": {},
     "squid": {},
     "sat": {}
   },
