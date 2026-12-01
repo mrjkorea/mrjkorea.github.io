@@ -194,9 +194,9 @@
           "placeholder": false
         },
         {
-          "word": "udder",
-          "answer": "u",
-          "file": "pictures/udder.webp",
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
           "placeholder": false
         },
         {

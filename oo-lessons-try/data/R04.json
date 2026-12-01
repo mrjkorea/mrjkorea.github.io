@@ -217,9 +217,9 @@
       "target": "r",
       "pictures": [
         {
-          "word": "ring",
+          "word": "raft",
           "answer": "r",
-          "file": "../operation-override/assets/objects/L13-ring.webp",
+          "file": "../operation-override/assets/objects/R04-raft.webp",
           "placeholder": false
         },
         {

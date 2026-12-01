@@ -366,9 +366,9 @@
       "target": "ng",
       "pictures": [
         {
-          "word": "ring",
+          "word": "swing",
           "answer": "ng",
-          "file": "../operation-override/assets/objects/L13-ring.webp",
+          "file": "../operation-override/assets/objects/L39-swing.webp",
           "placeholder": false
         },
         {

@@ -267,9 +267,9 @@
           "placeholder": false
         },
         {
-          "word": "ogre",
-          "answer": "o",
-          "file": "pictures/ogre.webp",
+          "word": "kite",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L08-kite.webp",
           "placeholder": false
         },
         {
@@ -288,9 +288,9 @@
       "target": "o",
       "pictures": [
         {
-          "word": "bone",
+          "word": "nose",
           "answer": "o",
-          "file": "../operation-override/assets/objects/L21-bone.webp",
+          "file": "../operation-override/assets/objects/L12-nose.webp",
           "placeholder": false
         },
         {

@@ -320,9 +320,9 @@
           "placeholder": false
         },
         {
-          "word": "quill",
-          "answer": "qu",
-          "file": "../operation-override/assets/objects/L32-quill.webp",
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
           "placeholder": false
         },
         {

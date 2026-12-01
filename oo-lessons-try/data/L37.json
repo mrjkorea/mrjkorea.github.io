@@ -290,11 +290,10 @@
       "target": "aw",
       "pictures": [
         {
-          "word": "awful",
-          "answer": "aw",
-          "file": "pictures/awful.webp",
-          "placeholder": true,
-          "missing": true
+          "word": "kite",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L08-kite.webp",
+          "placeholder": false
         },
         {
           "word": "fan",
@@ -327,11 +326,10 @@
           "placeholder": false
         },
         {
-          "word": "awkward",
-          "answer": "aw",
-          "file": "pictures/awkward.webp",
-          "placeholder": true,
-          "missing": true
+          "word": "bed",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-bed.webp",
+          "placeholder": false
         },
         {
           "word": "hat",

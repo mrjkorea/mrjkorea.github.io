@@ -343,9 +343,9 @@
           "placeholder": false
         },
         {
-          "word": "prow",
-          "answer": "ow",
-          "file": "pictures/prow.webp",
+          "word": "kite",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L08-kite.webp",
           "placeholder": false
         },
         {

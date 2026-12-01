@@ -279,9 +279,9 @@
           "placeholder": false
         },
         {
-          "word": "tub",
-          "answer": "b",
-          "file": "pictures/tub.webp",
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
           "placeholder": false
         },
         {

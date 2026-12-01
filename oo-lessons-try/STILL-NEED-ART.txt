@@ -1,2 +1,5 @@
-L37	begin	awful	awful cannot be one object. Award begins with a short a, not the aw sound. No other aw-begin object is free: awl, awning, and awkward are already on this stage.
-L37	begin	awkward	awkward cannot be one object. awl and awning are already on this stage, and no other word both begins with the aw sound and can be one object.
+No picture still needs art. There are no placeholder or missing picture slots in the 50 lesson files.
+
+L37 Pictures begin has two yes pictures: awl and awning. awful and awkward were removed because neither can be drawn as one clear object. Their slots are now kite and bed, and the answer for each is Enter.
+L24 Pictures begin: udder was removed. That slot is now fish (Enter). The yes pictures are umbrella, umpire, and usher.
+L38 Pictures end: prow was removed. That slot is now kite (Enter). The yes pictures are cow, eyebrow, and plow.

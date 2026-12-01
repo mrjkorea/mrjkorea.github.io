@@ -1993,7 +1993,7 @@ Line 2
 2. item: space | hears: space | keys: space
 3. item: ant | hears: ant | keys: a, n, t
 4. item: space | hears: space | keys: space
-5. item: tin | hears: tin | keys: t, i, n
+5. item: sand | hears: sand | keys: s, a, n, d
 6. item: space | hears: space | keys: space
 7. item: fan | hears: fan | keys: f, a, n
 8. item: space | hears: space | keys: space
@@ -2038,7 +2038,7 @@ Line 5
 4. item: space | hears: space | keys: space
 5. item: can | hears: can | keys: c, a, n
 6. item: space | hears: space | keys: space
-7. item: tin | hears: tin | keys: t, i, n
+7. item: skin | hears: skin | keys: s, k, i, n
 8. item: space | hears: space | keys: space
 9. item: ask | hears: ask | keys: a, s, k
 10. item: space | hears: space | keys: space
@@ -2365,7 +2365,7 @@ Line 4
 2. item: space | hears: space | keys: space
 3. item: rid | hears: rid | keys: r, i, d
 4. item: space | hears: space | keys: space
-5. item: tin | hears: tin | keys: t, i, n
+5. item: hand | hears: hand | keys: h, a, n, d
 6. item: space | hears: space | keys: space
 7. item: skin | hears: skin | keys: s, k, i, n
 8. item: space | hears: space | keys: space
@@ -2393,7 +2393,7 @@ Line 5
 ### 3. Pictures begin
 
 Place: begin
-1. ring | sound's keys: r
+1. raft | sound's keys: r
 2. fan | Enter
 3. river | sound's keys: r
 4. moon | Enter
@@ -3097,7 +3097,7 @@ Line 5
 ### 3. Pictures begin
 
 Place: begin
-1. ring | sound's keys: r
+1. raft | sound's keys: r
 2. fan | Enter
 3. river | sound's keys: r
 4. moon | Enter
@@ -4154,13 +4154,13 @@ Place: begin
 4. moon | Enter
 5. opal | sound's keys: o
 6. tree | Enter
-7. ogre | sound's keys: o
+7. kite | Enter
 8. hat | Enter
 
 ### 4. Pictures middle
 
 Place: middle
-1. bone | sound's keys: o
+1. nose | sound's keys: o
 2. fan | Enter
 3. rose | sound's keys: o
 4. moon | Enter
@@ -4680,7 +4680,7 @@ Line 5
 Place: begin
 1. umbrella | sound's keys: u
 2. fan | Enter
-3. udder | sound's keys: u
+3. fish | Enter
 4. moon | Enter
 5. umpire | sound's keys: u
 6. tree | Enter
@@ -5592,7 +5592,7 @@ Place: end
 4. moon | Enter
 5. cube | sound's keys: b
 6. tree | Enter
-7. tub | sound's keys: b
+7. fish | Enter
 8. hat | Enter
 
 ### 5. Challenge
@@ -6452,7 +6452,7 @@ Line 5
 Place: begin
 1. queen | sound's keys: q, u
 2. fan | Enter
-3. quill | sound's keys: q, u
+3. fish | Enter
 4. moon | Enter
 5. quilt | sound's keys: q, u
 6. tree | Enter
@@ -7679,13 +7679,13 @@ Line 5
 ### 3. Pictures begin
 
 Place: begin
-1. awful | sound's keys: a, w
+1. kite | Enter
 2. fan | Enter
 3. awl | sound's keys: a, w
 4. moon | Enter
 5. awning | sound's keys: a, w
 6. tree | Enter
-7. awkward | sound's keys: a, w
+7. bed | Enter
 8. hat | Enter
 
 ### 4. Pictures end
@@ -7867,7 +7867,7 @@ Place: begin
 Place: end
 1. cow | sound's keys: o, w
 2. fan | Enter
-3. prow | sound's keys: o, w
+3. kite | Enter
 4. moon | Enter
 5. eyebrow | sound's keys: o, w
 6. tree | Enter
@@ -8050,7 +8050,7 @@ Place: middle
 ### 4. Pictures end
 
 Place: end
-1. ring | sound's keys: n, g
+1. swing | sound's keys: n, g
 2. fan | Enter
 3. king | sound's keys: n, g
 4. moon | Enter
