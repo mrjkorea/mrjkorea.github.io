@@ -126,6 +126,27 @@ button, .key { touch-action: manipulation; font: inherit; color: inherit; }
 }
 .stage:not(.show-keys):not(.is-father) #hand { display: none !important; }
 .stage-btn:disabled { opacity: 0.4; }
+.teacher-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+  margin: 6px 0 0;
+}
+.teacher-row input, .teacher-row select {
+  min-height: 32px;
+  border: 0;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font: inherit;
+  font-weight: 800;
+  color: #243038;
+  background: #fffaf3;
+}
+.teacher-note { margin: 4px 0 0; text-align: center; font-weight: 800; }
+.overlay input, .overlay select, .overlay form, .overlay label { pointer-events: auto; }
+span.stage-btn.locked { cursor: default; opacity: 0.55; }
 #hand.over-key {
   position: fixed;
   z-index: 9;
@@ -637,7 +658,7 @@ button.pic {
 body.index { overflow: auto; height: auto; background: #102830; }
 body.index #app { height: auto; }
 .index-page h1 { margin: 0 0 8px; font-size: 32px; }
-.index-page a.stage-btn, .not-ready a.stage-btn { display: inline-block; text-decoration: none; margin: 4px; }
+.index-page a.stage-btn, .index-page span.stage-btn, .not-ready a.stage-btn, .not-ready span.stage-btn { display: inline-block; text-decoration: none; margin: 4px; }
 .group { margin: 18px 0; padding: 12px; border-radius: 16px; background: #18343d; }
 .group h2 { margin: 0 0 8px; font-size: 18px; }
 .ready { color: #b7f0c2; }
