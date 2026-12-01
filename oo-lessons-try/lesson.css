@@ -311,6 +311,22 @@ span.stage-btn.locked { cursor: default; opacity: 0.55; }
   color: #fffaf3;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
 }
+.picture-mode .where,
+.picture-mode .ask {
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: min(680px, 94vw);
+  margin: 8px auto;
+  padding: 6px 12px;
+  background: #102028e6;
+  border-radius: 12px;
+  text-shadow: none;
+}
+.picture-mode .ask { margin-bottom: 12px; line-height: 1.35; }
+.picture-mode .pic { margin-top: 12px; }
+.picture-mode .hear { position: relative; z-index: 1; clear: both; margin: 0 auto 6px; }
 .where { font-weight: 800; font-size: 16px; }
 .ask, .hint, .father-note { font-size: 16px; }
 .done { font-size: 28px; font-weight: 800; }
@@ -443,7 +459,9 @@ button.ch, button.chip { cursor: pointer; }
 .msg.good { background: var(--good); color: #0f6b3a; }
 .msg.info { background: #e7f0fa; color: #163a66; }
 .banner {
-  margin: 4px auto 0;
+  position: relative;
+  z-index: 3;
+  margin: 6px auto 12px;
   max-width: 920px;
   color: #e7eef2;
   font-size: 10px;

@@ -4,7 +4,11 @@
   const Gate = window.OOGate;
   if (!app || !catalog || !Gate) return;
 
-  let progress = Gate.load(window.localStorage);
+  let progress = Gate.load(window.localStorage, window.sessionStorage);
+
+  function persist() {
+    Gate.save(window.localStorage, window.sessionStorage, progress);
+  }
   let passOpen = false;
   let note = "";
 
@@ -24,7 +28,7 @@
     html += "<p>Play the one that says Play. The next one waits for your teacher.</p>";
     html += "<p>" + featured("L20", "Play Lesson 20", teacher);
     html += featured("R05", "Play Review 5", teacher);
-    html += '<a class="stage-btn" href="play.html?film=1">Play the review cinematic</a>';
+    html += filmLink(teacher);
     html += '<a class="stage-btn" href="play.html?id=L01&chain=1">Play in order</a></p>';
     html += teacherBox(teacher, seq);
     catalog.groups().forEach(function (group) {
@@ -65,6 +69,14 @@
     html += "</div>";
     if (note) html += '<p class="teacher-note">' + esc(note) + "</p>";
     return html;
+  }
+
+  function filmLink(teacher) {
+    const open = Gate.lessonOpen(progress, "R05", catalog.sequence);
+    if (!open && !teacher) {
+      return '<span class="stage-btn locked" data-lesson="R05" data-film="1" data-open="no">Play the review cinematic · Not yet</span> ';
+    }
+    return '<a class="stage-btn" data-lesson="R05" data-film="1" data-open="yes" href="play.html?film=1">Play the review cinematic</a> ';
   }
 
   function featured(id, label, teacher) {
@@ -121,7 +133,7 @@
         return;
       }
       progress = result.progress;
-      Gate.save(window.localStorage, progress);
+      persist();
       passOpen = false;
       note = "";
       draw();
@@ -129,7 +141,7 @@
     const off = document.getElementById("teacher-off");
     if (off) off.addEventListener("click", function () {
       progress = Gate.logout(progress);
-      Gate.save(window.localStorage, progress);
+      persist();
       note = "";
       draw();
     });
@@ -142,7 +154,7 @@
         return;
       }
       progress = Gate.checkLesson(progress, id);
-      Gate.save(window.localStorage, progress);
+      persist();
       note = "Checked. The next one is open.";
       draw();
     });
@@ -150,7 +162,7 @@
     if (again) again.addEventListener("click", function () {
       const id = selectedLesson();
       progress = Gate.repeatLesson(progress, id);
-      Gate.save(window.localStorage, progress);
+      persist();
       note = "This lesson has to be done again.";
       draw();
     });

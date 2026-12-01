@@ -19,9 +19,9 @@ On a phone, tap the lit letter, or tap o or Enter on the picture stages. Music o
 
 ## Teacher
 
-Students play one lesson at a time. They finish Meet, Practice, Pictures A, Pictures B, and Challenge in that order. They cannot tap a later part. After a part is finished they can play an earlier part of that same lesson again. The next lesson, including a review, stays closed until a teacher checks the one they just finished.
+Students play one lesson at a time. They finish Meet, Practice, Pictures A, Pictures B, and Challenge in that order. They cannot tap a later part. After a part is finished they can play an earlier part of that same lesson again. The next lesson, including a review, stays closed until a teacher checks the one they just finished. Play the review cinematic stays closed until Review 5 is open. A teacher can open it sooner.
 
-Tap **Teacher**, type the password `MRJ43`, and tap **Go**. The password is case-sensitive. Spaces at the ends are ignored. A wrong password does not open the tools. Students do not see Skip, Check, or Do again.
+Tap **Teacher**, type the password `MRJ43`, and tap **Go**. The password is case-sensitive. Spaces at the ends are ignored. A wrong password does not open the tools. Students do not see Skip, Check, or Do again. The teacher tools stay on only while this tab is open. Closing the tab turns them off. Finished lessons, checks, and how far the student got stay saved.
 
 **Skip this part** moves to the next part. **Go to** opens any lesson. **Do again** clears that lesson so the student has to do it from the start, and the lessons after it close until the teacher checks it again. **Check** is for a finished lesson. That opens the next one. **Teacher off** hides the tools.
 

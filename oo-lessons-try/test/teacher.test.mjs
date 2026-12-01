@@ -25,7 +25,8 @@ function memory() {
   const box = {};
   return {
     getItem: function (key) { return Object.prototype.hasOwnProperty.call(box, key) ? box[key] : null; },
-    setItem: function (key, value) { box[key] = String(value); }
+    setItem: function (key, value) { box[key] = String(value); },
+    removeItem: function (key) { delete box[key]; }
   };
 }
 
@@ -151,17 +152,39 @@ const unfinished = Gate.checkLesson(Gate.login(Gate.blank(), "MRJ43").progress, 
 assert.equal(Gate.isChecked(unfinished, "L09"), false);
 
 const store = memory();
-Gate.save(store, repeated);
-const loaded = Gate.load(store);
+const session = memory();
+Gate.save(store, session, repeated);
+const loaded = Gate.load(store, session);
 assert.equal(Gate.isTeacher(loaded), true);
 assert.equal(Gate.isFinished(loaded, "L01"), true);
 assert.equal(Gate.isFinished(loaded, "L02"), false);
 assert.equal(Gate.isChecked(loaded, "L02"), false);
-assert.equal(loaded.teacher, true);
+assert.equal(session.getItem(Gate.SESSION_KEY), "yes");
+assert.equal(JSON.parse(store.getItem(Gate.STORAGE_KEY)).teacher, false);
 assert.equal(store.getItem(Gate.STORAGE_KEY).includes("MRJ43"), false);
+const poisoned = memory();
+poisoned.setItem(Gate.STORAGE_KEY, JSON.stringify({ teacher: true, finished: { L01: true }, checked: { L01: true }, reached: { L01: 4 } }));
+const fresh = Gate.load(poisoned, memory());
+assert.equal(Gate.isTeacher(fresh), false);
+assert.equal(fresh.teacher, false);
+assert.equal(Gate.isFinished(fresh, "L01"), true);
+assert.equal(Gate.isChecked(fresh, "L01"), true);
+assert.equal(Gate.reachedOf(fresh, "L01"), 4);
+const signedOut = Gate.logout(loaded);
+Gate.save(store, session, signedOut);
+assert.equal(session.getItem(Gate.SESSION_KEY), null);
+assert.equal(Gate.isTeacher(Gate.load(store, session)), false);
+assert.equal(Gate.isFinished(Gate.load(store, session), "L01"), true);
+const signedIn = Gate.login(Gate.load(store, session), "MRJ43");
+assert.equal(signedIn.ok, true);
+Gate.save(store, session, signedIn.progress);
+assert.equal(Gate.isTeacher(Gate.load(store, session)), true);
+assert.equal(JSON.parse(store.getItem(Gate.STORAGE_KEY)).teacher, false);
 
 const player = fs.readFileSync(path.join(root, "player.js"), "utf8");
 const index = fs.readFileSync(path.join(root, "index.js"), "utf8");
+assert.equal(player.includes("sessionStorage"), true);
+assert.equal(index.includes("sessionStorage"), true);
 assert.equal(player.includes("Skip this part"), true);
 assert.equal(player.includes("Do this lesson again"), true);
 assert.equal(player.includes("I checked this"), true);

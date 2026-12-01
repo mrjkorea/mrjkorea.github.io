@@ -76,7 +76,7 @@
     const filmOnly = params.get("film") === "1";
     const chainPlay = params.get("chain") === "1";
     const asked = params.get("id") || (filmOnly ? "R05" : "");
-    let progress = Gate.load(window.localStorage);
+    let progress = Gate.load(window.localStorage, window.sessionStorage);
     let passOpen = false;
     let teacherNote = "";
 
@@ -85,7 +85,14 @@
     }
 
     function saveProgress() {
-      Gate.save(window.localStorage, progress);
+      Gate.save(window.localStorage, window.sessionStorage, progress);
+    }
+
+    function filmLink() {
+      if (Gate.lessonOpen(progress, "R05", OOCatalog.sequence)) {
+        return '<a class="stage-btn" href="play.html?film=1">Play the review cinematic</a>';
+      }
+      return '<span class="stage-btn locked" data-lesson="R05" data-film="1" data-open="no">Play the review cinematic · Not yet</span>';
     }
 
     function showNotReady(id) {
@@ -96,7 +103,7 @@
         + (meta ? "<p>" + esc(OOCatalog.label(id)) + "</p>" : "")
         + '<p><a class="stage-btn" href="index.html">All lessons</a> '
         + (next ? '<a class="stage-btn" href="play.html?id=' + next + (chainPlay ? "&chain=1" : "") + '">Next in order</a> ' : "")
-        + '<a class="stage-btn" href="play.html?film=1">Play the review cinematic</a></p></main>');
+        + filmLink() + "</p></main>");
     }
 
     function showWait(id, note) {
@@ -141,9 +148,10 @@
     }
 
     function loadLesson() {
-      progress = Gate.load(window.localStorage);
-      if (!filmOnly && OOCatalog.get(asked) && !Gate.lessonOpen(progress, asked, OOCatalog.sequence)) {
-        showWait(asked, "");
+      progress = Gate.load(window.localStorage, window.sessionStorage);
+      const gateId = filmOnly ? "R05" : asked;
+      if (OOCatalog.get(gateId) && !Gate.lessonOpen(progress, gateId, OOCatalog.sequence)) {
+        showWait(gateId, "");
         return;
       }
       fetch("data/" + asked + ".json", { cache: "no-store" }).then(function (response) {

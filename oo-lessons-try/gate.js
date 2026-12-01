@@ -4,6 +4,7 @@
    The password is compared after trimming spaces. It is case-sensitive. */
 (function () {
   const STORAGE_KEY = "oo-lessons-try-gate-v1";
+  const SESSION_KEY = "oo-lessons-try-teacher-v1";
 
   function passwordOk(text) {
     return String(text == null ? "" : text).trim() === "MRJ43";
@@ -42,21 +43,41 @@
     };
   }
 
-  function load(storage) {
-    if (!storage) return blank();
+  function sessionOn(session) {
+    if (!session) return false;
     try {
-      const raw = storage.getItem(STORAGE_KEY);
-      if (!raw) return blank();
-      return copy(JSON.parse(raw));
+      return session.getItem(SESSION_KEY) === "yes";
     } catch (err) {
-      return blank();
+      return false;
     }
   }
 
-  function save(storage, progress) {
-    if (!storage) return;
+  function load(storage, session) {
+    let progress = blank();
+    if (storage) {
+      try {
+        const raw = storage.getItem(STORAGE_KEY);
+        if (raw) progress = copy(JSON.parse(raw));
+      } catch (err) {
+        progress = blank();
+      }
+    }
+    progress.teacher = sessionOn(session);
+    return progress;
+  }
+
+  function save(storage, session, progress) {
+    const disk = copy(progress);
+    disk.teacher = false;
+    if (storage) {
+      try {
+        storage.setItem(STORAGE_KEY, JSON.stringify(disk));
+      } catch (err) {}
+    }
+    if (!session) return;
     try {
-      storage.setItem(STORAGE_KEY, JSON.stringify(copy(progress)));
+      if (progress && progress.teacher) session.setItem(SESSION_KEY, "yes");
+      else session.removeItem(SESSION_KEY);
     } catch (err) {}
   }
 
@@ -209,6 +230,7 @@
 
   const api = {
     STORAGE_KEY: STORAGE_KEY,
+    SESSION_KEY: SESSION_KEY,
     passwordOk: passwordOk,
     blank: blank,
     copy: copy,
