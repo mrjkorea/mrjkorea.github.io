@@ -4,18 +4,23 @@ const CONFIG_V = '4';
 const A = document.getElementById('app'), M = document.getElementById('modal'), P = () => window.StudyProgress;
 const im = n => `img/${n}.webp`;
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-function tile(x, cls = '') {
-  const inner = `<img src="${im(x.img)}" alt=""><b>${esc(x.name)}</b>`;
+function tile(x, cls = '', lazy = false) {
+  const inner = `<img src="${im(x.img)}" alt="" width="96" height="96" decoding="async"${lazy ? ' loading="lazy"' : ''}><b>${esc(x.name)}</b>`;
   if (x.room) return `<a class="tile ${cls}" href="#${x.room}">${inner}</a>`;
   if (x.url) return `<a class="tile ${cls}" href="${x.url}" target="_blank" rel="noopener">${inner}</a>`;
   return `<div class="tile soon ${cls}"><span class="badge">Coming soon</span>${inner}</div>`;
 }
-function home() {
-  A.innerHTML = `<h2>Pick a course</h2><div class="grid">${C.home.map(x => tile(x)).join('')}</div>
-  <h2>Study links</h2><div class="row" style="--n:5">${C.links.map(x => tile(x, 'small')).join('')}</div>
-  <h2 id="bottom">More</h2><div class="row" style="--n:4">${C.bottom.map(x => tile(x, 'small')).join('')}</div>`;
+function resumeCard() {
+  const l = P().last(), L = l && l.level && findLevel(l.level); if (!L) return '';
+  return `<a class="resume ${L.color}" href="#path/${encodeURIComponent(L.name)}"><img src="${im('conversation')}" alt="" width="64" height="64">
+    <span><small>Keep going</small><b>${esc([L.name, l.unit, l.day].filter(Boolean).join(' · '))}</b></span><span class="btn3d go">▶ Continue</span></a>`;
 }
-const back = (h, t) => `<div class="topbar"><a class="btn3d gold" href="${h}">⬅ Back</a><h2>${t}</h2></div>`;
+function home() {
+  A.innerHTML = resumeCard() + `<h2>Pick a course</h2><div class="grid">${C.home.map(x => tile(x)).join('')}</div>
+  <h2>Study links</h2><div class="row">${C.links.map(x => tile(x, 'small', true)).join('')}</div>
+  <h2 id="bottom">More</h2><div class="row">${C.bottom.map(x => tile(x, 'small', true)).join('')}</div>`;
+}
+const back = (h, t, where = '', now = '') => `<div class="topbar"><a class="btn3d" href="${h}">⬅ Back</a><div class="where">${where ? `<small>${esc(where)}</small>` : ''}<h2>${t}</h2></div>${now ? `<span class="now">${esc(now)}</span>` : ''}</div>`;
 function reviewCourseData(name) {
   const R = C.reviewCourses && C.reviewCourses.courses; return R ? R.find(c => c.name === name) : null;
 }
@@ -29,16 +34,19 @@ function conversationLevels() {
 }
 window.__studyFindLevel = findLevel;
 window.__studyConversationLevels = conversationLevels;
-function levelTile(l) {
+function levelTile(l, here) {
   const short = l.reviewCourse ? 'Review' : l.name.split(' ').pop();
-  return `<a class="tile ${l.color}" href="#path/${encodeURIComponent(l.name)}" style="min-height:150px;justify-content:center">
-      <span class="lvl">${esc(short)}</span><b>${esc(l.name)}</b></a>`;
+  const S = steps(l).filter(counts), d = S.filter(s => P().isDone(s.id)).length, pct = S.length ? Math.round(100 * d / S.length) : 0;
+  return `<a class="tile lv ${l.color}${here ? ' here' : ''}" href="#path/${encodeURIComponent(l.name)}"${here ? ' aria-current="true"' : ''}>${here ? '<span class="badge">★ You are here</span>' : ''}
+      <span class="lvl${short.length > 2 ? ' word' : ''}">${esc(short)}</span><b>${esc(l.name)}</b><i class="meter"><em style="width:${pct}%"></em></i><small>${d} / ${S.length} done</small></a>`;
 }
 function levels() {
-  const reviews = (C.reviewCourses && C.reviewCourses.courses || []).map(c => ({ name: c.name, color: c.color, reviewCourse: c }));
-  A.innerHTML = back('#home', 'Pick your level') + `<div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:20px">${
-    C.levels.map(l => levelTile(l)).join('')}</div>` +
-    (reviews.length ? `<h2 style="margin-top:28px;text-align:center">Band review</h2><div class="grid" style="grid-template-columns:repeat(3,1fr);margin-top:12px">${reviews.map(l => levelTile(l)).join('')}</div>` : '');
+  const here = (P().last() || {}).level, bands = [];
+  C.levels.forEach(l => { const n = l.name.replace(/ \S+$/, ''); let g = bands.find(b => b.name === n); if (!g) bands.push(g = { name: n, list: [] }); g.list.push(l); });
+  const reviews = conversationLevels().filter(l => l.reviewCourse);
+  if (reviews.length) bands.push({ name: 'Band review', list: reviews });
+  A.innerHTML = back('#home', 'Pick your level', 'Conversation') +
+    bands.map(g => `<section class="band"><h3>${esc(g.name)}</h3><div class="levels">${g.list.map(l => levelTile(l, l.name === here)).join('')}</div></section>`).join('');
 }
 function examUrl(L, u) {
   const X = C.exams; if (!X) return null; const b = X.books[L.name], t = X.tests[u]; if (!b || !t) return null;
@@ -119,7 +127,8 @@ window.__studyRedrawPath = function () {
 };
 function pathMap(name) {
   const L = findLevel(name); if (!L) return levels();
-  const S = steps(L), ci = curIndex(L, S), per = 7, W = 1290, dx = (W - 160) / (per - 1), dy = 175;
+  const S = steps(L), ci = curIndex(L, S), W = pathMap.w = mapW(), dy = 175;
+  const per = Math.max(2, Math.min(7, Math.floor((W - 160) / 165) + 1)), dx = (W - 160) / (per - 1);
   const pos = S.map((s, i) => { const r = Math.floor(i / per), c = i % per, cc = r % 2 ? per - 1 - c : c;
     return [80 + cc * dx + (r % 2 ? -1 : 1) * 14 * Math.sin(c), 90 + r * dy + 18 * Math.sin(c * 1.3)]; });
   const H = pos[pos.length - 1][1] + 110;
@@ -138,7 +147,7 @@ function pathMap(name) {
   const nodes = S.map((s, i) => {
     const done = s.kind === 'unit' ? S.filter(t => t.unit === s.unit && t.kind === 'day' && counts(t)).every(t => P().isDone(t.id)) : P().isDone(s.id);
     const st = (done ? ' done' : '') + (!s.url && s.kind !== 'unit' ? ' soonstep' : '') + (i === ci ? ' cur' : i > ci ? ' later' : '');
-    const disc = s.kind === 'unit' ? `<div class="disc"><span class="disc-ring"></span>${s.label.replace('Unit ', 'U')}</div>` : `<div class="disc"><span class="disc-ring"></span><img src="${im(s.img)}" alt=""></div>`;
+    const disc = s.kind === 'unit' ? `<div class="disc"><span class="disc-ring"></span>${s.label.replace('Unit ', 'U')}</div>` : `<div class="disc"><span class="disc-ring"></span><img src="${im(s.img)}" alt="" width="52" height="52" loading="lazy" decoding="async"></div>`;
     return `<button class="node ${s.kind}${st}" style="left:${pos[i][0]}px;top:${pos[i][1]}px" data-i="${i}">${disc}<span class="node-lbl">${esc(stepNodeLabel(s))}</span></button>`;
   }).join('');
   const trail = `<svg class="map-trail" width="${W + 60}" height="${H}" aria-hidden="true"><defs><filter id="mapTrailGlow" x="-25%" y="-25%" width="150%" height="150%"><feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity=".25"/></filter></defs>` +
@@ -146,20 +155,35 @@ function pathMap(name) {
     (dDone ? `<path class="trail-done" d="${dDone}"/>` : '') +
     (dLater ? `<path class="trail-later" d="${dLater}"/>` : '') +
     `<path class="trail-dash" d="${d}"/><path class="trail-spark" d="${d}"/></svg>`;
-  const deco = '<div class="map-deco" aria-hidden="true"><i class="map-cloud c1"></i><i class="map-cloud c2"></i><i class="map-cloud c3"></i><i class="map-bush b1"></i><i class="map-bush b2"></i></div>';
-  A.innerHTML = back('#levels', `${L.name} · Conversation`) +
-    `<div class="map-scroll"><div class="map ${L.color}" style="height:${H}px;width:${W + 60}px">${deco}${trail}${nodes}</div></div>`;
+  const cu = S[ci] && S[ci].unit, rungs = [...new Set(S.map(s => s.unit))].map(u => {
+    const T = S.filter(s => s.unit === u && counts(s)), st = u === cu ? 'cur' : T.length && T.every(s => P().isDone(s.id)) ? 'done' : '';
+    return `<li><button type="button" class="rung ${st}" data-s="${S.findIndex(s => s.unit === u)}"${st === 'cur' ? ' aria-current="step"' : ''}>${esc(u)}</button></li>`;
+  }).join('');
+  const now = S[ci] ? 'Now: ' + [S[ci].unit, S[ci].day].filter(Boolean).join(' · ') : '';
+  A.innerHTML = back('#levels', esc(L.name), 'Conversation', now) + `<ol class="ladder ${L.color}" aria-label="Units">${rungs}</ol>` +
+    `<div class="map-scroll"><div class="map ${L.color}" style="height:${H}px;width:${W + 60}px">${trail}${nodes}</div></div>`;
   if (window.TeacherCorner) { TeacherCorner.setLevel(L.name); TeacherCorner.setVisible(true); }
   A.querySelectorAll('.node').forEach(b => b.onclick = () => stepCard(L, S[+b.dataset.i]));
+  const smooth = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+  A.querySelectorAll('.rung').forEach(b => b.onclick = () => A.querySelector(`.node[data-i="${b.dataset.s}"]`).scrollIntoView({ block: 'center', inline: 'center', behavior: smooth }));
+  const lad = A.querySelector('.ladder'), cr = lad.querySelector('.rung.cur'); if (cr) lad.scrollLeft = cr.parentNode.offsetLeft - 16;
   const cur = A.querySelector('.node.cur'); if (cur && !window.__shot) cur.scrollIntoView({ block: 'center', inline: 'center' });
 }
+// Trail width follows the screen (iPad landscape fits without sideways scrolling); 1290 is the old fixed width.
+function mapW() {
+  const cs = getComputedStyle(A);
+  return Math.max(280, Math.min(1290, A.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight) - 60));
+}
+let rzT; addEventListener('resize', () => { clearTimeout(rzT); rzT = setTimeout(() => {
+  if (location.hash.startsWith('#path/') && !M.innerHTML && mapW() !== pathMap.w) window.__studyRedrawPath();
+}, 200); });
 function stepCard(L, s) {
   const place = { course: 'conversation', level: L.name, unit: s.unit, day: s.kind === 'review' && s.day !== 'Review Quiz' ? 'Review' : (s.day || '') };
   const title = s.kind === 'day' ? `${s.unit} · ${s.day}` : s.kind === 'review' ? `${s.day === 'Review Quiz' ? 'Review Quiz' : 'Review'} · ${s.unit}` : s.kind === 'exam' && s.day === 'Review Unit Test' ? `Review Unit Test · ${s.unit}` : s.label;
   const tchSkip = !s.url && s.kind !== 'unit' && window.TeacherCorner && TeacherCorner.isUnlocked();
   const open = s.url ? `<a class="btn3d go" id="go" href="${s.url}"${s.song ? '' : ' target="_blank" rel="noopener"'}>▶ Open</a>` : (tchSkip ? `<button type="button" class="btn3d purple" id="tch-skip">✔ Mark passed (skip)</button>` : `<span class="btn3d no">⏳ Coming soon</span>`);
-  M.innerHTML = `<div class="card"><img src="${im(s.img || 'conversation')}" alt=""><h3>${esc(title)}</h3><p>${esc(s.sub || (s.kind === 'unit' ? 'Start here' : 'Big test'))}${!s.url && s.kind !== 'unit' ? ' · Coming soon. You can skip this for now.' : ''}</p>
-    <div class="acts">${open}<button class="btn3d gold" id="cl">✖</button></div></div>`;
+  M.innerHTML = `<div class="card" role="dialog" aria-modal="true" aria-label="${esc(title)}"><img src="${im(s.img || 'conversation')}" alt="" width="112" height="112"><h3>${esc(title)}</h3><p>${esc(s.sub || (s.kind === 'unit' ? 'Start here' : 'Big test'))}${!s.url && s.kind !== 'unit' ? ' · Coming soon. You can skip this for now.' : ''}</p>
+    <div class="acts">${open}<button class="btn3d ghost" id="cl">✖ Close</button></div></div>`;
   P().setLast(place);
   const close = () => { M.innerHTML = ''; pathMap(L.name); };
   M.querySelector('#cl').onclick = close; M.onclick = e => { if (e.target === M) close(); };
@@ -181,8 +205,8 @@ function news(sel) {
   const v = NEWS.find(x => x.id === sel) || NEWS[0];
   if (!v) { A.innerHTML = back('#home', 'News') + '<p>No videos yet.</p>'; return; }
   const src = `https://www.youtube-nocookie.com/embed/${v.id}?cc_load_policy=1&cc_lang_pref=en&rel=0&modestbranding=1&playsinline=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}`;
-  A.innerHTML = back('#home', 'News') + `<div class="news"><div class="vlist">${NEWS.map(x => `<button class="vitem${x.id === v.id ? ' sel' : ''}" data-id="${x.id}">
-     <img src="https://i.ytimg.com/vi/${x.id}/mqdefault.jpg" alt=""><div><b>${esc(x.title)}</b><small>${x.date}</small></div></button>`).join('')}</div>
+  A.innerHTML = back('#home', 'News', 'Study World') + `<div class="news"><div class="vlist">${NEWS.map(x => `<button class="vitem${x.id === v.id ? ' sel' : ''}" data-id="${x.id}">
+     <img src="https://i.ytimg.com/vi/${x.id}/mqdefault.jpg" alt="" width="112" height="63" loading="lazy" decoding="async"><div><b>${esc(x.title)}</b><small>${x.date}</small></div></button>`).join('')}</div>
     <div class="stage"><iframe id="yt" src="${src}" title="${esc(v.title)}" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
      <div class="subs"><button class="btn3d sub on" data-cc="en">💬 English subtitles</button><button class="btn3d sub" data-cc="ko">💬 한국어 자막 (Korean)</button><button class="btn3d sub" data-cc="off">🚫 Subtitles off</button></div>
      <h3>${esc(v.title)}</h3><div class="acts"><button class="btn3d go" data-q="${C.news.wordQuiz + v.date}"><img src="${im('words')}" style="width:34px;vertical-align:middle"> Word Quiz</button>
@@ -223,8 +247,17 @@ function setTab(area, suffix) {
   const f = document.getElementById('fav'); if (f) f.href = T.u;
   const a = document.getElementById('ati'); if (a) a.href = T.p;
 }
+// Chart.js is only drawn on #scores, so it is fetched the first time that screen opens.
+let chartP;
+function chartJs() {
+  return chartP || (chartP = window.Chart ? Promise.resolve() : new Promise(res => {
+    const s = document.createElement('script'); s.src = 'https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js';
+    s.onload = s.onerror = res; document.head.appendChild(s);
+  }));
+}
+document.addEventListener('keydown', e => { const c = e.key === 'Escape' && M.querySelector('#cl'); if (c) c.click(); });
 function route() {
-  M.innerHTML = '';
+  M.innerHTML = ''; scrollTo(0, 0);
   if (window.TeacherCorner) TeacherCorner.setVisible(false);
   const [r, a, b] = location.hash.slice(1).split('/').map(decodeURIComponent);
   if (r === 'home' || r === '') { setTab('home'); return home(); }
@@ -233,7 +266,11 @@ function route() {
   if (r === 'path') { const L = findLevel(a); setTab('conversation', L ? L.name.split(' ').pop() : ''); return pathMap(a); }
   if (r === 'placement') { setTab('placement'); return window.Placement ? Placement.route(A, C, a) : home(); }
   if (r === 'news') { setTab('news'); return news(a); }
-  if (r === 'scores') { setTab('scores'); return window.MyScores ? MyScores.show(A, C, steps) : home(); }
+  if (r === 'scores') {
+    setTab('scores'); if (!window.MyScores) return home();
+    A.innerHTML = back('#home', 'My scores');
+    return chartJs().then(() => { if (location.hash.slice(1).split('/')[0] === 'scores') MyScores.show(A, C, steps); });
+  }
   home(); scrollTo(0, 0);
 }
 function signinButton() {
