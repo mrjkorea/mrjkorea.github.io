@@ -1,0 +1,452 @@
+{
+  "id": "L31",
+  "kind": "lesson",
+  "title": "Lesson 31 · Vietnam · Vinh · v",
+  "done": "Lesson 31 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "v",
+  "isolated": "v",
+  "allowedLetters": "abcdefghijklmnoprstuvw",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L31.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the V key, use your left pointer finger.",
+    "url": "voice/dad/father-l31.mp3",
+    "demoKey": "v",
+    "finger": "left pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "v"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "v"
+          },
+          " ",
+          "v"
+        ],
+        [
+          "v",
+          " ",
+          "v",
+          " ",
+          "v",
+          " ",
+          "v"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "v"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "v"
+          },
+          " ",
+          "v"
+        ],
+        [
+          "v",
+          " ",
+          " ",
+          "v",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "v"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "v",
+          " ",
+          "the",
+          " ",
+          "vet",
+          " ",
+          "gave",
+          " ",
+          "the",
+          " ",
+          "van",
+          ".",
+          " ",
+          "five",
+          " ",
+          "vests"
+        ],
+        [
+          "v",
+          " ",
+          "drive",
+          " ",
+          "the",
+          " ",
+          "van",
+          ".",
+          " ",
+          "save",
+          " ",
+          "the",
+          " ",
+          "vine",
+          " ",
+          "cave"
+        ],
+        [
+          "never",
+          " ",
+          "ever",
+          " ",
+          "visit",
+          ".",
+          " ",
+          "seven",
+          " ",
+          "vote",
+          " ",
+          "vivid",
+          " ",
+          "v"
+        ],
+        [
+          "v",
+          " ",
+          "wave",
+          " ",
+          "at",
+          " ",
+          "the",
+          " ",
+          "cave",
+          ".",
+          " ",
+          "sleeve",
+          " ",
+          "and",
+          " ",
+          "vest"
+        ],
+        [
+          "the",
+          " ",
+          "vet",
+          " ",
+          "can",
+          " ",
+          "drive",
+          ".",
+          " ",
+          "five",
+          " ",
+          "vans",
+          " ",
+          "over",
+          " ",
+          "it"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "v",
+      "pictures": [
+        {
+          "word": "van",
+          "answer": "v",
+          "file": "../operation-override/assets/objects/L29-van.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "vase",
+          "answer": "v",
+          "file": "../operation-override/assets/objects/L31-vase.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "vest",
+          "answer": "v",
+          "file": "../operation-override/assets/objects/L31-vest.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "violin",
+          "answer": "v",
+          "file": "../operation-override/assets/objects/L31-violin.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "v",
+      "pictures": [
+        {
+          "word": "wave",
+          "answer": "v",
+          "file": "../operation-override/assets/objects/L16-wave.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cave",
+          "answer": "v",
+          "file": "../operation-override/assets/objects/L16-cave.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hive",
+          "answer": "v",
+          "file": "pictures/hive.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "glove",
+          "answer": "v",
+          "file": "pictures/glove.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "v",
+          " ",
+          "the",
+          " ",
+          "van",
+          "."
+        ],
+        [
+          "five",
+          " ",
+          "vines"
+        ],
+        [
+          "drive",
+          " ",
+          "over"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "v": {
+      "url": "../oslo-try/sounds/31-v.mp3",
+      "text": "[v]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "vet": {},
+    "gave": {},
+    "van": {},
+    "five": {},
+    "vests": {},
+    "drive": {},
+    "save": {},
+    "vine": {},
+    "cave": {},
+    "never": {},
+    "ever": {},
+    "visit": {},
+    "seven": {},
+    "vote": {},
+    "vivid": {},
+    "wave": {},
+    "at": {},
+    "sleeve": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "and": {},
+    "vest": {},
+    "can": {},
+    "vans": {},
+    "over": {},
+    "it": {},
+    "vines": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the v sound, press v. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the v sound, press v. If it does not, press Enter."
+  }
+}

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Balloon travel — Operation Override test</title>
+  <link rel="stylesheet" href="./map.css" data-oo-map-css="1">
+  <style>
+    html, body { height: 100%; margin: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+      background: #4d94c2;
+      color: #243038;
+      font-family: "Arial Rounded MT Bold", Nunito, "Trebuchet MS", "Segoe UI", sans-serif;
+    }
+    .demo-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 14px;
+      padding: 8px 12px;
+      background: rgba(247, 242, 232, 0.96);
+    }
+    .demo-bar label { display: flex; align-items: center; gap: 6px; font-size: 0.92rem; }
+    .demo-bar select, .demo-bar button, .demo-bar input { font: inherit; }
+    .demo-bar button {
+      min-height: 40px;
+      padding: 0 14px;
+      border: 0;
+      border-radius: 999px;
+      background: #ffd36a;
+      box-shadow: 0 3px 0 #c9861a;
+      cursor: pointer;
+    }
+    .demo-note { margin: 0; flex-basis: 100%; font-size: 0.88rem; }
+    #result { font-weight: 800; }
+    #flight { flex: 1; min-height: 0; }
+  </style>
+</head>
+<body>
+  <header class="demo-bar">
+    <label>From <select id="from"></select></label>
+    <label>To <select id="to"></select></label>
+    <label>Keycaps won <input id="won" type="range" min="0" max="40" value="0"> <span id="won-n">0</span></label>
+    <label><input id="reduce" type="checkbox"> Reduced motion</label>
+    <button type="button" id="fly">Fly</button>
+    <p class="demo-note">Dad's balloon only — no walking. Enter, Space, or a tap lands. Escape leaves. The flight does not continue by itself. <span id="result"></span></p>
+  </header>
+  <div id="flight"></div>
+  <script type="module">
+    import { flyTo } from "./map.js";
+    import { FALLBACK_PINS } from "./pins-fallback.js";
+
+    const from = document.querySelector("#from");
+    const to = document.querySelector("#to");
+    const won = document.querySelector("#won");
+    const wonN = document.querySelector("#won-n");
+    const reduce = document.querySelector("#reduce");
+    const result = document.querySelector("#result");
+    const flight = document.querySelector("#flight");
+
+    function option(select, value, label, selected) {
+      const node = document.createElement("option");
+      node.value = value;
+      node.textContent = label;
+      if (selected) node.selected = true;
+      select.append(node);
+    }
+    option(from, "home", "Home", true);
+    for (const place of FALLBACK_PINS.places) {
+      const label = place.id + " " + place.name;
+      option(from, place.id, label, false);
+      option(to, place.id, label, place.id === "L01");
+    }
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    reduce.checked = media.matches;
+    won.addEventListener("input", function () { wonN.textContent = won.value; });
+
+    let token = 0;
+    async function go() {
+      const mine = ++token;
+      const count = Number(won.value);
+      const visited = [];
+      for (let n = 1; n <= count; n += 1) visited.push("L" + String(n).padStart(2, "0"));
+      result.textContent = "In the air.";
+      const answer = await flyTo(flight, from.value, to.value, {
+        visited: visited,
+        reducedMotion: reduce.checked,
+      });
+      if (mine !== token) return;
+      result.textContent = answer === "done" ? "Landed (done)." : "Left the map (leave).";
+    }
+    document.querySelector("#fly").addEventListener("click", function () { void go(); });
+    void go();
+  </script>
+</body>
+</html>

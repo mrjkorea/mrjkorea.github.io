@@ -1,0 +1,1670 @@
+{
+  "version": 1,
+  "films": {
+    "opening/opening": {
+      "url": "../operation-override-media/game-try/films/opening-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/opening-film.mp4",
+      "source_md5": "9d4a6d30704a8f8c1aa736c08f89e671"
+    },
+    "01-france/arrival": {
+      "url": "../operation-override-media/game-try/films/01-france/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/01-france/arrival.mp4",
+      "source_md5": "fe90418dc6017c51ba589f7050ffe1f7"
+    },
+    "01-france/key-won": {
+      "url": "../operation-override-media/game-try/films/01-france/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/01-france/key-won.mp4",
+      "source_md5": "ee0781d57ed7c47acde136ba4535f22d"
+    },
+    "01-france/greeting": {
+      "url": "../operation-override-media/game-try/films/01-france/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "01-france/friend-loop": {
+      "url": "../operation-override-media/game-try/films/01-france/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "01-france/history-film": {
+      "url": "../operation-override-media/game-try/films/01-france/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/01-france/history-film.mp4",
+      "source_md5": "2d146d9f44f0413a4b3e593300a4a1ea"
+    },
+    "02-amsterdam/arrival": {
+      "url": "../operation-override-media/game-try/films/02-amsterdam/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/02-amsterdam/arrival.mp4",
+      "source_md5": "34872c2032a475b1dbff6e3e2a613bf5"
+    },
+    "02-amsterdam/key-won": {
+      "url": "../operation-override-media/game-try/films/02-amsterdam/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/02-amsterdam/key-won.mp4",
+      "source_md5": "8c77a998323841f9e8d4bd0863f65447"
+    },
+    "02-amsterdam/greeting": {
+      "url": "../operation-override-media/game-try/films/02-amsterdam/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "02-amsterdam/friend-loop": {
+      "url": "../operation-override-media/game-try/films/02-amsterdam/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "02-amsterdam/history-film": {
+      "url": "../operation-override-media/game-try/films/02-amsterdam/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/02-amsterdam/history-film.mp4",
+      "source_md5": "a596f70bee78ec45133722dd26f6e5c0"
+    },
+    "03-taiwan/arrival": {
+      "url": "../operation-override-media/game-try/films/03-taiwan/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/03-taiwan/arrival.mp4",
+      "source_md5": "2894be9dd752b7d3bed765faee69d554"
+    },
+    "03-taiwan/key-won": {
+      "url": "../operation-override-media/game-try/films/03-taiwan/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/03-taiwan/key-won.mp4",
+      "source_md5": "a1f0e4c95627092330c3efc7e9bd28e0"
+    },
+    "03-taiwan/greeting": {
+      "url": "../operation-override-media/game-try/films/03-taiwan/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "03-taiwan/friend-loop": {
+      "url": "../operation-override-media/game-try/films/03-taiwan/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "03-taiwan/history-film": {
+      "url": "../operation-override-media/game-try/films/03-taiwan/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/03-taiwan/history-film.mp4",
+      "source_md5": "1e3adb217edeb421a848ded2d65ff6bf"
+    },
+    "04-canada/arrival": {
+      "url": "../operation-override-media/game-try/films/04-canada/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/04-canada/arrival.mp4",
+      "source_md5": "d6b14559b4f859b529ce9344ea4821a1"
+    },
+    "04-canada/key-won": {
+      "url": "../operation-override-media/game-try/films/04-canada/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/04-canada/key-won.mp4",
+      "source_md5": "232d6cc57bf3b4b624fd1fefc0fcbd3a"
+    },
+    "04-canada/greeting": {
+      "url": "../operation-override-media/game-try/films/04-canada/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "04-canada/friend-loop": {
+      "url": "../operation-override-media/game-try/films/04-canada/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "04-canada/history-film": {
+      "url": "../operation-override-media/game-try/films/04-canada/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/04-canada/history-film.mp4",
+      "source_md5": "0b710d5a7fecca47c6a4d1cc0232a4f2"
+    },
+    "05-japan/arrival": {
+      "url": "../operation-override-media/game-try/films/05-japan/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/05-japan/arrival.mp4",
+      "source_md5": "e830c9c54a955bda960282e5a6549725"
+    },
+    "05-japan/key-won": {
+      "url": "../operation-override-media/game-try/films/05-japan/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/05-japan/key-won.mp4",
+      "source_md5": "909517444cf4e69559042a8690abc0c1"
+    },
+    "05-japan/greeting": {
+      "url": "../operation-override-media/game-try/films/05-japan/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "05-japan/friend-loop": {
+      "url": "../operation-override-media/game-try/films/05-japan/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "05-japan/history-film": {
+      "url": "../operation-override-media/game-try/films/05-japan/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/05-japan/history-film.mp4",
+      "source_md5": "40fbb0ef824631a870642c3bf518551c"
+    },
+    "06-haiti/arrival": {
+      "url": "../operation-override-media/game-try/films/06-haiti/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/06-haiti/arrival.mp4",
+      "source_md5": "ccda89952208d2a0c1e7a24f45ef15b7"
+    },
+    "06-haiti/key-won": {
+      "url": "../operation-override-media/game-try/films/06-haiti/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/06-haiti/key-won.mp4",
+      "source_md5": "7e90f3a80b8de051634d4a03b87f6ab5"
+    },
+    "06-haiti/greeting": {
+      "url": "../operation-override-media/game-try/films/06-haiti/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "06-haiti/friend-loop": {
+      "url": "../operation-override-media/game-try/films/06-haiti/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "06-haiti/history-film": {
+      "url": "../operation-override-media/game-try/films/06-haiti/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/06-haiti/history-film.mp4",
+      "source_md5": "1dccf62ae566e74041858f304b7141fe"
+    },
+    "07-india/arrival": {
+      "url": "../operation-override-media/game-try/films/07-india/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/07-india/arrival.mp4",
+      "source_md5": "50ac0f769f22b4f41286bdf638c9f479"
+    },
+    "07-india/key-won": {
+      "url": "../operation-override-media/game-try/films/07-india/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/07-india/key-won.mp4",
+      "source_md5": "14c7218789100470b006f8cbb4492c2a"
+    },
+    "07-india/greeting": {
+      "url": "../operation-override-media/game-try/films/07-india/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "07-india/friend-loop": {
+      "url": "../operation-override-media/game-try/films/07-india/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "07-india/history-film": {
+      "url": "../operation-override-media/game-try/films/07-india/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/07-india/history-film.mp4",
+      "source_md5": "0c93334ffd0f460fa7f30b49e1d72198"
+    },
+    "08-singapore/arrival": {
+      "url": "../operation-override-media/game-try/films/08-singapore/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/08-singapore/arrival.mp4",
+      "source_md5": "da929f12303f0c75a8ec0c0fa3ae9d44"
+    },
+    "08-singapore/key-won": {
+      "url": "../operation-override-media/game-try/films/08-singapore/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/08-singapore/key-won.mp4",
+      "source_md5": "406bb3e245c9d58e7a8f642df6d8b6fa"
+    },
+    "08-singapore/greeting": {
+      "url": "../operation-override-media/game-try/films/08-singapore/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "08-singapore/friend-loop": {
+      "url": "../operation-override-media/game-try/films/08-singapore/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "08-singapore/history-film": {
+      "url": "../operation-override-media/game-try/films/08-singapore/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/08-singapore/history-film.mp4",
+      "source_md5": "7ffa9a8fd061528b2bf5b73b024f9b5d"
+    },
+    "09-korea/arrival": {
+      "url": "../operation-override-media/game-try/films/09-korea/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/09-korea/arrival.mp4",
+      "source_md5": "6b04e2019ae976fa75a6e24d3334ece9"
+    },
+    "09-korea/key-won": {
+      "url": "../operation-override-media/game-try/films/09-korea/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/09-korea/key-won.mp4",
+      "source_md5": "865e019fe63cb0b9bd4314beabb2620e"
+    },
+    "09-korea/greeting": {
+      "url": "../operation-override-media/game-try/films/09-korea/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "09-korea/friend-loop": {
+      "url": "../operation-override-media/game-try/films/09-korea/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "09-korea/history-film": {
+      "url": "../operation-override-media/game-try/films/09-korea/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/09-korea/history-film.mp4",
+      "source_md5": "56a01d3723dd218401c794abe7549e48"
+    },
+    "10-athens/arrival": {
+      "url": "../operation-override-media/game-try/films/10-athens/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/10-athens/arrival.mp4",
+      "source_md5": "f859eb31199d26b980de22bfe94683b4"
+    },
+    "10-athens/key-won": {
+      "url": "../operation-override-media/game-try/films/10-athens/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/10-athens/key-won.mp4",
+      "source_md5": "54b83cacde8a59377f3c1ea20dfe6dfe"
+    },
+    "10-athens/greeting": {
+      "url": "../operation-override-media/game-try/films/10-athens/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "10-athens/friend-loop": {
+      "url": "../operation-override-media/game-try/films/10-athens/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "10-athens/history-film": {
+      "url": "../operation-override-media/game-try/films/10-athens/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/10-athens/history-film.mp4",
+      "source_md5": "648d8f9fd3ad6b940d6086d827dbfd0d"
+    },
+    "11-dubai/arrival": {
+      "url": "../operation-override-media/game-try/films/11-dubai/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/11-dubai/arrival.mp4",
+      "source_md5": "f851da27de4577e50c9ff827ab4da0f9"
+    },
+    "11-dubai/key-won": {
+      "url": "../operation-override-media/game-try/films/11-dubai/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/11-dubai/key-won.mp4",
+      "source_md5": "0bc60c5d7be9142f276ed08fb0f21e49"
+    },
+    "11-dubai/greeting": {
+      "url": "../operation-override-media/game-try/films/11-dubai/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "11-dubai/friend-loop": {
+      "url": "../operation-override-media/game-try/films/11-dubai/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "11-dubai/history-film": {
+      "url": "../operation-override-media/game-try/films/11-dubai/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/11-dubai/history-film.mp4",
+      "source_md5": "01f5a390d6c36491aa61db85a9880a9e"
+    },
+    "12-nigeria/arrival": {
+      "url": "../operation-override-media/game-try/films/12-nigeria/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/12-nigeria/arrival.mp4",
+      "source_md5": "63c01feee219654b71ddceaf0f038735"
+    },
+    "12-nigeria/key-won": {
+      "url": "../operation-override-media/game-try/films/12-nigeria/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/12-nigeria/key-won.mp4",
+      "source_md5": "d8ac80ac2027f4f0d8da5ed968d477d9"
+    },
+    "12-nigeria/greeting": {
+      "url": "../operation-override-media/game-try/films/12-nigeria/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "12-nigeria/friend-loop": {
+      "url": "../operation-override-media/game-try/films/12-nigeria/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "12-nigeria/history-film": {
+      "url": "../operation-override-media/game-try/films/12-nigeria/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/12-nigeria/history-film.mp4",
+      "source_md5": "19d3a5c32ca7ab4bf9ef190665dfd3e7"
+    },
+    "13-rio-de-janeiro/arrival": {
+      "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/13-rio-de-janeiro/arrival.mp4",
+      "source_md5": "6569eef25e1ef558df0571103c48b13c"
+    },
+    "13-rio-de-janeiro/key-won": {
+      "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/13-rio-de-janeiro/key-won.mp4",
+      "source_md5": "038c3f1e05a0a0b393f3f66ef3fd7680"
+    },
+    "13-rio-de-janeiro/greeting": {
+      "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "13-rio-de-janeiro/friend-loop": {
+      "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "13-rio-de-janeiro/history-film": {
+      "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/13-rio-de-janeiro/history-film.mp4",
+      "source_md5": "70979ff61f6b6ec95cfc67492e53ed30"
+    },
+    "14-denmark/arrival": {
+      "url": "../operation-override-media/game-try/films/14-denmark/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/14-denmark/arrival.mp4",
+      "source_md5": "4859630b806ca1c7b6c20b0ec15917f2"
+    },
+    "14-denmark/key-won": {
+      "url": "../operation-override-media/game-try/films/14-denmark/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/14-denmark/key-won.mp4",
+      "source_md5": "6430360df98c1b946dcaaa5d487d02ee"
+    },
+    "14-denmark/greeting": {
+      "url": "../operation-override-media/game-try/films/14-denmark/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "14-denmark/friend-loop": {
+      "url": "../operation-override-media/game-try/films/14-denmark/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "14-denmark/history-film": {
+      "url": "../operation-override-media/game-try/films/14-denmark/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/14-denmark/history-film.mp4",
+      "source_md5": "480d11b78b130f639d3f33f32ba3ec09"
+    },
+    "15-freeport/arrival": {
+      "url": "../operation-override-media/game-try/films/15-freeport/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/15-freeport/arrival.mp4",
+      "source_md5": "85e958ad0215e812f4600961e296756c"
+    },
+    "15-freeport/key-won": {
+      "url": "../operation-override-media/game-try/films/15-freeport/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/15-freeport/key-won.mp4",
+      "source_md5": "ee99b38a6dc754e94f619bb585e6cb38"
+    },
+    "15-freeport/greeting": {
+      "url": "../operation-override-media/game-try/films/15-freeport/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "15-freeport/friend-loop": {
+      "url": "../operation-override-media/game-try/films/15-freeport/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "15-freeport/history-film": {
+      "url": "../operation-override-media/game-try/films/15-freeport/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/15-freeport/history-film.mp4",
+      "source_md5": "4e81181a8a9bde149aa222ea9a116698"
+    },
+    "16-lake-titicaca/arrival": {
+      "url": "../operation-override-media/game-try/films/16-lake-titicaca/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/16-lake-titicaca/arrival.mp4",
+      "source_md5": "99a539ee66492b1584e9cb085d236fdb"
+    },
+    "16-lake-titicaca/key-won": {
+      "url": "../operation-override-media/game-try/films/16-lake-titicaca/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/16-lake-titicaca/key-won.mp4",
+      "source_md5": "3f41e86f5a950d0910ba5481f15db493"
+    },
+    "16-lake-titicaca/greeting": {
+      "url": "../operation-override-media/game-try/films/16-lake-titicaca/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "16-lake-titicaca/friend-loop": {
+      "url": "../operation-override-media/game-try/films/16-lake-titicaca/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "16-lake-titicaca/history-film": {
+      "url": "../operation-override-media/game-try/films/16-lake-titicaca/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/16-lake-titicaca/history-film.mp4",
+      "source_md5": "965b7a5709a34c4a5bb8dc251f4da9b9"
+    },
+    "17-iceland/arrival": {
+      "url": "../operation-override-media/game-try/films/17-iceland/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/17-iceland/arrival.mp4",
+      "source_md5": "86f662b93fbebad231ae1f69515f7dee"
+    },
+    "17-iceland/key-won": {
+      "url": "../operation-override-media/game-try/films/17-iceland/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/17-iceland/key-won.mp4",
+      "source_md5": "2820928f105eb442a52f0730979dba7a"
+    },
+    "17-iceland/greeting": {
+      "url": "../operation-override-media/game-try/films/17-iceland/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "17-iceland/friend-loop": {
+      "url": "../operation-override-media/game-try/films/17-iceland/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "17-iceland/history-film": {
+      "url": "../operation-override-media/game-try/films/17-iceland/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/17-iceland/history-film.mp4",
+      "source_md5": "a9923ef10b7bf8d65398211210bb5cde"
+    },
+    "18-shanghai/arrival": {
+      "url": "../operation-override-media/game-try/films/18-shanghai/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/18-shanghai/arrival.mp4",
+      "source_md5": "5f7158dbc06e7421db607db5f4fcfbb1"
+    },
+    "18-shanghai/key-won": {
+      "url": "../operation-override-media/game-try/films/18-shanghai/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/18-shanghai/key-won.mp4",
+      "source_md5": "034c39e9520483e6bf99f1e89d124824"
+    },
+    "18-shanghai/greeting": {
+      "url": "../operation-override-media/game-try/films/18-shanghai/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "18-shanghai/friend-loop": {
+      "url": "../operation-override-media/game-try/films/18-shanghai/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "18-shanghai/history-film": {
+      "url": "../operation-override-media/game-try/films/18-shanghai/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/18-shanghai/history-film.mp4",
+      "source_md5": "d7c259f786117b41523006db96bb8842"
+    },
+    "19-chile/arrival": {
+      "url": "../operation-override-media/game-try/films/19-chile/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/19-chile/arrival.mp4",
+      "source_md5": "0991d4eece765c24df49c0efccf5b0b4"
+    },
+    "19-chile/key-won": {
+      "url": "../operation-override-media/game-try/films/19-chile/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/19-chile/key-won.mp4",
+      "source_md5": "fdec26c8d51ae6b63c6d403ef4da1f22"
+    },
+    "19-chile/greeting": {
+      "url": "../operation-override-media/game-try/films/19-chile/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "19-chile/friend-loop": {
+      "url": "../operation-override-media/game-try/films/19-chile/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "19-chile/history-film": {
+      "url": "../operation-override-media/game-try/films/19-chile/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/19-chile/history-film.mp4",
+      "source_md5": "7321c8f03d7709b218f58d5845bd7d57"
+    },
+    "20-oslo/arrival": {
+      "url": "../operation-override-media/game-try/films/20-oslo/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/20-oslo/arrival.mp4",
+      "source_md5": "487c5be01480c4042380e8d9d6bf2e32"
+    },
+    "20-oslo/key-won": {
+      "url": "../operation-override-media/game-try/films/20-oslo/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/20-oslo/key-won.mp4",
+      "source_md5": "b4ec02652749036094ba37e43df6ff7e"
+    },
+    "20-oslo/greeting": {
+      "url": "../operation-override-media/game-try/films/20-oslo/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "20-oslo/friend-loop": {
+      "url": "../operation-override-media/game-try/films/20-oslo/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "20-oslo/history-film": {
+      "url": "../operation-override-media/game-try/films/20-oslo/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/20-oslo/history-film.mp4",
+      "source_md5": "a7f4d5e12bba0d46117e0a306fe1640a"
+    },
+    "21-rome/arrival": {
+      "url": "../operation-override-media/game-try/films/21-rome/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/21-rome/arrival.mp4",
+      "source_md5": "f3aa5e0a2d75d463190107729f8cee35"
+    },
+    "21-rome/key-won": {
+      "url": "../operation-override-media/game-try/films/21-rome/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/21-rome/key-won.mp4",
+      "source_md5": "77becaf431aeb19120ab7f4aabfafc5c"
+    },
+    "21-rome/greeting": {
+      "url": "../operation-override-media/game-try/films/21-rome/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "21-rome/friend-loop": {
+      "url": "../operation-override-media/game-try/films/21-rome/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "21-rome/history-film": {
+      "url": "../operation-override-media/game-try/films/21-rome/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/21-rome/history-film.mp4",
+      "source_md5": "4a66a9ebff62a5b584f41587385b50fa"
+    },
+    "22-lisbon/arrival": {
+      "url": "../operation-override-media/game-try/films/22-lisbon/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/22-lisbon/arrival.mp4",
+      "source_md5": "237195fa99d83690a9fb55626226df69"
+    },
+    "22-lisbon/key-won": {
+      "url": "../operation-override-media/game-try/films/22-lisbon/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/22-lisbon/key-won.mp4",
+      "source_md5": "d3f926991abcfdf43d173a31c7329a2b"
+    },
+    "22-lisbon/greeting": {
+      "url": "../operation-override-media/game-try/films/22-lisbon/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "22-lisbon/friend-loop": {
+      "url": "../operation-override-media/game-try/films/22-lisbon/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "22-lisbon/history-film": {
+      "url": "../operation-override-media/game-try/films/22-lisbon/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/22-lisbon/history-film.mp4",
+      "source_md5": "c01223270247c2a5c3f07e840aa8b8f4"
+    },
+    "23-prague/arrival": {
+      "url": "../operation-override-media/game-try/films/23-prague/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/23-prague/arrival.mp4",
+      "source_md5": "3ad8b462724e8c3afe638db1a28928fe"
+    },
+    "23-prague/key-won": {
+      "url": "../operation-override-media/game-try/films/23-prague/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/23-prague/key-won.mp4",
+      "source_md5": "4735143afa7b60443b0434b19523dc26"
+    },
+    "23-prague/greeting": {
+      "url": "../operation-override-media/game-try/films/23-prague/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "23-prague/friend-loop": {
+      "url": "../operation-override-media/game-try/films/23-prague/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "23-prague/history-film": {
+      "url": "../operation-override-media/game-try/films/23-prague/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/23-prague/history-film.mp4",
+      "source_md5": "611a255d5056e7cb2521e4c687d9d4bd"
+    },
+    "24-hungary/arrival": {
+      "url": "../operation-override-media/game-try/films/24-hungary/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/24-hungary/arrival.mp4",
+      "source_md5": "35d51eda7106455bdca499490fe2e72b"
+    },
+    "24-hungary/key-won": {
+      "url": "../operation-override-media/game-try/films/24-hungary/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/24-hungary/key-won.mp4",
+      "source_md5": "56bfdf08ac8676db092b69e45aef8252"
+    },
+    "24-hungary/greeting": {
+      "url": "../operation-override-media/game-try/films/24-hungary/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "24-hungary/friend-loop": {
+      "url": "../operation-override-media/game-try/films/24-hungary/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "24-hungary/history-film": {
+      "url": "../operation-override-media/game-try/films/24-hungary/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/24-hungary/history-film.mp4",
+      "source_md5": "1edc4f6fd9ddecc0b7d0261cb88265b9"
+    },
+    "25-ghana/arrival": {
+      "url": "../operation-override-media/game-try/films/25-ghana/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/25-ghana/arrival.mp4",
+      "source_md5": "d1d8b99d7cde8b47f3338a3348ef67be"
+    },
+    "25-ghana/key-won": {
+      "url": "../operation-override-media/game-try/films/25-ghana/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/25-ghana/key-won.mp4",
+      "source_md5": "be48974d0917ae051fed0f419daddb4e"
+    },
+    "25-ghana/greeting": {
+      "url": "../operation-override-media/game-try/films/25-ghana/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "25-ghana/friend-loop": {
+      "url": "../operation-override-media/game-try/films/25-ghana/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "25-ghana/history-film": {
+      "url": "../operation-override-media/game-try/films/25-ghana/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/25-ghana/history-film.mp4",
+      "source_md5": "14c9260332b021cf9a6b32f7b4cce222"
+    },
+    "26-cuba/arrival": {
+      "url": "../operation-override-media/game-try/films/26-cuba/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/26-cuba/arrival.mp4",
+      "source_md5": "3dcef38dbbf32699e38e6fa8759e6cd8"
+    },
+    "26-cuba/key-won": {
+      "url": "../operation-override-media/game-try/films/26-cuba/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/26-cuba/key-won.mp4",
+      "source_md5": "e5fbcb3e4c12d124d2c241d4b39e9b06"
+    },
+    "26-cuba/greeting": {
+      "url": "../operation-override-media/game-try/films/26-cuba/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "26-cuba/friend-loop": {
+      "url": "../operation-override-media/game-try/films/26-cuba/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "26-cuba/history-film": {
+      "url": "../operation-override-media/game-try/films/26-cuba/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/26-cuba/history-film.mp4",
+      "source_md5": "d37fb3e7194d51d6a462985ad89ed163"
+    },
+    "27-mexico/arrival": {
+      "url": "../operation-override-media/game-try/films/27-mexico/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/27-mexico/arrival.mp4",
+      "source_md5": "39d1633b418c550fe22fb96540c2a80b"
+    },
+    "27-mexico/key-won": {
+      "url": "../operation-override-media/game-try/films/27-mexico/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/27-mexico/key-won.mp4",
+      "source_md5": "d98a03b3597d12256e4a55e376f642f6"
+    },
+    "27-mexico/greeting": {
+      "url": "../operation-override-media/game-try/films/27-mexico/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "27-mexico/friend-loop": {
+      "url": "../operation-override-media/game-try/films/27-mexico/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "27-mexico/history-film": {
+      "url": "../operation-override-media/game-try/films/27-mexico/history-film.mp4",
+      "accepted": true,
+      "old": false,
+      "source": "places-from-drive/27-mexico/history-film.mp4",
+      "source_md5": "6ee7997dad6c37f9db6e6eea41aa9af3"
+    },
+    "28-berlin/arrival": {
+      "url": "../operation-override-media/game-try/films/28-berlin/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/28-berlin/arrival.mp4",
+      "source_md5": "d9fc9f01a637db42bf09a1cd4f5f95c2"
+    },
+    "28-berlin/key-won": {
+      "url": "../operation-override-media/game-try/films/28-berlin/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/28-berlin/key-won.mp4",
+      "source_md5": "16d1a574cd30e44c240b81be0c7a1c0a"
+    },
+    "28-berlin/greeting": {
+      "url": "../operation-override-media/game-try/films/28-berlin/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "28-berlin/friend-loop": {
+      "url": "../operation-override-media/game-try/films/28-berlin/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "28-berlin/history-film": {
+      "url": "../operation-override-media/game-try/films/28-berlin/history-film.mp4",
+      "accepted": true,
+      "old": false,
+      "source": "places-from-drive/28-berlin/history-film.mp4",
+      "source_md5": "38636a9a04bbb9282f9cf4033566d1df"
+    },
+    "29-wellington/arrival": {
+      "url": "../operation-override-media/game-try/films/29-wellington/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/29-wellington/arrival.mp4",
+      "source_md5": "9e0cbadf5f90d84eace6ac6e778cc116"
+    },
+    "29-wellington/key-won": {
+      "url": "../operation-override-media/game-try/films/29-wellington/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/29-wellington/key-won.mp4",
+      "source_md5": "8f19a4588e4547d4a8eeee656c514ced"
+    },
+    "29-wellington/greeting": {
+      "url": "../operation-override-media/game-try/films/29-wellington/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "29-wellington/friend-loop": {
+      "url": "../operation-override-media/game-try/films/29-wellington/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "29-wellington/history-film": {
+      "url": "../operation-override-media/game-try/films/29-wellington/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/29-wellington/history-film.mp4",
+      "source_md5": "09a27dfff28d8b18b26e8b3f0c7df1ac"
+    },
+    "30-whitby/arrival": {
+      "url": "../operation-override-media/game-try/films/30-whitby/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/30-whitby/arrival.mp4",
+      "source_md5": "7253e2394e34389a51f59ff8ed6fc4e2"
+    },
+    "30-whitby/key-won": {
+      "url": "../operation-override-media/game-try/films/30-whitby/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/30-whitby/key-won.mp4",
+      "source_md5": "27ae395b6651832256605960e28f1c80"
+    },
+    "30-whitby/greeting": {
+      "url": "../operation-override-media/game-try/films/30-whitby/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "30-whitby/friend-loop": {
+      "url": "../operation-override-media/game-try/films/30-whitby/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "30-whitby/history-film": {
+      "url": "../operation-override-media/game-try/films/30-whitby/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/30-whitby/history-film.mp4",
+      "source_md5": "3910a498e2bc3b20cac4a66d2866c6ef"
+    },
+    "31-vietnam/arrival": {
+      "url": "../operation-override-media/game-try/films/31-vietnam/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/31-vietnam/arrival.mp4",
+      "source_md5": "c7eecb5652ccaeb947144d6ed64e2e2c"
+    },
+    "31-vietnam/key-won": {
+      "url": "../operation-override-media/game-try/films/31-vietnam/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/31-vietnam/key-won.mp4",
+      "source_md5": "20849a09eadb302b948c914ec1d38fcc"
+    },
+    "31-vietnam/greeting": {
+      "url": "../operation-override-media/game-try/films/31-vietnam/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "31-vietnam/friend-loop": {
+      "url": "../operation-override-media/game-try/films/31-vietnam/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "31-vietnam/history-film": {
+      "url": "../operation-override-media/game-try/films/31-vietnam/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/31-vietnam/history-film.mp4",
+      "source_md5": "2070eb84fd2e1f0f1acffb9cefbca3c0"
+    },
+    "32-queensland/arrival": {
+      "url": "../operation-override-media/game-try/films/32-queensland/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/32-queensland/arrival.mp4",
+      "source_md5": "74e82e2e8417ac2dd98e9576bb91a146"
+    },
+    "32-queensland/key-won": {
+      "url": "../operation-override-media/game-try/films/32-queensland/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/32-queensland/key-won.mp4",
+      "source_md5": "f3f7508394b10f4114d711b18b26a76c"
+    },
+    "32-queensland/greeting": {
+      "url": "../operation-override-media/game-try/films/32-queensland/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "32-queensland/friend-loop": {
+      "url": "../operation-override-media/game-try/films/32-queensland/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "32-queensland/history-film": {
+      "url": "../operation-override-media/game-try/films/32-queensland/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/32-queensland/history-film.mp4",
+      "source_md5": "c374c1afa19a8d7b6669075d9a7a7c58"
+    },
+    "33-yemen/arrival": {
+      "url": "../operation-override-media/game-try/films/33-yemen/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/33-yemen/arrival.mp4",
+      "source_md5": "0c3a68177367179d68231c952a4ff8a8"
+    },
+    "33-yemen/key-won": {
+      "url": "../operation-override-media/game-try/films/33-yemen/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/33-yemen/key-won.mp4",
+      "source_md5": "568b2aaaac932a3d28fb37f7e6e7cf51"
+    },
+    "33-yemen/greeting": {
+      "url": "../operation-override-media/game-try/films/33-yemen/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "33-yemen/friend-loop": {
+      "url": "../operation-override-media/game-try/films/33-yemen/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "33-yemen/history-film": {
+      "url": "../operation-override-media/game-try/films/33-yemen/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/33-yemen/history-film.mp4",
+      "source_md5": "abb9aa367d3d93c3cd2d32341dab5009"
+    },
+    "34-zurich/arrival": {
+      "url": "../operation-override-media/game-try/films/34-zurich/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/34-zurich/arrival.mp4",
+      "source_md5": "74c0989bc4057a8d556ee5f9262b3bce"
+    },
+    "34-zurich/key-won": {
+      "url": "../operation-override-media/game-try/films/34-zurich/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/34-zurich/key-won.mp4",
+      "source_md5": "b1c57ddc3f2ef6a6fea661e01b6966fe"
+    },
+    "34-zurich/greeting": {
+      "url": "../operation-override-media/game-try/films/34-zurich/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "34-zurich/friend-loop": {
+      "url": "../operation-override-media/game-try/films/34-zurich/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "34-zurich/history-film": {
+      "url": "../operation-override-media/game-try/films/34-zurich/history-film.mp4",
+      "accepted": true,
+      "old": false,
+      "source": "places-from-drive/34-zurich/history-film.mp4",
+      "source_md5": "54141afa346098a24ec90d7b0422abf1"
+    },
+    "35-cook-islands/arrival": {
+      "url": "../operation-override-media/game-try/films/35-cook-islands/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/35-cook-islands/arrival.mp4",
+      "source_md5": "588b24ec49f78cd9be75325f06713682"
+    },
+    "35-cook-islands/key-won": {
+      "url": "../operation-override-media/game-try/films/35-cook-islands/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/35-cook-islands/key-won.mp4",
+      "source_md5": "a515415b715c35bc7bee5dc4f79fc564"
+    },
+    "35-cook-islands/greeting": {
+      "url": "../operation-override-media/game-try/films/35-cook-islands/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "35-cook-islands/friend-loop": {
+      "url": "../operation-override-media/game-try/films/35-cook-islands/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "35-cook-islands/history-film": {
+      "url": "../operation-override-media/game-try/films/35-cook-islands/history-film.mp4",
+      "accepted": true,
+      "old": false,
+      "source": "places-from-drive/35-cook-islands/history-film.mp4",
+      "source_md5": "a94354daf5dbca69068c729ede685a59"
+    },
+    "36-waterloo/arrival": {
+      "url": "../operation-override-media/game-try/films/36-waterloo/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/36-waterloo/arrival.mp4",
+      "source_md5": "c4e1f86cccea1ee26b846e870cd69bad"
+    },
+    "36-waterloo/key-won": {
+      "url": "../operation-override-media/game-try/films/36-waterloo/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/36-waterloo/key-won.mp4",
+      "source_md5": "8bd0af64e1c532e757fbed5ff50921f7"
+    },
+    "36-waterloo/greeting": {
+      "url": "../operation-override-media/game-try/films/36-waterloo/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "36-waterloo/friend-loop": {
+      "url": "../operation-override-media/game-try/films/36-waterloo/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "36-waterloo/history-film": {
+      "url": "../operation-override-media/game-try/films/36-waterloo/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/36-waterloo/history-film.mp4",
+      "source_md5": "f4eb3bbb9b47954760d0e2dee2d07be8"
+    },
+    "37-mawlamyine/arrival": {
+      "url": "../operation-override-media/game-try/films/37-mawlamyine/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/37-mawlamyine/arrival.mp4",
+      "source_md5": "7c33a40c79ceda947bb3a8a4bd925913"
+    },
+    "37-mawlamyine/key-won": {
+      "url": "../operation-override-media/game-try/films/37-mawlamyine/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/37-mawlamyine/key-won.mp4",
+      "source_md5": "b9b299da489715010a3bac542130722b"
+    },
+    "37-mawlamyine/greeting": {
+      "url": "../operation-override-media/game-try/films/37-mawlamyine/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "37-mawlamyine/friend-loop": {
+      "url": "../operation-override-media/game-try/films/37-mawlamyine/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "37-mawlamyine/history-film": {
+      "url": "../operation-override-media/game-try/films/37-mawlamyine/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/37-mawlamyine/history-film.mp4",
+      "source_md5": "708f6026498161ef5448e45d03af5861"
+    },
+    "38-south-africa/arrival": {
+      "url": "../operation-override-media/game-try/films/38-south-africa/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/38-south-africa/arrival.mp4",
+      "source_md5": "21a755767290d428df0b373cbfbbd80f"
+    },
+    "38-south-africa/key-won": {
+      "url": "../operation-override-media/game-try/films/38-south-africa/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/38-south-africa/key-won.mp4",
+      "source_md5": "d2d987532349c19f681106a7174a7d5d"
+    },
+    "38-south-africa/greeting": {
+      "url": "../operation-override-media/game-try/films/38-south-africa/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "38-south-africa/friend-loop": {
+      "url": "../operation-override-media/game-try/films/38-south-africa/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "38-south-africa/history-film": {
+      "url": "../operation-override-media/game-try/films/38-south-africa/history-film.mp4",
+      "accepted": true,
+      "old": false,
+      "source": "places-from-drive/38-south-africa/history-film.mp4",
+      "source_md5": "ed439c74c5a83a551912d3b04eef5620"
+    },
+    "39-bangkok/arrival": {
+      "url": "../operation-override-media/game-try/films/39-bangkok/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/39-bangkok/arrival.mp4",
+      "source_md5": "884b8b8c9e78f4b9ded9743303131fca"
+    },
+    "39-bangkok/key-won": {
+      "url": "../operation-override-media/game-try/films/39-bangkok/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/39-bangkok/key-won.mp4",
+      "source_md5": "c46908e6a49bc97af32336531428cd99"
+    },
+    "39-bangkok/greeting": {
+      "url": "../operation-override-media/game-try/films/39-bangkok/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "39-bangkok/friend-loop": {
+      "url": "../operation-override-media/game-try/films/39-bangkok/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "39-bangkok/history-film": {
+      "url": "../operation-override-media/game-try/films/39-bangkok/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/39-bangkok/history-film.mp4",
+      "source_md5": "b64934cc15bcd173c94d4a9537a1e489"
+    },
+    "40-phoenix/arrival": {
+      "url": "../operation-override-media/game-try/films/40-phoenix/arrival.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/40-phoenix/arrival.mp4",
+      "source_md5": "eb9d54f1e3c2a644ab80b947f7a36c7a"
+    },
+    "40-phoenix/key-won": {
+      "url": "../operation-override-media/game-try/films/40-phoenix/key-won.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/40-phoenix/key-won.mp4",
+      "source_md5": "56c09c4622cb2798319b5abe1c8bd28d"
+    },
+    "40-phoenix/greeting": {
+      "url": "../operation-override-media/game-try/films/40-phoenix/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "40-phoenix/friend-loop": {
+      "url": "../operation-override-media/game-try/films/40-phoenix/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "40-phoenix/history-film": {
+      "url": "../operation-override-media/game-try/films/40-phoenix/history-film.mp4",
+      "accepted": false,
+      "old": false,
+      "source": "places-from-drive/40-phoenix/history-film.mp4",
+      "source_md5": "94d797ffaeca06bc40fa224388d7da0e"
+    },
+    "ending/ending": {
+      "url": "../operation-override-media/game-try/ending/ending-film.mp4",
+      "accepted": false,
+      "old": false,
+      "unchecked": true,
+      "source": "oo-art/shared/ending/ending-film.mp4",
+      "source_md5": "543b63f53d9c644c6204f4148afefef0"
+    }
+  },
+  "stills": {
+    "opening/opening": "../operation-override/assets/opening/opening-film.webp",
+    "01-france/arrival": "../operation-override-media/game-try/stills/01-france/arrival-start.webp",
+    "01-france/key-won": "../operation-override-media/game-try/stills/01-france/key-won-start.webp",
+    "01-france/greeting": "../operation-override/assets/01-france/greeting.webp",
+    "01-france/friend-loop": "../operation-override/assets/01-france/friend.webp",
+    "01-france/history-film": [
+      "../operation-override/assets/01-france/history-1.webp",
+      "../operation-override/assets/01-france/history-2.webp",
+      "../operation-override/assets/01-france/history-3.webp",
+      "../operation-override/assets/01-france/history-4.webp"
+    ],
+    "02-amsterdam/arrival": "../operation-override-media/game-try/stills/02-amsterdam/arrival-start.webp",
+    "02-amsterdam/key-won": "../operation-override-media/game-try/stills/02-amsterdam/key-won-start.webp",
+    "02-amsterdam/greeting": "../operation-override/assets/02-amsterdam/greeting.webp",
+    "02-amsterdam/friend-loop": "../operation-override/assets/02-amsterdam/friend.webp",
+    "02-amsterdam/history-film": [
+      "../operation-override/assets/02-amsterdam/history-1.webp",
+      "../operation-override/assets/02-amsterdam/history-2.webp",
+      "../operation-override/assets/02-amsterdam/history-3.webp",
+      "../operation-override/assets/02-amsterdam/history-4.webp"
+    ],
+    "03-taiwan/arrival": "../operation-override-media/game-try/stills/03-taiwan/arrival-start.webp",
+    "03-taiwan/key-won": "../operation-override-media/game-try/stills/03-taiwan/key-won-start.webp",
+    "03-taiwan/greeting": "../operation-override/assets/03-taiwan/greeting.webp",
+    "03-taiwan/friend-loop": "../operation-override/assets/03-taiwan/friend.webp",
+    "03-taiwan/history-film": [
+      "../operation-override/assets/03-taiwan/history-1.webp",
+      "../operation-override/assets/03-taiwan/history-2.webp",
+      "../operation-override/assets/03-taiwan/history-3.webp",
+      "../operation-override/assets/03-taiwan/history-4.webp"
+    ],
+    "04-canada/arrival": "../operation-override-media/game-try/stills/04-canada/arrival-start.webp",
+    "04-canada/key-won": "../operation-override-media/game-try/stills/04-canada/key-won-start.webp",
+    "04-canada/greeting": "../operation-override/assets/04-canada/greeting.webp",
+    "04-canada/friend-loop": "../operation-override/assets/04-canada/friend.webp",
+    "04-canada/history-film": [
+      "../operation-override/assets/04-canada/history-1.webp",
+      "../operation-override/assets/04-canada/history-2.webp",
+      "../operation-override/assets/04-canada/history-3.webp",
+      "../operation-override/assets/04-canada/history-4.webp"
+    ],
+    "05-japan/arrival": "../operation-override-media/game-try/stills/05-japan/arrival-start.webp",
+    "05-japan/key-won": "../operation-override-media/game-try/stills/05-japan/key-won-start.webp",
+    "05-japan/greeting": "../operation-override/assets/05-japan/greeting.webp",
+    "05-japan/friend-loop": "../operation-override/assets/05-japan/friend.webp",
+    "05-japan/history-film": [
+      "../operation-override/assets/05-japan/history-1.webp",
+      "../operation-override/assets/05-japan/history-2.webp",
+      "../operation-override/assets/05-japan/history-3.webp",
+      "../operation-override/assets/05-japan/history-4.webp"
+    ],
+    "06-haiti/arrival": "../operation-override-media/game-try/stills/06-haiti/arrival-start.webp",
+    "06-haiti/key-won": "../operation-override-media/game-try/stills/06-haiti/key-won-start.webp",
+    "06-haiti/greeting": "../operation-override/assets/06-haiti/greeting.webp",
+    "06-haiti/friend-loop": "../operation-override/assets/06-haiti/friend.webp",
+    "06-haiti/history-film": [
+      "../operation-override/assets/06-haiti/history-1.webp",
+      "../operation-override/assets/06-haiti/history-2.webp",
+      "../operation-override/assets/06-haiti/history-3.webp",
+      "../operation-override/assets/06-haiti/history-4.webp"
+    ],
+    "07-india/arrival": "../operation-override-media/game-try/stills/07-india/arrival-start.webp",
+    "07-india/key-won": "../operation-override-media/game-try/stills/07-india/key-won-start.webp",
+    "07-india/greeting": "../operation-override/assets/07-india/greeting.webp",
+    "07-india/friend-loop": "../operation-override/assets/07-india/friend.webp",
+    "07-india/history-film": [
+      "../operation-override/assets/07-india/history-1.webp",
+      "../operation-override/assets/07-india/history-2.webp",
+      "../operation-override/assets/07-india/history-3.webp",
+      "../operation-override/assets/07-india/history-4.webp"
+    ],
+    "08-singapore/arrival": "../operation-override-media/game-try/stills/08-singapore/arrival-start.webp",
+    "08-singapore/key-won": "../operation-override-media/game-try/stills/08-singapore/key-won-start.webp",
+    "08-singapore/greeting": "../operation-override/assets/08-singapore/greeting.webp",
+    "08-singapore/friend-loop": "../operation-override/assets/08-singapore/friend.webp",
+    "08-singapore/history-film": [
+      "../operation-override/assets/08-singapore/history-1.webp",
+      "../operation-override/assets/08-singapore/history-2.webp",
+      "../operation-override/assets/08-singapore/history-3.webp",
+      "../operation-override/assets/08-singapore/history-4.webp"
+    ],
+    "09-korea/arrival": "../operation-override-media/game-try/stills/09-korea/arrival-start.webp",
+    "09-korea/key-won": "../operation-override-media/game-try/stills/09-korea/key-won-start.webp",
+    "09-korea/greeting": "../operation-override/assets/09-korea/greeting.webp",
+    "09-korea/friend-loop": "../operation-override/assets/09-korea/friend.webp",
+    "09-korea/history-film": [
+      "../operation-override/assets/09-korea/history-1.webp",
+      "../operation-override/assets/09-korea/history-2.webp",
+      "../operation-override/assets/09-korea/history-3.webp",
+      "../operation-override/assets/09-korea/history-4.webp"
+    ],
+    "10-athens/arrival": "../operation-override-media/game-try/stills/10-athens/arrival-start.webp",
+    "10-athens/key-won": "../operation-override-media/game-try/stills/10-athens/key-won-start.webp",
+    "10-athens/greeting": "../operation-override/assets/10-athens/greeting.webp",
+    "10-athens/friend-loop": "../operation-override/assets/10-athens/friend.webp",
+    "10-athens/history-film": [
+      "../operation-override/assets/10-athens/history-1.webp",
+      "../operation-override/assets/10-athens/history-2.webp",
+      "../operation-override/assets/10-athens/history-3.webp",
+      "../operation-override/assets/10-athens/history-4.webp"
+    ],
+    "11-dubai/arrival": "../operation-override-media/game-try/stills/11-dubai/arrival-start.webp",
+    "11-dubai/key-won": "../operation-override-media/game-try/stills/11-dubai/key-won-start.webp",
+    "11-dubai/greeting": "../operation-override/assets/11-dubai/greeting.webp",
+    "11-dubai/friend-loop": "../operation-override/assets/11-dubai/friend.webp",
+    "11-dubai/history-film": [
+      "../operation-override/assets/11-dubai/history-1.webp",
+      "../operation-override/assets/11-dubai/history-2.webp",
+      "../operation-override/assets/11-dubai/history-3.webp",
+      "../operation-override/assets/11-dubai/history-4.webp"
+    ],
+    "12-nigeria/arrival": "../operation-override-media/game-try/stills/12-nigeria/arrival-start.webp",
+    "12-nigeria/key-won": "../operation-override-media/game-try/stills/12-nigeria/key-won-start.webp",
+    "12-nigeria/greeting": "../operation-override/assets/12-nigeria/greeting.webp",
+    "12-nigeria/friend-loop": "../operation-override/assets/12-nigeria/friend.webp",
+    "12-nigeria/history-film": [
+      "../operation-override/assets/12-nigeria/history-1.webp",
+      "../operation-override/assets/12-nigeria/history-2.webp",
+      "../operation-override/assets/12-nigeria/history-3.webp",
+      "../operation-override/assets/12-nigeria/history-4.webp"
+    ],
+    "13-rio-de-janeiro/arrival": "../operation-override-media/game-try/stills/13-rio-de-janeiro/arrival-start.webp",
+    "13-rio-de-janeiro/key-won": "../operation-override-media/game-try/stills/13-rio-de-janeiro/key-won-start.webp",
+    "13-rio-de-janeiro/greeting": "../operation-override/assets/13-rio-de-janeiro/greeting.webp",
+    "13-rio-de-janeiro/friend-loop": "../operation-override/assets/13-rio-de-janeiro/friend.webp",
+    "13-rio-de-janeiro/history-film": [
+      "../operation-override/assets/13-rio-de-janeiro/history-1.webp",
+      "../operation-override/assets/13-rio-de-janeiro/history-2.webp",
+      "../operation-override/assets/13-rio-de-janeiro/history-3.webp",
+      "../operation-override/assets/13-rio-de-janeiro/history-4.webp"
+    ],
+    "14-denmark/arrival": "../operation-override-media/game-try/stills/14-denmark/arrival-start.webp",
+    "14-denmark/key-won": "../operation-override-media/game-try/stills/14-denmark/key-won-start.webp",
+    "14-denmark/greeting": "../operation-override/assets/14-denmark/greeting.webp",
+    "14-denmark/friend-loop": "../operation-override/assets/14-denmark/friend.webp",
+    "14-denmark/history-film": [
+      "../operation-override/assets/14-denmark/history-1.webp",
+      "../operation-override/assets/14-denmark/history-2.webp",
+      "../operation-override/assets/14-denmark/history-3.webp",
+      "../operation-override/assets/14-denmark/history-4.webp"
+    ],
+    "15-freeport/arrival": "../operation-override-media/game-try/stills/15-freeport/arrival-start.webp",
+    "15-freeport/key-won": "../operation-override-media/game-try/stills/15-freeport/key-won-start.webp",
+    "15-freeport/greeting": "../operation-override/assets/15-freeport/greeting.webp",
+    "15-freeport/friend-loop": "../operation-override/assets/15-freeport/friend.webp",
+    "15-freeport/history-film": [
+      "../operation-override/assets/15-freeport/history-1.webp",
+      "../operation-override/assets/15-freeport/history-2.webp",
+      "art-fixes/15-freeport-history-3.webp",
+      "../operation-override/assets/15-freeport/history-4.webp"
+    ],
+    "16-lake-titicaca/arrival": "../operation-override-media/game-try/stills/16-lake-titicaca/arrival-start.webp",
+    "16-lake-titicaca/key-won": "../operation-override-media/game-try/stills/16-lake-titicaca/key-won-start.webp",
+    "16-lake-titicaca/greeting": "../operation-override/assets/16-lake-titicaca/greeting.webp",
+    "16-lake-titicaca/friend-loop": "../operation-override/assets/16-lake-titicaca/friend.webp",
+    "16-lake-titicaca/history-film": [
+      "../operation-override/assets/16-lake-titicaca/history-1.webp",
+      "../operation-override/assets/16-lake-titicaca/history-2.webp",
+      "../operation-override/assets/16-lake-titicaca/history-3.webp",
+      "../operation-override/assets/16-lake-titicaca/history-4.webp"
+    ],
+    "17-iceland/arrival": "../operation-override-media/game-try/stills/17-iceland/arrival-start.webp",
+    "17-iceland/key-won": "../operation-override-media/game-try/stills/17-iceland/key-won-start.webp",
+    "17-iceland/greeting": "../operation-override/assets/17-iceland/greeting.webp",
+    "17-iceland/friend-loop": "../operation-override/assets/17-iceland/friend.webp",
+    "17-iceland/history-film": [
+      "../operation-override/assets/17-iceland/history-1.webp",
+      "../operation-override/assets/17-iceland/history-2.webp",
+      "../operation-override/assets/17-iceland/history-3.webp",
+      "../operation-override/assets/17-iceland/history-4.webp"
+    ],
+    "18-shanghai/arrival": "../operation-override-media/game-try/stills/18-shanghai/arrival-start.webp",
+    "18-shanghai/key-won": "../operation-override-media/game-try/stills/18-shanghai/key-won-start.webp",
+    "18-shanghai/greeting": "../operation-override/assets/18-shanghai/greeting.webp",
+    "18-shanghai/friend-loop": "../operation-override/assets/18-shanghai/friend.webp",
+    "18-shanghai/history-film": [
+      "../operation-override/assets/18-shanghai/history-1.webp",
+      "../operation-override/assets/18-shanghai/history-2.webp",
+      "../operation-override/assets/18-shanghai/history-3.webp",
+      "../operation-override/assets/18-shanghai/history-4.webp"
+    ],
+    "19-chile/arrival": "../operation-override-media/game-try/stills/19-chile/arrival-start.webp",
+    "19-chile/key-won": "../operation-override-media/game-try/stills/19-chile/key-won-start.webp",
+    "19-chile/greeting": "../operation-override/assets/19-chile/greeting.webp",
+    "19-chile/friend-loop": "../operation-override/assets/19-chile/friend.webp",
+    "19-chile/history-film": [
+      "../operation-override/assets/19-chile/history-1.webp",
+      "../operation-override/assets/19-chile/history-2.webp",
+      "../operation-override/assets/19-chile/history-3.webp",
+      "../operation-override/assets/19-chile/history-4.webp"
+    ],
+    "20-oslo/arrival": "../operation-override-media/game-try/stills/20-oslo/arrival-start.webp",
+    "20-oslo/key-won": "../operation-override-media/game-try/stills/20-oslo/key-won-start.webp",
+    "20-oslo/greeting": "../operation-override/assets/20-oslo/greeting.webp",
+    "20-oslo/friend-loop": "../operation-override/assets/20-oslo/friend.webp",
+    "20-oslo/history-film": [
+      "../operation-override/assets/20-oslo/history-1.webp",
+      "../operation-override/assets/20-oslo/history-2.webp",
+      "../operation-override/assets/20-oslo/history-3.webp",
+      "../operation-override/assets/20-oslo/history-4.webp"
+    ],
+    "21-rome/arrival": "../operation-override-media/game-try/stills/21-rome/arrival-start.webp",
+    "21-rome/key-won": "../operation-override-media/game-try/stills/21-rome/key-won-start.webp",
+    "21-rome/greeting": "../operation-override/assets/21-rome/greeting.webp",
+    "21-rome/friend-loop": "../operation-override/assets/21-rome/friend.webp",
+    "21-rome/history-film": [
+      "../operation-override/assets/21-rome/history-1.webp",
+      "../operation-override/assets/21-rome/history-2.webp",
+      "../operation-override/assets/21-rome/history-3.webp",
+      "../operation-override/assets/21-rome/history-4.webp"
+    ],
+    "22-lisbon/arrival": "../operation-override-media/game-try/stills/22-lisbon/arrival-start.webp",
+    "22-lisbon/key-won": "../operation-override-media/game-try/stills/22-lisbon/key-won-start.webp",
+    "22-lisbon/greeting": "../operation-override/assets/22-lisbon/greeting.webp",
+    "22-lisbon/friend-loop": "../operation-override/assets/22-lisbon/friend.webp",
+    "22-lisbon/history-film": [
+      "../operation-override/assets/22-lisbon/history-1.webp",
+      "../operation-override/assets/22-lisbon/history-2.webp",
+      "../operation-override/assets/22-lisbon/history-3.webp",
+      "../operation-override/assets/22-lisbon/history-4.webp"
+    ],
+    "23-prague/arrival": "../operation-override-media/game-try/stills/23-prague/arrival-start.webp",
+    "23-prague/key-won": "../operation-override-media/game-try/stills/23-prague/key-won-start.webp",
+    "23-prague/greeting": "../operation-override/assets/23-prague/greeting.webp",
+    "23-prague/friend-loop": "../operation-override/assets/23-prague/friend.webp",
+    "23-prague/history-film": [
+      "../operation-override/assets/23-prague/history-1.webp",
+      "../operation-override/assets/23-prague/history-2.webp",
+      "../operation-override/assets/23-prague/history-3.webp",
+      "../operation-override/assets/23-prague/history-4.webp"
+    ],
+    "24-hungary/arrival": "../operation-override-media/game-try/stills/24-hungary/arrival-start.webp",
+    "24-hungary/key-won": "../operation-override-media/game-try/stills/24-hungary/key-won-start.webp",
+    "24-hungary/greeting": "../operation-override/assets/24-hungary/greeting.webp",
+    "24-hungary/friend-loop": "../operation-override/assets/24-hungary/friend.webp",
+    "24-hungary/history-film": [
+      "../operation-override/assets/24-hungary/history-1.webp",
+      "../operation-override/assets/24-hungary/history-2.webp",
+      "../operation-override/assets/24-hungary/history-3.webp",
+      "../operation-override/assets/24-hungary/history-4.webp"
+    ],
+    "25-ghana/arrival": "../operation-override-media/game-try/stills/25-ghana/arrival-start.webp",
+    "25-ghana/key-won": "../operation-override-media/game-try/stills/25-ghana/key-won-start.webp",
+    "25-ghana/greeting": "../operation-override/assets/25-ghana/greeting.webp",
+    "25-ghana/friend-loop": "../operation-override/assets/25-ghana/friend.webp",
+    "25-ghana/history-film": [
+      "../operation-override/assets/25-ghana/history-1.webp",
+      "../operation-override/assets/25-ghana/history-2.webp",
+      "../operation-override/assets/25-ghana/history-3.webp",
+      "../operation-override/assets/25-ghana/history-4.webp"
+    ],
+    "26-cuba/arrival": "../operation-override-media/game-try/stills/26-cuba/arrival-start.webp",
+    "26-cuba/key-won": "../operation-override-media/game-try/stills/26-cuba/key-won-start.webp",
+    "26-cuba/greeting": "../operation-override/assets/26-cuba/greeting.webp",
+    "26-cuba/friend-loop": "../operation-override/assets/26-cuba/friend.webp",
+    "26-cuba/history-film": [
+      "../operation-override/assets/26-cuba/history-1.webp",
+      "../operation-override/assets/26-cuba/history-2.webp",
+      "art-fixes/26-cuba-history-3.webp",
+      "../operation-override/assets/26-cuba/history-4.webp"
+    ],
+    "27-mexico/arrival": "../operation-override-media/game-try/stills/27-mexico/arrival-start.webp",
+    "27-mexico/key-won": "../operation-override-media/game-try/stills/27-mexico/key-won-start.webp",
+    "27-mexico/greeting": "../operation-override/assets/27-mexico/greeting.webp",
+    "27-mexico/friend-loop": "../operation-override/assets/27-mexico/friend.webp",
+    "27-mexico/history-film": [
+      "../operation-override/assets/27-mexico/history-1.webp",
+      "../operation-override/assets/27-mexico/history-2.webp",
+      "../operation-override/assets/27-mexico/history-3.webp",
+      "../operation-override/assets/27-mexico/history-4.webp"
+    ],
+    "28-berlin/arrival": "../operation-override-media/game-try/stills/28-berlin/arrival-start.webp",
+    "28-berlin/key-won": "../operation-override-media/game-try/stills/28-berlin/key-won-start.webp",
+    "28-berlin/greeting": "../operation-override/assets/28-berlin/greeting.webp",
+    "28-berlin/friend-loop": "../operation-override/assets/28-berlin/friend.webp",
+    "28-berlin/history-film": [
+      "../operation-override/assets/28-berlin/history-1.webp",
+      "../operation-override/assets/28-berlin/history-2.webp",
+      "../operation-override/assets/28-berlin/history-3.webp",
+      "../operation-override/assets/28-berlin/history-4.webp"
+    ],
+    "29-wellington/arrival": "../operation-override-media/game-try/stills/29-wellington/arrival-start.webp",
+    "29-wellington/key-won": "../operation-override-media/game-try/stills/29-wellington/key-won-start.webp",
+    "29-wellington/greeting": "../operation-override/assets/29-wellington/greeting.webp",
+    "29-wellington/friend-loop": "../operation-override/assets/29-wellington/friend.webp",
+    "29-wellington/history-film": [
+      "../operation-override/assets/29-wellington/history-1.webp",
+      "../operation-override/assets/29-wellington/history-2.webp",
+      "../operation-override/assets/29-wellington/history-3.webp",
+      "../operation-override/assets/29-wellington/history-4.webp"
+    ],
+    "30-whitby/arrival": "../operation-override-media/game-try/stills/30-whitby/arrival-start.webp",
+    "30-whitby/key-won": "../operation-override-media/game-try/stills/30-whitby/key-won-start.webp",
+    "30-whitby/greeting": "../operation-override/assets/30-whitby/greeting.webp",
+    "30-whitby/friend-loop": "../operation-override/assets/30-whitby/friend.webp",
+    "30-whitby/history-film": [
+      "../operation-override/assets/30-whitby/history-1.webp",
+      "../operation-override/assets/30-whitby/history-2.webp",
+      "../operation-override/assets/30-whitby/history-3.webp",
+      "../operation-override/assets/30-whitby/history-4.webp"
+    ],
+    "31-vietnam/arrival": "../operation-override-media/game-try/stills/31-vietnam/arrival-start.webp",
+    "31-vietnam/key-won": "../operation-override-media/game-try/stills/31-vietnam/key-won-start.webp",
+    "31-vietnam/greeting": "../operation-override/assets/31-vietnam/greeting.webp",
+    "31-vietnam/friend-loop": "../operation-override/assets/31-vietnam/friend.webp",
+    "31-vietnam/history-film": [
+      "../operation-override/assets/31-vietnam/history-1.webp",
+      "../operation-override/assets/31-vietnam/history-2.webp",
+      "../operation-override/assets/31-vietnam/history-3.webp",
+      "../operation-override/assets/31-vietnam/history-4.webp"
+    ],
+    "32-queensland/arrival": "../operation-override-media/game-try/stills/32-queensland/arrival-start.webp",
+    "32-queensland/key-won": "../operation-override-media/game-try/stills/32-queensland/key-won-start.webp",
+    "32-queensland/greeting": "../operation-override/assets/32-queensland/greeting.webp",
+    "32-queensland/friend-loop": "../operation-override/assets/32-queensland/friend.webp",
+    "32-queensland/history-film": [
+      "../operation-override/assets/32-queensland/history-1.webp",
+      "../operation-override/assets/32-queensland/history-2.webp",
+      "../operation-override/assets/32-queensland/history-3.webp",
+      "../operation-override/assets/32-queensland/history-4.webp"
+    ],
+    "33-yemen/arrival": "../operation-override-media/game-try/stills/33-yemen/arrival-start.webp",
+    "33-yemen/key-won": "../operation-override-media/game-try/stills/33-yemen/key-won-start.webp",
+    "33-yemen/greeting": "../operation-override/assets/33-yemen/greeting.webp",
+    "33-yemen/friend-loop": "../operation-override/assets/33-yemen/friend.webp",
+    "33-yemen/history-film": [
+      "../operation-override/assets/33-yemen/history-1.webp",
+      "../operation-override/assets/33-yemen/history-2.webp",
+      "../operation-override/assets/33-yemen/history-3.webp",
+      "../operation-override/assets/33-yemen/history-4.webp"
+    ],
+    "34-zurich/arrival": "../operation-override-media/game-try/stills/34-zurich/arrival-start.webp",
+    "34-zurich/key-won": "../operation-override-media/game-try/stills/34-zurich/key-won-start.webp",
+    "34-zurich/greeting": "../operation-override/assets/34-zurich/greeting.webp",
+    "34-zurich/friend-loop": "../operation-override/assets/34-zurich/friend.webp",
+    "34-zurich/history-film": [
+      "../operation-override/assets/34-zurich/history-1.webp",
+      "../operation-override/assets/34-zurich/history-2.webp",
+      "../operation-override/assets/34-zurich/history-3.webp",
+      "../operation-override/assets/34-zurich/history-4.webp"
+    ],
+    "35-cook-islands/arrival": "../operation-override-media/game-try/stills/35-cook-islands/arrival-start.webp",
+    "35-cook-islands/key-won": "../operation-override-media/game-try/stills/35-cook-islands/key-won-start.webp",
+    "35-cook-islands/greeting": "../operation-override/assets/35-cook-islands/greeting.webp",
+    "35-cook-islands/friend-loop": "../operation-override/assets/35-cook-islands/friend.webp",
+    "35-cook-islands/history-film": [
+      "../operation-override/assets/35-cook-islands/history-1.webp",
+      "../operation-override/assets/35-cook-islands/history-2.webp",
+      "../operation-override/assets/35-cook-islands/history-3.webp",
+      "../operation-override/assets/35-cook-islands/history-4.webp"
+    ],
+    "36-waterloo/arrival": "../operation-override-media/game-try/stills/36-waterloo/arrival-start.webp",
+    "36-waterloo/key-won": "../operation-override-media/game-try/stills/36-waterloo/key-won-start.webp",
+    "36-waterloo/greeting": "../operation-override/assets/36-waterloo/greeting.webp",
+    "36-waterloo/friend-loop": "../operation-override/assets/36-waterloo/friend.webp",
+    "36-waterloo/history-film": [
+      "../operation-override/assets/36-waterloo/history-1.webp",
+      "../operation-override/assets/36-waterloo/history-2.webp",
+      "../operation-override/assets/36-waterloo/history-3.webp",
+      "../operation-override/assets/36-waterloo/history-4.webp"
+    ],
+    "37-mawlamyine/arrival": "../operation-override-media/game-try/stills/37-mawlamyine/arrival-start.webp",
+    "37-mawlamyine/key-won": "../operation-override-media/game-try/stills/37-mawlamyine/key-won-start.webp",
+    "37-mawlamyine/greeting": "../operation-override/assets/37-mawlamyine/greeting.webp",
+    "37-mawlamyine/friend-loop": "../operation-override/assets/37-mawlamyine/friend.webp",
+    "37-mawlamyine/history-film": [
+      "../operation-override/assets/37-mawlamyine/history-1.webp",
+      "../operation-override/assets/37-mawlamyine/history-2.webp",
+      "../operation-override/assets/37-mawlamyine/history-3.webp",
+      "../operation-override/assets/37-mawlamyine/history-4.webp"
+    ],
+    "38-south-africa/arrival": "../operation-override-media/game-try/stills/38-south-africa/arrival-start.webp",
+    "38-south-africa/key-won": "../operation-override-media/game-try/stills/38-south-africa/key-won-start.webp",
+    "38-south-africa/greeting": "../operation-override/assets/38-south-africa/greeting.webp",
+    "38-south-africa/friend-loop": "../operation-override/assets/38-south-africa/friend.webp",
+    "38-south-africa/history-film": [
+      "../operation-override/assets/38-south-africa/history-1.webp",
+      "../operation-override/assets/38-south-africa/history-2.webp",
+      "../operation-override/assets/38-south-africa/history-3.webp",
+      "../operation-override/assets/38-south-africa/history-4.webp"
+    ],
+    "39-bangkok/arrival": "../operation-override-media/game-try/stills/39-bangkok/arrival-start.webp",
+    "39-bangkok/key-won": "../operation-override-media/game-try/stills/39-bangkok/key-won-start.webp",
+    "39-bangkok/greeting": "../operation-override/assets/39-bangkok/greeting.webp",
+    "39-bangkok/friend-loop": "../operation-override/assets/39-bangkok/friend.webp",
+    "39-bangkok/history-film": [
+      "../operation-override/assets/39-bangkok/history-1.webp",
+      "../operation-override/assets/39-bangkok/history-2.webp",
+      "../operation-override/assets/39-bangkok/history-3.webp",
+      "../operation-override/assets/39-bangkok/history-4.webp"
+    ],
+    "40-phoenix/arrival": "../operation-override-media/game-try/stills/40-phoenix/arrival-start.webp",
+    "40-phoenix/key-won": "../operation-override-media/game-try/stills/40-phoenix/key-won-start.webp",
+    "40-phoenix/greeting": "../operation-override/assets/40-phoenix/greeting.webp",
+    "40-phoenix/friend-loop": "../operation-override/assets/40-phoenix/friend.webp",
+    "40-phoenix/history-film": [
+      "../operation-override/assets/40-phoenix/history-1.webp",
+      "../operation-override/assets/40-phoenix/history-2.webp",
+      "../operation-override/assets/40-phoenix/history-3.webp",
+      "../operation-override/assets/40-phoenix/history-4.webp"
+    ],
+    "ending/ending": [
+      "../operation-override-media/game-try/ending/end-boom.webp",
+      "../operation-override-media/game-try/ending/end-fall.webp",
+      "../operation-override-media/game-try/ending/end-keyboards-on.webp",
+      "../operation-override-media/game-try/ending/end-sky-empty.webp",
+      "../operation-override-media/game-try/ending/end-station.webp"
+    ]
+  }
+}

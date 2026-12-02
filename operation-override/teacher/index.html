@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teacher mode · Operation Override test</title>
+  <link rel="icon" href="data:,">
+  <style>
+    :root { color-scheme: light; }
+    body {
+      margin: 0;
+      color: #2a2118;
+      background: #f7efe2;
+      font-family: "Segoe UI", "Helvetica Neue", sans-serif;
+      font-size: 18px;
+      line-height: 1.45;
+    }
+    main { max-width: 40rem; margin: 0 auto; padding: 72px 16px 48px; }
+    @media (min-width: 1100px) {
+      main { margin-left: 48px; margin-right: 380px; max-width: none; }
+    }
+    h1 { font-size: 1.6rem; line-height: 1.2; margin: 0 0 8px; }
+    p { margin: 0 0 12px; }
+    .card {
+      margin: 16px 0;
+      padding: 16px;
+      border: 2px solid #6b3f2a;
+      border-radius: 16px;
+      background: #fff8ee;
+    }
+    .where { font-size: 1.25rem; font-weight: 650; margin-bottom: 4px; }
+    button.done, button.row {
+      min-height: 44px;
+      border: 2px solid #6b3f2a;
+      border-radius: 999px;
+      background: #f4e2c4;
+      color: inherit;
+      font: inherit;
+      padding: 8px 14px;
+      cursor: pointer;
+    }
+    .roll { max-height: 280px; overflow: auto; border-top: 1px solid #e4d3bc; }
+    .row {
+      display: flex;
+      width: 100%;
+      margin: 6px 0;
+      border-radius: 12px;
+      text-align: start;
+      background: #fff;
+    }
+    .row[data-open="no"] { opacity: 0.72; }
+    .mark { margin-inline-start: auto; font-weight: 650; }
+    .row[data-state="play"] .mark { color: #1f6f5b; }
+    .row[data-state="closed"] .mark { color: #8a4b3a; }
+    .fine { color: #5c4636; font-size: 0.95rem; }
+  </style>
+<link rel="stylesheet" href="https://mrjkorea.github.io/mrj-signin/mrj-auth.css">
+<script src="https://mrjkorea.github.io/mrj-signin/mrj-auth.js"></script>
+<script src="https://mrjkorea.github.io/mrj-signin/mrj-auth-boot.js" data-mrj-app="operation-override"></script>
+<script src="../study-world.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Teacher mode</h1>
+    <p>One letter a day. A student finishes the open letter. The next letter stays closed until a teacher checks it.</p>
+    <p id="locale-line" class="fine"></p>
+    <section class="card" aria-live="polite">
+      <p class="where" id="where"></p>
+      <p id="progress"></p>
+      <p id="hint"></p>
+      <button type="button" class="done" id="finish">This part is done</button>
+    </section>
+    <div class="roll" id="roll"></div>
+  </main>
+  <script type="text/plain" id="oo-held-src">
+    import "./teacher.js";
+    const teacher = window.OOTeacher;
+    const where = document.getElementById("where");
+    const progress = document.getElementById("progress");
+    const hint = document.getElementById("hint");
+    const finish = document.getElementById("finish");
+    const roll = document.getElementById("roll");
+    const localeLine = document.getElementById("locale-line");
+
+    function stateOf(id) {
+      if (teacher.isChecked(id)) return "checked";
+      if (teacher.isFinished(id)) return "done";
+      if (teacher.openForStudent(id)) return "play";
+      return "closed";
+    }
+
+    function markOf(id) {
+      const state = stateOf(id);
+      if (state === "closed") return teacher.text("teacher.notYet");
+      if (state === "checked") return teacher.text("teacher.checkedMark");
+      if (state === "done") return teacher.text("teacher.done");
+      return teacher.text("teacher.play");
+    }
+
+    function draw() {
+      const here = teacher.current();
+      const parts = teacher.parts(here.id);
+      const index = Math.max(0, parts.indexOf(here.part));
+      where.textContent = teacher.label(here.id) + " · " + teacher.partLabel(here.part);
+      progress.textContent = (index + 1) + " / " + parts.length;
+      hint.textContent = teacher.hint(here.id);
+      finish.hidden = !!here.finished;
+      finish.textContent = teacher.text("teacher.partDone");
+      localeLine.textContent = teacher.usingLocale
+        ? ("Language " + teacher.lang + ".")
+        : ("Language " + teacher.lang + ". English text. Locale file not loaded.");
+      roll.replaceChildren();
+      teacher.order().forEach(function (id) {
+        const row = document.createElement("button");
+        row.type = "button";
+        row.className = "row";
+        row.dataset.lesson = id;
+        row.dataset.state = stateOf(id);
+        row.dataset.open = (teacher.canOpen(id) || teacher.isOn()) ? "yes" : "no";
+        const name = document.createElement("span");
+        name.textContent = teacher.label(id);
+        const mark = document.createElement("span");
+        mark.className = "mark";
+        mark.textContent = markOf(id);
+        row.appendChild(name);
+        row.appendChild(mark);
+        row.addEventListener("click", function () {
+          if (!teacher.canOpen(id) && !teacher.isOn()) {
+            hint.textContent = teacher.waitCopy(id);
+            return;
+          }
+          teacher.setCursor(id, teacher.parts(id)[0]);
+          draw();
+        });
+        roll.appendChild(row);
+      });
+    }
+
+    finish.addEventListener("click", function () {
+      const here = teacher.current();
+      const result = teacher.completePart(here.id, here.part);
+      if (result.ok && result.finished && result.id === "opening") {
+        teacher.setCursor("L01", teacher.parts("L01")[0]);
+      }
+      draw();
+    });
+
+    function fit() {
+      const main = document.querySelector("main");
+      const root = document.querySelector(".oo-teacher");
+      if (!main || !root) return;
+      const panel = root.getBoundingClientRect();
+      const column = main.getBoundingClientRect();
+      const covers = panel.left < column.right - 8 && panel.right > column.left + 8;
+      main.style.paddingTop = covers ? (Math.max(72, Math.ceil(panel.bottom + 16)) + "px") : "72px";
+    }
+
+    teacher.on(function () { draw(); fit(); });
+    const root = teacher.mount(document.body);
+    if (root && window.MutationObserver) {
+      new MutationObserver(fit).observe(root, { childList: true, subtree: true });
+    }
+    window.addEventListener("resize", fit);
+    teacher.ready.then(function () { draw(); fit(); });
+    draw();
+    fit();
+  </script>
+</body>
+</html>
