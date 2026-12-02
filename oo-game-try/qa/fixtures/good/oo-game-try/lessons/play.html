@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Lesson</title></head>
+<body tabindex="0">
+<div id="stage" data-phase="gate" data-stage="meet" data-progress="0">
+  <button type="button" id="start">Start the lesson</button>
+</div>
+<script>
+const id = new URLSearchParams(location.search).get("id") || "L01";
+const stage = document.getElementById("stage");
+document.getElementById("start").addEventListener("click", () => {
+  stage.dataset.phase = "play";
+  if (id === "L37") {
+    stage.innerHTML = '<p>Meet the key</p><button type="button" class="key" data-key="Shift">Shift</button><button type="button" class="key" data-key="?">?</button>';
+    return;
+  }
+  stage.dataset.stage = "meet";
+  stage.innerHTML = '<p>Meet the key</p><button type="button" class="ch now" data-key="f">f</button><p class="msg" id="msg"></p>';
+  const msg = document.getElementById("msg");
+  function expectSpace() {
+    stage.dataset.progress = "1";
+    stage.innerHTML = '<p>Meet the key</p><button type="button" class="chip now" data-key=" ">space</button>';
+    stage.querySelector("button").addEventListener("click", () => {
+      stage.dataset.progress = "2";
+      if (window.parent) window.parent.postMessage({ type: "oo-lesson-done", id: "L01" }, "*");
+    });
+  }
+  function press(key) {
+    if (key === "f") expectSpace();
+    else {
+      msg.className = "msg bad";
+      msg.dataset.ooRejected = "1";
+      msg.textContent = "Wrong key. Back to the start of Meet the key.";
+    }
+  }
+  stage.querySelector("button").addEventListener("click", () => press("f"));
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "a") press("a");
+    if (event.key === "f") press("f");
+  });
+});
+</script>
+</body>
+</html>
