@@ -27,6 +27,58 @@ function el(className?: string): HTMLDivElement {
   return node;
 }
 
+/**
+ * Play lines on the film clock. A line with at_ms starts when the film reaches
+ * that time, even if the previous voice is still going. With no film, each
+ * line waits for the previous voice.
+ */
+export function playCuedLines(args: {
+  lines: { atMs?: number | null }[];
+  film: () => HTMLMediaElement | null;
+  cancelled: () => boolean;
+  stopVoice: () => void;
+  present: (index: number) => void;
+  playVoice: (index: number) => Promise<void>;
+  onDone: () => void;
+}): void {
+  let token = 0;
+  const run = (index: number): void => {
+    if (args.cancelled()) return;
+    const my = ++token;
+    args.stopVoice();
+    if (index >= args.lines.length) {
+      args.onDone();
+      return;
+    }
+    const go = async () => {
+      await new Promise((resolve) => {
+        if (typeof requestAnimationFrame === "function") requestAnimationFrame(() => resolve(undefined));
+        else resolve(undefined);
+      });
+      if (my !== token || args.cancelled()) return;
+      const at = args.lines[index]?.atMs;
+      const filmNow = args.film();
+      if (filmNow && at) await waitForFilmTime(filmNow, at, () => my !== token || args.cancelled());
+      if (my !== token || args.cancelled()) return;
+      args.present(index);
+      const nextAt = args.lines[index + 1]?.atMs;
+      const live = args.film();
+      const voice = args.playVoice(index);
+      if (live && nextAt) {
+        await waitForFilmTime(live, nextAt, () => my !== token || args.cancelled());
+        if (my !== token || args.cancelled()) return;
+        run(index + 1);
+        return;
+      }
+      await voice;
+      if (my !== token || args.cancelled()) return;
+      run(index + 1);
+    };
+    void go();
+  };
+  run(0);
+}
+
 function paintStill(scene: HTMLElement, url: string): void {
   let img = scene.querySelector<HTMLImageElement>("img.still");
   if (!img) {
@@ -110,12 +162,10 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
   }
 
   let settled = false;
-  let token = 0;
   let resolveRef: (reason: MomentEnd) => void = () => undefined;
   const finish = (reason: MomentEnd) => {
     if (settled) return;
     settled = true;
-    token += 1;
     options.sound.stopVoice();
     if (film) {
       film.pause();
@@ -126,42 +176,6 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
   };
   back.addEventListener("click", () => finish("leave"));
   skip.addEventListener("click", () => finish("done"));
-
-  const show = (index: number) => {
-    const line = options.lines[index];
-    const my = ++token;
-    options.sound.stopVoice();
-    if (!line) {
-      finish("done");
-      return;
-    }
-    const still = options.stillFor(line, index);
-    paintStill(scene, still);
-    copy.textContent = options.caption(line);
-    name.textContent = line.speaker;
-    who.hidden = false;
-    mouth.dataset.talking = "no";
-    const after = () => {
-      if (my !== token || settled) return;
-      show(index + 1);
-    };
-    const run = async () => {
-      await new Promise((resolve) => requestAnimationFrame(() => resolve(undefined)));
-      if (my !== token || settled) return;
-      if (film && line.atMs) await waitForFilmTime(film, line.atMs, () => my !== token || settled);
-      if (my !== token || settled) return;
-      await options.sound.playCue(options.voiceFor(line), options.caption(line), {
-        onStart: () => {
-          if (my === token) mouth.dataset.talking = "yes";
-        },
-        onEnd: () => {
-          mouth.dataset.talking = "no";
-        },
-      });
-      after();
-    };
-    void run();
-  };
 
   if (options.lines.length === 0) {
     paintStill(scene, options.stillFor({ sceneNote: "", text: "" } as ScriptLine, 0));
@@ -178,7 +192,34 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
     };
     window.setTimeout(poll, film ? 250 : 600);
   } else {
-    show(0);
+    playCuedLines({
+      lines: options.lines,
+      film: () => film,
+      cancelled: () => settled,
+      stopVoice: () => options.sound.stopVoice(),
+      present: (index) => {
+        const line = options.lines[index];
+        if (!line) return;
+        paintStill(scene, options.stillFor(line, index));
+        copy.textContent = options.caption(line);
+        name.textContent = line.speaker;
+        who.hidden = false;
+        mouth.dataset.talking = "no";
+      },
+      playVoice: (index) => {
+        const line = options.lines[index];
+        if (!line) return Promise.resolve();
+        return options.sound.playCue(options.voiceFor(line), options.caption(line), {
+          onStart: () => {
+            mouth.dataset.talking = "yes";
+          },
+          onEnd: () => {
+            mouth.dataset.talking = "no";
+          },
+        });
+      },
+      onDone: () => finish("done"),
+    });
   }
 
   return new Promise((resolve) => {
