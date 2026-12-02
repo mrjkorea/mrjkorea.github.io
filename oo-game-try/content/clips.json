@@ -23,14 +23,14 @@
       "source_md5": "ee0781d57ed7c47acde136ba4535f22d"
     },
     "01-france/greeting": {
-      "url": "../operation-override-media/01-france/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/01-france/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "01-france/friend-loop": {
-      "url": "../operation-override-media/01-france/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/01-france/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "01-france/history-film": {
       "url": "../operation-override-media/game-try/films/01-france/history-film.mp4",
@@ -54,14 +54,14 @@
       "source_md5": "8c77a998323841f9e8d4bd0863f65447"
     },
     "02-amsterdam/greeting": {
-      "url": "../operation-override-media/02-amsterdam/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/02-amsterdam/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "02-amsterdam/friend-loop": {
-      "url": "../operation-override-media/02-amsterdam/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/02-amsterdam/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "02-amsterdam/history-film": {
       "url": "../operation-override-media/game-try/films/02-amsterdam/history-film.mp4",
@@ -85,14 +85,14 @@
       "source_md5": "a1f0e4c95627092330c3efc7e9bd28e0"
     },
     "03-taiwan/greeting": {
-      "url": "../operation-override-media/03-taiwan/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/03-taiwan/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "03-taiwan/friend-loop": {
-      "url": "../operation-override-media/03-taiwan/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/03-taiwan/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "03-taiwan/history-film": {
       "url": "../operation-override-media/game-try/films/03-taiwan/history-film.mp4",
@@ -116,14 +116,14 @@
       "source_md5": "232d6cc57bf3b4b624fd1fefc0fcbd3a"
     },
     "04-canada/greeting": {
-      "url": "../operation-override-media/04-canada/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/04-canada/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "04-canada/friend-loop": {
-      "url": "../operation-override-media/04-canada/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/04-canada/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "04-canada/history-film": {
       "url": "../operation-override-media/game-try/films/04-canada/history-film.mp4",
@@ -147,14 +147,14 @@
       "source_md5": "909517444cf4e69559042a8690abc0c1"
     },
     "05-japan/greeting": {
-      "url": "../operation-override-media/05-japan/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/05-japan/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "05-japan/friend-loop": {
-      "url": "../operation-override-media/05-japan/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/05-japan/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "05-japan/history-film": {
       "url": "../operation-override-media/game-try/films/05-japan/history-film.mp4",
@@ -178,14 +178,14 @@
       "source_md5": "7e90f3a80b8de051634d4a03b87f6ab5"
     },
     "06-haiti/greeting": {
-      "url": "../operation-override-media/06-haiti/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/06-haiti/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "06-haiti/friend-loop": {
-      "url": "../operation-override-media/06-haiti/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/06-haiti/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "06-haiti/history-film": {
       "url": "../operation-override-media/game-try/films/06-haiti/history-film.mp4",
@@ -209,14 +209,14 @@
       "source_md5": "14c7218789100470b006f8cbb4492c2a"
     },
     "07-india/greeting": {
-      "url": "../operation-override-media/07-india/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/07-india/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "07-india/friend-loop": {
-      "url": "../operation-override-media/07-india/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/07-india/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "07-india/history-film": {
       "url": "../operation-override-media/game-try/films/07-india/history-film.mp4",
@@ -240,14 +240,14 @@
       "source_md5": "406bb3e245c9d58e7a8f642df6d8b6fa"
     },
     "08-singapore/greeting": {
-      "url": "../operation-override-media/08-singapore/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/08-singapore/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "08-singapore/friend-loop": {
-      "url": "../operation-override-media/08-singapore/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/08-singapore/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "08-singapore/history-film": {
       "url": "../operation-override-media/game-try/films/08-singapore/history-film.mp4",
@@ -271,14 +271,14 @@
       "source_md5": "865e019fe63cb0b9bd4314beabb2620e"
     },
     "09-korea/greeting": {
-      "url": "../operation-override-media/09-korea/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/09-korea/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "09-korea/friend-loop": {
-      "url": "../operation-override-media/09-korea/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/09-korea/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "09-korea/history-film": {
       "url": "../operation-override-media/game-try/films/09-korea/history-film.mp4",
@@ -302,14 +302,14 @@
       "source_md5": "54b83cacde8a59377f3c1ea20dfe6dfe"
     },
     "10-athens/greeting": {
-      "url": "../operation-override-media/10-athens/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/10-athens/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "10-athens/friend-loop": {
-      "url": "../operation-override-media/10-athens/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/10-athens/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "10-athens/history-film": {
       "url": "../operation-override-media/game-try/films/10-athens/history-film.mp4",
@@ -333,14 +333,14 @@
       "source_md5": "0bc60c5d7be9142f276ed08fb0f21e49"
     },
     "11-dubai/greeting": {
-      "url": "../operation-override-media/11-dubai/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/11-dubai/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "11-dubai/friend-loop": {
-      "url": "../operation-override-media/11-dubai/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/11-dubai/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "11-dubai/history-film": {
       "url": "../operation-override-media/game-try/films/11-dubai/history-film.mp4",
@@ -364,14 +364,14 @@
       "source_md5": "d8ac80ac2027f4f0d8da5ed968d477d9"
     },
     "12-nigeria/greeting": {
-      "url": "../operation-override-media/12-nigeria/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/12-nigeria/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "12-nigeria/friend-loop": {
-      "url": "../operation-override-media/12-nigeria/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/12-nigeria/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "12-nigeria/history-film": {
       "url": "../operation-override-media/game-try/films/12-nigeria/history-film.mp4",
@@ -394,8 +394,16 @@
       "source": "places-from-drive/13-rio-de-janeiro/key-won.mp4",
       "source_md5": "038c3f1e05a0a0b393f3f66ef3fd7680"
     },
-    "13-rio-de-janeiro/greeting": null,
-    "13-rio-de-janeiro/friend-loop": null,
+    "13-rio-de-janeiro/greeting": {
+      "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "13-rio-de-janeiro/friend-loop": {
+      "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
     "13-rio-de-janeiro/history-film": {
       "url": "../operation-override-media/game-try/films/13-rio-de-janeiro/history-film.mp4",
       "accepted": false,
@@ -417,8 +425,16 @@
       "source": "places-from-drive/14-denmark/key-won.mp4",
       "source_md5": "6430360df98c1b946dcaaa5d487d02ee"
     },
-    "14-denmark/greeting": null,
-    "14-denmark/friend-loop": null,
+    "14-denmark/greeting": {
+      "url": "../operation-override-media/game-try/films/14-denmark/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "14-denmark/friend-loop": {
+      "url": "../operation-override-media/game-try/films/14-denmark/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
     "14-denmark/history-film": {
       "url": "../operation-override-media/game-try/films/14-denmark/history-film.mp4",
       "accepted": false,
@@ -440,8 +456,16 @@
       "source": "places-from-drive/15-freeport/key-won.mp4",
       "source_md5": "ee99b38a6dc754e94f619bb585e6cb38"
     },
-    "15-freeport/greeting": null,
-    "15-freeport/friend-loop": null,
+    "15-freeport/greeting": {
+      "url": "../operation-override-media/game-try/films/15-freeport/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "15-freeport/friend-loop": {
+      "url": "../operation-override-media/game-try/films/15-freeport/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
     "15-freeport/history-film": {
       "url": "../operation-override-media/game-try/films/15-freeport/history-film.mp4",
       "accepted": false,
@@ -463,8 +487,16 @@
       "source": "places-from-drive/16-lake-titicaca/key-won.mp4",
       "source_md5": "3f41e86f5a950d0910ba5481f15db493"
     },
-    "16-lake-titicaca/greeting": null,
-    "16-lake-titicaca/friend-loop": null,
+    "16-lake-titicaca/greeting": {
+      "url": "../operation-override-media/game-try/films/16-lake-titicaca/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "16-lake-titicaca/friend-loop": {
+      "url": "../operation-override-media/game-try/films/16-lake-titicaca/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
     "16-lake-titicaca/history-film": {
       "url": "../operation-override-media/game-try/films/16-lake-titicaca/history-film.mp4",
       "accepted": false,
@@ -486,8 +518,16 @@
       "source": "places-from-drive/17-iceland/key-won.mp4",
       "source_md5": "2820928f105eb442a52f0730979dba7a"
     },
-    "17-iceland/greeting": null,
-    "17-iceland/friend-loop": null,
+    "17-iceland/greeting": {
+      "url": "../operation-override-media/game-try/films/17-iceland/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "17-iceland/friend-loop": {
+      "url": "../operation-override-media/game-try/films/17-iceland/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
     "17-iceland/history-film": {
       "url": "../operation-override-media/game-try/films/17-iceland/history-film.mp4",
       "accepted": false,
@@ -510,14 +550,14 @@
       "source_md5": "034c39e9520483e6bf99f1e89d124824"
     },
     "18-shanghai/greeting": {
-      "url": "../operation-override-media/18-shanghai/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/18-shanghai/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "18-shanghai/friend-loop": {
-      "url": "../operation-override-media/18-shanghai/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/18-shanghai/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "18-shanghai/history-film": {
       "url": "../operation-override-media/game-try/films/18-shanghai/history-film.mp4",
@@ -540,8 +580,16 @@
       "source": "places-from-drive/19-chile/key-won.mp4",
       "source_md5": "fdec26c8d51ae6b63c6d403ef4da1f22"
     },
-    "19-chile/greeting": null,
-    "19-chile/friend-loop": null,
+    "19-chile/greeting": {
+      "url": "../operation-override-media/game-try/films/19-chile/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "19-chile/friend-loop": {
+      "url": "../operation-override-media/game-try/films/19-chile/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
     "19-chile/history-film": {
       "url": "../operation-override-media/game-try/films/19-chile/history-film.mp4",
       "accepted": false,
@@ -563,8 +611,16 @@
       "source": "places-from-drive/20-oslo/key-won.mp4",
       "source_md5": "b4ec02652749036094ba37e43df6ff7e"
     },
-    "20-oslo/greeting": null,
-    "20-oslo/friend-loop": null,
+    "20-oslo/greeting": {
+      "url": "../operation-override-media/game-try/films/20-oslo/greeting.mp4",
+      "accepted": false,
+      "old": false
+    },
+    "20-oslo/friend-loop": {
+      "url": "../operation-override-media/game-try/films/20-oslo/friend-loop.mp4",
+      "accepted": false,
+      "old": false
+    },
     "20-oslo/history-film": {
       "url": "../operation-override-media/game-try/films/20-oslo/history-film.mp4",
       "accepted": false,
@@ -587,14 +643,14 @@
       "source_md5": "77becaf431aeb19120ab7f4aabfafc5c"
     },
     "21-rome/greeting": {
-      "url": "../operation-override-media/21-rome/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/21-rome/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "21-rome/friend-loop": {
-      "url": "../operation-override-media/21-rome/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/21-rome/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "21-rome/history-film": {
       "url": "../operation-override-media/game-try/films/21-rome/history-film.mp4",
@@ -618,14 +674,14 @@
       "source_md5": "d3f926991abcfdf43d173a31c7329a2b"
     },
     "22-lisbon/greeting": {
-      "url": "../operation-override-media/22-lisbon/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/22-lisbon/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "22-lisbon/friend-loop": {
-      "url": "../operation-override-media/22-lisbon/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/22-lisbon/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "22-lisbon/history-film": {
       "url": "../operation-override-media/game-try/films/22-lisbon/history-film.mp4",
@@ -649,14 +705,14 @@
       "source_md5": "4735143afa7b60443b0434b19523dc26"
     },
     "23-prague/greeting": {
-      "url": "../operation-override-media/23-prague/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/23-prague/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "23-prague/friend-loop": {
-      "url": "../operation-override-media/23-prague/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/23-prague/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "23-prague/history-film": {
       "url": "../operation-override-media/game-try/films/23-prague/history-film.mp4",
@@ -680,14 +736,14 @@
       "source_md5": "56bfdf08ac8676db092b69e45aef8252"
     },
     "24-hungary/greeting": {
-      "url": "../operation-override-media/24-hungary/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/24-hungary/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "24-hungary/friend-loop": {
-      "url": "../operation-override-media/24-hungary/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/24-hungary/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "24-hungary/history-film": {
       "url": "../operation-override-media/game-try/films/24-hungary/history-film.mp4",
@@ -711,14 +767,14 @@
       "source_md5": "be48974d0917ae051fed0f419daddb4e"
     },
     "25-ghana/greeting": {
-      "url": "../operation-override-media/25-ghana/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/25-ghana/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "25-ghana/friend-loop": {
-      "url": "../operation-override-media/25-ghana/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/25-ghana/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "25-ghana/history-film": {
       "url": "../operation-override-media/game-try/films/25-ghana/history-film.mp4",
@@ -742,14 +798,14 @@
       "source_md5": "e5fbcb3e4c12d124d2c241d4b39e9b06"
     },
     "26-cuba/greeting": {
-      "url": "../operation-override-media/26-cuba/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/26-cuba/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "26-cuba/friend-loop": {
-      "url": "../operation-override-media/26-cuba/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/26-cuba/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "26-cuba/history-film": {
       "url": "../operation-override-media/game-try/films/26-cuba/history-film.mp4",
@@ -773,14 +829,14 @@
       "source_md5": "d98a03b3597d12256e4a55e376f642f6"
     },
     "27-mexico/greeting": {
-      "url": "../operation-override-media/27-mexico/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/27-mexico/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "27-mexico/friend-loop": {
-      "url": "../operation-override-media/27-mexico/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/27-mexico/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "27-mexico/history-film": {
       "url": "../operation-override-media/game-try/films/27-mexico/history-film.mp4",
@@ -804,14 +860,14 @@
       "source_md5": "16d1a574cd30e44c240b81be0c7a1c0a"
     },
     "28-berlin/greeting": {
-      "url": "../operation-override-media/28-berlin/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/28-berlin/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "28-berlin/friend-loop": {
-      "url": "../operation-override-media/28-berlin/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/28-berlin/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "28-berlin/history-film": {
       "url": "../operation-override-media/game-try/films/28-berlin/history-film.mp4",
@@ -835,14 +891,14 @@
       "source_md5": "8f19a4588e4547d4a8eeee656c514ced"
     },
     "29-wellington/greeting": {
-      "url": "../operation-override-media/29-wellington/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/29-wellington/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "29-wellington/friend-loop": {
-      "url": "../operation-override-media/29-wellington/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/29-wellington/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "29-wellington/history-film": {
       "url": "../operation-override-media/game-try/films/29-wellington/history-film.mp4",
@@ -866,14 +922,14 @@
       "source_md5": "27ae395b6651832256605960e28f1c80"
     },
     "30-whitby/greeting": {
-      "url": "../operation-override-media/30-whitby/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/30-whitby/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "30-whitby/friend-loop": {
-      "url": "../operation-override-media/30-whitby/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/30-whitby/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "30-whitby/history-film": {
       "url": "../operation-override-media/game-try/films/30-whitby/history-film.mp4",
@@ -897,14 +953,14 @@
       "source_md5": "20849a09eadb302b948c914ec1d38fcc"
     },
     "31-vietnam/greeting": {
-      "url": "../operation-override-media/31-vietnam/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/31-vietnam/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "31-vietnam/friend-loop": {
-      "url": "../operation-override-media/31-vietnam/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/31-vietnam/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "31-vietnam/history-film": {
       "url": "../operation-override-media/game-try/films/31-vietnam/history-film.mp4",
@@ -928,14 +984,14 @@
       "source_md5": "f3f7508394b10f4114d711b18b26a76c"
     },
     "32-queensland/greeting": {
-      "url": "../operation-override-media/32-queensland/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/32-queensland/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "32-queensland/friend-loop": {
-      "url": "../operation-override-media/32-queensland/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/32-queensland/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "32-queensland/history-film": {
       "url": "../operation-override-media/game-try/films/32-queensland/history-film.mp4",
@@ -959,14 +1015,14 @@
       "source_md5": "568b2aaaac932a3d28fb37f7e6e7cf51"
     },
     "33-yemen/greeting": {
-      "url": "../operation-override-media/33-yemen/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/33-yemen/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "33-yemen/friend-loop": {
-      "url": "../operation-override-media/33-yemen/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/33-yemen/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "33-yemen/history-film": {
       "url": "../operation-override-media/game-try/films/33-yemen/history-film.mp4",
@@ -990,14 +1046,14 @@
       "source_md5": "b1c57ddc3f2ef6a6fea661e01b6966fe"
     },
     "34-zurich/greeting": {
-      "url": "../operation-override-media/34-zurich/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/34-zurich/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "34-zurich/friend-loop": {
-      "url": "../operation-override-media/34-zurich/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/34-zurich/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "34-zurich/history-film": {
       "url": "../operation-override-media/game-try/films/34-zurich/history-film.mp4",
@@ -1021,14 +1077,14 @@
       "source_md5": "a515415b715c35bc7bee5dc4f79fc564"
     },
     "35-cook-islands/greeting": {
-      "url": "../operation-override-media/35-cook-islands/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/35-cook-islands/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "35-cook-islands/friend-loop": {
-      "url": "../operation-override-media/35-cook-islands/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/35-cook-islands/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "35-cook-islands/history-film": {
       "url": "../operation-override-media/game-try/films/35-cook-islands/history-film.mp4",
@@ -1052,14 +1108,14 @@
       "source_md5": "8bd0af64e1c532e757fbed5ff50921f7"
     },
     "36-waterloo/greeting": {
-      "url": "../operation-override-media/36-waterloo/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/36-waterloo/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "36-waterloo/friend-loop": {
-      "url": "../operation-override-media/36-waterloo/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/36-waterloo/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "36-waterloo/history-film": {
       "url": "../operation-override-media/game-try/films/36-waterloo/history-film.mp4",
@@ -1083,14 +1139,14 @@
       "source_md5": "b9b299da489715010a3bac542130722b"
     },
     "37-mawlamyine/greeting": {
-      "url": "../operation-override-media/37-mawlamyine/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/37-mawlamyine/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "37-mawlamyine/friend-loop": {
-      "url": "../operation-override-media/37-mawlamyine/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/37-mawlamyine/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "37-mawlamyine/history-film": {
       "url": "../operation-override-media/game-try/films/37-mawlamyine/history-film.mp4",
@@ -1114,14 +1170,14 @@
       "source_md5": "d2d987532349c19f681106a7174a7d5d"
     },
     "38-south-africa/greeting": {
-      "url": "../operation-override-media/38-south-africa/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/38-south-africa/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "38-south-africa/friend-loop": {
-      "url": "../operation-override-media/38-south-africa/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/38-south-africa/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "38-south-africa/history-film": {
       "url": "../operation-override-media/game-try/films/38-south-africa/history-film.mp4",
@@ -1145,14 +1201,14 @@
       "source_md5": "c46908e6a49bc97af32336531428cd99"
     },
     "39-bangkok/greeting": {
-      "url": "../operation-override-media/39-bangkok/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/39-bangkok/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "39-bangkok/friend-loop": {
-      "url": "../operation-override-media/39-bangkok/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/39-bangkok/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "39-bangkok/history-film": {
       "url": "../operation-override-media/game-try/films/39-bangkok/history-film.mp4",
@@ -1176,14 +1232,14 @@
       "source_md5": "56c09c4622cb2798319b5abe1c8bd28d"
     },
     "40-phoenix/greeting": {
-      "url": "../operation-override-media/40-phoenix/greeting.mp4",
+      "url": "../operation-override-media/game-try/films/40-phoenix/greeting.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "40-phoenix/friend-loop": {
-      "url": "../operation-override-media/40-phoenix/friend-loop.mp4",
+      "url": "../operation-override-media/game-try/films/40-phoenix/friend-loop.mp4",
       "accepted": false,
-      "old": true
+      "old": false
     },
     "40-phoenix/history-film": {
       "url": "../operation-override-media/game-try/films/40-phoenix/history-film.mp4",
@@ -1350,7 +1406,7 @@
     "15-freeport/history-film": [
       "../operation-override/assets/15-freeport/history-1.webp",
       "../operation-override/assets/15-freeport/history-2.webp",
-      "../operation-override/assets/15-freeport/history-3.webp",
+      "art-fixes/15-freeport-history-3.webp",
       "../operation-override/assets/15-freeport/history-4.webp"
     ],
     "16-lake-titicaca/arrival": "../operation-override-media/game-try/stills/16-lake-titicaca/arrival-start.webp",
@@ -1460,7 +1516,7 @@
     "26-cuba/history-film": [
       "../operation-override/assets/26-cuba/history-1.webp",
       "../operation-override/assets/26-cuba/history-2.webp",
-      "../operation-override/assets/26-cuba/history-3.webp",
+      "art-fixes/26-cuba-history-3.webp",
       "../operation-override/assets/26-cuba/history-4.webp"
     ],
     "27-mexico/arrival": "../operation-override-media/game-try/stills/27-mexico/arrival-start.webp",

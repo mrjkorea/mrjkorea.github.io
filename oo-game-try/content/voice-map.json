@@ -36,17 +36,15 @@
     "duration_ms": 3788
   },
   "opening.film.05": {
-    "url": "../operation-override/assets/audio/opening/opening.film.05.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/opening/opening.film.05.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/opening/opening.film.05.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/opening/opening.film.05.mp3",
-    "duration_ms": 5825
+    "hal3_slot_status": "ready",
+    "duration_ms": 5120,
+    "replaces": "../operation-override/assets/audio/opening/opening.film.05.mp3"
   },
   "opening.film.06": {
     "url": "../operation-override/assets/audio/opening/opening.film.06.mp3",
@@ -76,30 +74,26 @@
     "duration_ms": 2795
   },
   "opening.film.09": {
-    "url": "../operation-override/assets/audio/opening/opening.film.09.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/opening/opening.film.09.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/opening/opening.film.09.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/opening/opening.film.09.mp3",
-    "duration_ms": 4885
+    "hal3_slot_status": "ready",
+    "duration_ms": 4101,
+    "replaces": "../operation-override/assets/audio/opening/opening.film.09.mp3"
   },
   "opening.film.10": {
-    "url": "../operation-override/assets/audio/opening/opening.film.10.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/opening/opening.film.10.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/opening/opening.film.10.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/opening/opening.film.10.mp3",
-    "duration_ms": 3918
+    "hal3_slot_status": "ready",
+    "duration_ms": 3553,
+    "replaces": "../operation-override/assets/audio/opening/opening.film.10.mp3"
   },
   "opening.film.11": {
     "url": "../operation-override/assets/audio/opening/opening.film.11.mp3",
@@ -156,15 +150,15 @@
     "duration_ms": 2664
   },
   "opening.film.17": {
-    "url": "../operation-override-media/game-try/voice/rerecord-57/opening/opening.film.17.mp3",
+    "url": "../operation-override-media/game-try/voice/balloon/opening/opening.film.17.mp3",
     "voice": "dad",
-    "source": "rerecord-57",
+    "source": "balloon",
     "status": "ready",
     "words_match": true,
-    "replaces": "../operation-override/assets/audio/opening/opening.film.17.mp3",
+    "replaces": "../operation-override-media/game-try/voice/rerecord-57/opening/opening.film.17.mp3",
     "balloon_slot": "game-try/voice/balloon/opening/opening.film.17.mp3",
-    "balloon_slot_status": "missing",
-    "duration_ms": 4441
+    "balloon_slot_status": "ready",
+    "duration_ms": 4049
   },
   "opening.film.18": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/opening/opening.film.18.mp3",
@@ -437,15 +431,15 @@
     "duration_ms": 2011
   },
   "01-france.arrive.03": {
-    "url": "../operation-override-media/game-try/voice/rerecord-57/01-france/01-france.arrive.03.mp3",
+    "url": "../operation-override-media/game-try/voice/balloon/01-france/01-france.arrive.03.mp3",
     "voice": "dad",
-    "source": "rerecord-57",
+    "source": "balloon",
     "status": "ready",
     "words_match": true,
-    "replaces": "../operation-override/assets/audio/01-france/01-france.arrive.03.mp3",
+    "replaces": "../operation-override-media/game-try/voice/rerecord-57/01-france/01-france.arrive.03.mp3",
     "balloon_slot": "game-try/voice/balloon/01-france/01-france.arrive.03.mp3",
-    "balloon_slot_status": "missing",
-    "duration_ms": 5590
+    "balloon_slot_status": "ready",
+    "duration_ms": 4859
   },
   "01-france.greet.01": {
     "url": "../operation-override/assets/audio/01-france/01-france.greet.01.mp3",
@@ -520,13 +514,14 @@
     "duration_ms": 3631
   },
   "01-france.sound.01": {
-    "url": "../operation-override/assets/audio/01-france/01-france.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/01-france/01-france.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1646
+    "duration_ms": 757,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/01-france/01-france.sound.01.mp3"
   },
   "01-france.dict.01": {
     "url": "../operation-override/assets/audio/01-france/01-france.dict.01.mp3",
@@ -538,35 +533,35 @@
     "duration_ms": 5120
   },
   "01-france.dict.02": {
-    "url": "../operation-override/assets/audio/01-france/01-france.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/01-france/01-france.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1097
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/01-france/01-france.dict.02.mp3"
   },
   "01-france.dict.03": {
-    "url": "../operation-override/assets/audio/01-france/01-france.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/01-france/01-france.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2900
+    "duration_ms": 2194,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/01-france/01-france.dict.03.mp3"
   },
   "01-france.wrong.01": {
-    "url": "../operation-override/assets/audio/01-france/01-france.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/01-france/01-france.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/01-france/01-france.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/01-france/01-france.wrong.01.mp3",
-    "duration_ms": 4284
+    "hal3_slot_status": "ready",
+    "duration_ms": 3683,
+    "replaces": "../operation-override/assets/audio/01-france/01-france.wrong.01.mp3"
   },
   "01-france.wrong.02": {
     "url": "../operation-override/assets/audio/01-france/01-france.wrong.02.mp3",
@@ -578,17 +573,15 @@
     "duration_ms": 3317
   },
   "01-france.won.01": {
-    "url": "../operation-override/assets/audio/01-france/01-france.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/01-france/01-france.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/01-france/01-france.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/01-france/01-france.won.01.mp3",
-    "duration_ms": 3605
+    "hal3_slot_status": "ready",
+    "duration_ms": 3396,
+    "replaces": "../operation-override/assets/audio/01-france/01-france.won.01.mp3"
   },
   "01-france.won.02": {
     "url": "../operation-override/assets/audio/01-france/01-france.won.02.mp3",
@@ -717,13 +710,14 @@
     "duration_ms": 4336
   },
   "02-amsterdam.sound.01": {
-    "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/02-amsterdam/02-amsterdam.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1123
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.sound.01.mp3"
   },
   "02-amsterdam.dict.01": {
     "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.dict.01.mp3",
@@ -735,35 +729,35 @@
     "duration_ms": 5224
   },
   "02-amsterdam.dict.02": {
-    "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/02-amsterdam/02-amsterdam.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1228
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.dict.02.mp3"
   },
   "02-amsterdam.dict.03": {
-    "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/02-amsterdam/02-amsterdam.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1463
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.dict.03.mp3"
   },
   "02-amsterdam.wrong.01": {
-    "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/02-amsterdam/02-amsterdam.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/02-amsterdam/02-amsterdam.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/02-amsterdam/02-amsterdam.wrong.01.mp3",
-    "duration_ms": 5224
+    "hal3_slot_status": "ready",
+    "duration_ms": 4388,
+    "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.wrong.01.mp3"
   },
   "02-amsterdam.wrong.02": {
     "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.wrong.02.mp3",
@@ -775,17 +769,15 @@
     "duration_ms": 3735
   },
   "02-amsterdam.won.01": {
-    "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/02-amsterdam/02-amsterdam.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/02-amsterdam/02-amsterdam.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/02-amsterdam/02-amsterdam.won.01.mp3",
-    "duration_ms": 3265
+    "hal3_slot_status": "ready",
+    "duration_ms": 2769,
+    "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.won.01.mp3"
   },
   "02-amsterdam.won.02": {
     "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.won.02.mp3",
@@ -815,14 +807,14 @@
     "duration_ms": 3631
   },
   "03-taiwan.arrive.01": {
-    "url": "../operation-override-media/game-try/voice/rerecord-57/03-taiwan/03-taiwan.arrive.01.mp3",
+    "url": "../operation-override-media/game-try/voice/balloon/03-taiwan/03-taiwan.arrive.01.mp3",
     "voice": "hal3",
-    "source": "rerecord-57",
+    "source": "balloon",
     "status": "ready",
     "words_match": true,
-    "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.arrive.01.mp3",
+    "replaces": "../operation-override-media/game-try/voice/rerecord-57/03-taiwan/03-taiwan.arrive.01.mp3",
     "balloon_slot": "game-try/voice/balloon/03-taiwan/03-taiwan.arrive.01.mp3",
-    "balloon_slot_status": "missing",
+    "balloon_slot_status": "ready",
     "duration_ms": 4624
   },
   "03-taiwan.arrive.02": {
@@ -916,13 +908,14 @@
     "duration_ms": 3631
   },
   "03-taiwan.sound.01": {
-    "url": "../operation-override/assets/audio/03-taiwan/03-taiwan.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/03-taiwan/03-taiwan.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.sound.01.mp3"
   },
   "03-taiwan.dict.01": {
     "url": "../operation-override/assets/audio/03-taiwan/03-taiwan.dict.01.mp3",
@@ -934,35 +927,35 @@
     "duration_ms": 5042
   },
   "03-taiwan.dict.02": {
-    "url": "../operation-override/assets/audio/03-taiwan/03-taiwan.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/03-taiwan/03-taiwan.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 627
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.dict.02.mp3"
   },
   "03-taiwan.dict.03": {
-    "url": "../operation-override/assets/audio/03-taiwan/03-taiwan.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/03-taiwan/03-taiwan.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 993,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.dict.03.mp3"
   },
   "03-taiwan.wrong.01": {
-    "url": "../operation-override/assets/audio/03-taiwan/03-taiwan.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/03-taiwan/03-taiwan.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/03-taiwan/03-taiwan.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/03-taiwan/03-taiwan.wrong.01.mp3",
-    "duration_ms": 4989
+    "hal3_slot_status": "ready",
+    "duration_ms": 3605,
+    "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.wrong.01.mp3"
   },
   "03-taiwan.wrong.02": {
     "url": "../operation-override/assets/audio/03-taiwan/03-taiwan.wrong.02.mp3",
@@ -1109,13 +1102,14 @@
     "duration_ms": 3866
   },
   "04-canada.sound.01": {
-    "url": "../operation-override/assets/audio/04-canada/04-canada.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/04-canada/04-canada.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 522,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/04-canada/04-canada.sound.01.mp3"
   },
   "04-canada.dict.01": {
     "url": "../operation-override/assets/audio/04-canada/04-canada.dict.01.mp3",
@@ -1127,13 +1121,14 @@
     "duration_ms": 5277
   },
   "04-canada.dict.02": {
-    "url": "../operation-override/assets/audio/04-canada/04-canada.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/04-canada/04-canada.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 940
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/04-canada/04-canada.dict.02.mp3"
   },
   "04-canada.dict.03": {
     "url": "../oo-lessons-try/harper/act.mp3",
@@ -1146,17 +1141,15 @@
     "replaces": "../operation-override/assets/audio/04-canada/04-canada.dict.03.mp3"
   },
   "04-canada.wrong.01": {
-    "url": "../operation-override/assets/audio/04-canada/04-canada.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/04-canada/04-canada.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/04-canada/04-canada.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/04-canada/04-canada.wrong.01.mp3",
-    "duration_ms": 4989
+    "hal3_slot_status": "ready",
+    "duration_ms": 4571,
+    "replaces": "../operation-override/assets/audio/04-canada/04-canada.wrong.01.mp3"
   },
   "04-canada.wrong.02": {
     "url": "../operation-override/assets/audio/04-canada/04-canada.wrong.02.mp3",
@@ -1168,17 +1161,15 @@
     "duration_ms": 2769
   },
   "04-canada.won.01": {
-    "url": "../operation-override/assets/audio/04-canada/04-canada.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/04-canada/04-canada.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/04-canada/04-canada.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/04-canada/04-canada.won.01.mp3",
-    "duration_ms": 5042
+    "hal3_slot_status": "ready",
+    "duration_ms": 4441,
+    "replaces": "../operation-override/assets/audio/04-canada/04-canada.won.01.mp3"
   },
   "04-canada.won.02": {
     "url": "../operation-override/assets/audio/04-canada/04-canada.won.02.mp3",
@@ -1271,22 +1262,24 @@
     "duration_ms": 2612
   },
   "review-01.dict.01": {
-    "url": "../operation-override/assets/audio/review-01/review-01.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-01/review-01.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 627
+    "duration_ms": 993,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-01/review-01.dict.01.mp3"
   },
   "review-01.dict.02": {
-    "url": "../operation-override/assets/audio/review-01/review-01.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-01/review-01.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 705
+    "duration_ms": 757,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-01/review-01.dict.02.mp3"
   },
   "review-01.pass.01": {
     "url": "../operation-override/assets/audio/review-01/review-01.pass.01.mp3",
@@ -1298,17 +1291,15 @@
     "duration_ms": 4806
   },
   "review-01.pass.02": {
-    "url": "../operation-override/assets/audio/review-01/review-01.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-01/review-01.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-01/review-01.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-01/review-01.pass.02.mp3",
-    "duration_ms": 4754
+    "hal3_slot_status": "ready",
+    "duration_ms": 3605,
+    "replaces": "../operation-override/assets/audio/review-01/review-01.pass.02.mp3"
   },
   "05-japan.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/05-japan/05-japan.arrive.01.mp3",
@@ -1410,13 +1401,14 @@
     "duration_ms": 3970
   },
   "05-japan.sound.01": {
-    "url": "../operation-override/assets/audio/05-japan/05-japan.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/05-japan/05-japan.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 757
+    "duration_ms": 1097,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/05-japan/05-japan.sound.01.mp3"
   },
   "05-japan.dict.01": {
     "url": "../operation-override/assets/audio/05-japan/05-japan.dict.01.mp3",
@@ -1428,35 +1420,35 @@
     "duration_ms": 5355
   },
   "05-japan.dict.02": {
-    "url": "../operation-override/assets/audio/05-japan/05-japan.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/05-japan/05-japan.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/05-japan/05-japan.dict.02.mp3"
   },
   "05-japan.dict.03": {
-    "url": "../operation-override/assets/audio/05-japan/05-japan.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/05-japan/05-japan.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2351
+    "duration_ms": 1306,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/05-japan/05-japan.dict.03.mp3"
   },
   "05-japan.wrong.01": {
-    "url": "../operation-override/assets/audio/05-japan/05-japan.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/05-japan/05-japan.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/05-japan/05-japan.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/05-japan/05-japan.wrong.01.mp3",
-    "duration_ms": 5068
+    "hal3_slot_status": "ready",
+    "duration_ms": 4049,
+    "replaces": "../operation-override/assets/audio/05-japan/05-japan.wrong.01.mp3"
   },
   "05-japan.wrong.02": {
     "url": "../operation-override/assets/audio/05-japan/05-japan.wrong.02.mp3",
@@ -1603,13 +1595,14 @@
     "duration_ms": 4049
   },
   "06-haiti.sound.01": {
-    "url": "../operation-override/assets/audio/06-haiti/06-haiti.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/06-haiti/06-haiti.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 470
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.sound.01.mp3"
   },
   "06-haiti.dict.01": {
     "url": "../operation-override/assets/audio/06-haiti/06-haiti.dict.01.mp3",
@@ -1621,35 +1614,35 @@
     "duration_ms": 4937
   },
   "06-haiti.dict.02": {
-    "url": "../operation-override/assets/audio/06-haiti/06-haiti.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/06-haiti/06-haiti.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.dict.02.mp3"
   },
   "06-haiti.dict.03": {
-    "url": "../operation-override/assets/audio/06-haiti/06-haiti.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/06-haiti/06-haiti.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1463
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.dict.03.mp3"
   },
   "06-haiti.wrong.01": {
-    "url": "../operation-override/assets/audio/06-haiti/06-haiti.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/06-haiti/06-haiti.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/06-haiti/06-haiti.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/06-haiti/06-haiti.wrong.01.mp3",
-    "duration_ms": 4101
+    "hal3_slot_status": "ready",
+    "duration_ms": 3735,
+    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.wrong.01.mp3"
   },
   "06-haiti.wrong.02": {
     "url": "../operation-override/assets/audio/06-haiti/06-haiti.wrong.02.mp3",
@@ -1661,17 +1654,15 @@
     "duration_ms": 3735
   },
   "06-haiti.won.01": {
-    "url": "../operation-override/assets/audio/06-haiti/06-haiti.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/06-haiti/06-haiti.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/06-haiti/06-haiti.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/06-haiti/06-haiti.won.01.mp3",
-    "duration_ms": 3500
+    "hal3_slot_status": "ready",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.won.01.mp3"
   },
   "06-haiti.won.02": {
     "url": "../operation-override/assets/audio/06-haiti/06-haiti.won.02.mp3",
@@ -1800,13 +1791,14 @@
     "duration_ms": 4101
   },
   "07-india.sound.01": {
-    "url": "../operation-override/assets/audio/07-india/07-india.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/07-india/07-india.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 679
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/07-india/07-india.sound.01.mp3"
   },
   "07-india.dict.01": {
     "url": "../operation-override/assets/audio/07-india/07-india.dict.01.mp3",
@@ -1818,13 +1810,14 @@
     "duration_ms": 3814
   },
   "07-india.dict.02": {
-    "url": "../operation-override/assets/audio/07-india/07-india.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/07-india/07-india.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 444
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/07-india/07-india.dict.02.mp3"
   },
   "07-india.dict.03": {
     "url": "../oo-lessons-try/harper/attic.mp3",
@@ -1837,17 +1830,15 @@
     "replaces": "../operation-override/assets/audio/07-india/07-india.dict.03.mp3"
   },
   "07-india.wrong.01": {
-    "url": "../operation-override/assets/audio/07-india/07-india.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/07-india/07-india.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/07-india/07-india.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/07-india/07-india.wrong.01.mp3",
-    "duration_ms": 5407
+    "hal3_slot_status": "ready",
+    "duration_ms": 4806,
+    "replaces": "../operation-override/assets/audio/07-india/07-india.wrong.01.mp3"
   },
   "07-india.wrong.02": {
     "url": "../operation-override/assets/audio/07-india/07-india.wrong.02.mp3",
@@ -1859,17 +1850,15 @@
     "duration_ms": 2377
   },
   "07-india.won.01": {
-    "url": "../operation-override/assets/audio/07-india/07-india.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/07-india/07-india.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/07-india/07-india.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/07-india/07-india.won.01.mp3",
-    "duration_ms": 4702
+    "hal3_slot_status": "ready",
+    "duration_ms": 4624,
+    "replaces": "../operation-override/assets/audio/07-india/07-india.won.01.mp3"
   },
   "07-india.won.02": {
     "url": "../operation-override/assets/audio/07-india/07-india.won.02.mp3",
@@ -1998,13 +1987,14 @@
     "duration_ms": 2769
   },
   "08-singapore.sound.01": {
-    "url": "../operation-override/assets/audio/08-singapore/08-singapore.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/08-singapore/08-singapore.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 993
+    "duration_ms": 392,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.sound.01.mp3"
   },
   "08-singapore.dict.01": {
     "url": "../operation-override/assets/audio/08-singapore/08-singapore.dict.01.mp3",
@@ -2016,35 +2006,35 @@
     "duration_ms": 4519
   },
   "08-singapore.dict.02": {
-    "url": "../operation-override/assets/audio/08-singapore/08-singapore.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/08-singapore/08-singapore.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1045
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.dict.02.mp3"
   },
   "08-singapore.dict.03": {
-    "url": "../operation-override/assets/audio/08-singapore/08-singapore.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/08-singapore/08-singapore.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1045
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.dict.03.mp3"
   },
   "08-singapore.wrong.01": {
-    "url": "../operation-override/assets/audio/08-singapore/08-singapore.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/08-singapore/08-singapore.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/08-singapore/08-singapore.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/08-singapore/08-singapore.wrong.01.mp3",
-    "duration_ms": 5407
+    "hal3_slot_status": "ready",
+    "duration_ms": 5172,
+    "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.wrong.01.mp3"
   },
   "08-singapore.wrong.02": {
     "url": "../operation-override/assets/audio/08-singapore/08-singapore.wrong.02.mp3",
@@ -2056,17 +2046,15 @@
     "duration_ms": 3500
   },
   "08-singapore.won.01": {
-    "url": "../operation-override/assets/audio/08-singapore/08-singapore.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/08-singapore/08-singapore.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/08-singapore/08-singapore.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/08-singapore/08-singapore.won.01.mp3",
-    "duration_ms": 3788
+    "hal3_slot_status": "ready",
+    "duration_ms": 3631,
+    "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.won.01.mp3"
   },
   "08-singapore.won.02": {
     "url": "../operation-override/assets/audio/08-singapore/08-singapore.won.02.mp3",
@@ -2141,17 +2129,15 @@
     "duration_ms": 4519
   },
   "review-02.taunt.01": {
-    "url": "../operation-override/assets/audio/review-02/review-02.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-02/review-02.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-02/review-02.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-02/review-02.taunt.01.mp3",
-    "duration_ms": 3970
+    "hal3_slot_status": "ready",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/review-02/review-02.taunt.01.mp3"
   },
   "review-02.boy.01": {
     "url": "../operation-override/assets/audio/review-02/review-02.boy.01.mp3",
@@ -2163,22 +2149,24 @@
     "duration_ms": 2534
   },
   "review-02.dict.01": {
-    "url": "../operation-override/assets/audio/review-02/review-02.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-02/review-02.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1228
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-02/review-02.dict.01.mp3"
   },
   "review-02.dict.02": {
-    "url": "../operation-override/assets/audio/review-02/review-02.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-02/review-02.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 757
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-02/review-02.dict.02.mp3"
   },
   "review-02.pass.01": {
     "url": "../operation-override/assets/audio/review-02/review-02.pass.01.mp3",
@@ -2190,17 +2178,15 @@
     "duration_ms": 3683
   },
   "review-02.pass.02": {
-    "url": "../operation-override/assets/audio/review-02/review-02.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-02/review-02.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-02/review-02.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-02/review-02.pass.02.mp3",
-    "duration_ms": 3082
+    "hal3_slot_status": "ready",
+    "duration_ms": 2534,
+    "replaces": "../operation-override/assets/audio/review-02/review-02.pass.02.mp3"
   },
   "09-korea.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/09-korea/09-korea.arrive.01.mp3",
@@ -2302,13 +2288,14 @@
     "duration_ms": 2560
   },
   "09-korea.sound.01": {
-    "url": "../operation-override/assets/audio/09-korea/09-korea.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/09-korea/09-korea.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 1306,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/09-korea/09-korea.sound.01.mp3"
   },
   "09-korea.dict.01": {
     "url": "../operation-override/assets/audio/09-korea/09-korea.dict.01.mp3",
@@ -2320,35 +2307,35 @@
     "duration_ms": 5042
   },
   "09-korea.dict.02": {
-    "url": "../operation-override/assets/audio/09-korea/09-korea.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/09-korea/09-korea.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/09-korea/09-korea.dict.02.mp3"
   },
   "09-korea.dict.03": {
-    "url": "../operation-override/assets/audio/09-korea/09-korea.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/09-korea/09-korea.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1045
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/09-korea/09-korea.dict.03.mp3"
   },
   "09-korea.wrong.01": {
-    "url": "../operation-override/assets/audio/09-korea/09-korea.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/09-korea/09-korea.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/09-korea/09-korea.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/09-korea/09-korea.wrong.01.mp3",
-    "duration_ms": 4754
+    "hal3_slot_status": "ready",
+    "duration_ms": 4467,
+    "replaces": "../operation-override/assets/audio/09-korea/09-korea.wrong.01.mp3"
   },
   "09-korea.wrong.02": {
     "url": "../operation-override/assets/audio/09-korea/09-korea.wrong.02.mp3",
@@ -2504,13 +2491,14 @@
     "duration_ms": 3265
   },
   "10-athens.sound.01": {
-    "url": "../operation-override/assets/audio/10-athens/10-athens.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/10-athens/10-athens.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 705
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/10-athens/10-athens.sound.01.mp3"
   },
   "10-athens.dict.01": {
     "url": "../operation-override/assets/audio/10-athens/10-athens.dict.01.mp3",
@@ -2522,13 +2510,14 @@
     "duration_ms": 4441
   },
   "10-athens.dict.02": {
-    "url": "../operation-override/assets/audio/10-athens/10-athens.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/10-athens/10-athens.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 1515,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/10-athens/10-athens.dict.02.mp3"
   },
   "10-athens.dict.03": {
     "url": "../oo-lessons-try/harper/fifth.mp3",
@@ -2541,17 +2530,15 @@
     "replaces": "../operation-override/assets/audio/10-athens/10-athens.dict.03.mp3"
   },
   "10-athens.wrong.01": {
-    "url": "../operation-override/assets/audio/10-athens/10-athens.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/10-athens/10-athens.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/10-athens/10-athens.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/10-athens/10-athens.wrong.01.mp3",
-    "duration_ms": 5068
+    "hal3_slot_status": "ready",
+    "duration_ms": 4519,
+    "replaces": "../operation-override/assets/audio/10-athens/10-athens.wrong.01.mp3"
   },
   "10-athens.wrong.02": {
     "url": "../operation-override/assets/audio/10-athens/10-athens.wrong.02.mp3",
@@ -2563,17 +2550,15 @@
     "duration_ms": 1828
   },
   "10-athens.won.01": {
-    "url": "../operation-override/assets/audio/10-athens/10-athens.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/10-athens/10-athens.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/10-athens/10-athens.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/10-athens/10-athens.won.01.mp3",
-    "duration_ms": 4023
+    "hal3_slot_status": "ready",
+    "duration_ms": 3135,
+    "replaces": "../operation-override/assets/audio/10-athens/10-athens.won.01.mp3"
   },
   "10-athens.won.02": {
     "url": "../operation-override/assets/audio/10-athens/10-athens.won.02.mp3",
@@ -2702,13 +2687,14 @@
     "duration_ms": 4388
   },
   "11-dubai.sound.01": {
-    "url": "../operation-override/assets/audio/11-dubai/11-dubai.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/11-dubai/11-dubai.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 810
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.sound.01.mp3"
   },
   "11-dubai.dict.01": {
     "url": "../operation-override/assets/audio/11-dubai/11-dubai.dict.01.mp3",
@@ -2720,35 +2706,35 @@
     "duration_ms": 4650
   },
   "11-dubai.dict.02": {
-    "url": "../operation-override/assets/audio/11-dubai/11-dubai.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/11-dubai/11-dubai.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.dict.02.mp3"
   },
   "11-dubai.dict.03": {
-    "url": "../operation-override/assets/audio/11-dubai/11-dubai.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/11-dubai/11-dubai.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1280
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.dict.03.mp3"
   },
   "11-dubai.wrong.01": {
-    "url": "../operation-override/assets/audio/11-dubai/11-dubai.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/11-dubai/11-dubai.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/11-dubai/11-dubai.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/11-dubai/11-dubai.wrong.01.mp3",
-    "duration_ms": 5224
+    "hal3_slot_status": "ready",
+    "duration_ms": 4101,
+    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.wrong.01.mp3"
   },
   "11-dubai.wrong.02": {
     "url": "../operation-override/assets/audio/11-dubai/11-dubai.wrong.02.mp3",
@@ -2760,17 +2746,15 @@
     "duration_ms": 2900
   },
   "11-dubai.won.01": {
-    "url": "../operation-override/assets/audio/11-dubai/11-dubai.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/11-dubai/11-dubai.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/11-dubai/11-dubai.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/11-dubai/11-dubai.won.01.mp3",
-    "duration_ms": 4441
+    "hal3_slot_status": "ready",
+    "duration_ms": 3213,
+    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.won.01.mp3"
   },
   "11-dubai.won.02": {
     "url": "../operation-override/assets/audio/11-dubai/11-dubai.won.02.mp3",
@@ -2899,13 +2883,14 @@
     "duration_ms": 3970
   },
   "12-nigeria.sound.01": {
-    "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/12-nigeria/12-nigeria.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1123
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.sound.01.mp3"
   },
   "12-nigeria.dict.01": {
     "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.dict.01.mp3",
@@ -2917,35 +2902,35 @@
     "duration_ms": 5904
   },
   "12-nigeria.dict.02": {
-    "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/12-nigeria/12-nigeria.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1280
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.dict.02.mp3"
   },
   "12-nigeria.dict.03": {
-    "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/12-nigeria/12-nigeria.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1828
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.dict.03.mp3"
   },
   "12-nigeria.wrong.01": {
-    "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/12-nigeria/12-nigeria.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/12-nigeria/12-nigeria.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/12-nigeria/12-nigeria.wrong.01.mp3",
-    "duration_ms": 4702
+    "hal3_slot_status": "ready",
+    "duration_ms": 3970,
+    "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.wrong.01.mp3"
   },
   "12-nigeria.wrong.02": {
     "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.wrong.02.mp3",
@@ -2957,17 +2942,15 @@
     "duration_ms": 1933
   },
   "12-nigeria.won.01": {
-    "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/12-nigeria/12-nigeria.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/12-nigeria/12-nigeria.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/12-nigeria/12-nigeria.won.01.mp3",
-    "duration_ms": 2847
+    "hal3_slot_status": "ready",
+    "duration_ms": 2534,
+    "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.won.01.mp3"
   },
   "12-nigeria.won.02": {
     "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.won.02.mp3",
@@ -3042,17 +3025,15 @@
     "duration_ms": 4284
   },
   "review-03.taunt.01": {
-    "url": "../operation-override/assets/audio/review-03/review-03.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-03/review-03.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-03/review-03.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-03/review-03.taunt.01.mp3",
-    "duration_ms": 4284
+    "hal3_slot_status": "ready",
+    "duration_ms": 3553,
+    "replaces": "../operation-override/assets/audio/review-03/review-03.taunt.01.mp3"
   },
   "review-03.boy.01": {
     "url": "../operation-override/assets/audio/review-03/review-03.boy.01.mp3",
@@ -3064,22 +3045,24 @@
     "duration_ms": 2351
   },
   "review-03.dict.01": {
-    "url": "../operation-override/assets/audio/review-03/review-03.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-03/review-03.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1306
+    "duration_ms": 1097,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-03/review-03.dict.01.mp3"
   },
   "review-03.dict.02": {
-    "url": "../operation-override/assets/audio/review-03/review-03.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-03/review-03.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1593
+    "duration_ms": 1306,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-03/review-03.dict.02.mp3"
   },
   "review-03.pass.01": {
     "url": "../operation-override/assets/audio/review-03/review-03.pass.01.mp3",
@@ -3091,17 +3074,15 @@
     "duration_ms": 4754
   },
   "review-03.pass.02": {
-    "url": "../operation-override/assets/audio/review-03/review-03.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-03/review-03.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-03/review-03.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-03/review-03.pass.02.mp3",
-    "duration_ms": 1228
+    "hal3_slot_status": "ready",
+    "duration_ms": 1280,
+    "replaces": "../operation-override/assets/audio/review-03/review-03.pass.02.mp3"
   },
   "13-rio-de-janeiro.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/13-rio-de-janeiro/13-rio-de-janeiro.arrive.01.mp3",
@@ -3203,13 +3184,14 @@
     "duration_ms": 3500
   },
   "13-rio-de-janeiro.sound.01": {
-    "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/13-rio-de-janeiro/13-rio-de-janeiro.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.sound.01.mp3"
   },
   "13-rio-de-janeiro.dict.01": {
     "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.dict.01.mp3",
@@ -3221,35 +3203,35 @@
     "duration_ms": 5904
   },
   "13-rio-de-janeiro.dict.02": {
-    "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/13-rio-de-janeiro/13-rio-de-janeiro.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1698
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.dict.02.mp3"
   },
   "13-rio-de-janeiro.dict.03": {
-    "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/13-rio-de-janeiro/13-rio-de-janeiro.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1228
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.dict.03.mp3"
   },
   "13-rio-de-janeiro.wrong.01": {
-    "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3",
-    "duration_ms": 5277
+    "hal3_slot_status": "ready",
+    "duration_ms": 4441,
+    "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3"
   },
   "13-rio-de-janeiro.wrong.02": {
     "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.wrong.02.mp3",
@@ -3261,17 +3243,15 @@
     "duration_ms": 2194
   },
   "13-rio-de-janeiro.won.01": {
-    "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/13-rio-de-janeiro/13-rio-de-janeiro.won.01.mp3",
-    "duration_ms": 2769
+    "hal3_slot_status": "ready",
+    "duration_ms": 2847,
+    "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.won.01.mp3"
   },
   "13-rio-de-janeiro.won.02": {
     "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.won.02.mp3",
@@ -3400,13 +3380,14 @@
     "duration_ms": 3788
   },
   "14-denmark.sound.01": {
-    "url": "../operation-override/assets/audio/14-denmark/14-denmark.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/14-denmark/14-denmark.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 627
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.sound.01.mp3"
   },
   "14-denmark.dict.01": {
     "url": "../operation-override/assets/audio/14-denmark/14-denmark.dict.01.mp3",
@@ -3418,35 +3399,35 @@
     "duration_ms": 4571
   },
   "14-denmark.dict.02": {
-    "url": "../operation-override/assets/audio/14-denmark/14-denmark.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/14-denmark/14-denmark.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1280
+    "duration_ms": 993,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.dict.02.mp3"
   },
   "14-denmark.dict.03": {
-    "url": "../operation-override/assets/audio/14-denmark/14-denmark.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/14-denmark/14-denmark.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2612
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.dict.03.mp3"
   },
   "14-denmark.wrong.01": {
-    "url": "../operation-override/assets/audio/14-denmark/14-denmark.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/14-denmark/14-denmark.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/14-denmark/14-denmark.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/14-denmark/14-denmark.wrong.01.mp3",
-    "duration_ms": 4336
+    "hal3_slot_status": "ready",
+    "duration_ms": 4284,
+    "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.wrong.01.mp3"
   },
   "14-denmark.wrong.02": {
     "url": "../operation-override/assets/audio/14-denmark/14-denmark.wrong.02.mp3",
@@ -3458,17 +3439,15 @@
     "duration_ms": 2194
   },
   "14-denmark.won.01": {
-    "url": "../operation-override/assets/audio/14-denmark/14-denmark.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/14-denmark/14-denmark.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/14-denmark/14-denmark.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/14-denmark/14-denmark.won.01.mp3",
-    "duration_ms": 2769
+    "hal3_slot_status": "ready",
+    "duration_ms": 2351,
+    "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.won.01.mp3"
   },
   "14-denmark.won.02": {
     "url": "../operation-override/assets/audio/14-denmark/14-denmark.won.02.mp3",
@@ -3597,13 +3576,14 @@
     "duration_ms": 6557
   },
   "15-freeport.sound.01": {
-    "url": "../operation-override/assets/audio/15-freeport/15-freeport.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/15-freeport/15-freeport.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.sound.01.mp3"
   },
   "15-freeport.dict.01": {
     "url": "../operation-override/assets/audio/15-freeport/15-freeport.dict.01.mp3",
@@ -3615,35 +3595,35 @@
     "duration_ms": 6530
   },
   "15-freeport.dict.02": {
-    "url": "../operation-override/assets/audio/15-freeport/15-freeport.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/15-freeport/15-freeport.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.dict.02.mp3"
   },
   "15-freeport.dict.03": {
-    "url": "../operation-override/assets/audio/15-freeport/15-freeport.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/15-freeport/15-freeport.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1698
+    "duration_ms": 1646,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.dict.03.mp3"
   },
   "15-freeport.wrong.01": {
-    "url": "../operation-override/assets/audio/15-freeport/15-freeport.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/15-freeport/15-freeport.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/15-freeport/15-freeport.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/15-freeport/15-freeport.wrong.01.mp3",
-    "duration_ms": 5120
+    "hal3_slot_status": "ready",
+    "duration_ms": 4284,
+    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.wrong.01.mp3"
   },
   "15-freeport.wrong.02": {
     "url": "../operation-override/assets/audio/15-freeport/15-freeport.wrong.02.mp3",
@@ -3655,17 +3635,15 @@
     "duration_ms": 2978
   },
   "15-freeport.won.01": {
-    "url": "../operation-override/assets/audio/15-freeport/15-freeport.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/15-freeport/15-freeport.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/15-freeport/15-freeport.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/15-freeport/15-freeport.won.01.mp3",
-    "duration_ms": 3317
+    "hal3_slot_status": "ready",
+    "duration_ms": 2847,
+    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.won.01.mp3"
   },
   "15-freeport.won.02": {
     "url": "../operation-override/assets/audio/15-freeport/15-freeport.won.02.mp3",
@@ -3803,13 +3781,14 @@
     "duration_ms": 2664
   },
   "16-lake-titicaca.sound.01": {
-    "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/16-lake-titicaca/16-lake-titicaca.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 757
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.sound.01.mp3"
   },
   "16-lake-titicaca.dict.01": {
     "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.dict.01.mp3",
@@ -3821,35 +3800,35 @@
     "duration_ms": 5695
   },
   "16-lake-titicaca.dict.02": {
-    "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/16-lake-titicaca/16-lake-titicaca.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2952
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.dict.02.mp3"
   },
   "16-lake-titicaca.dict.03": {
-    "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/16-lake-titicaca/16-lake-titicaca.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2064
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.dict.03.mp3"
   },
   "16-lake-titicaca.wrong.01": {
-    "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3",
-    "duration_ms": 4049
+    "hal3_slot_status": "ready",
+    "duration_ms": 3448,
+    "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3"
   },
   "16-lake-titicaca.wrong.02": {
     "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.wrong.02.mp3",
@@ -3861,17 +3840,15 @@
     "duration_ms": 2534
   },
   "16-lake-titicaca.won.01": {
-    "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/16-lake-titicaca/16-lake-titicaca.won.01.mp3",
-    "duration_ms": 4624
+    "hal3_slot_status": "ready",
+    "duration_ms": 3970,
+    "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.won.01.mp3"
   },
   "16-lake-titicaca.won.02": {
     "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.won.02.mp3",
@@ -3964,22 +3941,24 @@
     "duration_ms": 1646
   },
   "review-04.dict.01": {
-    "url": "../operation-override/assets/audio/review-04/review-04.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-04/review-04.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1698
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-04/review-04.dict.01.mp3"
   },
   "review-04.dict.02": {
-    "url": "../operation-override/assets/audio/review-04/review-04.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-04/review-04.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2664
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-04/review-04.dict.02.mp3"
   },
   "review-04.pass.01": {
     "url": "../operation-override/assets/audio/review-04/review-04.pass.01.mp3",
@@ -4099,13 +4078,14 @@
     "duration_ms": 4441
   },
   "17-iceland.sound.01": {
-    "url": "../operation-override/assets/audio/17-iceland/17-iceland.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/17-iceland/17-iceland.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 757
+    "duration_ms": 757,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.sound.01.mp3"
   },
   "17-iceland.dict.01": {
     "url": "../operation-override/assets/audio/17-iceland/17-iceland.dict.01.mp3",
@@ -4117,35 +4097,35 @@
     "duration_ms": 3683
   },
   "17-iceland.dict.02": {
-    "url": "../operation-override/assets/audio/17-iceland/17-iceland.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/17-iceland/17-iceland.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2612
+    "duration_ms": 1698,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.dict.02.mp3"
   },
   "17-iceland.dict.03": {
-    "url": "../operation-override/assets/audio/17-iceland/17-iceland.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/17-iceland/17-iceland.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1776
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.dict.03.mp3"
   },
   "17-iceland.wrong.01": {
-    "url": "../operation-override/assets/audio/17-iceland/17-iceland.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/17-iceland/17-iceland.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/17-iceland/17-iceland.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/17-iceland/17-iceland.wrong.01.mp3",
-    "duration_ms": 6060
+    "hal3_slot_status": "ready",
+    "duration_ms": 5224,
+    "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.wrong.01.mp3"
   },
   "17-iceland.wrong.02": {
     "url": "../operation-override/assets/audio/17-iceland/17-iceland.wrong.02.mp3",
@@ -4157,17 +4137,15 @@
     "duration_ms": 2011
   },
   "17-iceland.won.01": {
-    "url": "../operation-override/assets/audio/17-iceland/17-iceland.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/17-iceland/17-iceland.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/17-iceland/17-iceland.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/17-iceland/17-iceland.won.01.mp3",
-    "duration_ms": 3370
+    "hal3_slot_status": "ready",
+    "duration_ms": 3213,
+    "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.won.01.mp3"
   },
   "17-iceland.won.02": {
     "url": "../operation-override/assets/audio/17-iceland/17-iceland.won.02.mp3",
@@ -4305,13 +4283,14 @@
     "duration_ms": 2534
   },
   "18-shanghai.sound.01": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/18-shanghai/18-shanghai.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3187
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.sound.01.mp3"
   },
   "18-shanghai.dict.01": {
     "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.dict.01.mp3",
@@ -4323,35 +4302,35 @@
     "duration_ms": 4754
   },
   "18-shanghai.dict.02": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/18-shanghai/18-shanghai.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1593
+    "duration_ms": 1123,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.dict.02.mp3"
   },
   "18-shanghai.dict.03": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/18-shanghai/18-shanghai.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1881
+    "duration_ms": 1463,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.dict.03.mp3"
   },
   "18-shanghai.wrong.01": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/18-shanghai/18-shanghai.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/18-shanghai/18-shanghai.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/18-shanghai/18-shanghai.wrong.01.mp3",
-    "duration_ms": 4859
+    "hal3_slot_status": "ready",
+    "duration_ms": 4206,
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.wrong.01.mp3"
   },
   "18-shanghai.wrong.02": {
     "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.wrong.02.mp3",
@@ -4363,17 +4342,15 @@
     "duration_ms": 2534
   },
   "18-shanghai.won.01": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/18-shanghai/18-shanghai.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/18-shanghai/18-shanghai.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/18-shanghai/18-shanghai.won.01.mp3",
-    "duration_ms": 3135
+    "hal3_slot_status": "ready",
+    "duration_ms": 2795,
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.won.01.mp3"
   },
   "18-shanghai.won.02": {
     "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.won.02.mp3",
@@ -4394,16 +4371,15 @@
     "duration_ms": 3788
   },
   "18-shanghai.won.04": {
-    "url": "../operation-override-media/game-try/voice/fish-21/audio/18-shanghai/18-shanghai.won.04.mp3",
+    "url": "../operation-override-media/game-try/voice/balloon/18-shanghai/18-shanghai.won.04.mp3",
     "voice": "friend",
-    "source": "fish-21",
+    "source": "balloon",
     "status": "ready",
     "words_match": true,
-    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.won.04.mp3",
-    "pending_push": "game-try/voice/openbot-98/18-shanghai/18-shanghai.won.04.mp3",
+    "replaces": "../operation-override-media/game-try/voice/fish-21/audio/18-shanghai/18-shanghai.won.04.mp3",
     "balloon_slot": "game-try/voice/balloon/18-shanghai/18-shanghai.won.04.mp3",
-    "balloon_slot_status": "missing",
-    "duration_ms": 2900
+    "balloon_slot_status": "ready",
+    "duration_ms": 2769
   },
   "19-chile.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/19-chile/19-chile.arrive.01.mp3",
@@ -4514,13 +4490,14 @@
     "duration_ms": 2952
   },
   "19-chile.sound.01": {
-    "url": "../operation-override/assets/audio/19-chile/19-chile.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/19-chile/19-chile.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 470
+    "duration_ms": 810,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/19-chile/19-chile.sound.01.mp3"
   },
   "19-chile.dict.01": {
     "url": "../operation-override/assets/audio/19-chile/19-chile.dict.01.mp3",
@@ -4532,35 +4509,35 @@
     "duration_ms": 4388
   },
   "19-chile.dict.02": {
-    "url": "../operation-override/assets/audio/19-chile/19-chile.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/19-chile/19-chile.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2482
+    "duration_ms": 1515,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/19-chile/19-chile.dict.02.mp3"
   },
   "19-chile.dict.03": {
-    "url": "../operation-override/assets/audio/19-chile/19-chile.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/19-chile/19-chile.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 1123,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/19-chile/19-chile.dict.03.mp3"
   },
   "19-chile.wrong.01": {
-    "url": "../operation-override/assets/audio/19-chile/19-chile.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/19-chile/19-chile.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/19-chile/19-chile.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/19-chile/19-chile.wrong.01.mp3",
-    "duration_ms": 4388
+    "hal3_slot_status": "ready",
+    "duration_ms": 4101,
+    "replaces": "../operation-override/assets/audio/19-chile/19-chile.wrong.01.mp3"
   },
   "19-chile.wrong.02": {
     "url": "../operation-override/assets/audio/19-chile/19-chile.wrong.02.mp3",
@@ -4572,17 +4549,15 @@
     "duration_ms": 2064
   },
   "19-chile.won.01": {
-    "url": "../operation-override/assets/audio/19-chile/19-chile.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/19-chile/19-chile.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/19-chile/19-chile.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/19-chile/19-chile.won.01.mp3",
-    "duration_ms": 3135
+    "hal3_slot_status": "ready",
+    "duration_ms": 2769,
+    "replaces": "../operation-override/assets/audio/19-chile/19-chile.won.01.mp3"
   },
   "19-chile.won.02": {
     "url": "../operation-override/assets/audio/19-chile/19-chile.won.02.mp3",
@@ -4621,15 +4596,15 @@
     "duration_ms": 4284
   },
   "20-oslo.arrive.02": {
-    "url": "../operation-override-media/game-try/voice/rerecord-57/20-oslo/20-oslo.arrive.02.mp3",
+    "url": "../operation-override-media/game-try/voice/balloon/20-oslo/20-oslo.arrive.02.mp3",
     "voice": "boy",
-    "source": "rerecord-57",
+    "source": "balloon",
     "status": "ready",
     "words_match": true,
-    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.arrive.02.mp3",
+    "replaces": "../operation-override-media/game-try/voice/rerecord-57/20-oslo/20-oslo.arrive.02.mp3",
     "balloon_slot": "game-try/voice/balloon/20-oslo/20-oslo.arrive.02.mp3",
-    "balloon_slot_status": "missing",
-    "duration_ms": 2795
+    "balloon_slot_status": "ready",
+    "duration_ms": 2534
   },
   "20-oslo.arrive.03": {
     "url": "../operation-override-media/game-try/voice/fish-21/audio/20-oslo/20-oslo.arrive.03.mp3",
@@ -4713,13 +4688,14 @@
     "duration_ms": 3683
   },
   "20-oslo.sound.01": {
-    "url": "../operation-override/assets/audio/20-oslo/20-oslo.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/20-oslo/20-oslo.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.sound.01.mp3"
   },
   "20-oslo.dict.01": {
     "url": "../operation-override/assets/audio/20-oslo/20-oslo.dict.01.mp3",
@@ -4731,35 +4707,35 @@
     "duration_ms": 4153
   },
   "20-oslo.dict.02": {
-    "url": "../operation-override/assets/audio/20-oslo/20-oslo.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/20-oslo/20-oslo.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1410
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.dict.02.mp3"
   },
   "20-oslo.dict.03": {
-    "url": "../operation-override/assets/audio/20-oslo/20-oslo.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/20-oslo/20-oslo.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.dict.03.mp3"
   },
   "20-oslo.wrong.01": {
-    "url": "../operation-override/assets/audio/20-oslo/20-oslo.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/20-oslo/20-oslo.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/20-oslo/20-oslo.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/20-oslo/20-oslo.wrong.01.mp3",
-    "duration_ms": 5407
+    "hal3_slot_status": "ready",
+    "duration_ms": 4624,
+    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.wrong.01.mp3"
   },
   "20-oslo.wrong.02": {
     "url": "../operation-override/assets/audio/20-oslo/20-oslo.wrong.02.mp3",
@@ -4771,17 +4747,15 @@
     "duration_ms": 2142
   },
   "20-oslo.won.01": {
-    "url": "../operation-override/assets/audio/20-oslo/20-oslo.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/20-oslo/20-oslo.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/20-oslo/20-oslo.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/20-oslo/20-oslo.won.01.mp3",
-    "duration_ms": 4650
+    "hal3_slot_status": "ready",
+    "duration_ms": 4336,
+    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.won.01.mp3"
   },
   "20-oslo.won.02": {
     "url": "../operation-override/assets/audio/20-oslo/20-oslo.won.02.mp3",
@@ -4856,17 +4830,15 @@
     "duration_ms": 4206
   },
   "review-05.taunt.01": {
-    "url": "../operation-override/assets/audio/review-05/review-05.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-05/review-05.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-05/review-05.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-05/review-05.taunt.01.mp3",
-    "duration_ms": 3631
+    "hal3_slot_status": "ready",
+    "duration_ms": 3500,
+    "replaces": "../operation-override/assets/audio/review-05/review-05.taunt.01.mp3"
   },
   "review-05.boy.01": {
     "url": "../operation-override/assets/audio/review-05/review-05.boy.01.mp3",
@@ -4878,22 +4850,24 @@
     "duration_ms": 2534
   },
   "review-05.dict.01": {
-    "url": "../operation-override/assets/audio/review-05/review-05.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-05/review-05.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4049
+    "duration_ms": 2142,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-05/review-05.dict.01.mp3"
   },
   "review-05.dict.02": {
-    "url": "../operation-override/assets/audio/review-05/review-05.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-05/review-05.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1280
+    "duration_ms": 1280,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-05/review-05.dict.02.mp3"
   },
   "review-05.pass.01": {
     "url": "../operation-override/assets/audio/review-05/review-05.pass.01.mp3",
@@ -4905,17 +4879,15 @@
     "duration_ms": 4519
   },
   "review-05.pass.02": {
-    "url": "../operation-override/assets/audio/review-05/review-05.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-05/review-05.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-05/review-05.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-05/review-05.pass.02.mp3",
-    "duration_ms": 2847
+    "hal3_slot_status": "ready",
+    "duration_ms": 2795,
+    "replaces": "../operation-override/assets/audio/review-05/review-05.pass.02.mp3"
   },
   "21-rome.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/21-rome/21-rome.arrive.01.mp3",
@@ -5026,13 +4998,14 @@
     "duration_ms": 3135
   },
   "21-rome.sound.01": {
-    "url": "../operation-override/assets/audio/21-rome/21-rome.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/21-rome/21-rome.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 757
+    "duration_ms": 993,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/21-rome/21-rome.sound.01.mp3"
   },
   "21-rome.dict.01": {
     "url": "../operation-override/assets/audio/21-rome/21-rome.dict.01.mp3",
@@ -5044,35 +5017,35 @@
     "duration_ms": 5590
   },
   "21-rome.dict.02": {
-    "url": "../operation-override/assets/audio/21-rome/21-rome.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/21-rome/21-rome.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1724
+    "duration_ms": 1698,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/21-rome/21-rome.dict.02.mp3"
   },
   "21-rome.dict.03": {
-    "url": "../operation-override/assets/audio/21-rome/21-rome.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/21-rome/21-rome.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1776
+    "duration_ms": 1593,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/21-rome/21-rome.dict.03.mp3"
   },
   "21-rome.wrong.01": {
-    "url": "../operation-override/assets/audio/21-rome/21-rome.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/21-rome/21-rome.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/21-rome/21-rome.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/21-rome/21-rome.wrong.01.mp3",
-    "duration_ms": 5695
+    "hal3_slot_status": "ready",
+    "duration_ms": 4754,
+    "replaces": "../operation-override/assets/audio/21-rome/21-rome.wrong.01.mp3"
   },
   "21-rome.wrong.02": {
     "url": "../operation-override/assets/audio/21-rome/21-rome.wrong.02.mp3",
@@ -5084,17 +5057,15 @@
     "duration_ms": 2534
   },
   "21-rome.won.01": {
-    "url": "../operation-override/assets/audio/21-rome/21-rome.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/21-rome/21-rome.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/21-rome/21-rome.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/21-rome/21-rome.won.01.mp3",
-    "duration_ms": 3396
+    "hal3_slot_status": "ready",
+    "duration_ms": 3396,
+    "replaces": "../operation-override/assets/audio/21-rome/21-rome.won.01.mp3"
   },
   "21-rome.won.02": {
     "url": "../operation-override/assets/audio/21-rome/21-rome.won.02.mp3",
@@ -5223,13 +5194,14 @@
     "duration_ms": 2900
   },
   "22-lisbon.sound.01": {
-    "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/22-lisbon/22-lisbon.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1541
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.sound.01.mp3"
   },
   "22-lisbon.dict.01": {
     "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.dict.01.mp3",
@@ -5241,35 +5213,35 @@
     "duration_ms": 3030
   },
   "22-lisbon.dict.02": {
-    "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/22-lisbon/22-lisbon.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1280
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.dict.02.mp3"
   },
   "22-lisbon.dict.03": {
-    "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/22-lisbon/22-lisbon.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2064
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.dict.03.mp3"
   },
   "22-lisbon.wrong.01": {
-    "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/22-lisbon/22-lisbon.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/22-lisbon/22-lisbon.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/22-lisbon/22-lisbon.wrong.01.mp3",
-    "duration_ms": 4232
+    "hal3_slot_status": "ready",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.wrong.01.mp3"
   },
   "22-lisbon.wrong.02": {
     "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.wrong.02.mp3",
@@ -5281,17 +5253,15 @@
     "duration_ms": 2377
   },
   "22-lisbon.won.01": {
-    "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/22-lisbon/22-lisbon.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/22-lisbon/22-lisbon.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/22-lisbon/22-lisbon.won.01.mp3",
-    "duration_ms": 3082
+    "hal3_slot_status": "ready",
+    "duration_ms": 2560,
+    "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.won.01.mp3"
   },
   "22-lisbon.won.02": {
     "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.won.02.mp3",
@@ -5420,13 +5390,14 @@
     "duration_ms": 2952
   },
   "23-prague.sound.01": {
-    "url": "../operation-override/assets/audio/23-prague/23-prague.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/23-prague/23-prague.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1541
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/23-prague/23-prague.sound.01.mp3"
   },
   "23-prague.dict.01": {
     "url": "../operation-override/assets/audio/23-prague/23-prague.dict.01.mp3",
@@ -5438,35 +5409,35 @@
     "duration_ms": 5042
   },
   "23-prague.dict.02": {
-    "url": "../operation-override/assets/audio/23-prague/23-prague.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/23-prague/23-prague.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2194
+    "duration_ms": 1280,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/23-prague/23-prague.dict.02.mp3"
   },
   "23-prague.dict.03": {
-    "url": "../operation-override/assets/audio/23-prague/23-prague.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/23-prague/23-prague.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2717
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/23-prague/23-prague.dict.03.mp3"
   },
   "23-prague.wrong.01": {
-    "url": "../operation-override/assets/audio/23-prague/23-prague.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/23-prague/23-prague.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/23-prague/23-prague.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/23-prague/23-prague.wrong.01.mp3",
-    "duration_ms": 4388
+    "hal3_slot_status": "ready",
+    "duration_ms": 3605,
+    "replaces": "../operation-override/assets/audio/23-prague/23-prague.wrong.01.mp3"
   },
   "23-prague.wrong.02": {
     "url": "../operation-override/assets/audio/23-prague/23-prague.wrong.02.mp3",
@@ -5613,13 +5584,14 @@
     "duration_ms": 3605
   },
   "24-hungary.sound.01": {
-    "url": "../operation-override/assets/audio/24-hungary/24-hungary.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/24-hungary/24-hungary.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 522
+    "duration_ms": 810,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.sound.01.mp3"
   },
   "24-hungary.dict.01": {
     "url": "../operation-override/assets/audio/24-hungary/24-hungary.dict.01.mp3",
@@ -5631,35 +5603,35 @@
     "duration_ms": 4153
   },
   "24-hungary.dict.02": {
-    "url": "../operation-override/assets/audio/24-hungary/24-hungary.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/24-hungary/24-hungary.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2064
+    "duration_ms": 1410,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.dict.02.mp3"
   },
   "24-hungary.dict.03": {
-    "url": "../operation-override/assets/audio/24-hungary/24-hungary.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/24-hungary/24-hungary.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2116
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.dict.03.mp3"
   },
   "24-hungary.wrong.01": {
-    "url": "../operation-override/assets/audio/24-hungary/24-hungary.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/24-hungary/24-hungary.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/24-hungary/24-hungary.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/24-hungary/24-hungary.wrong.01.mp3",
-    "duration_ms": 4650
+    "hal3_slot_status": "ready",
+    "duration_ms": 3735,
+    "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.wrong.01.mp3"
   },
   "24-hungary.wrong.02": {
     "url": "../operation-override/assets/audio/24-hungary/24-hungary.wrong.02.mp3",
@@ -5671,17 +5643,15 @@
     "duration_ms": 3605
   },
   "24-hungary.won.01": {
-    "url": "../operation-override/assets/audio/24-hungary/24-hungary.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/24-hungary/24-hungary.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/24-hungary/24-hungary.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/24-hungary/24-hungary.won.01.mp3",
-    "duration_ms": 2978
+    "hal3_slot_status": "ready",
+    "duration_ms": 2900,
+    "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.won.01.mp3"
   },
   "24-hungary.won.02": {
     "url": "../operation-override/assets/audio/24-hungary/24-hungary.won.02.mp3",
@@ -5756,17 +5726,15 @@
     "duration_ms": 4284
   },
   "review-06.taunt.01": {
-    "url": "../operation-override/assets/audio/review-06/review-06.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-06/review-06.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-06/review-06.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-06/review-06.taunt.01.mp3",
-    "duration_ms": 3631
+    "hal3_slot_status": "ready",
+    "duration_ms": 3187,
+    "replaces": "../operation-override/assets/audio/review-06/review-06.taunt.01.mp3"
   },
   "review-06.boy.01": {
     "url": "../operation-override/assets/audio/review-06/review-06.boy.01.mp3",
@@ -5778,22 +5746,24 @@
     "duration_ms": 2769
   },
   "review-06.dict.01": {
-    "url": "../operation-override/assets/audio/review-06/review-06.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-06/review-06.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1776
+    "duration_ms": 1515,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-06/review-06.dict.01.mp3"
   },
   "review-06.dict.02": {
-    "url": "../operation-override/assets/audio/review-06/review-06.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-06/review-06.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2978
+    "duration_ms": 1881,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-06/review-06.dict.02.mp3"
   },
   "review-06.pass.01": {
     "url": "../operation-override/assets/audio/review-06/review-06.pass.01.mp3",
@@ -5805,17 +5775,15 @@
     "duration_ms": 3970
   },
   "review-06.pass.02": {
-    "url": "../operation-override/assets/audio/review-06/review-06.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-06/review-06.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-06/review-06.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-06/review-06.pass.02.mp3",
-    "duration_ms": 2194
+    "hal3_slot_status": "ready",
+    "duration_ms": 1828,
+    "replaces": "../operation-override/assets/audio/review-06/review-06.pass.02.mp3"
   },
   "25-ghana.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/25-ghana/25-ghana.arrive.01.mp3",
@@ -5917,13 +5885,14 @@
     "duration_ms": 4885
   },
   "25-ghana.sound.01": {
-    "url": "../operation-override/assets/audio/25-ghana/25-ghana.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/25-ghana/25-ghana.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 993,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.sound.01.mp3"
   },
   "25-ghana.dict.01": {
     "url": "../operation-override/assets/audio/25-ghana/25-ghana.dict.01.mp3",
@@ -5935,35 +5904,35 @@
     "duration_ms": 4232
   },
   "25-ghana.dict.02": {
-    "url": "../operation-override/assets/audio/25-ghana/25-ghana.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/25-ghana/25-ghana.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2612
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.dict.02.mp3"
   },
   "25-ghana.dict.03": {
-    "url": "../operation-override/assets/audio/25-ghana/25-ghana.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/25-ghana/25-ghana.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2534
+    "duration_ms": 1698,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.dict.03.mp3"
   },
   "25-ghana.wrong.01": {
-    "url": "../operation-override/assets/audio/25-ghana/25-ghana.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/25-ghana/25-ghana.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/25-ghana/25-ghana.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/25-ghana/25-ghana.wrong.01.mp3",
-    "duration_ms": 5773
+    "hal3_slot_status": "ready",
+    "duration_ms": 5277,
+    "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.wrong.01.mp3"
   },
   "25-ghana.wrong.02": {
     "url": "../operation-override/assets/audio/25-ghana/25-ghana.wrong.02.mp3",
@@ -5975,17 +5944,15 @@
     "duration_ms": 2560
   },
   "25-ghana.won.01": {
-    "url": "../operation-override/assets/audio/25-ghana/25-ghana.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/25-ghana/25-ghana.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/25-ghana/25-ghana.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/25-ghana/25-ghana.won.01.mp3",
-    "duration_ms": 4336
+    "hal3_slot_status": "ready",
+    "duration_ms": 4153,
+    "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.won.01.mp3"
   },
   "25-ghana.won.02": {
     "url": "../operation-override/assets/audio/25-ghana/25-ghana.won.02.mp3",
@@ -6114,13 +6081,14 @@
     "duration_ms": 3553
   },
   "26-cuba.sound.01": {
-    "url": "../operation-override/assets/audio/26-cuba/26-cuba.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/26-cuba/26-cuba.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 627
+    "duration_ms": 679,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.sound.01.mp3"
   },
   "26-cuba.dict.01": {
     "url": "../operation-override/assets/audio/26-cuba/26-cuba.dict.01.mp3",
@@ -6132,35 +6100,35 @@
     "duration_ms": 4859
   },
   "26-cuba.dict.02": {
-    "url": "../operation-override/assets/audio/26-cuba/26-cuba.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/26-cuba/26-cuba.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1410
+    "duration_ms": 1698,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.dict.02.mp3"
   },
   "26-cuba.dict.03": {
-    "url": "../operation-override/assets/audio/26-cuba/26-cuba.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/26-cuba/26-cuba.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2795
+    "duration_ms": 1646,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.dict.03.mp3"
   },
   "26-cuba.wrong.01": {
-    "url": "../operation-override/assets/audio/26-cuba/26-cuba.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/26-cuba/26-cuba.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/26-cuba/26-cuba.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/26-cuba/26-cuba.wrong.01.mp3",
-    "duration_ms": 4702
+    "hal3_slot_status": "ready",
+    "duration_ms": 3970,
+    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.wrong.01.mp3"
   },
   "26-cuba.wrong.02": {
     "url": "../operation-override/assets/audio/26-cuba/26-cuba.wrong.02.mp3",
@@ -6172,17 +6140,15 @@
     "duration_ms": 1959
   },
   "26-cuba.won.01": {
-    "url": "../operation-override/assets/audio/26-cuba/26-cuba.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/26-cuba/26-cuba.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/26-cuba/26-cuba.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/26-cuba/26-cuba.won.01.mp3",
-    "duration_ms": 2717
+    "hal3_slot_status": "ready",
+    "duration_ms": 2482,
+    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.won.01.mp3"
   },
   "26-cuba.won.02": {
     "url": "../operation-override/assets/audio/26-cuba/26-cuba.won.02.mp3",
@@ -6311,13 +6277,14 @@
     "duration_ms": 4754
   },
   "27-mexico.sound.01": {
-    "url": "../operation-override/assets/audio/27-mexico/27-mexico.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/27-mexico/27-mexico.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 757
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.sound.01.mp3"
   },
   "27-mexico.dict.01": {
     "url": "../operation-override/assets/audio/27-mexico/27-mexico.dict.01.mp3",
@@ -6329,35 +6296,35 @@
     "duration_ms": 4754
   },
   "27-mexico.dict.02": {
-    "url": "../operation-override/assets/audio/27-mexico/27-mexico.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/27-mexico/27-mexico.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1123
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.dict.02.mp3"
   },
   "27-mexico.dict.03": {
-    "url": "../operation-override/assets/audio/27-mexico/27-mexico.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/27-mexico/27-mexico.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1306
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.dict.03.mp3"
   },
   "27-mexico.wrong.01": {
-    "url": "../operation-override/assets/audio/27-mexico/27-mexico.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/27-mexico/27-mexico.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/27-mexico/27-mexico.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/27-mexico/27-mexico.wrong.01.mp3",
-    "duration_ms": 3396
+    "hal3_slot_status": "ready",
+    "duration_ms": 3135,
+    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.wrong.01.mp3"
   },
   "27-mexico.wrong.02": {
     "url": "../operation-override/assets/audio/27-mexico/27-mexico.wrong.02.mp3",
@@ -6369,17 +6336,15 @@
     "duration_ms": 3030
   },
   "27-mexico.won.01": {
-    "url": "../operation-override/assets/audio/27-mexico/27-mexico.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/27-mexico/27-mexico.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/27-mexico/27-mexico.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/27-mexico/27-mexico.won.01.mp3",
-    "duration_ms": 3213
+    "hal3_slot_status": "ready",
+    "duration_ms": 2952,
+    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.won.01.mp3"
   },
   "27-mexico.won.02": {
     "url": "../operation-override/assets/audio/27-mexico/27-mexico.won.02.mp3",
@@ -6508,13 +6473,14 @@
     "duration_ms": 4754
   },
   "28-berlin.sound.01": {
-    "url": "../operation-override/assets/audio/28-berlin/28-berlin.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/28-berlin/28-berlin.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.sound.01.mp3"
   },
   "28-berlin.dict.01": {
     "url": "../operation-override/assets/audio/28-berlin/28-berlin.dict.01.mp3",
@@ -6526,35 +6492,35 @@
     "duration_ms": 3788
   },
   "28-berlin.dict.02": {
-    "url": "../operation-override/assets/audio/28-berlin/28-berlin.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/28-berlin/28-berlin.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1410
+    "duration_ms": 1097,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.dict.02.mp3"
   },
   "28-berlin.dict.03": {
-    "url": "../operation-override/assets/audio/28-berlin/28-berlin.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/28-berlin/28-berlin.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "duration_ms": 1646,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.dict.03.mp3"
   },
   "28-berlin.wrong.01": {
-    "url": "../operation-override/assets/audio/28-berlin/28-berlin.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/28-berlin/28-berlin.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/28-berlin/28-berlin.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/28-berlin/28-berlin.wrong.01.mp3",
-    "duration_ms": 3631
+    "hal3_slot_status": "ready",
+    "duration_ms": 3265,
+    "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.wrong.01.mp3"
   },
   "28-berlin.wrong.02": {
     "url": "../operation-override/assets/audio/28-berlin/28-berlin.wrong.02.mp3",
@@ -6566,17 +6532,15 @@
     "duration_ms": 2116
   },
   "28-berlin.won.01": {
-    "url": "../operation-override/assets/audio/28-berlin/28-berlin.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/28-berlin/28-berlin.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/28-berlin/28-berlin.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/28-berlin/28-berlin.won.01.mp3",
-    "duration_ms": 3448
+    "hal3_slot_status": "ready",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.won.01.mp3"
   },
   "28-berlin.won.02": {
     "url": "../operation-override/assets/audio/28-berlin/28-berlin.won.02.mp3",
@@ -6651,17 +6615,15 @@
     "duration_ms": 4284
   },
   "review-07.taunt.01": {
-    "url": "../operation-override/assets/audio/review-07/review-07.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-07/review-07.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-07/review-07.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-07/review-07.taunt.01.mp3",
-    "duration_ms": 2377
+    "hal3_slot_status": "ready",
+    "duration_ms": 2612,
+    "replaces": "../operation-override/assets/audio/review-07/review-07.taunt.01.mp3"
   },
   "review-07.boy.01": {
     "url": "../operation-override/assets/audio/review-07/review-07.boy.01.mp3",
@@ -6673,22 +6635,24 @@
     "duration_ms": 2351
   },
   "review-07.dict.01": {
-    "url": "../operation-override/assets/audio/review-07/review-07.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-07/review-07.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1463
+    "duration_ms": 1698,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-07/review-07.dict.01.mp3"
   },
   "review-07.dict.02": {
-    "url": "../operation-override/assets/audio/review-07/review-07.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-07/review-07.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2769
+    "duration_ms": 1959,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-07/review-07.dict.02.mp3"
   },
   "review-07.pass.01": {
     "url": "../operation-override/assets/audio/review-07/review-07.pass.01.mp3",
@@ -6700,17 +6664,15 @@
     "duration_ms": 3735
   },
   "review-07.pass.02": {
-    "url": "../operation-override/assets/audio/review-07/review-07.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-07/review-07.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-07/review-07.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-07/review-07.pass.02.mp3",
-    "duration_ms": 4049
+    "hal3_slot_status": "ready",
+    "duration_ms": 4101,
+    "replaces": "../operation-override/assets/audio/review-07/review-07.pass.02.mp3"
   },
   "29-wellington.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/29-wellington/29-wellington.arrive.01.mp3",
@@ -6812,13 +6774,14 @@
     "duration_ms": 4232
   },
   "29-wellington.sound.01": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/29-wellington/29-wellington.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.sound.01.mp3"
   },
   "29-wellington.dict.01": {
     "url": "../operation-override/assets/audio/29-wellington/29-wellington.dict.01.mp3",
@@ -6830,35 +6793,35 @@
     "duration_ms": 4336
   },
   "29-wellington.dict.02": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/29-wellington/29-wellington.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1724
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.dict.02.mp3"
   },
   "29-wellington.dict.03": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/29-wellington/29-wellington.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1097
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.dict.03.mp3"
   },
   "29-wellington.wrong.01": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/29-wellington/29-wellington.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/29-wellington/29-wellington.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/29-wellington/29-wellington.wrong.01.mp3",
-    "duration_ms": 4754
+    "hal3_slot_status": "ready",
+    "duration_ms": 4101,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.wrong.01.mp3"
   },
   "29-wellington.wrong.02": {
     "url": "../operation-override/assets/audio/29-wellington/29-wellington.wrong.02.mp3",
@@ -6870,17 +6833,15 @@
     "duration_ms": 1593
   },
   "29-wellington.won.01": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/29-wellington/29-wellington.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/29-wellington/29-wellington.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/29-wellington/29-wellington.won.01.mp3",
-    "duration_ms": 4232
+    "hal3_slot_status": "ready",
+    "duration_ms": 3970,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.won.01.mp3"
   },
   "29-wellington.won.02": {
     "url": "../operation-override/assets/audio/29-wellington/29-wellington.won.02.mp3",
@@ -7018,13 +6979,14 @@
     "duration_ms": 3735
   },
   "30-whitby.sound.01": {
-    "url": "../operation-override/assets/audio/30-whitby/30-whitby.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/30-whitby/30-whitby.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 444
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.sound.01.mp3"
   },
   "30-whitby.dict.01": {
     "url": "../operation-override/assets/audio/30-whitby/30-whitby.dict.01.mp3",
@@ -7036,35 +6998,35 @@
     "duration_ms": 4232
   },
   "30-whitby.dict.02": {
-    "url": "../operation-override/assets/audio/30-whitby/30-whitby.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/30-whitby/30-whitby.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1123
+    "duration_ms": 1306,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.dict.02.mp3"
   },
   "30-whitby.dict.03": {
-    "url": "../operation-override/assets/audio/30-whitby/30-whitby.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/30-whitby/30-whitby.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1228
+    "duration_ms": 1123,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.dict.03.mp3"
   },
   "30-whitby.wrong.01": {
-    "url": "../operation-override/assets/audio/30-whitby/30-whitby.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/30-whitby/30-whitby.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/30-whitby/30-whitby.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/30-whitby/30-whitby.wrong.01.mp3",
-    "duration_ms": 6426
+    "hal3_slot_status": "ready",
+    "duration_ms": 5277,
+    "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.wrong.01.mp3"
   },
   "30-whitby.wrong.02": {
     "url": "../operation-override/assets/audio/30-whitby/30-whitby.wrong.02.mp3",
@@ -7076,17 +7038,15 @@
     "duration_ms": 2664
   },
   "30-whitby.won.01": {
-    "url": "../operation-override/assets/audio/30-whitby/30-whitby.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/30-whitby/30-whitby.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/30-whitby/30-whitby.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/30-whitby/30-whitby.won.01.mp3",
-    "duration_ms": 3396
+    "hal3_slot_status": "ready",
+    "duration_ms": 2847,
+    "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.won.01.mp3"
   },
   "30-whitby.won.02": {
     "url": "../operation-override/assets/audio/30-whitby/30-whitby.won.02.mp3",
@@ -7215,13 +7175,14 @@
     "duration_ms": 3814
   },
   "31-vietnam.sound.01": {
-    "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/31-vietnam/31-vietnam.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.sound.01.mp3"
   },
   "31-vietnam.dict.01": {
     "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.dict.01.mp3",
@@ -7233,35 +7194,35 @@
     "duration_ms": 3631
   },
   "31-vietnam.dict.02": {
-    "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/31-vietnam/31-vietnam.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1959
+    "duration_ms": 1280,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.dict.02.mp3"
   },
   "31-vietnam.dict.03": {
-    "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/31-vietnam/31-vietnam.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1463
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.dict.03.mp3"
   },
   "31-vietnam.wrong.01": {
-    "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/31-vietnam/31-vietnam.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/31-vietnam/31-vietnam.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/31-vietnam/31-vietnam.wrong.01.mp3",
-    "duration_ms": 4232
+    "hal3_slot_status": "ready",
+    "duration_ms": 3631,
+    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.wrong.01.mp3"
   },
   "31-vietnam.wrong.02": {
     "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.wrong.02.mp3",
@@ -7273,17 +7234,15 @@
     "duration_ms": 1881
   },
   "31-vietnam.won.01": {
-    "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/31-vietnam/31-vietnam.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/31-vietnam/31-vietnam.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/31-vietnam/31-vietnam.won.01.mp3",
-    "duration_ms": 3370
+    "hal3_slot_status": "ready",
+    "duration_ms": 3788,
+    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.won.01.mp3"
   },
   "31-vietnam.won.02": {
     "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.won.02.mp3",
@@ -7421,13 +7380,14 @@
     "duration_ms": 3631
   },
   "32-queensland.sound.01": {
-    "url": "../operation-override/assets/audio/32-queensland/32-queensland.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/32-queensland/32-queensland.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 627
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.sound.01.mp3"
   },
   "32-queensland.dict.01": {
     "url": "../operation-override/assets/audio/32-queensland/32-queensland.dict.01.mp3",
@@ -7439,35 +7399,35 @@
     "duration_ms": 4467
   },
   "32-queensland.dict.02": {
-    "url": "../operation-override/assets/audio/32-queensland/32-queensland.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/32-queensland/32-queensland.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.dict.02.mp3"
   },
   "32-queensland.dict.03": {
-    "url": "../operation-override/assets/audio/32-queensland/32-queensland.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/32-queensland/32-queensland.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1280
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.dict.03.mp3"
   },
   "32-queensland.wrong.01": {
-    "url": "../operation-override/assets/audio/32-queensland/32-queensland.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/32-queensland/32-queensland.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/32-queensland/32-queensland.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/32-queensland/32-queensland.wrong.01.mp3",
-    "duration_ms": 4336
+    "hal3_slot_status": "ready",
+    "duration_ms": 3866,
+    "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.wrong.01.mp3"
   },
   "32-queensland.wrong.02": {
     "url": "../operation-override/assets/audio/32-queensland/32-queensland.wrong.02.mp3",
@@ -7479,17 +7439,15 @@
     "duration_ms": 2952
   },
   "32-queensland.won.01": {
-    "url": "../operation-override/assets/audio/32-queensland/32-queensland.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/32-queensland/32-queensland.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/32-queensland/32-queensland.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/32-queensland/32-queensland.won.01.mp3",
-    "duration_ms": 2534
+    "hal3_slot_status": "ready",
+    "duration_ms": 2612,
+    "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.won.01.mp3"
   },
   "32-queensland.won.02": {
     "url": "../operation-override/assets/audio/32-queensland/32-queensland.won.02.mp3",
@@ -7564,17 +7522,15 @@
     "duration_ms": 3500
   },
   "review-08.taunt.01": {
-    "url": "../operation-override/assets/audio/review-08/review-08.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-08/review-08.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-08/review-08.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-08/review-08.taunt.01.mp3",
-    "duration_ms": 3631
+    "hal3_slot_status": "ready",
+    "duration_ms": 3448,
+    "replaces": "../operation-override/assets/audio/review-08/review-08.taunt.01.mp3"
   },
   "review-08.boy.01": {
     "url": "../operation-override/assets/audio/review-08/review-08.boy.01.mp3",
@@ -7586,22 +7542,24 @@
     "duration_ms": 2664
   },
   "review-08.dict.01": {
-    "url": "../operation-override/assets/audio/review-08/review-08.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-08/review-08.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2064
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-08/review-08.dict.01.mp3"
   },
   "review-08.dict.02": {
-    "url": "../operation-override/assets/audio/review-08/review-08.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-08/review-08.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2377
+    "duration_ms": 2011,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-08/review-08.dict.02.mp3"
   },
   "review-08.pass.01": {
     "url": "../operation-override/assets/audio/review-08/review-08.pass.01.mp3",
@@ -7613,17 +7571,15 @@
     "duration_ms": 3265
   },
   "review-08.pass.02": {
-    "url": "../operation-override/assets/audio/review-08/review-08.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-08/review-08.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-08/review-08.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-08/review-08.pass.02.mp3",
-    "duration_ms": 3918
+    "hal3_slot_status": "ready",
+    "duration_ms": 3448,
+    "replaces": "../operation-override/assets/audio/review-08/review-08.pass.02.mp3"
   },
   "33-yemen.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/33-yemen/33-yemen.arrive.01.mp3",
@@ -7725,13 +7681,14 @@
     "duration_ms": 3370
   },
   "33-yemen.sound.01": {
-    "url": "../operation-override/assets/audio/33-yemen/33-yemen.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/33-yemen/33-yemen.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 757,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/33-yemen/33-yemen.sound.01.mp3"
   },
   "33-yemen.dict.01": {
     "url": "../operation-override/assets/audio/33-yemen/33-yemen.dict.01.mp3",
@@ -7743,35 +7700,35 @@
     "duration_ms": 4937
   },
   "33-yemen.dict.02": {
-    "url": "../operation-override/assets/audio/33-yemen/33-yemen.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/33-yemen/33-yemen.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1724
+    "duration_ms": 1515,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/33-yemen/33-yemen.dict.02.mp3"
   },
   "33-yemen.dict.03": {
-    "url": "../operation-override/assets/audio/33-yemen/33-yemen.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/33-yemen/33-yemen.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1828
+    "duration_ms": 1698,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/33-yemen/33-yemen.dict.03.mp3"
   },
   "33-yemen.wrong.01": {
-    "url": "../operation-override/assets/audio/33-yemen/33-yemen.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/33-yemen/33-yemen.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/33-yemen/33-yemen.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/33-yemen/33-yemen.wrong.01.mp3",
-    "duration_ms": 3631
+    "hal3_slot_status": "ready",
+    "duration_ms": 3030,
+    "replaces": "../operation-override/assets/audio/33-yemen/33-yemen.wrong.01.mp3"
   },
   "33-yemen.wrong.02": {
     "url": "../operation-override/assets/audio/33-yemen/33-yemen.wrong.02.mp3",
@@ -7918,13 +7875,14 @@
     "duration_ms": 4153
   },
   "34-zurich.sound.01": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/34-zurich/34-zurich.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 575
+    "duration_ms": 1463,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.sound.01.mp3"
   },
   "34-zurich.dict.01": {
     "url": "../operation-override/assets/audio/34-zurich/34-zurich.dict.01.mp3",
@@ -7936,35 +7894,35 @@
     "duration_ms": 3135
   },
   "34-zurich.dict.02": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/34-zurich/34-zurich.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1776
+    "duration_ms": 1776,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.dict.02.mp3"
   },
   "34-zurich.dict.03": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/34-zurich/34-zurich.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1698
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.dict.03.mp3"
   },
   "34-zurich.wrong.01": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/34-zurich/34-zurich.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/34-zurich/34-zurich.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/34-zurich/34-zurich.wrong.01.mp3",
-    "duration_ms": 4153
+    "hal3_slot_status": "ready",
+    "duration_ms": 3448,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.wrong.01.mp3"
   },
   "34-zurich.wrong.02": {
     "url": "../operation-override/assets/audio/34-zurich/34-zurich.wrong.02.mp3",
@@ -7976,17 +7934,15 @@
     "duration_ms": 2534
   },
   "34-zurich.won.01": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/34-zurich/34-zurich.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/34-zurich/34-zurich.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/34-zurich/34-zurich.won.01.mp3",
-    "duration_ms": 3135
+    "hal3_slot_status": "ready",
+    "duration_ms": 3135,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.won.01.mp3"
   },
   "34-zurich.won.02": {
     "url": "../operation-override/assets/audio/34-zurich/34-zurich.won.02.mp3",
@@ -8115,13 +8071,14 @@
     "duration_ms": 5407
   },
   "35-cook-islands.sound.01": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/35-cook-islands/35-cook-islands.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1280
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.sound.01.mp3"
   },
   "35-cook-islands.dict.01": {
     "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.dict.01.mp3",
@@ -8133,35 +8090,35 @@
     "duration_ms": 4937
   },
   "35-cook-islands.dict.02": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/35-cook-islands/35-cook-islands.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "duration_ms": 1306,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.dict.02.mp3"
   },
   "35-cook-islands.dict.03": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/35-cook-islands/35-cook-islands.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1228
+    "duration_ms": 1175,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.dict.03.mp3"
   },
   "35-cook-islands.wrong.01": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/35-cook-islands/35-cook-islands.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/35-cook-islands/35-cook-islands.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/35-cook-islands/35-cook-islands.wrong.01.mp3",
-    "duration_ms": 3814
+    "hal3_slot_status": "ready",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.wrong.01.mp3"
   },
   "35-cook-islands.wrong.02": {
     "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.wrong.02.mp3",
@@ -8173,17 +8130,15 @@
     "duration_ms": 2246
   },
   "35-cook-islands.won.01": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/35-cook-islands/35-cook-islands.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/35-cook-islands/35-cook-islands.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/35-cook-islands/35-cook-islands.won.01.mp3",
-    "duration_ms": 3265
+    "hal3_slot_status": "ready",
+    "duration_ms": 3187,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.won.01.mp3"
   },
   "35-cook-islands.won.02": {
     "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.won.02.mp3",
@@ -8204,15 +8159,15 @@
     "duration_ms": 5303
   },
   "35-cook-islands.won.04": {
-    "url": "../operation-override-media/game-try/voice/rerecord-57/35-cook-islands/35-cook-islands.won.04.mp3",
+    "url": "../operation-override-media/game-try/voice/balloon/35-cook-islands/35-cook-islands.won.04.mp3",
     "voice": "friend",
-    "source": "rerecord-57",
+    "source": "balloon",
     "status": "ready",
     "words_match": true,
-    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.won.04.mp3",
+    "replaces": "../operation-override-media/game-try/voice/rerecord-57/35-cook-islands/35-cook-islands.won.04.mp3",
     "balloon_slot": "game-try/voice/balloon/35-cook-islands/35-cook-islands.won.04.mp3",
-    "balloon_slot_status": "missing",
-    "duration_ms": 4206
+    "balloon_slot_status": "ready",
+    "duration_ms": 4284
   },
   "36-waterloo.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/36-waterloo/36-waterloo.arrive.01.mp3",
@@ -8314,13 +8269,14 @@
     "duration_ms": 5120
   },
   "36-waterloo.sound.01": {
-    "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/36-waterloo/36-waterloo.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 940
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.sound.01.mp3"
   },
   "36-waterloo.dict.01": {
     "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.dict.01.mp3",
@@ -8332,35 +8288,35 @@
     "duration_ms": 3970
   },
   "36-waterloo.dict.02": {
-    "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/36-waterloo/36-waterloo.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1515
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.dict.02.mp3"
   },
   "36-waterloo.dict.03": {
-    "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/36-waterloo/36-waterloo.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "duration_ms": 1646,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.dict.03.mp3"
   },
   "36-waterloo.wrong.01": {
-    "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/36-waterloo/36-waterloo.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/36-waterloo/36-waterloo.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/36-waterloo/36-waterloo.wrong.01.mp3",
-    "duration_ms": 4101
+    "hal3_slot_status": "ready",
+    "duration_ms": 3814,
+    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.wrong.01.mp3"
   },
   "36-waterloo.wrong.02": {
     "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.wrong.02.mp3",
@@ -8372,17 +8328,15 @@
     "duration_ms": 3735
   },
   "36-waterloo.won.01": {
-    "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/36-waterloo/36-waterloo.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/36-waterloo/36-waterloo.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/36-waterloo/36-waterloo.won.01.mp3",
-    "duration_ms": 3317
+    "hal3_slot_status": "ready",
+    "duration_ms": 3213,
+    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.won.01.mp3"
   },
   "36-waterloo.won.02": {
     "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.won.02.mp3",
@@ -8457,17 +8411,15 @@
     "duration_ms": 3448
   },
   "review-09.taunt.01": {
-    "url": "../operation-override/assets/audio/review-09/review-09.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-09/review-09.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-09/review-09.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-09/review-09.taunt.01.mp3",
-    "duration_ms": 3553
+    "hal3_slot_status": "ready",
+    "duration_ms": 3448,
+    "replaces": "../operation-override/assets/audio/review-09/review-09.taunt.01.mp3"
   },
   "review-09.boy.01": {
     "url": "../operation-override/assets/audio/review-09/review-09.boy.01.mp3",
@@ -8479,22 +8431,24 @@
     "duration_ms": 1228
   },
   "review-09.dict.01": {
-    "url": "../operation-override/assets/audio/review-09/review-09.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-09/review-09.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1776
+    "duration_ms": 1410,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-09/review-09.dict.01.mp3"
   },
   "review-09.dict.02": {
-    "url": "../operation-override/assets/audio/review-09/review-09.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-09/review-09.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1933
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-09/review-09.dict.02.mp3"
   },
   "review-09.pass.01": {
     "url": "../operation-override/assets/audio/review-09/review-09.pass.01.mp3",
@@ -8506,17 +8460,15 @@
     "duration_ms": 3814
   },
   "review-09.pass.02": {
-    "url": "../operation-override/assets/audio/review-09/review-09.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-09/review-09.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-09/review-09.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-09/review-09.pass.02.mp3",
-    "duration_ms": 3265
+    "hal3_slot_status": "ready",
+    "duration_ms": 2978,
+    "replaces": "../operation-override/assets/audio/review-09/review-09.pass.02.mp3"
   },
   "37-mawlamyine.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/37-mawlamyine/37-mawlamyine.arrive.01.mp3",
@@ -8699,13 +8651,14 @@
     "duration_ms": 4153
   },
   "37-mawlamyine.sound.01": {
-    "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/37-mawlamyine/37-mawlamyine.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.sound.01.mp3"
   },
   "37-mawlamyine.dict.01": {
     "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.dict.01.mp3",
@@ -8717,35 +8670,35 @@
     "duration_ms": 3788
   },
   "37-mawlamyine.dict.02": {
-    "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/37-mawlamyine/37-mawlamyine.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2142
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.dict.02.mp3"
   },
   "37-mawlamyine.dict.03": {
-    "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/37-mawlamyine/37-mawlamyine.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2194
+    "duration_ms": 1776,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.dict.03.mp3"
   },
   "37-mawlamyine.wrong.01": {
-    "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/37-mawlamyine/37-mawlamyine.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/37-mawlamyine/37-mawlamyine.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/37-mawlamyine/37-mawlamyine.wrong.01.mp3",
-    "duration_ms": 4153
+    "hal3_slot_status": "ready",
+    "duration_ms": 3970,
+    "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.wrong.01.mp3"
   },
   "37-mawlamyine.wrong.02": {
     "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.wrong.02.mp3",
@@ -8757,17 +8710,15 @@
     "duration_ms": 2612
   },
   "37-mawlamyine.won.01": {
-    "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/37-mawlamyine/37-mawlamyine.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/37-mawlamyine/37-mawlamyine.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/37-mawlamyine/37-mawlamyine.won.01.mp3",
-    "duration_ms": 3082
+    "hal3_slot_status": "ready",
+    "duration_ms": 2664,
+    "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.won.01.mp3"
   },
   "37-mawlamyine.won.02": {
     "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.won.02.mp3",
@@ -8905,13 +8856,14 @@
     "duration_ms": 3082
   },
   "38-south-africa.sound.01": {
-    "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/38-south-africa/38-south-africa.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 679
+    "duration_ms": 575,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.sound.01.mp3"
   },
   "38-south-africa.dict.01": {
     "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.dict.01.mp3",
@@ -8923,35 +8875,35 @@
     "duration_ms": 5042
   },
   "38-south-africa.dict.02": {
-    "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/38-south-africa/38-south-africa.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "duration_ms": 1881,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.dict.02.mp3"
   },
   "38-south-africa.dict.03": {
-    "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/38-south-africa/38-south-africa.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1698
+    "duration_ms": 1306,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.dict.03.mp3"
   },
   "38-south-africa.wrong.01": {
-    "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/38-south-africa/38-south-africa.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/38-south-africa/38-south-africa.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/38-south-africa/38-south-africa.wrong.01.mp3",
-    "duration_ms": 5068
+    "hal3_slot_status": "ready",
+    "duration_ms": 4754,
+    "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.wrong.01.mp3"
   },
   "38-south-africa.wrong.02": {
     "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.wrong.02.mp3",
@@ -8963,17 +8915,15 @@
     "duration_ms": 2429
   },
   "38-south-africa.won.01": {
-    "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/38-south-africa/38-south-africa.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/38-south-africa/38-south-africa.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/38-south-africa/38-south-africa.won.01.mp3",
-    "duration_ms": 3970
+    "hal3_slot_status": "ready",
+    "duration_ms": 3187,
+    "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.won.01.mp3"
   },
   "38-south-africa.won.02": {
     "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.won.02.mp3",
@@ -9111,13 +9061,14 @@
     "duration_ms": 3213
   },
   "39-bangkok.sound.01": {
-    "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/39-bangkok/39-bangkok.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1045
+    "duration_ms": 1933,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.sound.01.mp3"
   },
   "39-bangkok.dict.01": {
     "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.dict.01.mp3",
@@ -9129,35 +9080,35 @@
     "duration_ms": 4441
   },
   "39-bangkok.dict.02": {
-    "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/39-bangkok/39-bangkok.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1306
+    "duration_ms": 1698,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.dict.02.mp3"
   },
   "39-bangkok.dict.03": {
-    "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/39-bangkok/39-bangkok.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2194
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.dict.03.mp3"
   },
   "39-bangkok.wrong.01": {
-    "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/39-bangkok/39-bangkok.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/39-bangkok/39-bangkok.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/39-bangkok/39-bangkok.wrong.01.mp3",
-    "duration_ms": 4153
+    "hal3_slot_status": "ready",
+    "duration_ms": 3970,
+    "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.wrong.01.mp3"
   },
   "39-bangkok.wrong.02": {
     "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.wrong.02.mp3",
@@ -9169,17 +9120,15 @@
     "duration_ms": 2011
   },
   "39-bangkok.won.01": {
-    "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/39-bangkok/39-bangkok.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/39-bangkok/39-bangkok.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/39-bangkok/39-bangkok.won.01.mp3",
-    "duration_ms": 3082
+    "hal3_slot_status": "ready",
+    "duration_ms": 2978,
+    "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.won.01.mp3"
   },
   "39-bangkok.won.02": {
     "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.won.02.mp3",
@@ -9308,13 +9257,14 @@
     "duration_ms": 3500
   },
   "40-phoenix.sound.01": {
-    "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.sound.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/40-phoenix/40-phoenix.sound.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 888
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.sound.01.mp3"
   },
   "40-phoenix.dict.01": {
     "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.dict.01.mp3",
@@ -9326,35 +9276,35 @@
     "duration_ms": 3683
   },
   "40-phoenix.dict.02": {
-    "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/40-phoenix/40-phoenix.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "duration_ms": 1646,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.dict.02.mp3"
   },
   "40-phoenix.dict.03": {
-    "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.dict.03.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/40-phoenix/40-phoenix.dict.03.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.dict.03.mp3"
   },
   "40-phoenix.wrong.01": {
-    "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/40-phoenix/40-phoenix.wrong.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/40-phoenix/40-phoenix.wrong.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/40-phoenix/40-phoenix.wrong.01.mp3",
-    "duration_ms": 4650
+    "hal3_slot_status": "ready",
+    "duration_ms": 3970,
+    "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.wrong.01.mp3"
   },
   "40-phoenix.wrong.02": {
     "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.wrong.02.mp3",
@@ -9366,17 +9316,15 @@
     "duration_ms": 3631
   },
   "40-phoenix.won.01": {
-    "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.won.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/40-phoenix/40-phoenix.won.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/40-phoenix/40-phoenix.won.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/40-phoenix/40-phoenix.won.01.mp3",
-    "duration_ms": 4441
+    "hal3_slot_status": "ready",
+    "duration_ms": 4284,
+    "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.won.01.mp3"
   },
   "40-phoenix.won.02": {
     "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.won.02.mp3",
@@ -9451,17 +9399,15 @@
     "duration_ms": 3814
   },
   "review-10.taunt.01": {
-    "url": "../operation-override/assets/audio/review-10/review-10.taunt.01.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-10/review-10.taunt.01.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-10/review-10.taunt.01.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-10/review-10.taunt.01.mp3",
-    "duration_ms": 3030
+    "hal3_slot_status": "ready",
+    "duration_ms": 2978,
+    "replaces": "../operation-override/assets/audio/review-10/review-10.taunt.01.mp3"
   },
   "review-10.boy.01": {
     "url": "../operation-override/assets/audio/review-10/review-10.boy.01.mp3",
@@ -9473,22 +9419,24 @@
     "duration_ms": 888
   },
   "review-10.dict.01": {
-    "url": "../operation-override/assets/audio/review-10/review-10.dict.01.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-10/review-10.dict.01.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2194
+    "duration_ms": 1358,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-10/review-10.dict.01.mp3"
   },
   "review-10.dict.02": {
-    "url": "../operation-override/assets/audio/review-10/review-10.dict.02.mp3",
-    "voice": "dad",
-    "source": "old",
-    "status": "old",
+    "url": "../operation-override-media/game-try/voice/harper/review-10/review-10.dict.02.mp3",
+    "voice": "harper",
+    "source": "harper",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2534
+    "duration_ms": 1541,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/review-10/review-10.dict.02.mp3"
   },
   "review-10.pass.01": {
     "url": "../operation-override/assets/audio/review-10/review-10.pass.01.mp3",
@@ -9500,17 +9448,15 @@
     "duration_ms": 4806
   },
   "review-10.pass.02": {
-    "url": "../operation-override/assets/audio/review-10/review-10.pass.02.mp3",
+    "url": "../operation-override-media/game-try/voice/hal3/review-10/review-10.pass.02.mp3",
     "voice": "hal3",
-    "source": "old",
-    "status": "pending-push",
+    "source": "hal3",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "needs_hal3": true,
     "hal3_slot": "game-try/voice/hal3/review-10/review-10.pass.02.mp3",
-    "hal3_slot_status": "missing",
-    "pending_push": "game-try/voice/openbot-98/review-10/review-10.pass.02.mp3",
-    "duration_ms": 5721
+    "hal3_slot_status": "ready",
+    "duration_ms": 4388,
+    "replaces": "../operation-override/assets/audio/review-10/review-10.pass.02.mp3"
   },
   "ending.film.01": {
     "url": "../operation-override-media/game-try/ending-v2/voice/ending.film.01.mp3",
@@ -9721,13 +9667,14 @@
     "replaces": "../operation-override/assets/audio/words/words.balloon.mp3"
   },
   "words.basket": {
-    "url": "../operation-override/assets/audio/words/words.basket.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/basket.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 940,
-    "harper_from": "words"
+    "duration_ms": 810,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.basket.mp3"
   },
   "words.bath": {
     "url": "../oo-lessons-try/harper/bath.mp3",
@@ -9920,13 +9867,14 @@
     "replaces": "../operation-override/assets/audio/words/words.cake.mp3"
   },
   "words.canoe": {
-    "url": "../operation-override/assets/audio/words/words.canoe.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/canoe.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 575,
-    "harper_from": "words"
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.canoe.mp3"
   },
   "words.carrot": {
     "url": "../oo-lessons-try/harper/carrot.mp3",
@@ -10129,22 +10077,24 @@
     "replaces": "../operation-override/assets/audio/words/words.door.mp3"
   },
   "words.drake": {
-    "url": "../operation-override/assets/audio/words/words.drake.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/drake.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 679,
-    "harper_from": "words"
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.drake.mp3"
   },
   "words.drone": {
-    "url": "../operation-override/assets/audio/words/words.drone.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/drone.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 757,
-    "harper_from": "words"
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.drone.mp3"
   },
   "words.drum": {
     "url": "../oo-lessons-try/harper/drum.mp3",
@@ -10517,13 +10467,14 @@
     "replaces": "../operation-override/assets/audio/words/words.juice.mp3"
   },
   "words.jump-rope": {
-    "url": "../operation-override/assets/audio/words/words.jump-rope.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/jump-rope.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 1045,
-    "harper_from": "words"
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.jump-rope.mp3"
   },
   "words.kettle": {
     "url": "../oo-lessons-try/harper/kettle.mp3",
@@ -10636,13 +10587,14 @@
     "replaces": "../operation-override/assets/audio/words/words.lips.mp3"
   },
   "words.macaw": {
-    "url": "../operation-override/assets/audio/words/words.macaw.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/macaw.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 757,
-    "harper_from": "words"
+    "duration_ms": 810,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.macaw.mp3"
   },
   "words.map": {
     "url": "../oo-lessons-try/harper/map.mp3",
@@ -10655,13 +10607,14 @@
     "replaces": "../operation-override/assets/audio/words/words.map.mp3"
   },
   "words.maracas": {
-    "url": "../operation-override/assets/audio/words/words.maracas.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/maracas.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 1097,
-    "harper_from": "words"
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.maracas.mp3"
   },
   "words.mitten": {
     "url": "../oo-lessons-try/harper/mitten.mp3",
@@ -10714,13 +10667,14 @@
     "replaces": "../operation-override/assets/audio/words/words.mule.mp3"
   },
   "words.music-notes": {
-    "url": "../operation-override/assets/audio/words/words.music-notes.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/music-notes.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 1410,
-    "harper_from": "words"
+    "duration_ms": 1228,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.music-notes.mp3"
   },
   "words.nest": {
     "url": "../oo-lessons-try/harper/nest.mp3",
@@ -10833,13 +10787,14 @@
     "replaces": "../operation-override/assets/audio/words/words.pen.mp3"
   },
   "words.piano": {
-    "url": "../operation-override/assets/audio/words/words.piano.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/piano.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 705,
-    "harper_from": "words"
+    "duration_ms": 1045,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.piano.mp3"
   },
   "words.pie": {
     "url": "../oo-lessons-try/harper/pie.mp3",
@@ -10922,13 +10877,14 @@
     "replaces": "../operation-override/assets/audio/words/words.raft.mp3"
   },
   "words.rain": {
-    "url": "../operation-override/assets/audio/words/words.rain.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/rain.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 757,
-    "harper_from": "words"
+    "duration_ms": 888,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.rain.mp3"
   },
   "words.rainbow": {
     "url": "../oo-lessons-try/harper/rainbow.mp3",
@@ -10941,13 +10897,14 @@
     "replaces": "../operation-override/assets/audio/words/words.rainbow.mp3"
   },
   "words.reed": {
-    "url": "../operation-override/assets/audio/words/words.reed.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/reed.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 940,
-    "harper_from": "words"
+    "duration_ms": 705,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.reed.mp3"
   },
   "words.rice": {
     "url": "../oo-lessons-try/harper/rice.mp3",
@@ -11380,13 +11337,14 @@
     "replaces": "../operation-override/assets/audio/words/words.violin.mp3"
   },
   "words.volcano": {
-    "url": "../operation-override/assets/audio/words/words.volcano.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/volcano.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
     "duration_ms": 1045,
-    "harper_from": "words"
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.volcano.mp3"
   },
   "words.wagon": {
     "url": "../oo-lessons-try/harper/wagon.mp3",
@@ -11469,13 +11427,14 @@
     "replaces": "../operation-override/assets/audio/words/words.whisk.mp3"
   },
   "words.whistle": {
-    "url": "../operation-override/assets/audio/words/words.whistle.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/whistle.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
     "duration_ms": 705,
-    "harper_from": "words"
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.whistle.mp3"
   },
   "words.window": {
     "url": "../oo-lessons-try/harper/window.mp3",
@@ -11508,13 +11467,14 @@
     "replaces": "../operation-override/assets/audio/words/words.wool.mp3"
   },
   "words.worm": {
-    "url": "../operation-override/assets/audio/words/words.worm.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/worm.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
-    "duration_ms": 888,
-    "harper_from": "words"
+    "duration_ms": 862,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.worm.mp3"
   },
   "words.yak": {
     "url": "../oo-lessons-try/harper/yak.mp3",
@@ -11547,13 +11507,14 @@
     "replaces": "../operation-override/assets/audio/words/words.yarn.mp3"
   },
   "words.yo-yo": {
-    "url": "../operation-override/assets/audio/words/words.yo-yo.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/yo-yo.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
     "duration_ms": 888,
-    "harper_from": "words"
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.yo-yo.mp3"
   },
   "words.yogurt": {
     "url": "../oo-lessons-try/harper/yogurt.mp3",
@@ -11616,12 +11577,233 @@
     "replaces": "../operation-override/assets/audio/words/words.zoo.mp3"
   },
   "words.zucchini": {
-    "url": "../operation-override/assets/audio/words/words.zucchini.mp3",
+    "url": "../operation-override-media/game-try/voice/harper/words/zucchini.mp3",
     "voice": "harper",
     "source": "harper",
     "status": "ready",
     "words_match": true,
+    "duration_ms": 940,
+    "harper_from": "game-try",
+    "replaces": "../operation-override/assets/audio/words/words.zucchini.mp3"
+  },
+  "lesson.tease.01": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-01.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 2534,
+    "text": "Ha! That letter is wonky!",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-01.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.02": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-02.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1515,
+    "text": "Oh dear, you missed.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-02.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.03": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-03.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1541,
+    "text": "Hehe, not that one.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-03.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.04": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-04.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1358,
+    "text": "Is that your finger?",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-04.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.05": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-05.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1698,
+    "text": "Try again, little typist.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-05.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.06": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-06.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1593,
+    "text": "Oops, I saw that.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-06.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.07": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-07.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
     "duration_ms": 1045,
-    "harper_from": "words"
+    "text": "No, no, no.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-07.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.08": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-08.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1463,
+    "text": "That was not the key.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-08.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.09": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-09.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1776,
+    "text": "You are making this easy for me.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-09.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.tease.10": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/tease-10.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1045,
+    "text": "Wrong again.",
+    "hal3_slot": "game-try/voice/hal3/lesson/tease-10.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.01": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-01.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1881,
+    "text": "No! You got it right!",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-01.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.02": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-02.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 2011,
+    "text": "Ah, how did you do that?",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-02.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.03": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-03.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1358,
+    "text": "This is not fair.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-03.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.04": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-04.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1515,
+    "text": "Stop doing so well.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-04.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.05": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-05.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 2429,
+    "text": "Oh no, you are getting closer.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-05.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.06": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-06.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 2299,
+    "text": "My key. Stay back.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-06.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.07": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-07.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1515,
+    "text": "I do not like this.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-07.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.08": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-08.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1828,
+    "text": "You were not supposed to get that.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-08.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.09": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-09.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 1541,
+    "text": "Hm. Lucky.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-09.mp3",
+    "hal3_slot_status": "ready"
+  },
+  "lesson.upset.10": {
+    "url": "../operation-override-media/game-try/voice/hal3/lesson/upset-10.mp3",
+    "voice": "hal3",
+    "source": "hal3",
+    "status": "ready",
+    "words_match": true,
+    "duration_ms": 2429,
+    "text": "No, no, no. You cannot win.",
+    "hal3_slot": "game-try/voice/hal3/lesson/upset-10.mp3",
+    "hal3_slot_status": "ready"
   }
 }
