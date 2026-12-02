@@ -1,0 +1,453 @@
+{
+  "id": "L34",
+  "kind": "lesson",
+  "title": "Lesson 34 · Zurich · Zoe · z",
+  "done": "Lesson 34 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "z",
+  "isolated": "z",
+  "allowedLetters": "abcdefghijklmnopqrstuvwyz",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w",
+    "y",
+    "q"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L34.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the Z key, use your left little finger.",
+    "url": "voice/dad/father-l34.mp3",
+    "demoKey": "z",
+    "finger": "left little finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "z"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "z"
+          },
+          " ",
+          "z"
+        ],
+        [
+          "z",
+          " ",
+          "z",
+          " ",
+          "z",
+          " ",
+          "z"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "z"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "z"
+          },
+          " ",
+          "z"
+        ],
+        [
+          "z",
+          " ",
+          " ",
+          "z",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "z"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "z",
+          " ",
+          "the",
+          " ",
+          "zebra",
+          " ",
+          "can",
+          " ",
+          "zig",
+          ".",
+          " ",
+          "zip",
+          " ",
+          "zap",
+          " ",
+          "buzz"
+        ],
+        [
+          "z",
+          " ",
+          "quiz",
+          " ",
+          "size",
+          " ",
+          "zone",
+          ".",
+          " ",
+          "freeze",
+          " ",
+          "sneeze"
+        ],
+        [
+          "fuzz",
+          " ",
+          "fizz",
+          " ",
+          "jazz",
+          ".",
+          " ",
+          "the",
+          " ",
+          "zipper",
+          " ",
+          "can",
+          " ",
+          "zip"
+        ],
+        [
+          "z",
+          " ",
+          "gaze",
+          " ",
+          "at",
+          " ",
+          "the",
+          " ",
+          "maze",
+          ".",
+          " ",
+          "lazy",
+          " ",
+          "zebra",
+          " ",
+          "zig"
+        ],
+        [
+          "the",
+          " ",
+          "maze",
+          " ",
+          "is",
+          " ",
+          "fun",
+          ".",
+          " ",
+          "buzz",
+          " ",
+          "and",
+          " ",
+          "zap"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "z",
+      "pictures": [
+        {
+          "word": "zebra",
+          "answer": "z",
+          "file": "../operation-override/assets/objects/L34-zebra.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "zero",
+          "answer": "z",
+          "file": "../operation-override/assets/objects/L34-zero.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "zipper",
+          "answer": "z",
+          "file": "../operation-override/assets/objects/L34-zipper.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "zoo",
+          "answer": "z",
+          "file": "../operation-override/assets/objects/L34-zoo.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "z",
+      "pictures": [
+        {
+          "word": "blaze",
+          "answer": "z",
+          "file": "pictures/blaze.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "prize",
+          "answer": "z",
+          "file": "pictures/prize.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "maze",
+          "answer": "z",
+          "file": "pictures/maze.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "topaz",
+          "answer": "z",
+          "file": "pictures/topaz.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "z",
+          " ",
+          "the",
+          " ",
+          "maze",
+          "."
+        ],
+        [
+          "zebra",
+          " ",
+          "zip"
+        ],
+        [
+          "buzz",
+          " ",
+          "quiz"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "v": {
+      "url": "../oslo-try/sounds/31-v.mp3",
+      "text": "[v]"
+    },
+    "z": {
+      "url": "../oslo-try/sounds/34-z.mp3",
+      "text": "[z]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "zebra": {},
+    "at": {},
+    "zig": {},
+    "zip": {},
+    "zap": {},
+    "buzz": {},
+    "quiz": {},
+    "size": {},
+    "zone": {},
+    "freeze": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "sneeze": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "fuzz": {},
+    "fizz": {},
+    "jazz": {},
+    "zipper": {},
+    "can": {},
+    "gaze": {},
+    "maze": {},
+    "lazy": {},
+    "is": {},
+    "fun": {},
+    "and": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the z sound, press z. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the z sound, press z. If it does not, press Enter."
+  }
+}

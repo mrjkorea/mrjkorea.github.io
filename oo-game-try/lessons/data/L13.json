@@ -1,0 +1,385 @@
+{
+  "id": "L13",
+  "kind": "lesson",
+  "title": "Lesson 13 · Rio de Janeiro · Rafael · r",
+  "done": "Lesson 13 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "r",
+  "isolated": "r",
+  "allowedLetters": "acdfhijknrst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L13.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the R key, use your left pointer finger.",
+    "url": "voice/dad/father-l13.mp3",
+    "demoKey": "r",
+    "finger": "left pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "r"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "r"
+          },
+          " ",
+          "r"
+        ],
+        [
+          "r",
+          " ",
+          "r",
+          " ",
+          "r",
+          " ",
+          "r"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "r"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "r"
+          },
+          " ",
+          "r"
+        ],
+        [
+          "r",
+          " ",
+          " ",
+          "r",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "r"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "r",
+          " ",
+          "dad",
+          " ",
+          "ran",
+          ".",
+          " ",
+          "cat",
+          " ",
+          "track",
+          " ",
+          "craft",
+          " ",
+          "drink"
+        ],
+        [
+          "r",
+          " ",
+          "drank",
+          " ",
+          "sat",
+          ".",
+          " ",
+          "raft",
+          " ",
+          "draft",
+          " ",
+          "trick",
+          " ",
+          "stick"
+        ],
+        [
+          "ran",
+          " ",
+          "strand",
+          " ",
+          "and",
+          " ",
+          "hand",
+          " ",
+          "stand",
+          ".",
+          " ",
+          "r"
+        ],
+        [
+          "r",
+          " ",
+          "rid",
+          " ",
+          "hand",
+          " ",
+          "skin",
+          " ",
+          "crack",
+          " ",
+          "drink",
+          "."
+        ],
+        [
+          "track",
+          " ",
+          "craft",
+          " ",
+          "cat",
+          " ",
+          "ran",
+          " ",
+          "fast",
+          ".",
+          " ",
+          "r",
+          " ",
+          "ask"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "r",
+      "pictures": [
+        {
+          "word": "raft",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/R04-raft.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "river",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L13-river.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rocket",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L13-rocket.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rainbow",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L13-rainbow.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "r",
+      "pictures": [
+        {
+          "word": "star",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L08-star.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "feather",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L01-feather.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "door",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L11-door.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bear",
+          "answer": "r",
+          "file": "../operation-override/assets/objects/L28-bear.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "r",
+          " ",
+          "cat",
+          " ",
+          "ran",
+          "."
+        ],
+        [
+          "dad",
+          " ",
+          "ran",
+          "."
+        ],
+        [
+          "r",
+          " ",
+          "track"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "dad": {},
+    "ran": {},
+    "cat": {},
+    "track": {},
+    "craft": {},
+    "drink": {},
+    "sat": {},
+    "raft": {},
+    "draft": {},
+    "trick": {},
+    "stick": {},
+    "strand": {},
+    "and": {},
+    "hand": {},
+    "stand": {},
+    "rid": {},
+    "skin": {},
+    "crack": {},
+    "fast": {},
+    "ask": {},
+    "drank": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the r sound, press r. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the r sound, press r. If it does not, press Enter."
+  }
+}

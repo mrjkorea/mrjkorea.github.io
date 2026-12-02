@@ -1,0 +1,456 @@
+{
+  "id": "L33",
+  "kind": "lesson",
+  "title": "Lesson 33 · Yemen · Yusuf · y",
+  "done": "Lesson 33 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "y",
+  "isolated": "",
+  "allowedLetters": "abcdefghijklmnopqrstuvwy",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w",
+    "y",
+    "q"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L33.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the Y key, use your right pointer finger.",
+    "url": "voice/dad/father-l33.mp3",
+    "demoKey": "y",
+    "finger": "right pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "y"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "y"
+          },
+          " ",
+          "y"
+        ],
+        [
+          "y",
+          " ",
+          "y",
+          " ",
+          "y",
+          " ",
+          "y"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "y"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "y"
+          },
+          " ",
+          "y"
+        ],
+        [
+          "y",
+          " ",
+          " ",
+          "y",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "y"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "y",
+          " ",
+          "yes",
+          " ",
+          "the",
+          " ",
+          "yak",
+          " ",
+          "yet",
+          ".",
+          " ",
+          "yam",
+          " ",
+          "yell",
+          " ",
+          "yelp"
+        ],
+        [
+          "y",
+          " ",
+          "happy",
+          " ",
+          "funny",
+          " ",
+          "puppy",
+          ".",
+          " ",
+          "candy",
+          " ",
+          "sunny",
+          " ",
+          "sky"
+        ],
+        [
+          "my",
+          " ",
+          "dry",
+          " ",
+          "fly",
+          " ",
+          "can",
+          " ",
+          "try",
+          ".",
+          " ",
+          "cry",
+          " ",
+          "yank",
+          " ",
+          "yolk"
+        ],
+        [
+          "y",
+          " ",
+          "the",
+          " ",
+          "happy",
+          " ",
+          "puppy",
+          " ",
+          "sat",
+          ".",
+          " ",
+          "yes",
+          " ",
+          "yet",
+          " ",
+          "yam"
+        ],
+        [
+          "yell",
+          " ",
+          "and",
+          " ",
+          "yelp",
+          ".",
+          " ",
+          "the",
+          " ",
+          "sunny",
+          " ",
+          "sky",
+          " ",
+          "is",
+          " ",
+          "dry"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "y",
+      "pictures": [
+        {
+          "word": "yak",
+          "answer": "y",
+          "file": "../operation-override/assets/objects/L33-yak.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "yam",
+          "answer": "y",
+          "file": "../operation-override/assets/objects/R09-yam.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "yarn",
+          "answer": "y",
+          "file": "../operation-override/assets/objects/L33-yarn.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "yogurt",
+          "answer": "y",
+          "file": "../operation-override/assets/objects/L33-yogurt.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "y",
+      "pictures": [
+        {
+          "word": "kayak",
+          "answer": "y",
+          "file": "pictures/kayak.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "canyon",
+          "answer": "y",
+          "file": "pictures/canyon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "papaya",
+          "answer": "y",
+          "file": "pictures/papaya.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "backyard",
+          "answer": "y",
+          "file": "pictures/backyard.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "y",
+          " ",
+          "yes",
+          " ",
+          "yet",
+          "."
+        ],
+        [
+          "happy",
+          " ",
+          "puppy"
+        ],
+        [
+          "my",
+          " ",
+          "sky"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "v": {
+      "url": "../oslo-try/sounds/31-v.mp3",
+      "text": "[v]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "y": {
+      "url": "../oslo-try/harper/the-letter-y.mp3",
+      "text": "the letter Y"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "y": {
+      "id": "letter-y",
+      "text": "the letter Y"
+    }
+  },
+  "words": {
+    "yes": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "yak": {},
+    "yet": {},
+    "yam": {},
+    "yell": {},
+    "yelp": {},
+    "happy": {},
+    "funny": {},
+    "puppy": {},
+    "candy": {},
+    "sunny": {},
+    "sky": {},
+    "my": {},
+    "dry": {},
+    "fly": {},
+    "can": {},
+    "try": {},
+    "cry": {},
+    "yank": {},
+    "yolk": {},
+    "sat": {},
+    "and": {},
+    "is": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the y sound, press y. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the y sound, press y. If it does not, press Enter."
+  }
+}

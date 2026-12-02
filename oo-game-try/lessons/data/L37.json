@@ -1,0 +1,619 @@
+{
+  "id": "L37",
+  "kind": "lesson",
+  "title": "Lesson 37 · Mawlamyine · Zaw · aw",
+  "done": "Lesson 37 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "aw",
+  "isolated": "",
+  "allowedLetters": "abcdefghijklmnopqrstuvwyz",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w",
+    "y",
+    "q"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L37.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For aw, type A then W.",
+    "url": "voice/dad/father-l37.mp3",
+    "demoKey": "a",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "aw",
+            "digraphs": [
+              "aw"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "Shift",
+          "can",
+          " ",
+          "the",
+          " ",
+          "hawk",
+          " ",
+          "yawn",
+          " ",
+          "at",
+          " ",
+          "dawn",
+          "Shift",
+          "?"
+        ],
+        [
+          "Shift",
+          "did",
+          " ",
+          "the",
+          " ",
+          "fawn",
+          " ",
+          "crawl",
+          " ",
+          "at",
+          " ",
+          "dawn",
+          "Shift",
+          "?"
+        ],
+        [
+          "Shift",
+          "the",
+          " ",
+          "hawk",
+          " ",
+          "saw",
+          " ",
+          "the",
+          " ",
+          "straw",
+          "."
+        ],
+        [
+          "Shift",
+          "draw",
+          " ",
+          "the",
+          " ",
+          "claw",
+          " ",
+          "and",
+          " ",
+          "the",
+          " ",
+          "jaw",
+          "."
+        ],
+        [
+          "Shift",
+          "can",
+          " ",
+          "the",
+          " ",
+          "fawn",
+          " ",
+          "crawl",
+          " ",
+          "on",
+          " ",
+          "the",
+          " ",
+          "lawn",
+          "Shift",
+          "?"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "aw",
+      "pictures": [
+        {
+          "word": "kite",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L08-kite.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "awl",
+          "answer": "aw",
+          "file": "pictures/awl.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "awning",
+          "answer": "aw",
+          "file": "pictures/awning.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bed",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-bed.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "aw",
+      "pictures": [
+        {
+          "word": "saw",
+          "answer": "aw",
+          "file": "../operation-override/assets/objects/L37-saw.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "jaw",
+          "answer": "aw",
+          "file": "pictures/jaw.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "claw",
+          "answer": "aw",
+          "file": "../operation-override/assets/objects/L37-claw.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "straw",
+          "answer": "aw",
+          "file": "../operation-override/assets/objects/L37-straw.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "Shift",
+          "can",
+          " ",
+          "the",
+          " ",
+          "hawk",
+          " ",
+          "yawn",
+          "Shift",
+          "?"
+        ],
+        [
+          "Shift",
+          "saw",
+          " ",
+          "the",
+          " ",
+          "straw",
+          "."
+        ],
+        [
+          "Shift",
+          "draw",
+          " ",
+          "the",
+          " ",
+          "claw",
+          "."
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "v": {
+      "url": "../oslo-try/sounds/31-v.mp3",
+      "text": "[v]"
+    },
+    "z": {
+      "url": "../oslo-try/sounds/34-z.mp3",
+      "text": "[z]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "oo": {
+      "url": "../oslo-try/sounds/35-short-oo.mp3",
+      "text": "[oo]"
+    },
+    "aw": {
+      "url": "../oslo-try/sounds/37-aw.mp3",
+      "text": "[aw]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "?": {
+      "id": "question-mark",
+      "text": "question mark"
+    }
+  },
+  "words": {
+    "can": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "hawk": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "yawn": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "at": {},
+    "dawn": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "did": {},
+    "fawn": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "crawl": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "saw": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "straw": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "draw": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "claw": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "and": {},
+    "jaw": {
+      "digraphs": [
+        "aw"
+      ]
+    },
+    "fall": {},
+    "on": {},
+    "lawn": {
+      "digraphs": [
+        "aw"
+      ]
+    }
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the aw sound, press a, then w. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the aw sound, press a, then w. If it does not, press Enter."
+  }
+}

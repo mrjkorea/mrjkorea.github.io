@@ -1,0 +1,473 @@
+{
+  "id": "L21",
+  "kind": "lesson",
+  "title": "Lesson 21 · Rome · Rosa · o-e",
+  "done": "Lesson 21 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "o",
+  "isolated": "",
+  "allowedLetters": "acdefhijknorst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L21.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For o-e, type O, then a quiet E.",
+    "url": "voice/dad/father-l21.mp3",
+    "demoKey": "o",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          }
+        ],
+        [
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          },
+          {
+            "t": "sound",
+            "key": "o",
+            "phon": "long-o"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "stone",
+          " ",
+          "the",
+          " ",
+          "rose",
+          ".",
+          " ",
+          "note",
+          " ",
+          "nose",
+          " ",
+          "joke",
+          " ",
+          "those"
+        ],
+        [
+          "rode",
+          " ",
+          "the",
+          " ",
+          "cone",
+          ".",
+          " ",
+          "code",
+          " ",
+          "tone",
+          " ",
+          "stone",
+          " ",
+          "rose"
+        ],
+        [
+          "those",
+          " ",
+          "jokes",
+          " ",
+          "rode",
+          " ",
+          "the",
+          " ",
+          "note",
+          ".",
+          " ",
+          "nose"
+        ],
+        [
+          "the",
+          " ",
+          "stone",
+          " ",
+          "sat",
+          ".",
+          " ",
+          "joke",
+          " ",
+          "and",
+          " ",
+          "those",
+          " ",
+          "roses"
+        ],
+        [
+          "note",
+          " ",
+          "the",
+          " ",
+          "code",
+          ".",
+          " ",
+          "rose",
+          " ",
+          "stone",
+          " ",
+          "cone",
+          " ",
+          "those"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "o",
+      "pictures": [
+        {
+          "word": "ocean",
+          "answer": "o",
+          "file": "pictures/ocean.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "oval",
+          "answer": "o",
+          "file": "pictures/oval.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "opal",
+          "answer": "o",
+          "file": "pictures/opal.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "kite",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L08-kite.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "o",
+      "pictures": [
+        {
+          "word": "nose",
+          "answer": "o",
+          "file": "../operation-override/assets/objects/L12-nose.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rose",
+          "answer": "o",
+          "file": "../operation-override/assets/objects/L21-rose.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "stone",
+          "answer": "o",
+          "file": "../operation-override/assets/objects/L21-stone.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rope",
+          "answer": "o",
+          "file": "../operation-override/assets/objects/L07-rope.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "stone",
+          " ",
+          "the",
+          " ",
+          "rose",
+          "."
+        ],
+        [
+          "note",
+          " ",
+          "nose"
+        ],
+        [
+          "joke",
+          " ",
+          "those"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "long-o": {
+      "url": "../oslo-try/sounds/21-long-o.mp3",
+      "text": "[long o]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "stone": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "rose": {},
+    "note": {},
+    "nose": {},
+    "joke": {},
+    "those": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "rode": {},
+    "cone": {},
+    "code": {},
+    "tone": {},
+    "jokes": {},
+    "sat": {},
+    "and": {},
+    "roses": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the o sound, press o. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the o sound, press o. If it does not, press Enter."
+  }
+}
