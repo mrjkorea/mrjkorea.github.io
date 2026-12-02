@@ -33,26 +33,40 @@ export class Soundboard {
 
   constructor() {
     try {
-      const saved = JSON.parse(localStorage.getItem(MUSIC_KEY) ?? "") as { muted?: boolean; volume?: number };
-      if (typeof saved.muted === "boolean") this.muted = saved.muted;
+      const saved = JSON.parse(localStorage.getItem(MUSIC_KEY) ?? "") as { volume?: number };
       if (typeof saved.volume === "number") this.musicVolume = Math.min(1, Math.max(0, saved.volume));
     } catch {
       /* keep the defaults */
     }
+    this.muted = false;
   }
 
   unlock(): void {
     const ctx = this.ensure();
-    if (ctx.state === "suspended") void ctx.resume();
+    if (ctx && ctx.state === "suspended") void ctx.resume().catch(() => undefined);
+    this.muted = false;
+    try {
+      const ping = new Audio();
+      ping.muted = true;
+      void ping.play().catch(() => undefined);
+    } catch {
+      /* this browser has no audio element yet */
+    }
   }
 
-  private ensure(): AudioContext {
-    if (!this.ctx) this.ctx = new AudioContext();
-    return this.ctx;
+  private ensure(): AudioContext | null {
+    if (this.ctx) return this.ctx;
+    try {
+      this.ctx = new AudioContext();
+      return this.ctx;
+    } catch {
+      return null;
+    }
   }
 
   private tone(freq: number, dur: number, gain: number, type: OscillatorType, delay = 0): void {
     const ctx = this.ensure();
+    if (!ctx) return;
     const now = ctx.currentTime + delay;
     const osc = ctx.createOscillator();
     const amp = ctx.createGain();
@@ -73,6 +87,7 @@ export class Soundboard {
 
   private noise(dur: number, freq: number, gain: number): void {
     const ctx = this.ensure();
+    if (!ctx) return;
     const length = Math.floor(ctx.sampleRate * dur);
     const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
     const data = buffer.getChannelData(0);
@@ -115,6 +130,7 @@ export class Soundboard {
   /** A key lifting off toward its socket on the super keyboard. */
   flyHome(): void {
     const ctx = this.ensure();
+    if (!ctx) return;
     const now = ctx.currentTime;
     const osc = ctx.createOscillator();
     const amp = ctx.createGain();
@@ -161,6 +177,7 @@ export class Soundboard {
   /** Optional real files. Missing files stay on the generated sounds. Each name may try overlay, then the main folder. */
   async warmClips(urls: Record<string, string | readonly string[]>): Promise<void> {
     const ctx = this.ensure();
+    if (!ctx) return;
     await Promise.all(
       Object.entries(urls).map(async ([name, url]) => {
         const list = typeof url === "string" ? [url] : url;
@@ -193,6 +210,7 @@ export class Soundboard {
   startWind(): void {
     this.stopWind();
     const ctx = this.ensure();
+    if (!ctx) return;
     const seconds = 2;
     const length = Math.floor(ctx.sampleRate * seconds);
     const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
@@ -246,6 +264,7 @@ export class Soundboard {
   /** A short hum as the magnet pulls the keycap. Not a voice. */
   magnetPull(): void {
     const ctx = this.ensure();
+    if (!ctx) return;
     const now = ctx.currentTime;
     const osc = ctx.createOscillator();
     const amp = ctx.createGain();
@@ -275,10 +294,9 @@ export class Soundboard {
   }
 
   toggleMuted(): boolean {
-    this.muted = !this.muted;
-    this.remember();
+    this.muted = false;
     this.applyMusicGain();
-    return this.muted;
+    return false;
   }
 
   setMusicVolume(value: number): void {
@@ -299,6 +317,7 @@ export class Soundboard {
     if (this.area === id && this.musicTimer) return;
     this.stopMusic();
     const ctx = this.ensure();
+    if (!ctx) return;
     const gain = ctx.createGain();
     gain.gain.value = 0.0001;
     gain.connect(ctx.destination);
@@ -424,7 +443,7 @@ export class Soundboard {
    * A real clip is never skipped. Talking hooks follow the audio that actually starts.
    */
   playCue(source: string | readonly string[], fallback: string, hooks?: VoiceHooks): Promise<void> {
-    const urls = (this.muted ? [] : (typeof source === "string" ? [source] : [...source])).filter((url) => url.length > 0);
+    const urls = (typeof source === "string" ? [source] : [...source]).filter((url) => url.length > 0);
     const mine = this.cue;
     this.endHooks();
     this.voiceHooks = hooks ?? null;

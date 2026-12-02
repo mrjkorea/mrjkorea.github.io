@@ -577,53 +577,12 @@
     }
 
     function wrongType(state, stage) {
-      if (stage.pushback) {
-        return {
-          state: Object.assign({}, state, {
-            itemIndex: 0,
-            keyIndex: 0,
-            completed: 0,
-            showKeyboard: true,
-            teaseIndex: (state.teaseIndex || 0) + 1,
-            message: "Wrong key. Back to the start of Meet the key. The keyboard is here for this mistake.",
-            messageKind: "bad"
-          }),
-          effects: [
-            { type: "shake" },
-            { type: "pose", boy: "lose", drone: "angry" },
-            droneTeaseEffect(state.teaseIndex || 0),
-            { type: "hear-item" }
-          ]
-        };
-      }
-      if (stage.hidden && !state.challenge.soft) {
-        const ch = {
-          revealed: true,
-          mistakeResets: state.challenge.mistakeResets + 1,
-          soft: state.challenge.mistakeResets + 1 >= RESETS
-        };
-        const message = ch.soft
-          ? "Here is the exact line. A wrong key now waits until the right one."
-          : "Wrong key. Here is the exact line. Listen to this item, then try again.";
-        return {
-          state: Object.assign({}, state, {
-            challenge: ch,
-            keyIndex: 0,
-            showKeyboard: true,
-            teaseIndex: (state.teaseIndex || 0) + 1,
-            message: message,
-            messageKind: "bad"
-          }),
-          effects: [
-            { type: "shake" },
-            { type: "pose", boy: "lose", drone: "angry" },
-            droneTeaseEffect(state.teaseIndex || 0),
-            { type: "replay-item" }
-          ]
-        };
-      }
+      const challenge = stage.hidden
+        ? { revealed: true, mistakeResets: 0, soft: true }
+        : state.challenge;
       return {
         state: Object.assign({}, state, {
+          challenge: challenge,
           showKeyboard: true,
           teaseIndex: (state.teaseIndex || 0) + 1,
           message: "Wrong key. It waits. The right key is lit.",
@@ -632,8 +591,7 @@
         effects: [
           { type: "shake" },
           { type: "pose", boy: "lose", drone: "angry" },
-          droneTeaseEffect(state.teaseIndex || 0),
-          { type: "replay-item" }
+          droneTeaseEffect(state.teaseIndex || 0)
         ]
       };
     }
@@ -655,8 +613,6 @@
       else if (key === yes) message = "Not " + yes + " for this picture. Press Enter.";
       return {
         state: Object.assign({}, state, {
-          keyIndex: 0,
-          picturePrefix: "",
           showKeyboard: false,
           teaseIndex: (state.teaseIndex || 0) + 1,
           message: message,
@@ -665,8 +621,7 @@
         effects: [
           { type: "shake" },
           { type: "pose", boy: "lose", drone: "angry" },
-          droneTeaseEffect(state.teaseIndex || 0),
-          { type: "replay-item" }
+          droneTeaseEffect(state.teaseIndex || 0)
         ]
       };
     }

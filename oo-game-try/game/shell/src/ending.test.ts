@@ -6,6 +6,7 @@ import {
   cuesAfterTyping,
   cuesBeforeTyping,
   endingVoiceUrl,
+  nextHeckle,
   nextTyped,
   typingHoldMs,
 } from "./ending";
@@ -30,5 +31,9 @@ describe("ending v2", () => {
     for (const letter of MASTER_LINE) typed = nextTyped(typed, letter.toLowerCase());
     expect(typed).toBe(MASTER_LINE);
     expect(nextTyped(MASTER_LINE, "a")).toBe(MASTER_LINE);
+    const first = nextHeckle(false, -1);
+    expect(first?.url).toContain("voice/hal3/lesson/tease-01.mp3");
+    expect(nextHeckle(true, first?.index ?? 0)).toBeNull();
+    expect(nextHeckle(false, first?.index ?? 0)?.url).toContain("tease-02.mp3");
   });
 });

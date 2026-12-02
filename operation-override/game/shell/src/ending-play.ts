@@ -7,6 +7,7 @@ import {
   cuesAfterTyping,
   cuesBeforeTyping,
   endingVoiceUrl,
+  nextHeckle,
   nextTyped,
   typingHoldMs,
   type EndingCue,
@@ -65,9 +66,13 @@ export function playEndingScene(
   video.muted = true;
   video.defaultMuted = true;
   video.playsInline = true;
+  video.setAttribute("muted", "");
+  video.setAttribute("playsinline", "");
+  video.setAttribute("webkit-playsinline", "");
   video.preload = "auto";
   video.dataset.ending = "film";
   video.src = ENDING_FILM_URL;
+  video.addEventListener("playing", () => stage.classList.add("is-playing"));
   scene.append(video);
 
   const band = el("caption");
@@ -109,6 +114,8 @@ export function playEndingScene(
   let typing = false;
   let typed = "";
   let typedDone = false;
+  let heckle: HTMLAudioElement | null = null;
+  let heckleIndex = -1;
   let stillsMode = false;
   let resolveEnd: (reason: EndingEnd) => void = () => undefined;
   let resolveTyping: (() => void) | null = null;
@@ -179,7 +186,14 @@ export function playEndingScene(
     event.preventDefault();
     const next = nextTyped(typed, event.key);
     if (next === typed) {
-      sound.bad();
+      const playing = !!(heckle && !heckle.paused && !heckle.ended);
+      const cue = nextHeckle(playing, heckleIndex);
+      if (cue) {
+        heckleIndex = cue.index;
+        const audio = new Audio(cue.url);
+        heckle = audio;
+        void audio.play().catch(() => undefined);
+      }
       return;
     }
     typed = next;
@@ -270,7 +284,15 @@ export function playEndingScene(
   const started = video.play();
   if (started && typeof started.catch === "function") {
     started.catch(() => {
-      void runStills();
+      window.setTimeout(() => {
+        if (video.error) {
+          void runStills();
+          return;
+        }
+        void video.play().catch(() => {
+          void runStills();
+        });
+      }, 300);
     });
   }
 

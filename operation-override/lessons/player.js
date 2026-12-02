@@ -686,6 +686,8 @@
         });
       }
 
+      let heckleOn = false;
+      let heckleTease = false;
       function playVoice(url) {
         return new Promise(function (resolve) {
           const list = assetCandidates(url);
@@ -825,7 +827,30 @@
         if (busy) {
           OO.runPlan(speech, plan, {
             key: function (sound) { return playKeySound(sound); },
-            voice: function (url) { return playVoice(resolveVoiceUrl(url)); },
+            voice: function (url) {
+              const resolved = resolveVoiceUrl(url);
+              const isTease = /tease-\d+\.mp3/.test(String(url)) || /tease-\d+\.mp3/.test(resolved);
+              const isWrong = /sfx\/wrong\.mp3$/.test(String(url));
+              if (isWrong || isTease) {
+                if (heckleOn && (isWrong || heckleTease)) return Promise.resolve("busy");
+                if (isWrong) {
+                  heckleOn = true;
+                  heckleTease = false;
+                  return playVoice(resolved);
+                }
+                heckleTease = true;
+                return playVoice(resolved).then(function (result) {
+                  heckleOn = false;
+                  heckleTease = false;
+                  return result;
+                }, function (err) {
+                  heckleOn = false;
+                  heckleTease = false;
+                  throw err;
+                });
+              }
+              return playVoice(resolved);
+            },
             hear: function () { hearCurrent(); }
           });
         }
@@ -1197,14 +1222,22 @@
         video.loop = true;
         video.autoplay = true;
         video.playsInline = true;
+        video.setAttribute("muted", "");
         video.setAttribute("playsinline", "");
+        video.setAttribute("webkit-playsinline", "");
         video.poster = stillUrl;
         video.src = loopUrl;
         video.addEventListener("playing", function () { video.classList.add("is-on"); });
         video.addEventListener("error", function () { video.remove(); });
         drift.appendChild(video);
         const started = video.play();
-        if (started && started.catch) started.catch(function () {});
+        if (started && started.catch) started.catch(function () {
+          video.addEventListener("canplay", function once() {
+            video.removeEventListener("canplay", once);
+            const again = video.play();
+            if (again && again.catch) again.catch(function () {});
+          });
+        });
       }
 
       function placeHand() {
@@ -1370,7 +1403,7 @@
         stageEl.dataset.phase = state.phase;
         stageEl.dataset.stage = father ? "father" : gate ? "gate" : film ? "film" : stage.id;
         stageEl.dataset.fatherHeard = state.fatherHeard ? "yes" : "no";
-        stageEl.dataset.music = musicStarted ? (music.muted() ? "muted" : "on") : "off";
+        stageEl.dataset.music = musicStarted ? "on" : "off";
         stageEl.dataset.hidden = hidden ? "yes" : "no";
         stageEl.dataset.keyboard = keysOn ? "yes" : "no";
         stageEl.dataset.progress = String(p);
@@ -1432,7 +1465,6 @@
           const open = Gate.stageOpen(asTeacher(progress), lesson.id, index, heard);
           topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (open ? "" : ' disabled title="Not yet"') + ">" + esc(item.name) + "</button>";
         });
-        if (musicStarted) topHtml += '<button type="button" class="stage-btn" id="mute">' + (music.muted() ? t("ui.musicOff", "Music off") : t("ui.musicOn", "Music on")) + "</button>";
         if (chrome.showIndex) topHtml += '<a class="stage-btn menu-link" href="index.html">' + esc(t("ui.index", "Index")) + "</a>";
         else topHtml += '<button type="button" class="stage-btn" id="leave-lesson">' + esc(t("ui.leave", "Leave")) + "</button>";
         topHtml += "</nav>";
@@ -1477,8 +1509,7 @@
           body += '<div class="linebox">' + where;
           body += renderLine(line, state.phase === "stage-clear" ? steps.length : state.keyIndex, hidden);
           if (stage.hidden && state.challenge.revealed && state.phase === "play") {
-            const left = Math.max(0, api.RESETS - state.challenge.mistakeResets);
-            body += '<p class="hint">The exact line is on screen. Full tries that start this line over: ' + left + " left.</p>";
+            body += '<p class="hint">The exact line is on screen. A wrong key waits.</p>';
           }
           if (state.phase !== "stage-clear") {
             const part = api.currentSpeech(state);
@@ -1512,12 +1543,6 @@
         armAdvance();
         const startBtn = document.getElementById("start");
         if (startBtn) startBtn.addEventListener("click", startFromGate);
-        const mute = document.getElementById("mute");
-        if (mute) mute.addEventListener("click", function () {
-          const off = music.toggle();
-          mute.textContent = off ? "Music off" : "Music on";
-          stageEl.dataset.music = off ? "muted" : "on";
-        });
         app.querySelectorAll("button[data-father]").forEach(function (button) {
           button.addEventListener("click", goFather);
         });

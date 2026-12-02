@@ -79,6 +79,66 @@ export function playCuedLines(args: {
   run(0);
 }
 
+let primedFilm: HTMLVideoElement | null = null;
+
+/** Call during the Start tap, before any await, so Safari will play the film. */
+export function primeFilm(url: string): void {
+  if (!url || typeof document === "undefined") return;
+  const video = document.createElement("video");
+  video.muted = true;
+  video.defaultMuted = true;
+  video.playsInline = true;
+  video.setAttribute("muted", "");
+  video.setAttribute("playsinline", "");
+  video.setAttribute("webkit-playsinline", "");
+  video.preload = "auto";
+  video.src = url;
+  video.style.cssText = "position:fixed;width:1px;height:1px;opacity:0;pointer-events:none";
+  document.body.append(video);
+  void video.play().catch(() => undefined);
+  if (primedFilm && primedFilm !== video) {
+    primedFilm.pause();
+    primedFilm.remove();
+  }
+  primedFilm = video;
+}
+
+function claimPrimedFilm(url: string): HTMLVideoElement | null {
+  const video = primedFilm;
+  if (!video) return null;
+  primedFilm = null;
+  const wanted = new URL(url, document.baseURI).href;
+  if (video.currentSrc && video.currentSrc !== wanted && video.src !== wanted) {
+    video.pause();
+    video.remove();
+    return null;
+  }
+  video.style.cssText = "";
+  return video;
+}
+
+function armFilm(film: HTMLVideoElement, stage: HTMLElement): void {
+  const show = () => stage.classList.add("is-playing");
+  film.addEventListener("playing", show);
+  if (!film.paused && film.currentTime > 0) show();
+  const attempt = () => {
+    const pending = film.play();
+    if (pending && typeof pending.catch === "function") {
+      pending.catch(() => {
+        if (film.error || !film.isConnected) return;
+        window.setTimeout(() => {
+          if (!film.isConnected || film.error || !film.paused) return;
+          void film.play().catch(() => undefined);
+        }, 250);
+      });
+    }
+  };
+  attempt();
+  film.addEventListener("canplay", () => {
+    if (film.paused) void film.play().catch(() => undefined);
+  });
+}
+
 function paintStill(scene: HTMLElement, url: string): void {
   let img = scene.querySelector<HTMLImageElement>("img.still");
   if (!img) {
@@ -141,24 +201,26 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
 
   let film: HTMLVideoElement | null = null;
   if (options.filmUrl) {
-    film = document.createElement("video");
+    film = claimPrimedFilm(options.filmUrl) ?? document.createElement("video");
     film.className = "film";
     film.muted = true;
+    film.defaultMuted = true;
     film.playsInline = true;
+    film.setAttribute("muted", "");
+    film.setAttribute("playsinline", "");
+    film.setAttribute("webkit-playsinline", "");
     film.preload = "auto";
-    film.src = options.filmUrl;
+    if (film.getAttribute("src") !== options.filmUrl) film.src = options.filmUrl;
     film.addEventListener("error", () => {
       film?.remove();
       film = null;
+      stage.classList.remove("is-playing");
       if (options.fallbackVariant) mountHold(options.fallbackVariant);
       const line = options.lines[0];
       if (line) paintStill(scene, options.stillFor(line, 0));
     });
     scene.append(film);
-    void film.play().catch(() => {
-      film?.remove();
-      film = null;
-    });
+    armFilm(film, stage);
   }
 
   let settled = false;
