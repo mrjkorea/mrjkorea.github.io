@@ -69,7 +69,7 @@ export const SOUND_PAGES = [
     { place: "middle", words: ["cake", "snake", "gate"] }
   ]},
   { name: "long i", groups: [
-    { place: "begin", words: ["ice", "iron", "ivy"] },
+    { place: "begin", words: ["ice", "iron", "icicle"] },
     { place: "middle", words: ["kite", "bike", "fire"] }
   ]},
   { name: "sh", groups: [
@@ -97,7 +97,7 @@ export const SOUND_PAGES = [
     { place: "end", words: ["cup", "map", "sheep"] }
   ]},
   { name: "short u", groups: [
-    { place: "begin", words: ["umbrella", "umpire", "onion"] },
+    { place: "begin", words: ["umbrella", "umpire", "underwear"] },
     { place: "middle", words: ["bus", "cup", "sun"] }
   ]},
   { name: "hard g", groups: [
@@ -118,7 +118,7 @@ export const SOUND_PAGES = [
   ]},
   { name: "w", groups: [
     { place: "begin", words: ["worm", "window", "wolf"] },
-    { place: "middle", words: ["sandwich", "penguin", "kiwi"] }
+    { place: "middle", words: ["sidewalk", "seaweed", "kiwi"] }
   ]},
   { name: "wh", groups: [
     { place: "begin", words: ["whale", "wheel", "whistle"] },
@@ -134,7 +134,7 @@ export const SOUND_PAGES = [
   ]},
   { name: "y", groups: [
     { place: "begin", words: ["yak", "yarn", "yard"] },
-    { place: "middle", words: ["canyon", "onion", "stallion"] }
+    { place: "middle", words: ["crayon", "kayak", "canyon"] }
   ]},
   { name: "z", groups: [
     { place: "begin", words: ["zebra", "zoo", "zipper"] },
