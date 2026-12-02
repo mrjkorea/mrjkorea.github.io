@@ -125,10 +125,10 @@ export async function flyTo(host: HTMLElement, fromId: string, toId: string, don
   try {
     const href = new URL("map/map.js", document.baseURI).href;
     const mod = (await import(/* @vite-ignore */ href)) as {
-      flyTo?: (host: HTMLElement, fromId: string, toId: string, opts: { balloonUrl: string }) => Promise<TravelEnd>;
+      flyTo?: (host: HTMLElement, fromId: string, toId: string, opts: { balloonUrl: string; visited?: readonly string[] }) => Promise<TravelEnd>;
     };
     if (typeof mod.flyTo === "function") {
-      const result = await mod.flyTo(host, fromId, toId, { balloonUrl: BALLOON_URL });
+      const result = await mod.flyTo(host, fromId, toId, { balloonUrl: BALLOON_URL, visited: [...doneIds] });
       if (result === "done" || result === "leave") return result;
     }
   } catch {

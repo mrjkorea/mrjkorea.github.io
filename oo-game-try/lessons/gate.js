@@ -67,11 +67,25 @@
   }
 
   function save(storage, session, progress) {
-    const disk = copy(progress);
-    disk.teacher = false;
+    let prior = {};
     if (storage) {
       try {
-        storage.setItem(STORAGE_KEY, JSON.stringify(disk));
+        const raw = storage.getItem(STORAGE_KEY);
+        if (raw) prior = JSON.parse(raw) || {};
+      } catch (err) {
+        prior = {};
+      }
+    }
+    const disk = copy(progress);
+    const next = Object.assign({}, prior, {
+      finished: disk.finished,
+      checked: disk.checked,
+      reached: disk.reached,
+      teacher: false
+    });
+    if (storage) {
+      try {
+        storage.setItem(STORAGE_KEY, JSON.stringify(next));
       } catch (err) {}
     }
     if (!session) return;

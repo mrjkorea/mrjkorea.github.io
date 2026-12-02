@@ -69,7 +69,9 @@ assert.equal(fresh.markFinished("L01"), true);
 assert.equal(fresh.isFinished("france"), true);
 assert.equal(fresh.markChecked("L01"), false);
 assert.equal(fresh.isChecked("L01"), false);
-assert.equal(fresh.canOpen("L02"), false);
+assert.equal(fresh.lock, false);
+assert.equal(fresh.canOpen("L02"), true);
+assert.equal(fresh.canOpen("L03"), false);
 
 assert.equal(fresh.open("wrong"), false);
 assert.equal(fresh.isOn(), false);
@@ -322,5 +324,24 @@ assert.equal(messages.at(-1).type, "oo-teacher");
 assert.equal(messages.at(-1).action, "check");
 assert.equal(messages.at(-1).id, "L01");
 assert.equal(messages.at(-1).nextId, "L02");
+
+const lockStore = memory();
+const locked = createTeacher({ localStorage: lockStore, sessionStorage: memory(), fetch: null });
+assert.equal(locked.setLock(true), false);
+locked.open("MRJ43");
+assert.equal(locked.setLock(true), true);
+assert.equal(locked.lock, true);
+locked.off();
+assert.equal(locked.markFinished("L01"), true);
+assert.equal(locked.canOpen("L02"), false);
+const lockedDisk = JSON.parse(lockStore.getItem("oo-game-try-progress-v1"));
+assert.equal(lockedDisk.lock, true);
+assert.equal(lockedDisk.teacher, undefined);
+assert.deepEqual(lockedDisk.doneIds, ["L01"]);
+locked.open("MRJ43");
+assert.equal(locked.markChecked("L01"), true);
+locked.off();
+assert.equal(locked.canOpen("L02"), true);
+assert.equal(locked.canOpen("L03"), false);
 
 console.log("teacher tests passed");

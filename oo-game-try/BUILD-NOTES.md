@@ -25,6 +25,14 @@ npm run smoke
 
 It serves the repo, opens `/oo-game-try/?lang=en`, checks the test notice, skips the opening, and waits until the L01 lesson frame appears. It allows 404s only for `lessons/play.html`, `teacher/teacher.js`, `map/map.js`, film files, and favicon. Set `OO_PAGES_REPO` if the script is not inside this repo.
 
+```
+npm run flow
+```
+
+`flow` plays opening, L01, L02, and L03 in headless Chrome with the real `teacher/teacher.js`. The teacher stays signed out and the lock stays off. The flight to L03 must show stamps on L01 and L02. A second page enters the teacher password and uses Go to, which has to leave the title.
+
+Progress for the shell, the teacher, and the map is one record at `oo-game-try-progress-v1`. It keeps `doneIds` plus `finished`, `checked`, `partReached`, and `cursor`. An old `oo-game-try-story-v1` record is copied in once on load and then removed. The lock defaults to off, so finishing a place opens the next one. The teacher can turn the lock on from teacher mode. Then the next place waits for Check.
+
 `node scripts/build-game-try.mjs` also builds. Set `OO_GAME_TRY_INDEX` to the full path of `oo-game-try/index.html` and it will copy the built file there.
 
 ## Drop in a new film

@@ -95,6 +95,8 @@ const STRINGS = {
   "teacher.studentHint": "You finished. Your teacher will open the next one.",
   "teacher.teacherHint": "Tap Check to open the next one.",
   "teacher.oneDay": "One letter a day. The next one opens after you check this one.",
+  "teacher.lockOn": "Lock is on. The child waits until you check this place.",
+  "teacher.lockOff": "Lock is off. The next place opens when this one is finished.",
   "teacher.lesson": "Lesson",
   "teacher.part": "Part",
   "teacher.now": "Now",
@@ -209,7 +211,7 @@ function pickTeacherStrings(data) {
 }
 
 function blank() {
-  return { teacher: false, finished: {}, checked: {}, reached: {}, cursor: null };
+  return { teacher: false, finished: {}, checked: {}, reached: {}, cursor: null, lock: false };
 }
 
 export function createTeacher(options) {
@@ -269,6 +271,13 @@ export function createTeacher(options) {
       const list = partsOf(id);
       if (id && list.indexOf(src.cursor.part) >= 0) next.cursor = { id: id, part: src.cursor.part };
     }
+    if (Array.isArray(src.doneIds)) {
+      src.doneIds.forEach(function (id) {
+        const canon = canonical(id);
+        if (canon) next.finished[canon] = true;
+      });
+    }
+    next.lock = src.lock === true;
     return next;
   }
 
@@ -289,21 +298,31 @@ export function createTeacher(options) {
   function doneIds() {
     const ids = [];
     order().forEach(function (id) {
-      if (id === "opening" || id === "ending") return;
       if (progress.finished[id]) ids.push(id);
     });
     return ids;
   }
 
   function save() {
-    const disk = {
+    let prior = {};
+    if (storage) {
+      try {
+        const raw = storage.getItem(STORAGE_KEY);
+        if (raw) prior = JSON.parse(raw) || {};
+      } catch (err) {
+        prior = {};
+      }
+    }
+    const disk = Object.assign({}, prior, {
       version: 1,
       finished: Object.assign({}, progress.finished),
       checked: Object.assign({}, progress.checked),
       doneIds: doneIds(),
       partReached: Object.assign({}, progress.reached),
-      cursor: progress.cursor ? { id: progress.cursor.id, part: progress.cursor.part } : null
-    };
+      cursor: progress.cursor ? { id: progress.cursor.id, part: progress.cursor.part } : null,
+      lock: !!progress.lock
+    });
+    delete disk.teacher;
     if (storage) {
       try {
         storage.setItem(STORAGE_KEY, JSON.stringify(disk));
@@ -364,15 +383,20 @@ export function createTeacher(options) {
     return typeof n === "number" && n >= 0 ? n : -1;
   }
 
+  function earlierReady(id) {
+    if (progress.lock) return !!progress.checked[id];
+    return !!(progress.finished[id] || progress.checked[id]);
+  }
+
   function openForStudent(id) {
     const canon = canonical(id);
     if (!canon) return false;
     if (canon === "opening") return true;
-    if (canon === "ending") return !!progress.checked.R10;
+    if (canon === "ending") return earlierReady("R10");
     const index = SEQUENCE.indexOf(canon);
     if (index < 0) return false;
     for (let i = 0; i < index; i += 1) {
-      if (!progress.checked[SEQUENCE[i]]) return false;
+      if (!earlierReady(SEQUENCE[i])) return false;
     }
     return true;
   }
@@ -537,10 +561,19 @@ export function createTeacher(options) {
     for (let i = 0; i < SEQUENCE.length; i += 1) {
       const id = SEQUENCE[i];
       if (!openForStudent(id)) break;
-      if (!progress.checked[id]) return id;
+      if (!earlierReady(id)) return id;
     }
-    if (openForStudent("ending") && !progress.checked.ending) return "ending";
+    if (openForStudent("ending") && !earlierReady("ending")) return "ending";
     return "L01";
+  }
+
+  function setLock(on) {
+    if (!progress.teacher) return false;
+    progress.lock = !!on;
+    noteKey = progress.lock ? "teacher.lockOn" : "teacher.lockOff";
+    save();
+    render();
+    return true;
   }
 
   function restoreStudentCursor() {
@@ -909,7 +942,7 @@ export function createTeacher(options) {
       panel.appendChild(status);
       const rule = useDoc.createElement("p");
       rule.className = "oo-teacher-rule";
-      rule.textContent = text("teacher.oneDay");
+      rule.textContent = progress.lock ? text("teacher.lockOn") : text("teacher.lockOff");
       panel.appendChild(rule);
       const now = useDoc.createElement("p");
       now.className = "oo-teacher-now";
@@ -973,6 +1006,9 @@ export function createTeacher(options) {
           noteKey = "teacher.finishFirst";
           render();
         }
+      }));
+      actions.appendChild(button(useDoc, "oo-teacher-lock", progress.lock ? text("teacher.lockOn") : text("teacher.lockOff"), function () {
+        setLock(!progress.lock);
       }));
       panel.appendChild(actions);
       panel.appendChild(button(useDoc, "oo-teacher-off", text("teacher.off"), function () { off(); }));
@@ -1050,6 +1086,8 @@ export function createTeacher(options) {
     skip: skip,
     mount: mount,
     markFinished: markFinished,
+    setLock: setLock,
+    get lock() { return !!progress.lock; },
     completePart: completePart,
     partOpen: partOpen,
     goTo: goTo,

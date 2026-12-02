@@ -126,6 +126,21 @@ describe("contract files", () => {
   });
 });
 
+describe("one progress record", () => {
+  it("shares oo-game-try-progress-v1 and does not check only the stub", () => {
+    const main = readFileSync(new URL("./main.ts", import.meta.url), "utf8");
+    const progress = readFileSync(new URL("./progress.ts", import.meta.url), "utf8");
+    const flight = readFileSync(new URL("./map-fly.ts", import.meta.url), "utf8");
+    expect(progress).toContain('export const PROGRESS_KEY = "oo-game-try-progress-v1"');
+    expect(progress).toContain("oo-game-try-story-v1");
+    expect(progress).not.toContain('const KEY = "oo-game-try-story-v1"');
+    expect(main).toContain("markFinished");
+    expect(main).not.toContain('source === "shell-stub"');
+    expect(flight).toContain("visited: [...doneIds]");
+    expect(main).not.toContain("ui.final.timeout");
+  });
+});
+
 describe("build script", () => {
   it("writes the test game and does not deploy the live site", () => {
     const source = readFileSync(new URL("../scripts/build-game-try.mjs", import.meta.url), "utf8");
