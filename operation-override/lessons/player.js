@@ -22,6 +22,20 @@
     pop: "review/explode-pop.mp4",
     rebuild: "review/rebuild.mp4"
   };
+  /* 3 Dec 2026: each beat has one voice line and runs on the voice and film clock.
+     A beat ends when its voice has finished and its part of the clip has played.
+     If the voice is longer, the clip holds on its frame. BEAT_MS is only the shortest beat. */
+  const REVIEW_VOICE = {
+    zap: "review.zap.01",
+    transfer: "review.transfer.01",
+    inside: "review.inside.01",
+    explode: "review.explode.01",
+    pop: "review.pop.01",
+    rebuild: "review.rebuild.01"
+  };
+  /* Where a beat's part of a shared clip ends (seconds). null = the end of the clip. */
+  const REVIEW_CLIP_END = { zap: 3.0, transfer: null, explode: 3.0, pop: null, rebuild: null };
+  const REVIEW_BEAT_CAP_MS = 15000;
   let voiceMap = {};
   const FINGER_OF = {
     q: ["left", "pinky"], a: ["left", "pinky"], z: ["left", "pinky"],
@@ -549,7 +563,6 @@
         let master = null;
         let timer = 0;
         let step = 0;
-        let muted = false;
         const tune = meta.music || { notes: [220], stepMs: 420, bass: 110 };
         function context() {
           if (ctx) return ctx;
@@ -593,7 +606,7 @@
           }, delay || 0);
         }
         function tick() {
-          if (!musicStarted || muted) return;
+          if (!musicStarted) return;
           const note = tune.notes[step % tune.notes.length];
           tone(note, 0.18, "triangle", 0.05);
           if (step % 2 === 0) tone(tune.bass || 110, 0.22, "square", 0.02);
@@ -641,14 +654,8 @@
             ducks += on ? 1 : -1;
             if (ducks < 0) ducks = 0;
             if (!master) return;
-            master.gain.value = muted ? 0 : (ducks ? 0.012 : 0.04);
-          },
-          toggle: function () {
-            muted = !muted;
-            if (master) master.gain.value = muted ? 0 : (ducks ? 0.012 : 0.04);
-            return muted;
-          },
-          muted: function () { return muted; }
+            master.gain.value = ducks ? 0.012 : 0.04;
+          }
         };
       })();
 
@@ -951,14 +958,50 @@
         });
       }
 
+      function reviewVoiceUrl(beat) {
+        const entry = voiceMap[REVIEW_VOICE[beat] || ""];
+        const url = entry && typeof entry === "object" ? entry.url : typeof entry === "string" ? entry : "";
+        return url ? publishedMediaUrl(url) : "";
+      }
+
       function startFilm(beat) {
         window.clearTimeout(filmTimer);
         music.cue(beat);
         showReviewClip(beat);
         const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-        const ms = reduce ? 800 : (BEAT_MS[beat] || 1400);
-        filmTimer = window.setTimeout(function () {
+        const minMs = reduce ? 800 : (BEAT_MS[beat] || 1400);
+        const startedAt = Date.now();
+        const stageNode = document.getElementById("stage");
+        if (stageNode) stageNode.dataset.reviewBeat = beat;
+        let voiceDone = false;
+        const voiceUrl = reviewVoiceUrl(beat);
+        const voice = voiceUrl ? playVoice(voiceUrl) : Promise.resolve("missing");
+        voice.then(function (result) {
+          voiceDone = true;
+          if (stageNode) stageNode.dataset.reviewVoice = beat + ":" + result;
+        }, function () { voiceDone = true; });
+        function clipDone() {
+          const video = document.getElementById("review-film");
+          if (!video || video.hidden || !video.getAttribute("src") || video.error) return true;
+          const end = REVIEW_CLIP_END[beat];
+          if (end != null) {
+            if (video.currentTime >= end - 0.05 || video.ended) {
+              if (!voiceDone && !video.paused) video.pause();
+              return true;
+            }
+            return false;
+          }
+          return video.ended || (video.duration > 0 && video.currentTime >= video.duration - 0.05);
+        }
+        function check() {
           if (state.phase !== "film" || state.beat !== beat) return;
+          const waited = Date.now() - startedAt;
+          const ready = (voiceDone && clipDone() && waited >= minMs) || waited >= REVIEW_BEAT_CAP_MS;
+          if (!ready) {
+            clipDone();
+            filmTimer = window.setTimeout(check, 60);
+            return;
+          }
           const out = api.advanceFilm(state);
           const entered = (out.effects || []).some(function (effect) { return effect.type === "enter-inside"; });
           if (filmOnly && entered) {
@@ -977,7 +1020,8 @@
             hideReviewClip();
             handleEffects(out.effects || []);
           }
-        }, ms);
+        }
+        filmTimer = window.setTimeout(check, 60);
       }
 
       function showReviewClip(beat) {

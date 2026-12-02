@@ -1,5 +1,5 @@
 import type { Soundboard } from "./audio";
-import { waitForFilmTime } from "./film-time";
+import { runTimeline } from "./timeline";
 import { DRONE_HOLD_URL, MAGNET_URL } from "./media";
 import type { ScriptLine } from "./script";
 import { t } from "./i18n";
@@ -17,6 +17,8 @@ export type MomentOptions = {
   /** Used when a listed film fails to play. */
   fallbackVariant?: "arrival" | "key-won";
   keycapLabel?: string;
+  /** A friend-loop film repeats while its lines play. */
+  loop?: boolean;
   moment: string;
   caption: (line: ScriptLine) => string;
 };
@@ -25,58 +27,6 @@ function el(className?: string): HTMLDivElement {
   const node = document.createElement("div");
   if (className) node.className = className;
   return node;
-}
-
-/**
- * Play lines on the film clock. A line with at_ms starts when the film reaches
- * that time, even if the previous voice is still going. With no film, each
- * line waits for the previous voice.
- */
-export function playCuedLines(args: {
-  lines: { atMs?: number | null }[];
-  film: () => HTMLMediaElement | null;
-  cancelled: () => boolean;
-  stopVoice: () => void;
-  present: (index: number) => void;
-  playVoice: (index: number) => Promise<void>;
-  onDone: () => void;
-}): void {
-  let token = 0;
-  const run = (index: number): void => {
-    if (args.cancelled()) return;
-    const my = ++token;
-    args.stopVoice();
-    if (index >= args.lines.length) {
-      args.onDone();
-      return;
-    }
-    const go = async () => {
-      await new Promise((resolve) => {
-        if (typeof requestAnimationFrame === "function") requestAnimationFrame(() => resolve(undefined));
-        else resolve(undefined);
-      });
-      if (my !== token || args.cancelled()) return;
-      const at = args.lines[index]?.atMs;
-      const filmNow = args.film();
-      if (filmNow && at) await waitForFilmTime(filmNow, at, () => my !== token || args.cancelled());
-      if (my !== token || args.cancelled()) return;
-      args.present(index);
-      const nextAt = args.lines[index + 1]?.atMs;
-      const live = args.film();
-      const voice = args.playVoice(index);
-      if (live && nextAt) {
-        await waitForFilmTime(live, nextAt, () => my !== token || args.cancelled());
-        if (my !== token || args.cancelled()) return;
-        run(index + 1);
-        return;
-      }
-      await voice;
-      if (my !== token || args.cancelled()) return;
-      run(index + 1);
-    };
-    void go();
-  };
-  run(0);
 }
 
 let primedFilm: HTMLVideoElement | null = null;
@@ -210,6 +160,7 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
     film.setAttribute("playsinline", "");
     film.setAttribute("webkit-playsinline", "");
     film.preload = "auto";
+    film.loop = !!options.loop;
     if (film.getAttribute("src") !== options.filmUrl) film.src = options.filmUrl;
     film.addEventListener("error", () => {
       film?.remove();
@@ -254,11 +205,12 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
     };
     window.setTimeout(poll, film ? 250 : 600);
   } else {
-    playCuedLines({
+    stage.dataset.timeline = "voice-first";
+    void runTimeline({
       lines: options.lines,
       film: () => film,
+      loop: !!options.loop,
       cancelled: () => settled,
-      stopVoice: () => options.sound.stopVoice(),
       present: (index) => {
         const line = options.lines[index];
         if (!line) return;
@@ -267,6 +219,8 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
         name.textContent = line.speaker;
         who.hidden = false;
         mouth.dataset.talking = "no";
+        stage.dataset.line = line.lineId;
+        stage.dataset.lineAt = String(film ? Math.round(film.currentTime * 1000) : -1);
       },
       playVoice: (index) => {
         const line = options.lines[index];
@@ -280,8 +234,7 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
           },
         });
       },
-      onDone: () => finish("done"),
-    });
+    }).then(() => finish("done"));
   }
 
   return new Promise((resolve) => {

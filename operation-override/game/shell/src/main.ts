@@ -12,7 +12,6 @@ import { loadProgress, markDone, saveProgress, undoDone } from "./progress";
 import { regionForLesson } from "./engine/music";
 import {
   linesIn,
-  greetingLines,
   loadBundledScript,
   parseScript,
   reviewCinema,
@@ -24,6 +23,8 @@ import { fallbackStill, momentFilm, momentStill, type MomentKind } from "./still
 import { installTeacherStub, loadTeacherModule, signInStub, storyIds, teacherPasswordOk } from "./teacher";
 import { isLessonId, isReviewId, nextStoryId } from "./flow";
 import { parseVoiceMap, voiceUrls, type VoiceMap } from "./voice";
+import { PLACE_PARTS } from "./travel";
+import { segmentFor } from "./timeline";
 
 const sound = new Soundboard();
 const progress = loadProgress();
@@ -365,6 +366,7 @@ async function playLines(
   variant: "plain" | "arrival" | "key-won" | "history",
   label = "",
   stillFor?: (line: ScriptLine, index: number) => string,
+  loop = false,
 ): Promise<"done" | "leave"> {
   const filmUrl = momentFilm(clips, kind, folder);
   const hold = variant === "arrival" || variant === "key-won" ? variant : undefined;
@@ -379,6 +381,7 @@ async function playLines(
     variant: shown,
     fallbackVariant: filmUrl ? hold : undefined,
     keycapLabel: label,
+    loop,
     moment,
     caption,
   });
@@ -398,26 +401,29 @@ async function playPlace(id: string): Promise<"done" | "leave"> {
   const folder = place.folder;
   const fromId = n === 1 ? "home" : lessonId(n - 1);
   const label = keycapLabel(id);
-  for (const part of ["fly", "arrival", "greet", "key", "history", "lesson", "won"] as const) {
+  for (const part of PLACE_PARTS) {
     if (jump) return "leave";
     let result: "done" | "leave" = "done";
     if (part === "fly") {
       const captionText = `${t(messages(), "ui.card.place", { n })} · ${t(messages(), `ui.place.${String(n).padStart(2, "0")}`)}`;
       result = await flyTo(host(), fromId, id, progress.doneIds, captionText, sound, labels());
     } else if (part === "arrival") {
-      result = await playLines([], "arrival", folder, "arrival", "arrival", label);
-    } else if (part === "greet") {
-      result = await playLines(greetingLines(script, folder), "greeting", folder, "greet", "plain");
-    } else if (part === "key") {
-      result = await playLines(linesIn(script, folder, "key"), "friend-loop", folder, "key", "plain", label);
+      result = await playLines(segmentFor(script, folder, "arrival").lines, "arrival", folder, "arrival", "arrival", label);
     } else if (part === "history") {
-      result = await playLines(linesIn(script, folder, "hist"), "history-film", folder, "history", "history");
+      result = await playLines(segmentFor(script, folder, "history").lines, "history-film", folder, "history", "history");
+    } else if (part === "greet") {
+      result = await playLines(segmentFor(script, folder, "greeting").lines, "greeting", folder, "greet", "plain");
+    } else if (part === "key") {
+      result = await playLines(segmentFor(script, folder, "friend-loop").lines, "friend-loop", folder, "key", "plain", label, undefined, true);
     } else if (part === "lesson") {
       sound.stopMusic();
       result = await playLesson(host(), id, progress.language ?? "en", messages());
       sound.playRegion(regionForLesson(n));
     } else if (part === "won") {
-      result = await playLines(linesIn(script, folder, "won"), "key-won", folder, "won", "key-won", label);
+      result = await playLines(segmentFor(script, folder, "key-won").lines, "key-won", folder, "won", "key-won", label);
+    } else if (part === "bye") {
+      const bye = segmentFor(script, folder, "friend-bye").lines;
+      if (bye.length > 0) result = await playLines(bye, "friend-loop", folder, "bye", "plain", "", undefined, true);
     }
     if (result === "leave" || jump) return "leave";
   }
