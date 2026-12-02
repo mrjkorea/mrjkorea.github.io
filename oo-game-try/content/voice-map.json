@@ -451,13 +451,15 @@
     "duration_ms": 3788
   },
   "01-france.greet.02": {
-    "url": "../operation-override/assets/audio/01-france/01-france.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/01-france/01-france.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "old-trimmed-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3370
+    "asr_checked": true,
+    "text": "Don't worry about my key.",
+    "duration_ms": 1672,
+    "replaces": "../operation-override/assets/audio/01-france/01-france.greet.02.mp3"
   },
   "01-france.hist.01": {
     "url": "../operation-override/assets/audio/01-france/01-france.hist.01.mp3",
@@ -553,24 +555,26 @@
     "replaces": "../operation-override/assets/audio/01-france/01-france.dict.03.mp3"
   },
   "01-france.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/01-france/01-france.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/01-france/01-france.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/01-france/01-france.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3683,
-    "replaces": "../operation-override/assets/audio/01-france/01-france.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key, little typist! Keep looking.",
+    "duration_ms": 2900,
+    "replaces": "../operation-override-media/game-try/voice/hal3/01-france/01-france.wrong.01.mp3"
   },
   "01-france.wrong.02": {
-    "url": "../operation-override/assets/audio/01-france/01-france.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/01-france/01-france.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3317
+    "asr_checked": true,
+    "text": "Oops. Not that one. I'll find the right key.",
+    "duration_ms": 3187,
+    "replaces": "../operation-override/assets/audio/01-france/01-france.wrong.02.mp3"
   },
   "01-france.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/01-france/01-france.won.01.mp3",
@@ -749,24 +753,26 @@
     "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.dict.03.mp3"
   },
   "02-amsterdam.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/02-amsterdam/02-amsterdam.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/02-amsterdam/02-amsterdam.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/02-amsterdam/02-amsterdam.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4388,
-    "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Oh dear, a wrong key! I could watch this all day.",
+    "duration_ms": 4101,
+    "replaces": "../operation-override-media/game-try/voice/hal3/02-amsterdam/02-amsterdam.wrong.01.mp3"
   },
   "02-amsterdam.wrong.02": {
-    "url": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/02-amsterdam/02-amsterdam.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3735
+    "asr_checked": true,
+    "text": "Hmm. I went too fast. I'll find the right one.",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/02-amsterdam/02-amsterdam.wrong.02.mp3"
   },
   "02-amsterdam.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/02-amsterdam/02-amsterdam.won.01.mp3",
@@ -947,24 +953,26 @@
     "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.dict.03.mp3"
   },
   "03-taiwan.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/03-taiwan/03-taiwan.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/03-taiwan/03-taiwan.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/03-taiwan/03-taiwan.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3605,
-    "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Which one could it be?",
+    "duration_ms": 3317,
+    "replaces": "../operation-override-media/game-try/voice/hal3/03-taiwan/03-taiwan.wrong.01.mp3"
   },
   "03-taiwan.wrong.02": {
-    "url": "../operation-override/assets/audio/03-taiwan/03-taiwan.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/03-taiwan/03-taiwan.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2795
+    "asr_checked": true,
+    "text": "That's fine. The right key is close.",
+    "duration_ms": 2482,
+    "replaces": "../operation-override/assets/audio/03-taiwan/03-taiwan.wrong.02.mp3"
   },
   "03-taiwan.won.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/03-taiwan/03-taiwan.won.01.mp3",
@@ -1141,24 +1149,26 @@
     "replaces": "../operation-override/assets/audio/04-canada/04-canada.dict.03.mp3"
   },
   "04-canada.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/04-canada/04-canada.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/04-canada/04-canada.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/04-canada/04-canada.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4571,
-    "replaces": "../operation-override/assets/audio/04-canada/04-canada.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Splash! Wrong key! You're paddling in circles.",
+    "duration_ms": 3970,
+    "replaces": "../operation-override-media/game-try/voice/hal3/04-canada/04-canada.wrong.01.mp3"
   },
   "04-canada.wrong.02": {
-    "url": "../operation-override/assets/audio/04-canada/04-canada.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/04-canada/04-canada.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2769
+    "asr_checked": true,
+    "text": "Okay, okay. I'll find the right key.",
+    "duration_ms": 3135,
+    "replaces": "../operation-override/assets/audio/04-canada/04-canada.wrong.02.mp3"
   },
   "04-canada.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/04-canada/04-canada.won.01.mp3",
@@ -1440,24 +1450,26 @@
     "replaces": "../operation-override/assets/audio/05-japan/05-japan.dict.03.mp3"
   },
   "05-japan.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/05-japan/05-japan.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/05-japan/05-japan.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/05-japan/05-japan.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4049,
-    "replaces": "../operation-override/assets/audio/05-japan/05-japan.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong! That key falls like a leaf.",
+    "duration_ms": 2847,
+    "replaces": "../operation-override-media/game-try/voice/hal3/05-japan/05-japan.wrong.01.mp3"
   },
   "05-japan.wrong.02": {
-    "url": "../operation-override/assets/audio/05-japan/05-japan.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/05-japan/05-japan.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1959
+    "asr_checked": true,
+    "text": "I'll breathe, and then find the right key.",
+    "duration_ms": 2377,
+    "replaces": "../operation-override/assets/audio/05-japan/05-japan.wrong.02.mp3"
   },
   "05-japan.won.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/05-japan/05-japan.won.01.mp3",
@@ -1634,24 +1646,26 @@
     "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.dict.03.mp3"
   },
   "06-haiti.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/06-haiti/06-haiti.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/06-haiti/06-haiti.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/06-haiti/06-haiti.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3735,
-    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "You missed! Wrong key, mountain climber.",
+    "duration_ms": 2795,
+    "replaces": "../operation-override-media/game-try/voice/hal3/06-haiti/06-haiti.wrong.01.mp3"
   },
   "06-haiti.wrong.02": {
-    "url": "../operation-override/assets/audio/06-haiti/06-haiti.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/06-haiti/06-haiti.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3735
+    "asr_checked": true,
+    "text": "Not that key. I can find the right one.",
+    "duration_ms": 2534,
+    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.wrong.02.mp3"
   },
   "06-haiti.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/06-haiti/06-haiti.won.01.mp3",
@@ -1830,24 +1844,26 @@
     "replaces": "../operation-override/assets/audio/07-india/07-india.dict.03.mp3"
   },
   "07-india.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/07-india/07-india.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/07-india/07-india.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/07-india/07-india.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4806,
-    "replaces": "../operation-override/assets/audio/07-india/07-india.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "A wrong key! What a shame. Try another, if you dare.",
+    "duration_ms": 3970,
+    "replaces": "../operation-override-media/game-try/voice/hal3/07-india/07-india.wrong.01.mp3"
   },
   "07-india.wrong.02": {
-    "url": "../operation-override/assets/audio/07-india/07-india.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/07-india/07-india.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2377
+    "asr_checked": true,
+    "text": "I'll listen again. Then I'll press the right key.",
+    "duration_ms": 2612,
+    "replaces": "../operation-override/assets/audio/07-india/07-india.wrong.02.mp3"
   },
   "07-india.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/07-india/07-india.won.01.mp3",
@@ -2026,24 +2042,26 @@
     "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.dict.03.mp3"
   },
   "08-singapore.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/08-singapore/08-singapore.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/08-singapore/08-singapore.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/08-singapore/08-singapore.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 5172,
-    "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Oh, poor you. Wrong key! Getting hot in here?",
+    "duration_ms": 4023,
+    "replaces": "../operation-override-media/game-try/voice/hal3/08-singapore/08-singapore.wrong.01.mp3"
   },
   "08-singapore.wrong.02": {
-    "url": "../operation-override/assets/audio/08-singapore/08-singapore.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/08-singapore/08-singapore.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3500
+    "asr_checked": true,
+    "text": "Hmm, which finger? Okay. I'll find it.",
+    "duration_ms": 3631,
+    "replaces": "../operation-override/assets/audio/08-singapore/08-singapore.wrong.02.mp3"
   },
   "08-singapore.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/08-singapore/08-singapore.won.01.mp3",
@@ -2327,24 +2345,26 @@
     "replaces": "../operation-override/assets/audio/09-korea/09-korea.dict.03.mp3"
   },
   "09-korea.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/09-korea/09-korea.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/09-korea/09-korea.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/09-korea/09-korea.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4467,
-    "replaces": "../operation-override/assets/audio/09-korea/09-korea.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! The palace guards are laughing at you.",
+    "duration_ms": 3317,
+    "replaces": "../operation-override-media/game-try/voice/hal3/09-korea/09-korea.wrong.01.mp3"
   },
   "09-korea.wrong.02": {
-    "url": "../operation-override/assets/audio/09-korea/09-korea.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/09-korea/09-korea.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2377
+    "asr_checked": true,
+    "text": "Let them laugh. I'll find the right key.",
+    "duration_ms": 2482,
+    "replaces": "../operation-override/assets/audio/09-korea/09-korea.wrong.02.mp3"
   },
   "09-korea.won.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/09-korea/09-korea.won.01.mp3",
@@ -2530,24 +2550,26 @@
     "replaces": "../operation-override/assets/audio/10-athens/10-athens.dict.03.mp3"
   },
   "10-athens.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/10-athens/10-athens.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/10-athens/10-athens.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/10-athens/10-athens.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4519,
-    "replaces": "../operation-override/assets/audio/10-athens/10-athens.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong! Even old stones are faster than you.",
+    "duration_ms": 3135,
+    "replaces": "../operation-override-media/game-try/voice/hal3/10-athens/10-athens.wrong.01.mp3"
   },
   "10-athens.wrong.02": {
-    "url": "../operation-override/assets/audio/10-athens/10-athens.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/10-athens/10-athens.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1828
+    "asr_checked": true,
+    "text": "I'll go slower and find the right key.",
+    "duration_ms": 2351,
+    "replaces": "../operation-override/assets/audio/10-athens/10-athens.wrong.02.mp3"
   },
   "10-athens.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/10-athens/10-athens.won.01.mp3",
@@ -2726,24 +2748,26 @@
     "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.dict.03.mp3"
   },
   "11-dubai.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/11-dubai/11-dubai.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/11-dubai/11-dubai.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/11-dubai/11-dubai.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4101,
-    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Your typing is blowing away like sand.",
+    "duration_ms": 3970,
+    "replaces": "../operation-override-media/game-try/voice/hal3/11-dubai/11-dubai.wrong.01.mp3"
   },
   "11-dubai.wrong.02": {
-    "url": "../operation-override/assets/audio/11-dubai/11-dubai.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/11-dubai/11-dubai.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2900
+    "asr_checked": true,
+    "text": "Okay. Let me find the right key.",
+    "duration_ms": 2246,
+    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.wrong.02.mp3"
   },
   "11-dubai.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/11-dubai/11-dubai.won.01.mp3",
@@ -2922,24 +2946,26 @@
     "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.dict.03.mp3"
   },
   "12-nigeria.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/12-nigeria/12-nigeria.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/12-nigeria/12-nigeria.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/12-nigeria/12-nigeria.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3970,
-    "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "No, no, no! Wrong key.",
+    "duration_ms": 3030,
+    "replaces": "../operation-override-media/game-try/voice/hal3/12-nigeria/12-nigeria.wrong.01.mp3"
   },
   "12-nigeria.wrong.02": {
-    "url": "../operation-override/assets/audio/12-nigeria/12-nigeria.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/12-nigeria/12-nigeria.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1933
+    "asr_checked": true,
+    "text": "No problem. I'll find the right one.",
+    "duration_ms": 2116,
+    "replaces": "../operation-override/assets/audio/12-nigeria/12-nigeria.wrong.02.mp3"
   },
   "12-nigeria.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/12-nigeria/12-nigeria.won.01.mp3",
@@ -3223,24 +3249,26 @@
     "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.dict.03.mp3"
   },
   "13-rio-de-janeiro.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4441,
-    "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "A wrong key! Keep swimming, little fish.",
+    "duration_ms": 3187,
+    "replaces": "../operation-override-media/game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.wrong.01.mp3"
   },
   "13-rio-de-janeiro.wrong.02": {
-    "url": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/13-rio-de-janeiro/13-rio-de-janeiro.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2194
+    "asr_checked": true,
+    "text": "I'm still swimming. I'll find it.",
+    "duration_ms": 2064,
+    "replaces": "../operation-override/assets/audio/13-rio-de-janeiro/13-rio-de-janeiro.wrong.02.mp3"
   },
   "13-rio-de-janeiro.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/13-rio-de-janeiro/13-rio-de-janeiro.won.01.mp3",
@@ -3419,24 +3447,26 @@
     "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.dict.03.mp3"
   },
   "14-denmark.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/14-denmark/14-denmark.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/14-denmark/14-denmark.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/14-denmark/14-denmark.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4284,
-    "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key. Your ship is lost at sea!",
+    "duration_ms": 3317,
+    "replaces": "../operation-override-media/game-try/voice/hal3/14-denmark/14-denmark.wrong.01.mp3"
   },
   "14-denmark.wrong.02": {
-    "url": "../operation-override/assets/audio/14-denmark/14-denmark.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/14-denmark/14-denmark.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2194
+    "asr_checked": true,
+    "text": "My ship is fine. I'll find the right key.",
+    "duration_ms": 2534,
+    "replaces": "../operation-override/assets/audio/14-denmark/14-denmark.wrong.02.mp3"
   },
   "14-denmark.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/14-denmark/14-denmark.won.01.mp3",
@@ -3615,24 +3645,26 @@
     "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.dict.03.mp3"
   },
   "15-freeport.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/15-freeport/15-freeport.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/15-freeport/15-freeport.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/15-freeport/15-freeport.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4284,
-    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Whoops! Wrong key. Try to keep up!",
+    "duration_ms": 3135,
+    "replaces": "../operation-override-media/game-try/voice/hal3/15-freeport/15-freeport.wrong.01.mp3"
   },
   "15-freeport.wrong.02": {
-    "url": "../operation-override/assets/audio/15-freeport/15-freeport.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/15-freeport/15-freeport.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2978
+    "asr_checked": true,
+    "text": "I don't have to keep up. I just have to be right.",
+    "duration_ms": 2847,
+    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.wrong.02.mp3"
   },
   "15-freeport.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/15-freeport/15-freeport.won.01.mp3",
@@ -3820,24 +3852,26 @@
     "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.dict.03.mp3"
   },
   "16-lake-titicaca.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3448,
-    "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "A wrong key! Too high up for you, mountain hero?",
+    "duration_ms": 3317,
+    "replaces": "../operation-override-media/game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.wrong.01.mp3"
   },
   "16-lake-titicaca.wrong.02": {
-    "url": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/16-lake-titicaca/16-lake-titicaca.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2534
+    "asr_checked": true,
+    "text": "Deep breath. Okay. I'll find that key.",
+    "duration_ms": 3187,
+    "replaces": "../operation-override/assets/audio/16-lake-titicaca/16-lake-titicaca.wrong.02.mp3"
   },
   "16-lake-titicaca.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/16-lake-titicaca/16-lake-titicaca.won.01.mp3",
@@ -4117,24 +4151,26 @@
     "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.dict.03.mp3"
   },
   "17-iceland.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/17-iceland/17-iceland.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/17-iceland/17-iceland.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/17-iceland/17-iceland.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 5224,
-    "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Are your fingers frozen?",
+    "duration_ms": 2769,
+    "replaces": "../operation-override-media/game-try/voice/hal3/17-iceland/17-iceland.wrong.01.mp3"
   },
   "17-iceland.wrong.02": {
-    "url": "../operation-override/assets/audio/17-iceland/17-iceland.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/17-iceland/17-iceland.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "asr_checked": true,
+    "text": "I will warm up my fingers and find the right key.",
+    "duration_ms": 2351,
+    "replaces": "../operation-override/assets/audio/17-iceland/17-iceland.wrong.02.mp3"
   },
   "17-iceland.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/17-iceland/17-iceland.won.01.mp3",
@@ -4322,24 +4358,26 @@
     "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.dict.03.mp3"
   },
   "18-shanghai.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/18-shanghai/18-shanghai.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/18-shanghai/18-shanghai.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4206,
-    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key. I won't tell anyone.",
+    "duration_ms": 2664,
+    "replaces": "../operation-override-media/game-try/voice/hal3/18-shanghai/18-shanghai.wrong.01.mp3"
   },
   "18-shanghai.wrong.02": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2534
+    "asr_checked": true,
+    "text": "Be quiet, drone. I'll find the right key.",
+    "duration_ms": 2612,
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.wrong.02.mp3"
   },
   "18-shanghai.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/18-shanghai/18-shanghai.won.01.mp3",
@@ -4529,24 +4567,26 @@
     "replaces": "../operation-override/assets/audio/19-chile/19-chile.dict.03.mp3"
   },
   "19-chile.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/19-chile/19-chile.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/19-chile/19-chile.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/19-chile/19-chile.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4101,
-    "replaces": "../operation-override/assets/audio/19-chile/19-chile.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Are you rolling down the hill?",
+    "duration_ms": 2978,
+    "replaces": "../operation-override-media/game-try/voice/hal3/19-chile/19-chile.wrong.01.mp3"
   },
   "19-chile.wrong.02": {
-    "url": "../operation-override/assets/audio/19-chile/19-chile.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/19-chile/19-chile.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2064
+    "asr_checked": true,
+    "text": "I'm okay. I'll find the right key.",
+    "duration_ms": 2064,
+    "replaces": "../operation-override/assets/audio/19-chile/19-chile.wrong.02.mp3"
   },
   "19-chile.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/19-chile/19-chile.won.01.mp3",
@@ -4727,24 +4767,26 @@
     "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.dict.03.mp3"
   },
   "20-oslo.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/20-oslo/20-oslo.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/20-oslo/20-oslo.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/20-oslo/20-oslo.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4624,
-    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Your typing is as cold as the sea.",
+    "duration_ms": 3970,
+    "replaces": "../operation-override-media/game-try/voice/hal3/20-oslo/20-oslo.wrong.01.mp3"
   },
   "20-oslo.wrong.02": {
-    "url": "../operation-override/assets/audio/20-oslo/20-oslo.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/20-oslo/20-oslo.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2142
+    "asr_checked": true,
+    "text": "Watch me. I'll find the right key.",
+    "duration_ms": 2116,
+    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.wrong.02.mp3"
   },
   "20-oslo.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/20-oslo/20-oslo.won.01.mp3",
@@ -5037,24 +5079,26 @@
     "replaces": "../operation-override/assets/audio/21-rome/21-rome.dict.03.mp3"
   },
   "21-rome.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/21-rome/21-rome.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/21-rome/21-rome.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/21-rome/21-rome.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4754,
-    "replaces": "../operation-override/assets/audio/21-rome/21-rome.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Rome wasn't built in a day, and your word isn't either.",
+    "duration_ms": 4859,
+    "replaces": "../operation-override-media/game-try/voice/hal3/21-rome/21-rome.wrong.01.mp3"
   },
   "21-rome.wrong.02": {
-    "url": "../operation-override/assets/audio/21-rome/21-rome.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/21-rome/21-rome.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2534
+    "asr_checked": true,
+    "text": "That's okay. I'll find the right key.",
+    "duration_ms": 2246,
+    "replaces": "../operation-override/assets/audio/21-rome/21-rome.wrong.02.mp3"
   },
   "21-rome.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/21-rome/21-rome.won.01.mp3",
@@ -5233,24 +5277,26 @@
     "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.dict.03.mp3"
   },
   "22-lisbon.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/22-lisbon/22-lisbon.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/22-lisbon/22-lisbon.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/22-lisbon/22-lisbon.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3317,
-    "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Are you lost in Lisbon?",
+    "duration_ms": 2795,
+    "replaces": "../operation-override-media/game-try/voice/hal3/22-lisbon/22-lisbon.wrong.01.mp3"
   },
   "22-lisbon.wrong.02": {
-    "url": "../operation-override/assets/audio/22-lisbon/22-lisbon.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/22-lisbon/22-lisbon.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2377
+    "asr_checked": true,
+    "text": "Not lost. I'll find the right key.",
+    "duration_ms": 2534,
+    "replaces": "../operation-override/assets/audio/22-lisbon/22-lisbon.wrong.02.mp3"
   },
   "22-lisbon.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/22-lisbon/22-lisbon.won.01.mp3",
@@ -5429,24 +5475,26 @@
     "replaces": "../operation-override/assets/audio/23-prague/23-prague.dict.03.mp3"
   },
   "23-prague.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/23-prague/23-prague.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/23-prague/23-prague.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/23-prague/23-prague.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3605,
-    "replaces": "../operation-override/assets/audio/23-prague/23-prague.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Careful, or you'll fall off the bridge.",
+    "duration_ms": 3970,
+    "replaces": "../operation-override-media/game-try/voice/hal3/23-prague/23-prague.wrong.01.mp3"
   },
   "23-prague.wrong.02": {
-    "url": "../operation-override/assets/audio/23-prague/23-prague.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/23-prague/23-prague.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2246
+    "asr_checked": true,
+    "text": "I'm still on the bridge. Let me find the key.",
+    "duration_ms": 2717,
+    "replaces": "../operation-override/assets/audio/23-prague/23-prague.wrong.02.mp3"
   },
   "23-prague.won.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/23-prague/23-prague.won.01.mp3",
@@ -5623,24 +5671,26 @@
     "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.dict.03.mp3"
   },
   "24-hungary.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/24-hungary/24-hungary.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/24-hungary/24-hungary.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/24-hungary/24-hungary.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3735,
-    "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! You are too slow for the river.",
+    "duration_ms": 3396,
+    "replaces": "../operation-override-media/game-try/voice/hal3/24-hungary/24-hungary.wrong.01.mp3"
   },
   "24-hungary.wrong.02": {
-    "url": "../operation-override/assets/audio/24-hungary/24-hungary.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/24-hungary/24-hungary.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3605
+    "asr_checked": true,
+    "text": "Okay. Slowly. I'll find the right one.",
+    "duration_ms": 2978,
+    "replaces": "../operation-override/assets/audio/24-hungary/24-hungary.wrong.02.mp3"
   },
   "24-hungary.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/24-hungary/24-hungary.won.01.mp3",
@@ -5924,24 +5974,26 @@
     "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.dict.03.mp3"
   },
   "25-ghana.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/25-ghana/25-ghana.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/25-ghana/25-ghana.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/25-ghana/25-ghana.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 5277,
-    "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Your word is coming apart like loose thread.",
+    "duration_ms": 3918,
+    "replaces": "../operation-override-media/game-try/voice/hal3/25-ghana/25-ghana.wrong.01.mp3"
   },
   "25-ghana.wrong.02": {
-    "url": "../operation-override/assets/audio/25-ghana/25-ghana.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/25-ghana/25-ghana.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2560
+    "asr_checked": true,
+    "text": "I'll find the right key and tie it back up.",
+    "duration_ms": 2194,
+    "replaces": "../operation-override/assets/audio/25-ghana/25-ghana.wrong.02.mp3"
   },
   "25-ghana.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/25-ghana/25-ghana.won.01.mp3",
@@ -6120,24 +6172,26 @@
     "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.dict.03.mp3"
   },
   "26-cuba.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/26-cuba/26-cuba.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/26-cuba/26-cuba.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/26-cuba/26-cuba.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3970,
-    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Beep beep! Traffic jam!",
+    "duration_ms": 3448,
+    "replaces": "../operation-override-media/game-try/voice/hal3/26-cuba/26-cuba.wrong.01.mp3"
   },
   "26-cuba.wrong.02": {
-    "url": "../operation-override/assets/audio/26-cuba/26-cuba.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/26-cuba/26-cuba.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1959
+    "asr_checked": true,
+    "text": "No problem. I'll find the right key.",
+    "duration_ms": 2377,
+    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.wrong.02.mp3"
   },
   "26-cuba.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/26-cuba/26-cuba.won.01.mp3",
@@ -6316,24 +6370,26 @@
     "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.dict.03.mp3"
   },
   "27-mexico.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/27-mexico/27-mexico.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/27-mexico/27-mexico.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/27-mexico/27-mexico.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3135,
-    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! You tripped on the steps!",
+    "duration_ms": 2664,
+    "replaces": "../operation-override-media/game-try/voice/hal3/27-mexico/27-mexico.wrong.01.mp3"
   },
   "27-mexico.wrong.02": {
-    "url": "../operation-override/assets/audio/27-mexico/27-mexico.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/27-mexico/27-mexico.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3030
+    "asr_checked": true,
+    "text": "I'll get up and find the right key.",
+    "duration_ms": 1828,
+    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.wrong.02.mp3"
   },
   "27-mexico.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/27-mexico/27-mexico.won.01.mp3",
@@ -6512,24 +6568,26 @@
     "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.dict.03.mp3"
   },
   "28-berlin.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/28-berlin/28-berlin.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/28-berlin/28-berlin.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/28-berlin/28-berlin.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3265,
-    "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! The gate stays shut!",
+    "duration_ms": 2664,
+    "replaces": "../operation-override-media/game-try/voice/hal3/28-berlin/28-berlin.wrong.01.mp3"
   },
   "28-berlin.wrong.02": {
-    "url": "../operation-override/assets/audio/28-berlin/28-berlin.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/28-berlin/28-berlin.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2116
+    "asr_checked": true,
+    "text": "Not for long. I'll find the right key.",
+    "duration_ms": 2351,
+    "replaces": "../operation-override/assets/audio/28-berlin/28-berlin.wrong.02.mp3"
   },
   "28-berlin.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/28-berlin/28-berlin.won.01.mp3",
@@ -6813,24 +6871,26 @@
     "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.dict.03.mp3"
   },
   "29-wellington.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/29-wellington/29-wellington.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/29-wellington/29-wellington.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4101,
-    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Whoosh! Wrong key. The wind is laughing at you.",
+    "duration_ms": 3631,
+    "replaces": "../operation-override-media/game-try/voice/hal3/29-wellington/29-wellington.wrong.01.mp3"
   },
   "29-wellington.wrong.02": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1593
+    "asr_checked": true,
+    "text": "Let it laugh. I'll find the right key.",
+    "duration_ms": 2351,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.wrong.02.mp3"
   },
   "29-wellington.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/29-wellington/29-wellington.won.01.mp3",
@@ -7018,24 +7078,26 @@
     "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.dict.03.mp3"
   },
   "30-whitby.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/30-whitby/30-whitby.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/30-whitby/30-whitby.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/30-whitby/30-whitby.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 5277,
-    "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! So many steps, and you're tired already?",
+    "duration_ms": 3814,
+    "replaces": "../operation-override-media/game-try/voice/hal3/30-whitby/30-whitby.wrong.01.mp3"
   },
   "30-whitby.wrong.02": {
-    "url": "../operation-override/assets/audio/30-whitby/30-whitby.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/30-whitby/30-whitby.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2664
+    "asr_checked": true,
+    "text": "Not tired. I'll find the right key.",
+    "duration_ms": 2299,
+    "replaces": "../operation-override/assets/audio/30-whitby/30-whitby.wrong.02.mp3"
   },
   "30-whitby.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/30-whitby/30-whitby.won.01.mp3",
@@ -7214,24 +7276,26 @@
     "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.dict.03.mp3"
   },
   "31-vietnam.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/31-vietnam/31-vietnam.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/31-vietnam/31-vietnam.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/31-vietnam/31-vietnam.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3631,
-    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! You're drifting around the bay.",
+    "duration_ms": 3082,
+    "replaces": "../operation-override-media/game-try/voice/hal3/31-vietnam/31-vietnam.wrong.01.mp3"
   },
   "31-vietnam.wrong.02": {
-    "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/31-vietnam/31-vietnam.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1881
+    "asr_checked": true,
+    "text": "I'll sail my boat to the right key.",
+    "duration_ms": 1881,
+    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.wrong.02.mp3"
   },
   "31-vietnam.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/31-vietnam/31-vietnam.won.01.mp3",
@@ -7419,24 +7483,26 @@
     "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.dict.03.mp3"
   },
   "32-queensland.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/32-queensland/32-queensland.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/32-queensland/32-queensland.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/32-queensland/32-queensland.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3866,
-    "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! The waves are laughing at you.",
+    "duration_ms": 3135,
+    "replaces": "../operation-override-media/game-try/voice/hal3/32-queensland/32-queensland.wrong.01.mp3"
   },
   "32-queensland.wrong.02": {
-    "url": "../operation-override/assets/audio/32-queensland/32-queensland.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/32-queensland/32-queensland.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2952
+    "asr_checked": true,
+    "text": "Okay. Nice and slow. I'll find it.",
+    "duration_ms": 2978,
+    "replaces": "../operation-override/assets/audio/32-queensland/32-queensland.wrong.02.mp3"
   },
   "32-queensland.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/32-queensland/32-queensland.won.01.mp3",
@@ -7720,24 +7786,26 @@
     "replaces": "../operation-override/assets/audio/33-yemen/33-yemen.dict.03.mp3"
   },
   "33-yemen.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/33-yemen/33-yemen.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/33-yemen/33-yemen.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/33-yemen/33-yemen.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3030,
-    "replaces": "../operation-override/assets/audio/33-yemen/33-yemen.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! You'll never reach the top of the tower.",
+    "duration_ms": 3396,
+    "replaces": "../operation-override-media/game-try/voice/hal3/33-yemen/33-yemen.wrong.01.mp3"
   },
   "33-yemen.wrong.02": {
-    "url": "../operation-override/assets/audio/33-yemen/33-yemen.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/33-yemen/33-yemen.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2142
+    "asr_checked": true,
+    "text": "Yes, I will. I'll find the right key.",
+    "duration_ms": 2534,
+    "replaces": "../operation-override/assets/audio/33-yemen/33-yemen.wrong.02.mp3"
   },
   "33-yemen.won.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/33-yemen/33-yemen.won.01.mp3",
@@ -7914,24 +7982,26 @@
     "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.dict.03.mp3"
   },
   "34-zurich.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/34-zurich/34-zurich.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/34-zurich/34-zurich.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3448,
-    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Too bad for you!",
+    "duration_ms": 2377,
+    "replaces": "../operation-override-media/game-try/voice/hal3/34-zurich/34-zurich.wrong.01.mp3"
   },
   "34-zurich.wrong.02": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2534
+    "asr_checked": true,
+    "text": "Zap me all you want. I'll find the right key.",
+    "duration_ms": 2664,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.wrong.02.mp3"
   },
   "34-zurich.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/34-zurich/34-zurich.won.01.mp3",
@@ -8110,24 +8180,26 @@
     "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.dict.03.mp3"
   },
   "35-cook-islands.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/35-cook-islands/35-cook-islands.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/35-cook-islands/35-cook-islands.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3317,
-    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Your typing floats away on the waves.",
+    "duration_ms": 3814,
+    "replaces": "../operation-override-media/game-try/voice/hal3/35-cook-islands/35-cook-islands.wrong.01.mp3"
   },
   "35-cook-islands.wrong.02": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2246
+    "asr_checked": true,
+    "text": "I will swim after the right key.",
+    "duration_ms": 1881,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.wrong.02.mp3"
   },
   "35-cook-islands.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/35-cook-islands/35-cook-islands.won.01.mp3",
@@ -8308,24 +8380,26 @@
     "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.dict.03.mp3"
   },
   "36-waterloo.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/36-waterloo/36-waterloo.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/36-waterloo/36-waterloo.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/36-waterloo/36-waterloo.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3814,
-    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! You'll never climb that hill.",
+    "duration_ms": 3317,
+    "replaces": "../operation-override-media/game-try/voice/hal3/36-waterloo/36-waterloo.wrong.01.mp3"
   },
   "36-waterloo.wrong.02": {
-    "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/36-waterloo/36-waterloo.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3735
+    "asr_checked": true,
+    "text": "I'll climb it. I'll find the right key.",
+    "duration_ms": 2246,
+    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.wrong.02.mp3"
   },
   "36-waterloo.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/36-waterloo/36-waterloo.won.01.mp3",
@@ -8690,24 +8764,26 @@
     "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.dict.03.mp3"
   },
   "37-mawlamyine.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/37-mawlamyine/37-mawlamyine.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/37-mawlamyine/37-mawlamyine.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/37-mawlamyine/37-mawlamyine.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3970,
-    "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! You're slipping down the ridge.",
+    "duration_ms": 3082,
+    "replaces": "../operation-override-media/game-try/voice/hal3/37-mawlamyine/37-mawlamyine.wrong.01.mp3"
   },
   "37-mawlamyine.wrong.02": {
-    "url": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/37-mawlamyine/37-mawlamyine.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2612
+    "asr_checked": true,
+    "text": "Okay. I'll find the right key.",
+    "duration_ms": 2299,
+    "replaces": "../operation-override/assets/audio/37-mawlamyine/37-mawlamyine.wrong.02.mp3"
   },
   "37-mawlamyine.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/37-mawlamyine/37-mawlamyine.won.01.mp3",
@@ -8895,24 +8971,26 @@
     "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.dict.03.mp3"
   },
   "38-south-africa.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/38-south-africa/38-south-africa.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/38-south-africa/38-south-africa.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/38-south-africa/38-south-africa.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 4754,
-    "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! A cloud is covering your eyes.",
+    "duration_ms": 3448,
+    "replaces": "../operation-override-media/game-try/voice/hal3/38-south-africa/38-south-africa.wrong.01.mp3"
   },
   "38-south-africa.wrong.02": {
-    "url": "../operation-override/assets/audio/38-south-africa/38-south-africa.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/38-south-africa/38-south-africa.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2429
+    "asr_checked": true,
+    "text": "The cloud is moving. I'll find the right key.",
+    "duration_ms": 2534,
+    "replaces": "../operation-override/assets/audio/38-south-africa/38-south-africa.wrong.02.mp3"
   },
   "38-south-africa.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/38-south-africa/38-south-africa.won.01.mp3",
@@ -9100,24 +9178,26 @@
     "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.dict.03.mp3"
   },
   "39-bangkok.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/39-bangkok/39-bangkok.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/39-bangkok/39-bangkok.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/39-bangkok/39-bangkok.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3970,
-    "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! Your typing floats off down the river.",
+    "duration_ms": 4049,
+    "replaces": "../operation-override-media/game-try/voice/hal3/39-bangkok/39-bangkok.wrong.01.mp3"
   },
   "39-bangkok.wrong.02": {
-    "url": "../operation-override/assets/audio/39-bangkok/39-bangkok.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/39-bangkok/39-bangkok.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "asr_checked": true,
+    "text": "I'll bring it back. Ready.",
+    "duration_ms": 1776,
+    "replaces": "../operation-override/assets/audio/39-bangkok/39-bangkok.wrong.02.mp3"
   },
   "39-bangkok.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/39-bangkok/39-bangkok.won.01.mp3",
@@ -9296,24 +9376,26 @@
     "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.dict.03.mp3"
   },
   "40-phoenix.wrong.01": {
-    "url": "../operation-override-media/game-try/voice/hal3/40-phoenix/40-phoenix.wrong.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/40-phoenix/40-phoenix.wrong.01.mp3",
     "voice": "hal3",
-    "source": "hal3",
+    "source": "fish-1203",
     "status": "ready",
     "words_match": true,
-    "hal3_slot": "game-try/voice/hal3/40-phoenix/40-phoenix.wrong.01.mp3",
-    "hal3_slot_status": "ready",
-    "duration_ms": 3970,
-    "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.wrong.01.mp3"
+    "asr_checked": true,
+    "text": "Wrong key! The desert is too hot for you.",
+    "duration_ms": 3187,
+    "replaces": "../operation-override-media/game-try/voice/hal3/40-phoenix/40-phoenix.wrong.01.mp3"
   },
   "40-phoenix.wrong.02": {
-    "url": "../operation-override/assets/audio/40-phoenix/40-phoenix.wrong.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/40-phoenix/40-phoenix.wrong.02.mp3",
     "voice": "boy",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3631
+    "asr_checked": true,
+    "text": "Not yet. I'll find the right key.",
+    "duration_ms": 2142,
+    "replaces": "../operation-override/assets/audio/40-phoenix/40-phoenix.wrong.02.mp3"
   },
   "40-phoenix.won.01": {
     "url": "../operation-override-media/game-try/voice/hal3/40-phoenix/40-phoenix.won.01.mp3",
@@ -11803,5 +11885,945 @@
     "text": "No, no, no. You cannot win.",
     "hal3_slot": "game-try/voice/hal3/lesson/upset-10.mp3",
     "hal3_slot_status": "ready"
+  },
+  "land.boy.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we?",
+    "duration_ms": 1724
+  },
+  "land.boy.02": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-02.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we now?",
+    "duration_ms": 1881
+  },
+  "land.boy.03": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-03.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Wow! Dad, where are we?",
+    "duration_ms": 2116
+  },
+  "land.boy.04": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-04.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We landed! Dad, where are we?",
+    "duration_ms": 2534
+  },
+  "land.boy.05": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-05.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we this time?",
+    "duration_ms": 2142
+  },
+  "land.boy.06": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-06.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Look at that! Dad, where are we?",
+    "duration_ms": 2194
+  },
+  "land.boy.07": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-07.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Hey, Dad, where are we?",
+    "duration_ms": 1828
+  },
+  "land.boy.08": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-08.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where did we land? Where are we?",
+    "duration_ms": 2978
+  },
+  "01-france.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/01-france/01-france.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in France!",
+    "duration_ms": 1280
+  },
+  "02-amsterdam.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/02-amsterdam/02-amsterdam.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in the Netherlands!",
+    "duration_ms": 1358
+  },
+  "03-taiwan.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/03-taiwan/03-taiwan.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Taiwan!",
+    "duration_ms": 1541
+  },
+  "04-canada.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/04-canada/04-canada.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Canada!",
+    "duration_ms": 1724
+  },
+  "05-japan.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/05-japan/05-japan.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Japan!",
+    "duration_ms": 1228
+  },
+  "06-haiti.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/06-haiti/06-haiti.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Haiti!",
+    "duration_ms": 1410
+  },
+  "07-india.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/07-india/07-india.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in India!",
+    "duration_ms": 1306
+  },
+  "08-singapore.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/08-singapore/08-singapore.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Singapore!",
+    "duration_ms": 1463
+  },
+  "09-korea.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/09-korea/09-korea.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Korea!",
+    "duration_ms": 1228
+  },
+  "10-athens.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/10-athens/10-athens.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Greece!",
+    "duration_ms": 1228
+  },
+  "11-dubai.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/11-dubai/11-dubai.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in the United Arab Emirates!",
+    "duration_ms": 2246
+  },
+  "12-nigeria.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/12-nigeria/12-nigeria.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Nigeria!",
+    "duration_ms": 1698
+  },
+  "13-rio-de-janeiro.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/13-rio-de-janeiro/13-rio-de-janeiro.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Brazil!",
+    "duration_ms": 1228
+  },
+  "14-denmark.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/14-denmark/14-denmark.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Denmark!",
+    "duration_ms": 1541
+  },
+  "15-freeport.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/15-freeport/15-freeport.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in the Bahamas!",
+    "duration_ms": 1463
+  },
+  "16-lake-titicaca.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/16-lake-titicaca/16-lake-titicaca.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Peru!",
+    "duration_ms": 1228
+  },
+  "17-iceland.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/17-iceland/17-iceland.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Iceland!",
+    "duration_ms": 1358
+  },
+  "18-shanghai.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in China!",
+    "duration_ms": 1097
+  },
+  "19-chile.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/19-chile/19-chile.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Chile!",
+    "duration_ms": 1097
+  },
+  "20-oslo.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/20-oslo/20-oslo.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Norway!",
+    "duration_ms": 1463
+  },
+  "21-rome.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/21-rome/21-rome.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Italy!",
+    "duration_ms": 1306
+  },
+  "22-lisbon.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/22-lisbon/22-lisbon.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Portugal!",
+    "duration_ms": 1463
+  },
+  "23-prague.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/23-prague/23-prague.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We are in the Czech Republic!",
+    "duration_ms": 2299
+  },
+  "24-hungary.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/24-hungary/24-hungary.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Hungary!",
+    "duration_ms": 1280
+  },
+  "25-ghana.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/25-ghana/25-ghana.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Ghana, in Africa!",
+    "duration_ms": 2560
+  },
+  "26-cuba.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/26-cuba/26-cuba.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Cuba!",
+    "duration_ms": 1515
+  },
+  "27-mexico.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/27-mexico/27-mexico.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Mexico!",
+    "duration_ms": 1593
+  },
+  "28-berlin.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/28-berlin/28-berlin.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Germany!",
+    "duration_ms": 1410
+  },
+  "29-wellington.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in New Zealand!",
+    "duration_ms": 1463
+  },
+  "30-whitby.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/30-whitby/30-whitby.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in England!",
+    "duration_ms": 1306
+  },
+  "31-vietnam.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/31-vietnam/31-vietnam.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Vietnam!",
+    "duration_ms": 1228
+  },
+  "32-queensland.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/32-queensland/32-queensland.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Australia!",
+    "duration_ms": 1724
+  },
+  "33-yemen.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/33-yemen/33-yemen.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Yemen!",
+    "duration_ms": 1306
+  },
+  "34-zurich.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Switzerland!",
+    "duration_ms": 1698
+  },
+  "35-cook-islands.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in the Cook Islands!",
+    "duration_ms": 1724
+  },
+  "36-waterloo.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/36-waterloo/36-waterloo.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Belgium!",
+    "duration_ms": 1358
+  },
+  "37-mawlamyine.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/37-mawlamyine/37-mawlamyine.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Myanmar!",
+    "duration_ms": 1410
+  },
+  "38-south-africa.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/38-south-africa/38-south-africa.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in South Africa!",
+    "duration_ms": 1646
+  },
+  "39-bangkok.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/39-bangkok/39-bangkok.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in Thailand!",
+    "duration_ms": 1646
+  },
+  "40-phoenix.land.02": {
+    "url": "../operation-override-media/game-try/voice/v3/40-phoenix/40-phoenix.land.02.mp3",
+    "voice": "dad",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We're in the United States!",
+    "duration_ms": 1593
+  },
+  "review.zap.01": {
+    "url": "../operation-override-media/game-try/voice/v3/review/review.zap.01.mp3",
+    "voice": "hal3",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "You haven't won yet!",
+    "duration_ms": 1463
+  },
+  "review.transfer.01": {
+    "url": "../operation-override-media/game-try/voice/v3/review/review.transfer.01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Then I'll go inside the drone!",
+    "duration_ms": 1541
+  },
+  "review.inside.01": {
+    "url": "../operation-override-media/game-try/voice/v3/review/review.inside.01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "I am inside the drone now. Time to type!",
+    "duration_ms": 2717
+  },
+  "review.explode.01": {
+    "url": "../operation-override-media/game-try/voice/v3/review/review.explode.01.mp3",
+    "voice": "hal3",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "No, no, no! My circuits!",
+    "duration_ms": 2612
+  },
+  "review.pop.01": {
+    "url": "../operation-override-media/game-try/voice/v3/review/review.pop.01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "I won! I'm out!",
+    "duration_ms": 1698
+  },
+  "review.rebuild.01": {
+    "url": "../operation-override-media/game-try/voice/v3/review/review.rebuild.01.mp3",
+    "voice": "hal3",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "This is not over. I will fix myself!",
+    "duration_ms": 2900
+  },
+  "01-france.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we?",
+    "duration_ms": 1724
+  },
+  "02-amsterdam.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-02.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we now?",
+    "duration_ms": 1881
+  },
+  "03-taiwan.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-03.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Wow! Dad, where are we?",
+    "duration_ms": 2116
+  },
+  "04-canada.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-04.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We landed! Dad, where are we?",
+    "duration_ms": 2534
+  },
+  "05-japan.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-05.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we this time?",
+    "duration_ms": 2142
+  },
+  "06-haiti.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-06.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Look at that! Dad, where are we?",
+    "duration_ms": 2194
+  },
+  "07-india.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-07.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Hey, Dad, where are we?",
+    "duration_ms": 1828
+  },
+  "08-singapore.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-08.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where did we land? Where are we?",
+    "duration_ms": 2978
+  },
+  "09-korea.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we?",
+    "duration_ms": 1724
+  },
+  "10-athens.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-02.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we now?",
+    "duration_ms": 1881
+  },
+  "11-dubai.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-03.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Wow! Dad, where are we?",
+    "duration_ms": 2116
+  },
+  "12-nigeria.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-04.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We landed! Dad, where are we?",
+    "duration_ms": 2534
+  },
+  "13-rio-de-janeiro.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-05.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we this time?",
+    "duration_ms": 2142
+  },
+  "14-denmark.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-06.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Look at that! Dad, where are we?",
+    "duration_ms": 2194
+  },
+  "15-freeport.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-07.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Hey, Dad, where are we?",
+    "duration_ms": 1828
+  },
+  "16-lake-titicaca.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-08.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where did we land? Where are we?",
+    "duration_ms": 2978
+  },
+  "17-iceland.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we?",
+    "duration_ms": 1724
+  },
+  "18-shanghai.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-02.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we now?",
+    "duration_ms": 1881
+  },
+  "19-chile.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-03.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Wow! Dad, where are we?",
+    "duration_ms": 2116
+  },
+  "20-oslo.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-04.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We landed! Dad, where are we?",
+    "duration_ms": 2534
+  },
+  "21-rome.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-05.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we this time?",
+    "duration_ms": 2142
+  },
+  "22-lisbon.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-06.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Look at that! Dad, where are we?",
+    "duration_ms": 2194
+  },
+  "23-prague.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-07.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Hey, Dad, where are we?",
+    "duration_ms": 1828
+  },
+  "24-hungary.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-08.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where did we land? Where are we?",
+    "duration_ms": 2978
+  },
+  "25-ghana.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we?",
+    "duration_ms": 1724
+  },
+  "26-cuba.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-02.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we now?",
+    "duration_ms": 1881
+  },
+  "27-mexico.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-03.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Wow! Dad, where are we?",
+    "duration_ms": 2116
+  },
+  "28-berlin.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-04.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We landed! Dad, where are we?",
+    "duration_ms": 2534
+  },
+  "29-wellington.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-05.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we this time?",
+    "duration_ms": 2142
+  },
+  "30-whitby.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-06.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Look at that! Dad, where are we?",
+    "duration_ms": 2194
+  },
+  "31-vietnam.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-07.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Hey, Dad, where are we?",
+    "duration_ms": 1828
+  },
+  "32-queensland.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-08.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where did we land? Where are we?",
+    "duration_ms": 2978
+  },
+  "33-yemen.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-01.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we?",
+    "duration_ms": 1724
+  },
+  "34-zurich.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-02.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we now?",
+    "duration_ms": 1881
+  },
+  "35-cook-islands.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-03.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Wow! Dad, where are we?",
+    "duration_ms": 2116
+  },
+  "36-waterloo.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-04.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "We landed! Dad, where are we?",
+    "duration_ms": 2534
+  },
+  "37-mawlamyine.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-05.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where are we this time?",
+    "duration_ms": 2142
+  },
+  "38-south-africa.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-06.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Look at that! Dad, where are we?",
+    "duration_ms": 2194
+  },
+  "39-bangkok.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-07.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Hey, Dad, where are we?",
+    "duration_ms": 1828
+  },
+  "40-phoenix.land.01": {
+    "url": "../operation-override-media/game-try/voice/v3/land/boy-where-08.mp3",
+    "voice": "boy",
+    "source": "fish-1203",
+    "status": "ready",
+    "words_match": true,
+    "asr_checked": true,
+    "text": "Dad, where did we land? Where are we?",
+    "duration_ms": 2978
   }
 }

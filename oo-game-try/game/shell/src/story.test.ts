@@ -30,7 +30,7 @@ describe("balloon travel and the PR2 script", () => {
     expect(arrive.every((line) => line.sceneNote.includes("hot air balloon"))).toBe(true);
     expect(won.every((line) => line.sceneNote.includes("Dad's magnet"))).toBe(true);
     expect(byId.get("opening.film.17")?.text).toContain("balloon");
-    expect(byId.get("01-france.arrive.01")?.atMs).toBe(3000);
+    expect(byId.get("01-france.arrive.01")?.atMs).toBe(2000);
   });
 
   it("plays the steal in the greeting film, after the friend's hello", () => {
@@ -38,7 +38,7 @@ describe("balloon travel and the PR2 script", () => {
       const ids = greetingLines(script, folder).map((l) => l.lineId);
       expect(ids.slice(0, 4)).toEqual([`${folder}.greet.01`, `${folder}.arrive.01`, `${folder}.arrive.02`, `${folder}.arrive.03`]);
       expect(byId.get(`${folder}.arrive.01`)?.sceneFile).toBe(`${folder}/greeting`);
-      expect(byId.get(`${folder}.arrive.02`)?.atMs).toBe(5000);
+      expect(byId.get(`${folder}.arrive.02`)?.atMs).toBe(3500);
     }
   });
 });
