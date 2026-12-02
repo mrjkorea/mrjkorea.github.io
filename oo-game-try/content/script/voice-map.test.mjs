@@ -66,7 +66,7 @@ const idSet = new Set(ids);
 const voices = new Set(["hal3", "harper", "dad", "boy", "friend"]);
 
 check("script has 1223 lines", script.length === 1223);
-check("voice map has 1223 entries", Object.keys(voiceMap).length === 1223);
+check("voice map has 1243 entries", Object.keys(voiceMap).length === 1243);
 check("ids are unique", idSet.size === ids.length);
 
 for (const row of script) {
@@ -75,7 +75,7 @@ for (const row of script) {
   if (!entry) continue;
   check(`url ${row.line_id}`, typeof entry.url === "string" && entry.url.endsWith(".mp3"));
   check(`voice role ${row.line_id}`, voices.has(entry.voice));
-  check(`source ${row.line_id}`, ["rerecord-57", "fish-21", "old", "harper"].includes(entry.source));
+  check(`source ${row.line_id}`, ["rerecord-57", "fish-21", "old", "harper", "hal3", "balloon"].includes(entry.source));
   check(`duration ${row.line_id}`, Number.isInteger(entry.duration_ms) && entry.duration_ms > 0);
   if (row.speaker === "ai") {
     check(`ai voice is hal3 ${row.line_id}`, entry.voice === "hal3");
@@ -90,11 +90,23 @@ for (const row of script) {
   }
 }
 
-const extras = Object.keys(voiceMap).filter((id) => !idSet.has(id));
+const lessonIds = [];
+for (const kind of ["tease", "upset"]) {
+  for (let n = 1; n <= 10; n += 1) {
+    const id = `lesson.${kind}.${String(n).padStart(2, "0")}`;
+    lessonIds.push(id);
+    const entry = voiceMap[id];
+    check(`lesson entry ${id}`, entry && entry.voice === "hal3" && entry.source === "hal3");
+    check(`lesson url ${id}`, entry && entry.url === `../operation-override-media/game-try/voice/hal3/lesson/${kind}-${String(n).padStart(2, "0")}.mp3`);
+    check(`lesson is not Harper ${id}`, entry && !entry.url.includes("harper") && entry.voice !== "harper");
+  }
+}
+const extras = Object.keys(voiceMap).filter((id) => !idSet.has(id) && !lessonIds.includes(id));
 check("no extra voice-map ids", extras.length === 0);
 
 const pending = Object.entries(voiceMap).filter(([, entry]) => entry.pending_push);
-check("98 pending-push paths", pending.length === 98);
+check("2 pending-push paths", pending.length === 2);
+check("pending lines are the ending lines left for the story branch", pending.map(([id]) => id).sort().join(",") === "ending.film.06,ending.film.08");
 for (const [id, entry] of pending) {
   check(`pending path ${id}`, entry.pending_push === `game-try/voice/openbot-98/${entry.pending_push.split("/").slice(-2).join("/")}`);
   check(`pending file name ${id}`, entry.pending_push.endsWith(`/${id}.mp3`));
@@ -113,7 +125,9 @@ const balloon = [
 ];
 for (const id of balloon) {
   const entry = voiceMap[id];
-  check(`balloon slot ${id}`, entry && entry.balloon_slot_status === "missing" && entry.balloon_slot.endsWith(`/${id}.mp3`));
+  check(`balloon file ${id}`, entry && entry.source === "balloon" && entry.url.endsWith(`/balloon/${entry.balloon_slot.split("/").slice(-2).join("/")}`));
+  check(`balloon voice ${id}`, entry && entry.voice !== "harper" && !entry.url.includes("harper"));
+  check(`balloon slot ready ${id}`, entry && entry.balloon_slot_status === "ready" && entry.balloon_slot.endsWith(`/${id}.mp3`));
 }
 
 const byId = new Map(script.map((row) => [row.line_id, row]));
@@ -130,14 +144,22 @@ check("non-Harper playable urls are unique", new Set(nonHarper).size === nonHarp
 const words = script.filter((row) => row.flags === "WORD");
 check("every picture word is Harper", words.every((row) => voiceMap[row.line_id].voice === "harper" && voiceMap[row.line_id].source === "harper"));
 const sounds = script.filter((row) => row.flags === "SOUND");
-check("sound prompts are not labeled Harper", sounds.every((row) => voiceMap[row.line_id].voice !== "harper"));
+check("sound prompts play Harper", sounds.every((row) => {
+  const entry = voiceMap[row.line_id];
+  return entry.voice === "harper" && entry.url.includes("/voice/harper/") && !entry.url.includes("/hal3/");
+}));
 const readme = readFileSync(join(root, "voice/README.md"), "utf8");
 const neededBlock = readme.split("## HARPER-NEEDED")[1] || "";
 const neededRows = neededBlock.split("\n").filter((line) => line.startsWith("| `"));
-check("HARPER-NEEDED count line", neededBlock.includes(`Count: ${neededRows.length}`));
-check("every sound line is listed for Harper", sounds.every((row) => neededBlock.includes(`\`${row.line_id}\``)));
+check("HARPER-NEEDED count line", neededBlock.includes("Count: 0") && neededRows.length === 0);
+check("sixteen picture words use the new Harper word files", ["basket", "canoe", "drake", "drone", "jump-rope", "macaw", "maracas", "music-notes", "piano", "rain", "reed", "volcano", "whistle", "worm", "yo-yo", "zucchini"].every((word) => voiceMap[`words.${word}`].url.endsWith(`/voice/harper/words/${word}.mp3`)));
 check("Harper dictation is the whole word", ["04-canada.dict.03", "07-india.dict.03", "10-athens.dict.03"].every((id) => voiceMap[id].voice === "harper"));
 check("no Harper url on a hal3 line", Object.values(voiceMap).every((entry) => entry.voice !== "hal3" || !entry.url.includes("harper")));
+check("ending film lines were not retargeted", ["ending.film.06", "ending.film.08"].every((id) => voiceMap[id].source === "old" && voiceMap[id].needs_hal3 === true && voiceMap[id].url.includes("/assets/audio/ending/")));
+check("no ending line uses Harper or the new HAL 3 folder", script.filter((row) => row.line_id.startsWith("ending.film.")).every((row) => {
+  const url = voiceMap[row.line_id].url;
+  return !url.includes("/voice/harper/") && !url.includes("/voice/hal3/") && !url.includes("/voice/balloon/");
+}));
 
 if (failures.length) {
   console.error(failures.join("\n"));

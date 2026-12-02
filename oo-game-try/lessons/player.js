@@ -915,12 +915,20 @@
           hideReviewClip();
           return;
         }
+        const src = "../../operation-override-media/game-try/lessons/" + file;
         video.setAttribute("data-slot", file);
-        video.hidden = true;
-        if (stageNode) stageNode.classList.remove("film-clip");
-        /* review/zap-transfer.mp4, review/explode-pop.mp4, and review/rebuild.mp4
-           are not made. The slot stays. Staged motion plays. The page does not
-           request the mp4, so a missing film is not a 404. */
+        const same = video.getAttribute("src") === src && !video.ended;
+        if (!same) video.setAttribute("src", src);
+        video.hidden = false;
+        if (stageNode) stageNode.classList.add("film-clip");
+        if (same && !video.paused) return;
+        const started = video.play();
+        if (started && started.catch) {
+          started.catch(function () {
+            video.hidden = true;
+            if (stageNode) stageNode.classList.remove("film-clip");
+          });
+        }
       }
 
       function hideReviewClip() {

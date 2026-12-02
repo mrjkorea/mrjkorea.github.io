@@ -29,6 +29,7 @@ Phonetic files already in oslo-try/sounds: 01-f, 03-t, 06-h, 08-s, 12-n, 13-r, 1
 Boy happy is oslo-try/voice/boy/happy-01.mp3 through happy-05.mp3.
 Drone tease is oslo-try/voice/drone/tease-01.mp3 through tease-10.mp3.
 Drone upset is oslo-try/voice/drone/upset-01.mp3 through upset-10.mp3.
+The lesson player now plays the HAL 3 files in operation-override-media game-try/voice/hal3/lesson/ when voice-map.json has lesson.tease.01 through lesson.tease.10 and lesson.upset.01 through lesson.upset.10. The oslo-try files stay as the fallback. Harper is never used for these lines.
 The player asks for those under oo-lessons-try/voice/ first, then uses the oslo-try file when the test file is not there.
 Key clicks and the stage sting stay in oslo-try/sfx/: click.mp3, wrong.mp3, right.mp3, blip.mp3, step.mp3, win.mp3.
 Country tunes, the inside-drone pulse, and the review film sounds are original WebAudio in the page. No files. Not real songs.
