@@ -27,6 +27,7 @@ off sol ell lol
 that this them then than thus those these though with hath kith cath sith
 nat ind des ref res ken def dos hon dod cos col len til nil
 ext sox tex pix prix
+june rule gun
 `.split(/\s+/).filter(Boolean));
 
 const SHORT_OO = new Set("book cook foot good hook look wood wool hood took stood brook crook".split(" "));
@@ -176,6 +177,7 @@ export function patternsFor(lesson) {
   addMagic(out, lesson, "i", 17);
   addMagic(out, lesson, "o", 21);
   addMagic(out, lesson, "u", 26);
+  addListed(out, lesson, ["cue"], 26, letterReady);
   addListed(out, lesson, SHORT_OO, 35, letterReady);
   addListed(out, lesson, LONG_OO, 36, letterReady);
   addTeam(out, lesson, "aw", 37, true);
@@ -222,7 +224,7 @@ const TARGET = [
   (word) => word.includes("p"),
   (word) => word.includes("u") && !/u[b-df-hj-np-tv-z]e$/.test(word),
   (word) => word.includes("g"),
-  (word) => /u[b-df-hj-np-tv-z]{1,2}e$/.test(word),
+  (word) => word === "cue" || /u[b-df-hj-np-tv-z]{1,2}e$/.test(word),
   (word) => word.includes("m"),
   (word) => word.includes("b"),
   (word) => word.includes("w") && !word.includes("wh"),
@@ -264,7 +266,7 @@ export function loadCommon(file) {
   });
   /* Common words the frequency file skips. A later rank means
      "use this once the more familiar words are already taken." */
-  for (const [word, index] of [["tact", 4500], ["whip", 3100], ["yell", 2800], ["yam", 4200]]) {
+  for (const [word, index] of [["tact", 4500], ["whip", 3100], ["yell", 2800], ["yam", 4200], ["fuse", 4000], ["cue", 200]]) {
     if (!freq.has(word)) freq.set(word, index);
   }
   return freq;
