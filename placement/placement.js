@@ -126,8 +126,8 @@
       '<p class="ko">회화·어휘·문법·읽기·파닉스를 한 번에 보는 맞춤형 배치 평가입니다. 약 40~72문항 후 학부모용 결과표가 출력됩니다.</p>' +
       '<div class="acts"><a class="btn3d go" href="placement/v2/index.html">Start the placement test</a></div></div>' +
       '<p class="pl-intro">Single-skill quick checks (optional). Results save when you are signed in.</p>' +
-      '<div class="pl-actions"><button class="btn3d purple" id="pl-results">View results</button>' +
-      '<button class="btn3d gold sc-print" id="pl-print">Print parent report</button></div>' +
+      '<div class="pl-actions"><button class="btn3d purple" id="pl-results">Quick-check results</button>' +
+      '<button class="btn3d gold sc-print" id="pl-print">Print quick-check report</button></div>' +
       '<div class="grid pl-grid">' + PARTS.map(function (p) {
         var badge = partDone(pl, p.id) ? '<span class="pl-done">✔ Done</span>' : '';
         return '<a class="tile small pl-tile" href="#placement/' + p.id + '">' + badge +
