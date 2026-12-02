@@ -23,14 +23,33 @@
     rebuild: "review/rebuild.mp4"
   };
   let voiceMap = {};
-  const HAND = '<g fill="rgba(186,244,255,0.5)" stroke="#f4feff" stroke-width="4" stroke-linejoin="round">'
-    + '<rect x="86" y="70" width="24" height="86" rx="12"/>'
-    + '<rect x="116" y="52" width="26" height="104" rx="13"/>'
-    + '<rect x="148" y="16" width="32" height="154" rx="16" fill="rgba(255,244,180,0.78)" stroke="#ffe56a"/>'
-    + '<rect x="186" y="84" width="22" height="70" rx="11"/>'
-    + '<path d="M78 148c0-26 24-44 62-44h70c26 0 42 16 42 40 0 38-30 74-80 74s-94-28-94-70z"/>'
-    + '<ellipse cx="64" cy="162" rx="20" ry="32" transform="rotate(-40 64 162)"/>'
-    + "</g>";
+  const FINGER_OF = {
+    q: ["left", "pinky"], a: ["left", "pinky"], z: ["left", "pinky"],
+    w: ["left", "ring"], s: ["left", "ring"], x: ["left", "ring"],
+    e: ["left", "middle"], d: ["left", "middle"], c: ["left", "middle"],
+    r: ["left", "index"], t: ["left", "index"], f: ["left", "index"],
+    g: ["left", "index"], v: ["left", "index"], b: ["left", "index"],
+    y: ["right", "index"], h: ["right", "index"], n: ["right", "index"],
+    u: ["right", "index"], j: ["right", "index"], m: ["right", "index"],
+    i: ["right", "middle"], k: ["right", "middle"],
+    o: ["right", "ring"], l: ["right", "ring"],
+    p: ["right", "pinky"],
+    ";": ["right", "pinky"], "'": ["right", "pinky"], "/": ["right", "pinky"],
+    "[": ["right", "pinky"], "]": ["right", "pinky"], "\\": ["right", "pinky"],
+    ".": ["right", "ring"], ",": ["right", "middle"], "?": ["right", "pinky"],
+    enter: ["right", "pinky"], shift: ["left", "pinky"]
+  };
+
+  function fingerForKey(raw) {
+    const text = String(raw || "");
+    if (text === " " || text.toLowerCase() === "space") return { side: "right", finger: "thumb" };
+    const key = text.toLowerCase();
+    const known = FINGER_OF[key];
+    if (known) return { side: known[0], finger: known[1] };
+    const first = FINGER_OF[key.charAt(0)];
+    if (first) return { side: first[0], finger: first[1] };
+    return { side: "right", finger: "index" };
+  }
 
   /* These names exist only under oslo-try. Every other Harper word, picture
      painted for the lessons, phonetic, and father line exists under
@@ -1240,21 +1259,146 @@
         });
       }
 
+      function keyBox(el) {
+        const rect = el.getBoundingClientRect();
+        return {
+          x: rect.left + rect.width / 2,
+          y: rect.top + rect.height / 2,
+          w: rect.width,
+          h: rect.height,
+          left: rect.left
+        };
+      }
+
+      function keyByName(name) {
+        const nodes = document.querySelectorAll(".keyboard .key");
+        for (let i = 0; i < nodes.length; i += 1) {
+          if ((nodes[i].getAttribute("data-key") || "") === name) return nodes[i];
+        }
+        return null;
+      }
+
+      function homeKeys(side, target, finger) {
+        const box = keyBox(target);
+        if (side === "left") {
+          const a = keyByName("a");
+          const s = keyByName("s");
+          const d = keyByName("d");
+          const f = keyByName("f");
+          if (a && s && d && f) return { pinky: keyBox(a), ring: keyBox(s), middle: keyBox(d), index: keyBox(f) };
+        } else {
+          const j = keyByName("j");
+          const k = keyByName("k");
+          const l = keyByName("l");
+          if (j && k && l) {
+            const J = keyBox(j);
+            const K = keyBox(k);
+            const L = keyBox(l);
+            const step = (L.x - K.x) || (J.w + 4);
+            return { index: J, middle: K, ring: L, pinky: { x: L.x + step, y: L.y, w: L.w, h: L.h, left: L.left + step } };
+          }
+        }
+        const order = side === "left" ? ["pinky", "ring", "middle", "index"] : ["index", "middle", "ring", "pinky"];
+        const at = Math.max(0, order.indexOf(finger));
+        const gap = Math.max(4, box.w * 0.08);
+        const homes = {};
+        order.forEach(function (name, index) {
+          homes[name] = { x: box.x + (index - at) * (box.w + gap), y: box.y, w: box.w, h: box.h, left: box.left };
+        });
+        return homes;
+      }
+
+      function fingerStroke(knuckle, tip, width, bend, bright) {
+        const dx = tip.x - knuckle.x;
+        const dy = tip.y - knuckle.y;
+        const len = Math.hypot(dx, dy) || 1;
+        const reach = Math.min(width * 0.42, len * 0.45);
+        const endX = tip.x - (dx / len) * reach;
+        const endY = tip.y - (dy / len) * reach;
+        const cx = (knuckle.x + endX) / 2 + (-dy / len) * bend;
+        const cy = (knuckle.y + endY) / 2 + (dx / len) * bend * 0.2;
+        const stroke = bright ? "rgba(244,255,255,0.96)" : "rgba(198,246,255,0.9)";
+        const fill = bright ? "rgba(236,255,255,0.92)" : "rgba(198,246,255,0.78)";
+        return '<path d="M ' + knuckle.x.toFixed(1) + " " + knuckle.y.toFixed(1) + " Q " + cx.toFixed(1) + " " + cy.toFixed(1) + " " + endX.toFixed(1) + " " + endY.toFixed(1) + '" fill="none" stroke="' + stroke + '" stroke-width="' + width.toFixed(1) + '" stroke-linecap="round"/>'
+          + '<ellipse cx="' + tip.x.toFixed(1) + '" cy="' + tip.y.toFixed(1) + '" rx="' + (width * 0.48).toFixed(1) + '" ry="' + (width * 0.4).toFixed(1) + '" fill="' + fill + '" stroke="#f7feff" stroke-width="2"/>';
+      }
+
+      function paintHoloHand(hand, target) {
+        const which = fingerForKey(target.getAttribute("data-key") || "");
+        const side = which.side;
+        const finger = which.finger;
+        const homes = homeKeys(side, target, finger);
+        const targetBox = keyBox(target);
+        const tips = { pinky: homes.pinky, ring: homes.ring, middle: homes.middle, index: homes.index };
+        if (finger !== "thumb") tips[finger] = targetBox;
+        const sample = homes.index;
+        const sign = side === "left" ? 1 : -1;
+        const inward = { pinky: 0.2, ring: 0.08, middle: 0, index: -0.1 };
+        const knuckles = {};
+        ["pinky", "ring", "middle", "index"].forEach(function (name) {
+          const home = homes[name];
+          knuckles[name] = { x: home.x + inward[name] * home.w * sign, y: home.y + home.h * 2.45 };
+        });
+        const order = side === "left" ? ["pinky", "ring", "middle", "index"] : ["index", "middle", "ring", "pinky"];
+        const width = Math.max(24, sample.w * 0.44);
+        const span = Math.abs(knuckles.index.x - knuckles.pinky.x);
+        const top = Math.min(knuckles.pinky.y, knuckles.ring.y, knuckles.middle.y, knuckles.index.y);
+        const midX = (knuckles.index.x + knuckles.pinky.x) / 2;
+        const palm = '<ellipse cx="' + midX.toFixed(1) + '" cy="' + (top + sample.h * 0.85).toFixed(1) + '" rx="' + (span * 0.62).toFixed(1) + '" ry="' + (sample.h * 1.25).toFixed(1) + '" fill="rgba(186,244,255,0.28)" stroke="#f4feff" stroke-width="3"/>';
+        const space = keyByName(" ");
+        const bar = space ? keyBox(space) : null;
+        const thumbReach = sample.w * 1.7;
+        const thumbInward = side === "left" ? thumbReach : -thumbReach;
+        let thumbTip = {
+          x: knuckles.index.x + thumbInward,
+          y: bar ? bar.y : knuckles.index.y + sample.h * 0.15
+        };
+        if (finger === "thumb" && !bar) thumbTip = { x: targetBox.x, y: targetBox.y };
+        if (bar) {
+          thumbTip.x = Math.max(bar.left + sample.w * 0.4, Math.min(bar.left + bar.w - sample.w * 0.4, thumbTip.x));
+          thumbTip.y = bar.y;
+        }
+        const thumbBase = {
+          x: knuckles.index.x + (side === "left" ? sample.w * 0.2 : -sample.w * 0.2),
+          y: top + sample.h * 0.05
+        };
+        let marks = palm;
+        const bend = (side === "left" ? 1 : -1) * Math.min(8, sample.w * 0.08);
+        order.forEach(function (name) {
+          if (name === finger) return;
+          marks += fingerStroke(knuckles[name], tips[name], width, bend, false);
+        });
+        marks += fingerStroke(thumbBase, thumbTip, width * 1.35, (side === "left" ? 1 : -1) * 18, finger === "thumb");
+        if (finger !== "thumb") marks += fingerStroke(knuckles[finger], tips[finger], width * 1.02, bend, true);
+        const touch = finger === "thumb" ? thumbTip : tips[finger];
+        marks += '<circle class="finger-tip" data-finger="' + finger + '" cx="' + touch.x.toFixed(1) + '" cy="' + touch.y.toFixed(1) + '" r="' + Math.max(8, width * 0.28).toFixed(1) + '" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="2"/>';
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        hand.setAttribute("viewBox", "0 0 " + w + " " + h);
+        hand.setAttribute("data-side", side);
+        hand.setAttribute("data-finger", finger);
+        hand.setAttribute("data-key", target.getAttribute("data-key") || "");
+        hand.hidden = false;
+        hand.style.width = w + "px";
+        hand.style.height = h + "px";
+        const parsed = new DOMParser().parseFromString('<svg xmlns="http://www.w3.org/2000/svg">' + marks + "</svg>", "image/svg+xml");
+        while (hand.firstChild) hand.removeChild(hand.firstChild);
+        const drawn = [];
+        for (let i = 0; i < parsed.documentElement.childNodes.length; i += 1) drawn.push(parsed.documentElement.childNodes[i]);
+        drawn.forEach(function (node) { hand.appendChild(document.importNode(node, true)); });
+      }
+
       function placeHand() {
         const hand = document.getElementById("hand");
-        const key = document.querySelector(".keyboard .key.next");
         if (!hand) return;
-        if (!key || !api.keyboardVisible(state)) {
+        const target = document.querySelector(".keyboard .key.next") || document.querySelector(".choice.next");
+        if (!target) {
           hand.hidden = true;
+          hand.removeAttribute("data-side");
+          hand.removeAttribute("data-finger");
           return;
         }
-        const box = key.getBoundingClientRect();
-        hand.hidden = false;
-        const width = 110;
-        hand.style.width = width + "px";
-        hand.style.height = "100px";
-        hand.style.left = Math.round(box.left + box.width / 2 - width * (164 / 260)) + "px";
-        hand.style.top = Math.round(box.top - 70) + "px";
+        paintHoloHand(hand, target);
       }
 
       function measureReach() {
@@ -1363,10 +1507,19 @@
           + "</div>"
           + '<p class="stage-banner" id="stage-banner" hidden></p>'
           + '<p class="film-caption" id="film-caption" hidden></p>'
-          + '<svg class="hand over-key" id="hand" viewBox="0 0 260 240" aria-hidden="true" hidden>' + HAND + "</svg>"
           + '<div class="overlay"><header class="top" id="top"></header><div class="arena" id="arena"></div><div class="hud" id="hud"></div></div>'
           + "</div>";
+        if (!document.getElementById("hand")) {
+          const hand = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+          hand.id = "hand";
+          hand.setAttribute("class", "hand over-key");
+          hand.setAttribute("aria-hidden", "true");
+          hand.setAttribute("hidden", "");
+          document.body.appendChild(hand);
+          window.addEventListener("resize", placeHand);
+        }
         built = true;
+
         ["boy", "drone"].forEach(function (id) {
           const el = document.getElementById(id);
           if (el) el.addEventListener("load", measureReach);
@@ -1532,10 +1685,14 @@
           const wordUrl = harperUrl(picture.word);
           if (!knownMissing(wordUrl)) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
           body += '<div class="choices">';
+          const answer = String(picture.answer || "");
+          const lit = state.messageKind === "bad";
           api.pictureChoices(state).forEach(function (choice) {
-            body += '<button type="button" class="choice o" data-key="' + esc(choice) + '">' + esc(choice) + "</button>";
+            const on = lit && choice === answer;
+            body += '<button type="button" class="choice o' + (on ? " next" : "") + '" data-key="' + esc(choice) + '">' + esc(choice) + "</button>";
           });
-          body += '<button type="button" class="choice enter" data-key="Enter">Enter</button></div>';
+          body += '<button type="button" class="choice enter' + (lit && answer === "Enter" ? " next" : "") + '" data-key="Enter">Enter</button></div>';
+
         }
         if (state.message && state.message !== lesson.done) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";
         hud.innerHTML = body;
