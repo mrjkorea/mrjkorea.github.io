@@ -24,8 +24,8 @@ describe("story order", () => {
     expect(order.indexOf("R10")).toBe(order.indexOf("L40") + 1);
   });
 
-  it("plays a place as balloon, arrival, greeting, key, history, lesson, key won", () => {
-    expect(PLACE_PARTS).toEqual(["fly", "arrival", "greet", "key", "history", "lesson", "won"]);
+  it("plays a place as balloon, arrival, history, greeting, friend loop, lesson, key won, goodbye", () => {
+    expect(PLACE_PARTS).toEqual(["fly", "arrival", "history", "greet", "key", "lesson", "won", "bye"]);
     expect(placeParts()).not.toContain("walk");
     expect(GETTING_STARTED_PRESENT).toBe(false);
   });

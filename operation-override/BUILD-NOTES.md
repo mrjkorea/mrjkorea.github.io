@@ -62,3 +62,22 @@ The ending plays `operation-override-media` commit `62130f8`, folder `game-try/e
 Voice that is not in `voice-map.json` and not under `operation-override/assets/audio/` is silent. The browser's speech synthesizer is not used.
 
 The bundled `game/shell/content/script/en.csv` is only the fallback inside the built page. While the site is being served, the page uses `content/script/en.csv` from this folder instead.
+
+## Voice-first timing (3 Dec 2026)
+
+A place plays in this order: balloon flight, arrival (the boy asks "Dad, where are we?" at about 1.5 s and Dad names the country at about 4 s), history, greeting (the friend walks up with the key and the drone snatches it), the friend talking on the friend loop, the lesson, the key won, and the friend's goodbye on the friend loop. The "Come, hear about ..." lead-ins are dropped (flag `DROPPED` in `en.csv`), because the history now comes first.
+
+Every line starts at its `at_ms` on the film clock. A voice is never cut off. If the film reaches the next timed line (minus 0.3 s) while a voice is still talking, the film holds on that frame until the voice ends, then waits 0.35 s and goes on. A line with no `at_ms` keeps a held picture held. A voice that runs past the end of the film keeps the last frame up. Friend-loop films repeat while their lines play. All of this is in `game/shell/src/timeline.ts` (one planner for the check and the index, and the runtime the game uses).
+
+Reviews: each cinematic beat in `lessons/player.js` has its own voice (`review.zap.01` ... `review.rebuild.01` in `voice-map.json`). A beat ends when its voice has ended and its part of the clip has played; the clip holds if the voice is longer.
+
+Check before publishing anything:
+
+```
+npm run sound-check      # writes content/sound-check.md, sound-check.json and timeline.json
+npm run timeline-play    # headless Chrome: opening, L01, R01 - no cut voice, no voice past its picture
+```
+
+`oo-films/index.html` plays `content/timeline.json`, so it uses the game's own timing and shows the ending split at 41.458 s.
+
+A wrong key never restarts a word. The wrong-key lines were rewritten (`*.wrong.01/02`). Sound is always on: the lesson music mute and the shell's saved mute are gone.

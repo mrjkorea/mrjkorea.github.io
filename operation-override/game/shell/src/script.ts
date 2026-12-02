@@ -44,16 +44,18 @@ export function loadBundledScript(): ScriptLine[] {
 export function linesIn(lines: ScriptLine[], section: string, kind?: string): ScriptLine[] {
   return lines
     .filter((line) => line.section === section && (!kind || line.lineId.split(".")[1] === kind))
-    .filter((line) => line.flags !== "PHONE-ONLY");
+    .filter((line) => line.flags !== "PHONE-ONLY" && line.flags !== "DROPPED");
 }
 
 /**
- * The greeting film carries the steal (2026-12-02): the friend arrives with the key (greet.01),
- * the drone snatches it (arrive.01 at 3 s, arrive.02 at 5 s, arrive.03 after), then greet.02.
- * The arrival film is only Dad and the boy landing the balloon, so it plays with no lines.
+ * The greeting film carries the steal: the friend arrives with the key (greet.01), the drone
+ * snatches it (arrive.01, arrive.02), and Dad answers (arrive.03). Starts come from at_ms and
+ * the film holds until each voice ends (see timeline.ts). greet.02 now plays on the friend loop.
  */
 export function greetingLines(lines: ScriptLine[], section: string): ScriptLine[] {
-  return [...linesIn(lines, section, "greet"), ...linesIn(lines, section, "arrive")].sort((a, b) => a.playOrder - b.playOrder);
+  return [...linesIn(lines, section, "greet").filter((line) => line.lineId.endsWith(".01")), ...linesIn(lines, section, "arrive")].sort(
+    (a, b) => a.playOrder - b.playOrder,
+  );
 }
 
 export function stillFromNote(note: string): string | null {

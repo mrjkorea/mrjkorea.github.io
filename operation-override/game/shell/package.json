@@ -8,7 +8,9 @@
     "build": "tsc --noEmit && vite build",
     "test": "vitest run",
     "smoke": "node scripts/smoke.mjs",
-    "flow": "node scripts/flow.mjs"
+    "flow": "node scripts/flow.mjs",
+    "sound-check": "node scripts/sound-check.mjs ../..",
+    "timeline-play": "node scripts/timeline-play.mjs opening L01 R01"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
