@@ -36,42 +36,17 @@ There is no timer and no typing-speed score. France is f and space only. A wrong
 
 Very fast typing no longer skips the boy-happy line or the next prompt. A key sound that is cut off still finishes its turn in the queue, so the happy line and the next prompt run. At the end of a stage the page waits until the boy-happy line, the drone upset line, and the stage sting have finished before the next stage starts. An upset line is not cut off.
 
-## Drone lines that need HAL 3
+## Drone tease and upset
 
-The 10 tease lines and 10 upset lines are the files in `oslo-try/voice/drone/`. Those mp3 files have no voice id in the audio (no ID3 comment, no Fish id). `oslo-try/README.txt` and `oslo-try/AUDIO-NEEDED.txt` do not name HAL voice 3 (`9cb0315c0f084aa1befa4f3afe46d23d`) for them. The only git commit that added them (`bf80e1e`) does not name a voice id. They are **needs_hal3**.
-
-The player asks `../content/voice-map.json` for `lesson.tease.01` through `lesson.tease.10` and `lesson.upset.01` through `lesson.upset.10`. When that entry has a url and the voice is not Harper, that file plays. Otherwise the current `oslo-try` file plays. Harper is never used for a drone line.
-
-needs_hal3:
-
-- `../../oslo-try/voice/drone/tease-01.mp3`
-- `../../oslo-try/voice/drone/tease-02.mp3`
-- `../../oslo-try/voice/drone/tease-03.mp3`
-- `../../oslo-try/voice/drone/tease-04.mp3`
-- `../../oslo-try/voice/drone/tease-05.mp3`
-- `../../oslo-try/voice/drone/tease-06.mp3`
-- `../../oslo-try/voice/drone/tease-07.mp3`
-- `../../oslo-try/voice/drone/tease-08.mp3`
-- `../../oslo-try/voice/drone/tease-09.mp3`
-- `../../oslo-try/voice/drone/tease-10.mp3`
-- `../../oslo-try/voice/drone/upset-01.mp3`
-- `../../oslo-try/voice/drone/upset-02.mp3`
-- `../../oslo-try/voice/drone/upset-03.mp3`
-- `../../oslo-try/voice/drone/upset-04.mp3`
-- `../../oslo-try/voice/drone/upset-05.mp3`
-- `../../oslo-try/voice/drone/upset-06.mp3`
-- `../../oslo-try/voice/drone/upset-07.mp3`
-- `../../oslo-try/voice/drone/upset-08.mp3`
-- `../../oslo-try/voice/drone/upset-09.mp3`
-- `../../oslo-try/voice/drone/upset-10.mp3`
+The player asks `../content/voice-map.json` for `lesson.tease.01` through `lesson.tease.10` and `lesson.upset.01` through `lesson.upset.10`. Those entries play `../../operation-override-media/game-try/voice/hal3/lesson/tease-01.mp3` through `tease-10.mp3` and `upset-01.mp3` through `upset-10.mp3` (media commit `c8459f1`). The voice is `hal3`. A Harper url is ignored, and the page then uses the matching file in `oslo-try/voice/drone/`.
 
 ## Review film
 
-The review still opens with zap, transfer, and inside, then the five stages, then explode, pop, and rebuild. Staged motion and the original page sounds play now. These film files are not made, so the page does not request them. The slot name stays on the video. Staged motion plays for that beat.
+The review still opens with zap, transfer, and inside, then the five stages, then explode, pop, and rebuild. Zap and transfer play one film. Explode and pop play the next. Rebuild plays the last. The files are silent. If playback fails, the staged motion stays on screen.
 
-- `review/zap-transfer.mp4` — zap and transfer
-- `review/explode-pop.mp4` — explode and pop
-- `review/rebuild.mp4` — rebuild
+- `../../operation-override-media/game-try/lessons/review/zap-transfer.mp4` — zap and transfer
+- `../../operation-override-media/game-try/lessons/review/explode-pop.mp4` — explode and pop
+- `../../operation-override-media/game-try/lessons/review/rebuild.mp4` — rebuild
 
 `review/inside-drone.webp` is the painted inside of the drone.
 

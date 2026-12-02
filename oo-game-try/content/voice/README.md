@@ -9,17 +9,36 @@ Checked 2 Dec 2026 against engine PR2 `377e03d` and the published game-try media
 | Item | Count |
 |---|---:|
 | Script rows in `content/script/en.csv` | 1223 |
-| Voice-map entries | 1223 |
-| Playable now, source `rerecord-57` | 57 |
-| Playable now, source `fish-21` | 7 |
-| Playable now, source `old` | 1159 |
+| Voice-map entries | 1243 |
+| Lesson tease and upset entries (not script rows) | 20 |
+| Playable now, source `rerecord-57` | 52 |
+| Playable now, source `fish-21` | 6 |
+| Playable now, source `harper` | 337 |
+| Playable now, source `hal3` | 115 |
+| Playable now, source `balloon` | 6 |
+| Playable now, source `old` | 727 |
 | AI / drone lines (`speaker` ai) | 149 |
-| AI lines still on an old HAL 2 file (`needs_hal3`) | 97 |
-| AI lines already on a published HAL 3 re-record | 52 |
-| OpenBot lines whose job text matches this script (`pending_push`) | 98 |
-| Balloon travel lines with an empty `balloon` slot | 6 |
+| AI lines still on an old HAL 2 file (`needs_hal3`) | 2 |
+| OpenBot paths still named (`pending_push`) | 2 |
+| Balloon travel lines playing `game-try/voice/balloon/` | 6 |
 
-21 fish-21 files are published. 14 of them also have a rerecord-57 file, so the map plays the re-record. The other 7 play fish-21.
+21 fish-21 files are published. 14 of them also have a rerecord-57 file, so the map plays the re-record. One of the other 7, `18-shanghai.won.04`, now plays its balloon file. The other 6 play fish-21.
+
+## Published 2 Dec 2026
+
+Media commit `3550a3d` (Harper), `ca2fd1a` (HAL 3 story and balloon), and `c8459f1` (lesson HAL 3). URLs are `../operation-override-media/` plus the path below.
+
+| Set | Count | Plays |
+|---|---:|---|
+| Former HARPER-NEEDED sound and dictation lines | 137 | `game-try/voice/harper/<folder>/<line_id>.mp3` |
+| Picture words that had no Harper folder file | 16 | `game-try/voice/harper/words/<word>.mp3` |
+| HAL 3 story lines | 95 | `game-try/voice/hal3/<folder>/<line_id>.mp3` |
+| Balloon lines | 6 | `game-try/voice/balloon/<folder>/<line_id>.mp3` |
+| Lesson tease and upset | 20 | `game-try/voice/hal3/lesson/tease-01.mp3` through `tease-10.mp3`, and `upset-01.mp3` through `upset-10.mp3` |
+
+Harper is only the keyboard voice. No AI line points at a Harper file. The balloon line `03-taiwan.arrive.01` stays voice `hal3` and plays the balloon file.
+
+`ending.film.06` and `ending.film.08` have HAL 3 files at `game-try/voice/hal3/ending/`, and they stay on the old recording. The story branch `cursor/oo-game-try-story-607c` is editing `ending.film.*`. Those two entries were not changed.
 
 ## What to play
 
@@ -28,16 +47,16 @@ Checked 2 Dec 2026 against engine PR2 `377e03d` and the published game-try media
 | Field | Meaning |
 |---|---|
 | `url` | File that existed on 2 Dec 2026. Play this. |
-| `voice` | `hal3` for speaker `ai` (the drone). `dad`, `boy`, or `friend` for everyone else. |
-| `source` | `rerecord-57`, `fish-21`, or `old`. |
+| `voice` | `hal3` for speaker `ai` and for the lesson tease and upset lines. `harper` for what the child types. `dad`, `boy`, or `friend` for the other story lines. |
+| `source` | `rerecord-57`, `fish-21`, `harper`, `hal3`, `balloon`, or `old`. |
 | `status` | `ready` (published new file), `pending-push` (play the old file until OpenBot is pushed), or `old`. |
 | `old` | Present and true when `url` is the live-game recording. |
 | `needs_hal3` | Present and true when an AI line is still on the old HAL 2 file. |
 | `duration_ms` | ffprobe length of `url`, rounded to the nearest millisecond. |
 | `replaces` | Old path the new file stands in for. |
 | `pending_push` | Expected path under `game-try/voice/openbot-98/`. Not on the site yet. |
-| `hal3_slot` | Expected path under `game-try/voice/hal3/`. HTTP 404 on 2 Dec 2026. |
-| `balloon_slot` | Expected path under `game-try/voice/balloon/`. HTTP 404 on 2 Dec 2026. |
+| `hal3_slot` | Path under `game-try/voice/hal3/`. `hal3_slot_status` is `ready` when that file is playing. |
+| `balloon_slot` | Path under `game-try/voice/balloon/`. `balloon_slot_status` is `ready` for the six balloon lines. |
 | `words_match` | True when the inventory below says the chosen file's words are the script text. The mp3s were not re-transcribed in this pass. |
 
 Choice order, first published file whose words match `en.csv`:
@@ -471,16 +490,18 @@ Picture words, dictation strings, and sound prompts are Miss Harper when a match
 
 ## Missing on 2 Dec 2026
 
+Checked again after the Harper, HAL 3, and balloon files were published.
+
 | URL | Result |
 |---|---|
-| `https://mrjkorea.github.io/operation-override-media/game-try/voice/hal3/` | HTTP 404 |
-| `https://mrjkorea.github.io/operation-override-media/game-try/voice/hal3/opening/opening.film.04.mp3` | HTTP 404 |
-| `https://mrjkorea.github.io/operation-override-media/game-try/voice/balloon/` | HTTP 404 |
-| `https://mrjkorea.github.io/operation-override-media/game-try/voice/balloon/opening/opening.film.17.mp3` | HTTP 404 |
+| `https://mrjkorea.github.io/operation-override-media/game-try/voice/hal3/opening/opening.film.05.mp3` | HTTP 200 |
+| `https://mrjkorea.github.io/operation-override-media/game-try/voice/balloon/opening/opening.film.17.mp3` | HTTP 200 |
+| `https://mrjkorea.github.io/operation-override-media/game-try/voice/harper/01-france/01-france.sound.01.mp3` | HTTP 200 |
 | `https://mrjkorea.github.io/operation-override-media/game-try/voice/openbot-98/` | HTTP 404 |
-| `https://mrjkorea.github.io/operation-override-media/game-try/voice/openbot-98/opening/opening.film.05.mp3` | HTTP 404 |
 
-Published and used: 57 files under `voice/rerecord-57/` and 21 files under `voice/fish-21/audio/`, from `game-try/manifest.tsv` (78 voice rows).
+`openbot-98/` is still absent. The 95 story lines and 6 balloon lines play the published `hal3` and `balloon` files instead. `ending.film.06` and `ending.film.08` still name an `openbot-98` path and still play the old file.
+
+Published and used: 57 files under `voice/rerecord-57/` and 21 files under `voice/fish-21/audio/`, from `game-try/manifest.tsv` (78 voice rows), plus the Harper, HAL 3, and balloon files above.
 
 ## Test
 
@@ -494,154 +515,8 @@ The test checks that every script id has one voice-map entry, and that no AI lin
 
 ## HARPER-NEEDED
 
-Miss Harper, Fish id `736de7d32d7949469ba4664bce9f3f32`, model `s2.1-pro-free`, says what the child types: the word, the letter, the sound, and the word space. These lines have no file in `oo-lessons-try/harper/`, `oslo-try/harper/` (the folder `oo-game-try/lessons/data/` points at with `harperBase`), or `operation-override/assets/audio/words/`. Record the exact text. Do not use the drone voice.
+Miss Harper, Fish id `736de7d32d7949469ba4664bce9f3f32`, model `s2.1-pro-free`, says what the child types. The 137 lines and 16 picture words in `game-try/voice/harper/harper-manifest.tsv` (commit `3550a3d`) are wired. Each manifest `text` matches `en.csv`.
 
-Count: 137
+Count: 0
 
-| Line id | Text |
-|---|---|
-| `01-france.sound.01` | fff |
-| `01-france.dict.02` | f f f |
-| `01-france.dict.03` | ff ff |
-| `02-amsterdam.sound.01` | aaa |
-| `02-amsterdam.dict.02` | a a a |
-| `02-amsterdam.dict.03` | faf aff |
-| `03-taiwan.sound.01` | tuh |
-| `03-taiwan.dict.02` | aft |
-| `03-taiwan.dict.03` | aft taf |
-| `04-canada.sound.01` | kuh |
-| `04-canada.dict.02` | a fact |
-| `review-01.dict.01` | a fact |
-| `review-01.dict.02` | tact |
-| `05-japan.sound.01` | juh |
-| `05-japan.dict.02` | jat |
-| `05-japan.dict.03` | fj fj |
-| `06-haiti.sound.01` | huh |
-| `06-haiti.dict.02` | aha |
-| `06-haiti.dict.03` | ha ha ha |
-| `07-india.sound.01` | ih |
-| `07-india.dict.02` | if it |
-| `08-singapore.sound.01` | sss |
-| `08-singapore.dict.02` | sift it |
-| `08-singapore.dict.03` | it is a fact |
-| `review-02.dict.01` | if it is a fact |
-| `review-02.dict.02` | sift it |
-| `09-korea.sound.01` | kuh, kuh |
-| `09-korea.dict.02` | stack it |
-| `09-korea.dict.03` | a skit |
-| `10-athens.sound.01` | thhh |
-| `10-athens.dict.02` | a thick stack |
-| `11-dubai.sound.01` | duh |
-| `11-dubai.dict.02` | a tad thick |
-| `11-dubai.dict.03` | it is a fad |
-| `12-nigeria.sound.01` | nnn |
-| `12-nigeria.dict.02` | a thick tint |
-| `12-nigeria.dict.03` | sniff and sniff |
-| `review-03.dict.01` | a fifth skit |
-| `review-03.dict.02` | antics in an inn |
-| `13-rio-de-janeiro.sound.01` | rrr |
-| `13-rio-de-janeiro.dict.02` | a raft drifts. |
-| `13-rio-de-janeiro.dict.03` | it is a craft. |
-| `14-denmark.sound.01` | eh |
-| `14-denmark.dict.02` | dad treks. |
-| `14-denmark.dict.03` | ted and seth trek. |
-| `15-freeport.sound.01` | eee |
-| `15-freeport.dict.02` | dad is keen. |
-| `15-freeport.dict.03` | dad seeks a street. |
-| `16-lake-titicaca.sound.01` | ay |
-| `16-lake-titicaca.dict.02` | a drake is in the reeds. |
-| `16-lake-titicaca.dict.03` | jane stacks a crate. |
-| `review-04.dict.01` | kate seeks a raft. |
-| `review-04.dict.02` | jane and seth trek. |
-| `17-iceland.sound.01` | eye |
-| `17-iceland.dict.02` | ida and dad dine. |
-| `17-iceland.dict.03` | the tide is in. |
-| `18-shanghai.sound.01` | shhh |
-| `18-shanghai.dict.02` | shan is in the shade. |
-| `18-shanghai.dict.03` | shan and dad dash. |
-| `19-chile.sound.01` | chuh |
-| `19-chile.dict.02` | dad and kate chat. |
-| `19-chile.dict.03` | fetch the chest. |
-| `20-oslo.sound.01` | ah |
-| `20-oslo.dict.02` | dad nods. |
-| `20-oslo.dict.03` | trot on the frost. |
-| `review-05.dict.01` | shan and ida chat in the shade. |
-| `review-05.dict.02` | toss it in the chest. |
-| `21-rome.sound.01` | oh |
-| `21-rome.dict.02` | rosa chose those. |
-| `21-rome.dict.03` | the drone is on the throne. |
-| `22-lisbon.sound.01` | lll |
-| `22-lisbon.dict.02` | lift the lid. |
-| `22-lisbon.dict.03` | the drone is on the hill. |
-| `23-prague.sound.01` | puh |
-| `23-prague.dict.02` | petra and dad plan. |
-| `23-prague.dict.03` | pack and trek on the path. |
-| `24-hungary.sound.01` | uh |
-| `24-hungary.dict.02` | petra shuts the hut. |
-| `24-hungary.dict.03` | unpack lunch on the path. |
-| `review-06.dict.01` | the drone is on the cliff. |
-| `review-06.dict.02` | dad and petra unpack lunch. |
-| `25-ghana.sound.01` | guh |
-| `25-ghana.dict.02` | dad digs and digs. |
-| `25-ghana.dict.03` | the drone is in the fog. |
-| `26-cuba.sound.01` | yoo |
-| `26-cuba.dict.02` | hugo is a pupil. |
-| `26-cuba.dict.03` | hugo and rosa unite. |
-| `27-mexico.sound.01` | mmm |
-| `27-mexico.dict.02` | dad has a map. |
-| `27-mexico.dict.03` | camp in the mist. |
-| `28-berlin.sound.01` | buh |
-| `28-berlin.dict.02` | it is a robot. |
-| `28-berlin.dict.03` | the drone bumps the bench. |
-| `review-07.dict.01` | the drone is in the cabin. |
-| `review-07.dict.02` | hugo has a map and a basket. |
-| `29-wellington.sound.01` | wuh |
-| `29-wellington.dict.02` | the drone swept in. |
-| `29-wellington.dict.03` | it is a twig. |
-| `30-whitby.sound.01` | whuh |
-| `30-whitby.dict.02` | whisk the eggs. |
-| `30-whitby.dict.03` | it is a whisk. |
-| `31-vietnam.sound.01` | vvv |
-| `31-vietnam.dict.02` | hugo is brave. |
-| `31-vietnam.dict.03` | visit the cave. |
-| `32-queensland.sound.01` | kwuh |
-| `32-queensland.dict.02` | quinn has a quill. |
-| `32-queensland.dict.03` | it is a squid. |
-| `review-08.dict.01` | the squid is in the cave. |
-| `review-08.dict.02` | quinn whisks eggs on the stove. |
-| `33-yemen.sound.01` | yuh |
-| `33-yemen.dict.02` | yusuf has a yam. |
-| `33-yemen.dict.03` | yusuf yelps at the drone. |
-| `34-zurich.sound.01` | zzz |
-| `34-zurich.dict.02` | zane dozes on the raft. |
-| `34-zurich.dict.03` | the drone froze. |
-| `35-cook-islands.sound.01` | uu |
-| `35-cook-islands.dict.02` | brook stood in the brook. |
-| `35-cook-islands.dict.03` | the drone shook. |
-| `36-waterloo.sound.01` | ooo |
-| `36-waterloo.dict.02` | the drone is on the roof. |
-| `36-waterloo.dict.03` | brook has food at noon. |
-| `review-09.dict.01` | yusuf stood on the roof. |
-| `review-09.dict.02` | zane froze on the roof. |
-| `37-mawlamyine.sound.01` | aww |
-| `37-mawlamyine.dict.02` | Zaw has a shawl. |
-| `37-mawlamyine.dict.03` | The macaw squawks at the drone. |
-| `38-south-africa.sound.01` | ow |
-| `38-south-africa.dict.02` | The drone is down in the town. |
-| `38-south-africa.dict.03` | How now brown cow? |
-| `39-bangkok.sound.01` | nng |
-| `39-bangkok.dict.02` | Bring the string along. |
-| `39-bangkok.dict.03` | Pong is strong. |
-| `40-phoenix.sound.01` | ks |
-| `40-phoenix.dict.02` | Max expects a text. |
-| `40-phoenix.dict.03` | Max and Zaw relax. |
-| `review-10.dict.01` | Bring the drone down now. |
-| `review-10.dict.02` | How strong is the drone now? |
-
-Wired to Harper already, so they are not in the count:
-
-- 173 lines play `../oo-lessons-try/harper/<word>.mp3`.
-- 11 picture words are not in that folder. They play `../oslo-try/harper/<word>.mp3`, the same files `oo-game-try/lessons/data/` names with `harperBase`.
-- 16 picture words are in neither Harper folder. They play `../operation-override/assets/audio/words/words.<word>.mp3`. A Fish reference id inside those mp3s: NOT FOUND. The folder was the third place this pass was told to look.
-- Father how-to lines stay dad: `start.home.*`, `*.lesson.*`, dictation instructions (`flags` NEW), and the eight Shift explanations. No story line is only the word space or "the letter X". `oslo-try/harper/space.mp3` and `the-letter-b/d/g/j/w/y.mp3` stay with the lesson player.
-- Phonetic files under `oo-game-try/lessons/sounds/` were not used. Those are not Harper.
+No line is waiting on a Harper file. Father how-to lines stay dad: `start.home.*`, `*.lesson.*`, dictation instructions (`flags` NEW), and the eight Shift explanations. Picture words that already had a Harper file in `oo-lessons-try/harper/` or `oslo-try/harper/` still play that file. The 16 words that did not are now `game-try/voice/harper/words/`. Phonetic files under `oo-game-try/lessons/sounds/` are not Harper.
