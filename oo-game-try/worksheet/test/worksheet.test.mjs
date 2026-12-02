@@ -107,6 +107,20 @@ for (const lesson of book.lessons) {
     if (word.source === "real") assert.equal(isRealEntry(word.text, dict), true, lesson.id + " " + word.text);
   }
   assert.equal((sheet.match(/data-sound-word="/g) || []).length, 6, lesson.id + " sound pictures");
+  const seen = new Set();
+  for (const group of lesson.soundGroups) {
+    for (const word of group.words) {
+      assert.equal(/^[a-z]+$/.test(word), true, lesson.id + " " + word);
+      assert.equal(isRealToken(word, dict), true, lesson.id + " picture " + word);
+      assert.equal(seen.has(word), false, lesson.id + " repeats " + word);
+      seen.add(word);
+    }
+  }
+  for (const word of lesson.words) {
+    assert.equal(seen.has(word.text), false, lesson.id + " repeats " + word.text);
+    seen.add(word.text);
+  }
+  assert.equal(seen.has("eggwhisk"), false);
   assert.equal(sheet.includes(lesson.historySrc), true, lesson.id + " history");
   assert.equal(sheet.includes('class="who-name"'), true, lesson.id);
   assert.equal(fs.existsSync(path.resolve(root, lesson.historySrc)), true, lesson.historySrc);

@@ -8,7 +8,7 @@ A printable A4 booklet for the 40 countries. Colour is fine. It is meant to be l
    - A small picture of the friend, with the friend's name beside it
    - The history lines that friend speaks in `content/script/en.csv`, and one history still from the game (`history-2`, the picture made for those lines)
    - The capital written three times and the small letter three times, on four-line guides. The first of each three is a dotted trace. Nothing else is for copying
-   - Six small line drawings: three words that begin with the lesson sound, and three that have it at the end or in the middle. Short oo, ng, and x do not begin English words, so those pages use the middle and the end
+   - Six small line drawings: three words that begin with the lesson sound, and three that have it at the end or in the middle. Short oo, long oo, ng, and x do not begin common English words, so those pages use the middle and the end
    - Five words to sound out, with no pictures. They use only letters taught up to and including this lesson. The first lessons fill the line with made-up words. Once five real words exist, only real words are used
 
 `oo-worksheets-DRAFT.pdf` is the older 40-page draft. It stays in this folder. The booklet is `operation-override-booklet.pdf`.
