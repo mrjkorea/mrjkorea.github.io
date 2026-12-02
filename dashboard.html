@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Study World</title>
+<link id="fav" rel="icon" type="image/png" href="img/tab/tab-home.png">
+<style>
+/* One screen. No scrolling anywhere: the page is exactly the window. */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; overflow: hidden; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
+  background: #FBF7FB;
+  color: #1B1220;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  gap: clamp(8px, 1.2vh, 16px);
+  padding: clamp(10px, 1.6vh, 20px) clamp(12px, 1.6vw, 26px);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ---------- top bar ---------- */
+.bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 0; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -.02em; font-size: clamp(18px, 2.1vw, 26px); }
+.brand img { width: clamp(28px, 3vw, 40px); height: auto; }
+.brand small { font-weight: 600; color: #8A7A92; font-size: clamp(11px, 1vw, 13px); letter-spacing: 0; }
+
+.menu-wrap { position: relative; }
+.menu-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  border: 1px solid #E4D5E6; background: #fff; color: #4A3B52;
+  border-radius: 999px; padding: clamp(8px, 1.1vh, 12px) clamp(14px, 1.4vw, 20px);
+  font: inherit; font-size: clamp(13px, 1.1vw, 16px); font-weight: 700; cursor: pointer;
+}
+.menu-btn:hover { border-color: #DB2777; color: #DB2777; }
+.menu {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 30;
+  min-width: 240px; background: #fff; border: 1px solid #E4D5E6; border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(50, 20, 60, .14); padding: 8px; display: none;
+}
+.menu.open { display: block; }
+.menu a {
+  display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 10px;
+  text-decoration: none; color: #2A1B33; font-size: 16px; font-weight: 600;
+}
+.menu a:hover { background: #FCE7F3; color: #BE185D; }
+.menu .sep { height: 1px; background: #F0E3F2; margin: 6px 4px; }
+
+/* ---------- stage ---------- */
+main { min-height: 0; display: grid; }
+.tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: 1fr 1fr; gap: clamp(10px, 1.2vw, 20px); min-height: 0; }
+.tile.ph, .tile.cv, .tile.sd { grid-column: span 2; }
+.tile.rd, .tile.sc { grid-column: span 3; }
+
+.tile {
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: clamp(6px, 1vh, 12px); text-align: center;
+  padding: clamp(14px, 2.2vh, 28px) clamp(16px, 1.6vw, 30px);
+  border: none; border-radius: clamp(16px, 1.5vw, 24px); cursor: pointer; font: inherit; text-align: left;
+  background: color-mix(in srgb, var(--c, #DB2777) 4%, #fff);
+  box-shadow: 0 1px 0 rgba(40, 10, 50, .05), 0 10px 24px rgba(60, 20, 70, .07);
+  transition: transform .16s ease, box-shadow .16s ease, background .16s ease;
+  overflow: hidden; min-height: 0;
+}
+.tile::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 7px; background: var(--c, #DB2777); }
+.tile:hover, .tile:focus-visible { transform: translateY(-3px); background: color-mix(in srgb, var(--c, #DB2777) 7%, #fff); box-shadow: 0 8px 18px rgba(60, 20, 70, .10), 0 22px 40px rgba(60, 20, 70, .12); outline: none; }
+.tile img { width: clamp(56px, 9.4vh, 108px); height: auto; flex: none; filter: drop-shadow(0 8px 12px rgba(60,20,70,.14)); }
+.tile b { display: block; font-size: clamp(20px, 2.2vw, 36px); letter-spacing: -.025em; line-height: 1.1; color: #1B1220; }
+.tile i { display: block; font-style: normal; font-weight: 700; font-size: clamp(11px, .95vw, 15px); color: var(--c, #DB2777); margin-top: 4px; letter-spacing: .01em; }
+.tile span { display: block; font-size: clamp(12px, 1.02vw, 16px); color: #7C6A85; line-height: 1.35; margin-top: 5px; max-width: 40ch; }
+.tile > span { display: flex; flex-direction: column; align-items: center; }
+.tile-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: clamp(6px, 1vh, 12px); }
+.tile-chips u { text-decoration: none; font-size: clamp(10.5px, .82vw, 13px); font-weight: 700; color: var(--c, #DB2777);
+  background: color-mix(in srgb, var(--c, #DB2777) 8%, #fff); border: 1px solid color-mix(in srgb, var(--c, #DB2777) 22%, #fff);
+  padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+
+/* ---------- panel ---------- */
+#panel { display: none; grid-template-rows: auto 1fr; gap: clamp(8px, 1.2vh, 14px); min-height: 0; }
+#panel.open { display: grid; }
+.panel-head { display: flex; align-items: center; gap: 14px; min-height: 0; }
+.back {
+  display: inline-flex; align-items: center; gap: 8px; border: 1px solid #E4D5E6; background: #fff; color: #2A1B33;
+  border-radius: 999px; padding: clamp(8px, 1vh, 11px) clamp(14px, 1.3vw, 18px); font: inherit; font-weight: 700;
+  font-size: clamp(13px, 1.05vw, 15px); cursor: pointer;
+}
+.back:hover { border-color: var(--c, #DB2777); color: var(--c, #DB2777); }
+.panel-title { font-size: clamp(17px, 1.7vw, 26px); font-weight: 800; letter-spacing: -.02em; margin: 0; }
+.panel-title small { display: block; font-size: clamp(11px, .95vw, 14px); font-weight: 600; color: #8A7A92; letter-spacing: 0; }
+.panel-body { min-height: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-start; padding-top: clamp(6px, 1.8vh, 26px); gap: clamp(8px, 1.1vh, 14px); }
+
+.items { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); grid-auto-rows: clamp(140px, 25vh, 230px); gap: clamp(10px, 1.1vw, 18px); flex: none; width: 100%; max-width: 1180px; margin: 0 auto; }
+.item {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  gap: clamp(6px, .9vh, 12px); padding: clamp(10px, 1.4vh, 18px) clamp(12px, 1.1vw, 18px);
+  background: color-mix(in srgb, var(--c, #DB2777) 4%, #fff); border: 1px solid color-mix(in srgb, var(--c, #DB2777) 16%, #fff);
+  border-radius: 16px; text-decoration: none; color: #2A1B33;
+  font-weight: 800; font-size: clamp(15px, 1.25vw, 19px); transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
+  min-height: 0;
+}
+.item:hover { border-color: var(--c, #DB2777); transform: translateY(-2px); box-shadow: 0 10px 22px rgba(60,20,70,.10); }
+.item img { width: clamp(34px, 4.6vh, 56px); height: auto; flex: none; filter: drop-shadow(0 6px 10px rgba(60,20,70,.12)); }
+.item em { display: block; font-style: normal; font-weight: 600; font-size: clamp(11.5px, .92vw, 14px); color: #8A7A92; margin-top: 3px; }
+
+.letters { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 6px; width: 100%; max-width: 1180px; margin: 0 auto; }
+.letters a {
+  display: flex; align-items: center; justify-content: center; padding: clamp(6px, 1vh, 10px) 0;
+  background: #fff; border: 1px solid #EEE1F0; border-radius: 10px; text-decoration: none;
+  color: #4A3B52; font-weight: 800; font-size: clamp(12px, 1vw, 15px);
+}
+.letters a:hover { border-color: var(--c, #DB2777); color: var(--c, #DB2777); }
+.group-label { font-size: clamp(11px, .9vw, 13px); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #9C8AA4; margin: 0 auto 2px; width: 100%; max-width: 1180px; }
+
+/* ---------- bottom tools ---------- */
+.tools { display: flex; align-items: center; gap: clamp(6px, .8vw, 12px); min-height: 0; }
+.tools .spacer { flex: 1; }
+.tool {
+  display: inline-flex; align-items: center; gap: 8px; padding: clamp(7px, 1vh, 11px) clamp(12px, 1.1vw, 18px);
+  border-radius: 999px; background: #fff; border: 1px solid #E4D5E6; color: #2A1B33;
+  text-decoration: none; font-weight: 700; font-size: clamp(12px, 1vw, 15px);
+}
+.tool:hover { border-color: #DB2777; color: #DB2777; }
+.tool img { width: clamp(18px, 2vh, 24px); height: auto; }
+.tool-hint { font-size: clamp(11px, .9vw, 13px); color: #9C8AA4; }
+
+@media (max-width: 900px) {
+  .tiles { grid-template-columns: 1fr; grid-template-rows: repeat(5, 1fr); }
+  .tile.ph, .tile.cv, .tile.sd, .tile.rd, .tile.sc { grid-column: span 1; }
+  .letters { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+}
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="brand"><img src="img/rocket.webp" alt=""><span>Study World <small>MRJ English</small></span></div>
+
+  <div class="menu-wrap">
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-haspopup="true">👩‍🏫 Teacher tools ▾</button>
+    <div class="menu" id="menu" role="menu">
+      <a role="menuitem" href="index.html#placement"><img src="img/tests.webp" alt="" width="22"> Placement test</a>
+      <a role="menuitem" href="https://mrjkorea.github.io/mrj-signin/teacher-dashboard.html" target="_blank" rel="noopener"><img src="img/teacher.webp" alt="" width="22"> Teacher dashboard</a>
+      <div class="sep"></div>
+      <a role="menuitem" href="index.html#scores"><img src="img/scores.webp" alt="" width="22"> Student scores</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ONE SCREEN: five groups -->
+  <section class="tiles" id="home">
+    <button class="tile ph" style="--c:#DB2777" data-panel="phonics">
+      <img src="img/decodable.webp" alt="">
+      <span><b>Phonics</b><i>Letters A–Z · Decodable books</i><span>Operation Override · Sound check</span><span class="tile-chips"><u>A–Z letters</u><u>Decodable</u><u>Override</u><u>Sound check</u></span></span>
+    </button>
+    <button class="tile cv" style="--c:#2563EB" data-panel="conversation">
+      <img src="img/conversation.webp" alt="">
+      <span><b>Conversation</b><i>Daily conversation · 9 levels</i><span>TOEIC Speaking</span><span class="tile-chips"><u>9 levels</u><u>TOEIC Speaking</u></span></span>
+    </button>
+    <button class="tile sd" style="--c:#15803D" data-panel="sdp">
+      <img src="img/typing.webp" alt="">
+      <span><b>Self-Development</b><i>Typing first</i><span>then Skill Builder</span><span class="tile-chips"><u>Typing</u><u>Skill Builder</u></span></span>
+    </button>
+    <button class="tile rd" style="--c:#B45309" data-panel="reading">
+      <img src="img/reading.webp" alt="">
+      <span><b>Reading</b><i>Levelled readers · Kids A–Z</i><span>Words · 중학 영문법</span><span class="tile-chips"><u>Readers</u><u>Kids A–Z</u><u>Words</u><u>영문법</u></span></span>
+    </button>
+    <button class="tile sc" style="--c:#7C3AED" data-panel="school">
+      <img src="img/grammar.webp" alt="">
+      <span><b>School &amp; Tests</b><i>Grammar books · School tests</i><span>TOEIC Bridge · Essay · Culture</span><span class="tile-chips"><u>Grammar</u><u>School tests</u><u>Bridge</u><u>Essay</u><u>Culture</u></span></span>
+    </button>
+  </section>
+
+  <!-- Panel: opens in the same screen, still no scrolling -->
+  <section id="panel" aria-live="polite">
+    <div class="panel-head">
+      <button class="back" id="backBtn">⬅ Back</button>
+      <h2 class="panel-title" id="panelTitle"></h2>
+    </div>
+    <div class="panel-body" id="panelBody"></div>
+  </section>
+</main>
+
+<footer class="tools">
+  <a class="tool" href="https://chatgpt.com/" target="_blank" rel="noopener"><img src="img/ai.webp" alt="">AI</a>
+  <a class="tool" href="https://mrjkorea.github.io/pronounce/practice/" target="_blank" rel="noopener"><img src="img/speaking.webp" alt="">Pronunciation practice</a>
+  <a class="tool" href="index.html#news"><img src="img/news.webp" alt="">News</a>
+  <a class="tool" href="index.html#scores"><img src="img/scores.webp" alt="">My scores</a>
+  <span class="spacer"></span>
+  <span class="tool-hint">Pick one thing. Everything stays on this screen.</span>
+</footer>
+
+<script>
+(function () {
+  var L = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  var panels = {
+    phonics: {
+      c: '#DB2777', title: 'Phonics', sub: 'Letters, sounds, decodable books',
+      groups: [
+        { label: 'Books and practice', items: [
+          { name: 'Decodable books', note: 'Level A–Z readers', href: 'https://mrjkorea.github.io/mrj-decodable-try/', img: 'decodable' },
+          { name: 'Operation Override', note: 'Sound game, lesson by lesson', href: 'operation-override/index.html', img: 'games' },
+          { name: 'Sound check', note: 'One sound at a time', href: 'phonics-test/index.html', img: 'song' }
+        ]},
+        { label: 'Letters A–Z', letters: L.split('') }
+      ]
+    },
+    conversation: {
+      c: '#2563EB', title: 'Conversation', sub: 'Daily conversation, then TOEIC Speaking',
+      groups: [{ label: 'Start here', items: [
+        { name: 'Daily conversation', note: 'Basic A → Int 2 · 9 levels', href: 'index.html#levels', img: 'conversation' },
+        { name: 'TOEIC Speaking', note: 'After the nine levels', href: 'https://mrjkorea.github.io/speakpass/', img: 'speaking' }
+      ]}]
+    },
+    sdp: {
+      c: '#15803D', title: 'Self-Development Program', sub: 'Typing first, then Skill Builder',
+      groups: [{ label: 'In this order', items: [
+        { name: 'Typing', note: 'Start here if typing is slow', href: 'https://www.typing.com/', img: 'typing' },
+        { name: 'Skill Builder', note: 'Vocabulary and grammar', href: 'https://mrjkorea.github.io/skill-builder-g1/', img: 'rocket' }
+      ]}]
+    },
+    reading: {
+      c: '#B45309', title: 'Reading', sub: 'Levelled readers and word work',
+      groups: [{ label: 'Open a book', items: [
+        { name: 'Levelled readers', note: 'Our library, level A–Z', href: 'readers/index.html', img: 'reading' },
+        { name: 'Kids A–Z', note: 'Class chart login', href: 'https://www.kidsa-z.com/ng/login/class-chart', img: 'reading' },
+        { name: 'Words', note: 'Word Master', href: 'https://mrjkorea.github.io/word-master/', img: 'words' },
+        { name: '중학 영문법', note: 'Middle school grammar notes', href: 'https://mrjkorea.github.io/middle-school/', img: 'grammar' }
+      ]}]
+    },
+    school: {
+      c: '#7C3AED', title: 'School & Tests', sub: 'Books, school tests, exam prep',
+      groups: [{ label: 'Open a book', items: [
+        { name: 'Grammar books', note: 'ZAP, ten levels', href: 'https://mrjkorea.github.io/MRJ-Zap-Grammar-Books/', img: 'grammar' },
+        { name: 'Middle school tests', note: '100발 100중 units', href: 'https://mrjkorea.github.io/bekbal-unit-practice/', img: 'tests' },
+        { name: 'Step Up TOEIC Bridge', note: 'Bridge practice', href: 'https://mrjkorea.github.io/step-up-toeic-bridge/', img: 'bridge' },
+        { name: 'Essay', note: 'Draft, correct, rewrite', href: 'https://mrjkorea.github.io/essay/', img: 'essay' },
+        { name: 'Culture class', note: 'This month’s theme', href: 'https://mrjkorea.github.io/culture-class/', img: 'culture' }
+      ]}]
+    }
+  };
+
+  var home = document.getElementById('home');
+  var panel = document.getElementById('panel');
+  var titleEl = document.getElementById('panelTitle');
+  var bodyEl = document.getElementById('panelBody');
+  var backBtn = document.getElementById('backBtn');
+
+  function item(a, color) {
+    var link = document.createElement('a');
+    link.className = 'item';
+    link.href = a.href;
+    link.style.setProperty('--c', color);
+    if (/^https?:/i.test(a.href)) { link.target = '_blank'; link.rel = 'noopener'; }
+    link.innerHTML = '<img src="img/' + a.img + '.webp" alt=""><span>' + a.name + '<em>' + a.note + '</em></span>';
+    return link;
+  }
+
+  function open(id) {
+    var p = panels[id];
+    if (!p) return;
+    panel.style.setProperty('--c', p.c);
+    titleEl.innerHTML = p.title + '<small>' + p.sub + '</small>';
+    bodyEl.innerHTML = '';
+    p.groups.forEach(function (g) {
+      if (g.label) bodyEl.appendChild(Object.assign(document.createElement('p'), { className: 'group-label', textContent: g.label }));
+      if (g.items) {
+        var box = document.createElement('div');
+        box.className = 'items';
+        g.items.forEach(function (a) { box.appendChild(item(a, p.c)); });
+        bodyEl.appendChild(box);
+      }
+      if (g.letters) {
+        var row = document.createElement('div');
+        row.className = 'letters';
+        g.letters.forEach(function (ch) {
+          var a = document.createElement('a');
+          a.href = 'readers-index/' + ch + '.html';
+          a.textContent = ch;
+          row.appendChild(a);
+        });
+        bodyEl.appendChild(row);
+      }
+    });
+    home.style.display = 'none';
+    panel.classList.add('open');
+    history.pushState({ panel: id }, '', '#' + id);
+  }
+
+  function close() {
+    panel.classList.remove('open');
+    home.style.display = '';
+    if (location.hash) history.pushState({}, '', location.pathname);
+  }
+
+  home.addEventListener('click', function (e) {
+    var t = e.target.closest('.tile');
+    if (t) open(t.dataset.panel);
+  });
+  backBtn.addEventListener('click', close);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+
+  var menuBtn = document.getElementById('menuBtn');
+  var menu = document.getElementById('menu');
+  menuBtn.addEventListener('click', function (e) {
+    e.stopPropagation();
+    var open1 = menu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open1 ? 'true' : 'false');
+  });
+  document.addEventListener('click', function () { menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); });
+
+  if (location.hash) {
+    var id = location.hash.slice(1);
+    if (panels[id]) open(id);
+  }
+})();
+</script>
+</body>
+</html>
