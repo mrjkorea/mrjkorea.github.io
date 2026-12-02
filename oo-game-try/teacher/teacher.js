@@ -449,6 +449,13 @@ export function createTeacher(options) {
     };
   }
 
+  function showCursor() {
+    const here = current();
+    if (!here.id) return;
+    uiLesson = here.id;
+    uiPart = here.part;
+  }
+
   function emit(detail) {
     const payload = Object.assign({ type: "oo-teacher", source: "oo-game-try-teacher", teacher: !!progress.teacher }, detail);
     listeners.slice().forEach(function (fn) {
@@ -592,6 +599,7 @@ export function createTeacher(options) {
     }
     noteKey = "teacher.againNote";
     save();
+    showCursor();
     render();
     emit({ action: "again", id: canon, part: partsOf(canon)[0] || "", nextId: nextId(canon) });
     redrawHost();
@@ -608,6 +616,7 @@ export function createTeacher(options) {
     progress.cursor = { id: canon, part: partName };
     if (index >= 0) progress.reached[canon] = Math.max(reachedOf(canon), index);
     save();
+    showCursor();
     render();
     return true;
   }
@@ -644,6 +653,7 @@ export function createTeacher(options) {
       progress.reached[canon] = index;
       progress.finished[canon] = true;
       save();
+      showCursor();
       render();
       emit({ action: "skip", id: canon, part: list[index], partIndex: index, finished: true, nextId: nextId(canon) });
       return true;
@@ -653,6 +663,7 @@ export function createTeacher(options) {
     progress.cursor = { id: canon, part: nextPart };
     progress.reached[canon] = Math.max(reachedOf(canon), nextIndex);
     save();
+    showCursor();
     render();
     emit({ action: "skip", id: canon, part: nextPart, partIndex: nextIndex, finished: false, nextId: nextId(canon) });
     return true;
@@ -677,6 +688,7 @@ export function createTeacher(options) {
       progress.cursor = { id: canon, part: list[index] };
       noteKey = "";
       save();
+      showCursor();
       render();
       emit({ action: "part", id: canon, part: list[index], partIndex: index, finished: true, nextId: nextId(canon) });
       return { ok: true, id: canon, part: list[index], finished: true, advanced: true };
@@ -686,6 +698,7 @@ export function createTeacher(options) {
     progress.cursor = { id: canon, part: nextPart };
     noteKey = "";
     save();
+    showCursor();
     render();
     emit({ action: "part", id: canon, part: nextPart, partIndex: index + 1, finished: false, nextId: nextId(canon) });
     return { ok: true, id: canon, part: nextPart, finished: false, advanced: true };
