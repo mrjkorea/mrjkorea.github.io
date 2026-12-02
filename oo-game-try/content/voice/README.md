@@ -467,7 +467,7 @@ ffprobe was `ffprobe -show_entries format=duration`, rounded to the nearest mill
 | openbot-98 | 98 job-CSV `text` values equal `en.csv` `text`. The other 57 job rows do not, and those are the rerecord set, not this set. Files are on Drive only. |
 | old | PR2 says the 21 lines above are the only subtitle changes. Every other old file is the recording of the current sentence. AI lines in this set are still HAL 2, which is why `needs_hal3` is set even though the words match. |
 
-Picture-word and dictation lines stay `voice: dad` because that is the CSV speaker and the file in `audio/words/` and `audio/<folder>/`. A Harper voice-id manifest for those mp3s: NOT FOUND. They were not retagged.
+Picture words, dictation strings, and sound prompts are Miss Harper when a matching file exists. See HARPER-NEEDED below for the lines that still have no Harper file. Father how-to lines (home row, lesson finger lines, dictation instructions, Shift explanations) stay `voice: dad`.
 
 ## Missing on 2 Dec 2026
 
@@ -492,3 +492,156 @@ node oo-game-try/content/script/voice-map.test.mjs
 
 The test checks that every script id has one voice-map entry, and that no AI line uses voice `harper` or `dad` or a Harper path.
 
+## HARPER-NEEDED
+
+Miss Harper, Fish id `736de7d32d7949469ba4664bce9f3f32`, model `s2.1-pro-free`, says what the child types: the word, the letter, the sound, and the word space. These lines have no file in `oo-lessons-try/harper/`, `oslo-try/harper/` (the folder `oo-game-try/lessons/data/` points at with `harperBase`), or `operation-override/assets/audio/words/`. Record the exact text. Do not use the drone voice.
+
+Count: 137
+
+| Line id | Text |
+|---|---|
+| `01-france.sound.01` | fff |
+| `01-france.dict.02` | f f f |
+| `01-france.dict.03` | ff ff |
+| `02-amsterdam.sound.01` | aaa |
+| `02-amsterdam.dict.02` | a a a |
+| `02-amsterdam.dict.03` | faf aff |
+| `03-taiwan.sound.01` | tuh |
+| `03-taiwan.dict.02` | aft |
+| `03-taiwan.dict.03` | aft taf |
+| `04-canada.sound.01` | kuh |
+| `04-canada.dict.02` | a fact |
+| `review-01.dict.01` | a fact |
+| `review-01.dict.02` | tact |
+| `05-japan.sound.01` | juh |
+| `05-japan.dict.02` | jat |
+| `05-japan.dict.03` | fj fj |
+| `06-haiti.sound.01` | huh |
+| `06-haiti.dict.02` | aha |
+| `06-haiti.dict.03` | ha ha ha |
+| `07-india.sound.01` | ih |
+| `07-india.dict.02` | if it |
+| `08-singapore.sound.01` | sss |
+| `08-singapore.dict.02` | sift it |
+| `08-singapore.dict.03` | it is a fact |
+| `review-02.dict.01` | if it is a fact |
+| `review-02.dict.02` | sift it |
+| `09-korea.sound.01` | kuh, kuh |
+| `09-korea.dict.02` | stack it |
+| `09-korea.dict.03` | a skit |
+| `10-athens.sound.01` | thhh |
+| `10-athens.dict.02` | a thick stack |
+| `11-dubai.sound.01` | duh |
+| `11-dubai.dict.02` | a tad thick |
+| `11-dubai.dict.03` | it is a fad |
+| `12-nigeria.sound.01` | nnn |
+| `12-nigeria.dict.02` | a thick tint |
+| `12-nigeria.dict.03` | sniff and sniff |
+| `review-03.dict.01` | a fifth skit |
+| `review-03.dict.02` | antics in an inn |
+| `13-rio-de-janeiro.sound.01` | rrr |
+| `13-rio-de-janeiro.dict.02` | a raft drifts. |
+| `13-rio-de-janeiro.dict.03` | it is a craft. |
+| `14-denmark.sound.01` | eh |
+| `14-denmark.dict.02` | dad treks. |
+| `14-denmark.dict.03` | ted and seth trek. |
+| `15-freeport.sound.01` | eee |
+| `15-freeport.dict.02` | dad is keen. |
+| `15-freeport.dict.03` | dad seeks a street. |
+| `16-lake-titicaca.sound.01` | ay |
+| `16-lake-titicaca.dict.02` | a drake is in the reeds. |
+| `16-lake-titicaca.dict.03` | jane stacks a crate. |
+| `review-04.dict.01` | kate seeks a raft. |
+| `review-04.dict.02` | jane and seth trek. |
+| `17-iceland.sound.01` | eye |
+| `17-iceland.dict.02` | ida and dad dine. |
+| `17-iceland.dict.03` | the tide is in. |
+| `18-shanghai.sound.01` | shhh |
+| `18-shanghai.dict.02` | shan is in the shade. |
+| `18-shanghai.dict.03` | shan and dad dash. |
+| `19-chile.sound.01` | chuh |
+| `19-chile.dict.02` | dad and kate chat. |
+| `19-chile.dict.03` | fetch the chest. |
+| `20-oslo.sound.01` | ah |
+| `20-oslo.dict.02` | dad nods. |
+| `20-oslo.dict.03` | trot on the frost. |
+| `review-05.dict.01` | shan and ida chat in the shade. |
+| `review-05.dict.02` | toss it in the chest. |
+| `21-rome.sound.01` | oh |
+| `21-rome.dict.02` | rosa chose those. |
+| `21-rome.dict.03` | the drone is on the throne. |
+| `22-lisbon.sound.01` | lll |
+| `22-lisbon.dict.02` | lift the lid. |
+| `22-lisbon.dict.03` | the drone is on the hill. |
+| `23-prague.sound.01` | puh |
+| `23-prague.dict.02` | petra and dad plan. |
+| `23-prague.dict.03` | pack and trek on the path. |
+| `24-hungary.sound.01` | uh |
+| `24-hungary.dict.02` | petra shuts the hut. |
+| `24-hungary.dict.03` | unpack lunch on the path. |
+| `review-06.dict.01` | the drone is on the cliff. |
+| `review-06.dict.02` | dad and petra unpack lunch. |
+| `25-ghana.sound.01` | guh |
+| `25-ghana.dict.02` | dad digs and digs. |
+| `25-ghana.dict.03` | the drone is in the fog. |
+| `26-cuba.sound.01` | yoo |
+| `26-cuba.dict.02` | hugo is a pupil. |
+| `26-cuba.dict.03` | hugo and rosa unite. |
+| `27-mexico.sound.01` | mmm |
+| `27-mexico.dict.02` | dad has a map. |
+| `27-mexico.dict.03` | camp in the mist. |
+| `28-berlin.sound.01` | buh |
+| `28-berlin.dict.02` | it is a robot. |
+| `28-berlin.dict.03` | the drone bumps the bench. |
+| `review-07.dict.01` | the drone is in the cabin. |
+| `review-07.dict.02` | hugo has a map and a basket. |
+| `29-wellington.sound.01` | wuh |
+| `29-wellington.dict.02` | the drone swept in. |
+| `29-wellington.dict.03` | it is a twig. |
+| `30-whitby.sound.01` | whuh |
+| `30-whitby.dict.02` | whisk the eggs. |
+| `30-whitby.dict.03` | it is a whisk. |
+| `31-vietnam.sound.01` | vvv |
+| `31-vietnam.dict.02` | hugo is brave. |
+| `31-vietnam.dict.03` | visit the cave. |
+| `32-queensland.sound.01` | kwuh |
+| `32-queensland.dict.02` | quinn has a quill. |
+| `32-queensland.dict.03` | it is a squid. |
+| `review-08.dict.01` | the squid is in the cave. |
+| `review-08.dict.02` | quinn whisks eggs on the stove. |
+| `33-yemen.sound.01` | yuh |
+| `33-yemen.dict.02` | yusuf has a yam. |
+| `33-yemen.dict.03` | yusuf yelps at the drone. |
+| `34-zurich.sound.01` | zzz |
+| `34-zurich.dict.02` | zane dozes on the raft. |
+| `34-zurich.dict.03` | the drone froze. |
+| `35-cook-islands.sound.01` | uu |
+| `35-cook-islands.dict.02` | brook stood in the brook. |
+| `35-cook-islands.dict.03` | the drone shook. |
+| `36-waterloo.sound.01` | ooo |
+| `36-waterloo.dict.02` | the drone is on the roof. |
+| `36-waterloo.dict.03` | brook has food at noon. |
+| `review-09.dict.01` | yusuf stood on the roof. |
+| `review-09.dict.02` | zane froze on the roof. |
+| `37-mawlamyine.sound.01` | aww |
+| `37-mawlamyine.dict.02` | Zaw has a shawl. |
+| `37-mawlamyine.dict.03` | The macaw squawks at the drone. |
+| `38-south-africa.sound.01` | ow |
+| `38-south-africa.dict.02` | The drone is down in the town. |
+| `38-south-africa.dict.03` | How now brown cow? |
+| `39-bangkok.sound.01` | nng |
+| `39-bangkok.dict.02` | Bring the string along. |
+| `39-bangkok.dict.03` | Pong is strong. |
+| `40-phoenix.sound.01` | ks |
+| `40-phoenix.dict.02` | Max expects a text. |
+| `40-phoenix.dict.03` | Max and Zaw relax. |
+| `review-10.dict.01` | Bring the drone down now. |
+| `review-10.dict.02` | How strong is the drone now? |
+
+Wired to Harper already, so they are not in the count:
+
+- 173 lines play `../oo-lessons-try/harper/<word>.mp3`.
+- 11 picture words are not in that folder. They play `../oslo-try/harper/<word>.mp3`, the same files `oo-game-try/lessons/data/` names with `harperBase`.
+- 16 picture words are in neither Harper folder. They play `../operation-override/assets/audio/words/words.<word>.mp3`. A Fish reference id inside those mp3s: NOT FOUND. The folder was the third place this pass was told to look.
+- Father how-to lines stay dad: `start.home.*`, `*.lesson.*`, dictation instructions (`flags` NEW), and the eight Shift explanations. No story line is only the word space or "the letter X". `oslo-try/harper/space.mp3` and `the-letter-b/d/g/j/w/y.mp3` stay with the lesson player.
+- Phonetic files under `oo-game-try/lessons/sounds/` were not used. Those are not Harper.

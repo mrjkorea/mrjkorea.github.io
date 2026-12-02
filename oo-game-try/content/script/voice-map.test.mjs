@@ -75,7 +75,7 @@ for (const row of script) {
   if (!entry) continue;
   check(`url ${row.line_id}`, typeof entry.url === "string" && entry.url.endsWith(".mp3"));
   check(`voice role ${row.line_id}`, voices.has(entry.voice));
-  check(`source ${row.line_id}`, ["rerecord-57", "fish-21", "old"].includes(entry.source));
+  check(`source ${row.line_id}`, ["rerecord-57", "fish-21", "old", "harper"].includes(entry.source));
   check(`duration ${row.line_id}`, Number.isInteger(entry.duration_ms) && entry.duration_ms > 0);
   if (row.speaker === "ai") {
     check(`ai voice is hal3 ${row.line_id}`, entry.voice === "hal3");
@@ -124,7 +124,20 @@ check("typing word claw kept", byId.get("words.claw").text === "claw");
 check("no door key wording", script.every((row) => !/door key|house key|skeleton key/i.test(row.text)));
 
 const urls = Object.values(voiceMap).map((entry) => entry.url);
-check("playable urls are unique", new Set(urls).size === urls.length);
+const nonHarper = Object.values(voiceMap).filter((entry) => entry.voice !== "harper").map((entry) => entry.url);
+check("non-Harper playable urls are unique", new Set(nonHarper).size === nonHarper.length);
+
+const words = script.filter((row) => row.flags === "WORD");
+check("every picture word is Harper", words.every((row) => voiceMap[row.line_id].voice === "harper" && voiceMap[row.line_id].source === "harper"));
+const sounds = script.filter((row) => row.flags === "SOUND");
+check("sound prompts are not labeled Harper", sounds.every((row) => voiceMap[row.line_id].voice !== "harper"));
+const readme = readFileSync(join(root, "voice/README.md"), "utf8");
+const neededBlock = readme.split("## HARPER-NEEDED")[1] || "";
+const neededRows = neededBlock.split("\n").filter((line) => line.startsWith("| `"));
+check("HARPER-NEEDED count line", neededBlock.includes(`Count: ${neededRows.length}`));
+check("every sound line is listed for Harper", sounds.every((row) => neededBlock.includes(`\`${row.line_id}\``)));
+check("Harper dictation is the whole word", ["04-canada.dict.03", "07-india.dict.03", "10-athens.dict.03"].every((id) => voiceMap[id].voice === "harper"));
+check("no Harper url on a hal3 line", Object.values(voiceMap).every((entry) => entry.voice !== "hal3" || !entry.url.includes("harper")));
 
 if (failures.length) {
   console.error(failures.join("\n"));
