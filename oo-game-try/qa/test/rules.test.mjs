@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { captionMatchesTyped, doorKeyHits, isTravelCaption, lessonAllowsPeriod, lessonAllowsShift, pendingReason, playerCandidates, playerSrc, r01FollowsL04, sourceStripsIsolates, stripIsolates, unexpectedNullSlots, urlMatchesNullSlot, walkHits } from "../lib/rules.mjs";
+import { captionMatchesTyped, doorKeyHits, isTravelCaption, lessonAllowsPeriod, lessonAllowsShift, pendingReason, playerCandidates, playerSrc, r01FollowsL04, resolveListedUrl, sourceStripsIsolates, stripIsolates, unexpectedNullSlots, urlMatchesNullSlot, walkHits } from "../lib/rules.mjs";
 
 const order = r01FollowsL04(["L01", "L02", "L03", "L04", "R01", "L05"]);
 assert.equal(order.ok, true);
@@ -14,9 +14,9 @@ const stripper = "function read(caption, typed) { return caption.replaceAll('\\u
 assert.equal(sourceStripsIsolates(stripper).ok, true);
 assert.equal(sourceStripsIsolates("return text.replace(/[\\u2066\\u2067\\u2068\\u2069]/g, \"\")").ok, true);
 assert.equal(sourceStripsIsolates("if (caption === typed) return;").ok, false);
-assert.equal(pendingReason("http://127.0.0.1/oo-game-try/teacher/teacher.js").includes("teacher.js"), true);
-assert.equal(pendingReason("http://127.0.0.1/oo-game-try/lessons/review/zap-transfer.mp4").includes("review film"), true);
-assert.equal(pendingReason("https://mrjkorea.github.io/operation-override-media/game-try/voice/harper/fan.mp3").includes("voice"), true);
+assert.equal(pendingReason("http://127.0.0.1/oo-game-try/teacher/teacher.js"), "");
+assert.equal(pendingReason("http://127.0.0.1/oo-game-try/lessons/review/zap-transfer.mp4"), "");
+assert.equal(pendingReason("https://mrjkorea.github.io/operation-override-media/game-try/voice/harper/fan.mp3"), "");
 assert.equal(pendingReason("http://127.0.0.1/oo-game-try/lessons/pictures/roof.webp"), "");
 
 assert.deepEqual(playerCandidates("../oslo-try/harper/fan.mp3"), ["harper/fan.mp3", "../oslo-try/harper/fan.mp3"]);
@@ -43,5 +43,22 @@ assert.equal(lessonAllowsShift("R10"), true);
 assert.equal(lessonAllowsShift("R09"), false);
 assert.equal(lessonAllowsPeriod("L12"), false);
 assert.equal(lessonAllowsPeriod("L13"), true);
+assert.equal(
+  resolveListedUrl("../operation-override-media/game-try/films/opening-film.mp4"),
+  "https://mrjkorea.github.io/operation-override-media/game-try/films/opening-film.mp4",
+);
+assert.equal(
+  resolveListedUrl("../operation-override/assets/audio/opening/opening.film.01.mp3"),
+  "https://mrjkorea.github.io/operation-override/assets/audio/opening/opening.film.01.mp3",
+);
+assert.equal(resolveListedUrl("https://mrjkorea.github.io/oo-game-try/x.mp3"), "https://mrjkorea.github.io/oo-game-try/x.mp3");
+assert.equal(
+  resolveListedUrl("../oo-lessons-try/harper/act.mp3"),
+  "https://mrjkorea.github.io/oo-lessons-try/harper/act.mp3",
+);
+assert.equal(
+  resolveListedUrl("../oslo-try/harper/fish.mp3"),
+  "https://mrjkorea.github.io/oslo-try/harper/fish.mp3",
+);
 
 console.log("rules ok");

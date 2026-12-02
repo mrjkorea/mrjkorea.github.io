@@ -1,5 +1,7 @@
 /** Drive the real oo-game-try story shell. The fixture page never comes through here. */
 
+import { MASTER_LINE } from "./rules.mjs";
+
 const LABELS = {
   en: "English",
   ko: "한국어",
@@ -82,6 +84,145 @@ async function clickForward(page) {
     }
     return "";
   });
+}
+
+async function openLanguageGrid(page) {
+  if (await page.locator(".lang-grid button").count()) return;
+  const language = page.locator(".title-card button:not([data-action])");
+  if (await language.count()) await language.first().click();
+  await page.waitForSelector(".lang-grid button", { timeout: 8000 });
+}
+
+async function switchLanguages(page) {
+  const failures = [];
+  for (const [code, label] of Object.entries(LABELS)) {
+    await openLanguageGrid(page);
+    await page.locator(".lang-grid button", { hasText: label }).click();
+    const want = await page.evaluate(async (id) => {
+      const response = await fetch(`content/locale/${id}.ui.json`);
+      if (!response.ok) return "";
+      const data = await response.json();
+      return data["ui.menu.start"] || "";
+    }, code);
+    const matched = await page.waitForFunction((expected) => {
+      const button = document.querySelector("[data-action=start]");
+      return !!(button && expected && button.textContent === expected);
+    }, want, { timeout: 8000 }).then(() => true).catch(() => false);
+    const state = await page.evaluate(() => ({
+      lang: document.documentElement.lang || "",
+      dir: document.documentElement.dir || "",
+      start: (document.querySelector("[data-action=start]") || {}).textContent || "",
+    }));
+    const dirOk = code === "ar" ? state.dir === "rtl" : state.dir === "ltr";
+    if (!matched || state.lang !== code || !dirOk) {
+      failures.push(`${code} lang=${state.lang || "unset"} dir=${state.dir || "unset"} start="${state.start}" want="${want}"`);
+    }
+  }
+  return failures;
+}
+
+async function nudgeLesson(page) {
+  const frame = page.frames().find((item) => /play\.html/.test(item.url()));
+  if (!frame) return "no-frame";
+  return frame.evaluate(async () => {
+    const stage = document.querySelector("#stage");
+    const phase = stage ? stage.dataset.phase || "" : "";
+    if (phase === "all-clear") return "clear";
+    const start = document.getElementById("start");
+    if (start) {
+      start.click();
+      return "start";
+    }
+    const live = document.querySelector("button.now, button.key.next, button.ch.now");
+    if (live) {
+      live.click();
+      return "key";
+    }
+    const choices = [...document.querySelectorAll("button.choice")];
+    if (!choices.length) return phase || "wait";
+    const img = document.querySelector(".pic img");
+    const word = img ? img.alt || "" : "";
+    const params = new URLSearchParams(location.search);
+    const id = params.get("id") || "";
+    let answer = "";
+    if (id && word) {
+      try {
+        const lesson = await (await fetch(`data/${id}.json`)).json();
+        const lists = [];
+        if (lesson.pictures) {
+          for (const list of Object.values(lesson.pictures)) {
+            if (Array.isArray(list)) lists.push(...list);
+          }
+        }
+        for (const item of lesson.stages || []) {
+          if (item && Array.isArray(item.pictures)) lists.push(...item.pictures);
+        }
+        const picture = lists.find((item) => item && item.word === word);
+        answer = picture && picture.answer ? String(picture.answer) : "";
+      } catch {
+        answer = "";
+      }
+    }
+    if (answer === "Enter") {
+      const enter = choices.find((button) => button.getAttribute("data-key") === "Enter");
+      if (enter) {
+        enter.click();
+        return "enter";
+      }
+    }
+    const choice = choices.find((button) => button.classList.contains("o"));
+    if (choice) {
+      choice.click();
+      return "choice";
+    }
+    return phase || "wait";
+  }).catch(() => "wait");
+}
+
+async function storySnap(page) {
+  return page.evaluate(() => {
+    const momentEl = document.querySelector("[data-moment]");
+    const lessonEl = document.querySelector("[data-lesson]");
+    const mapEl = document.querySelector("[data-oo-from]");
+    const frame = document.querySelector("iframe");
+    return {
+      moment: momentEl ? momentEl.dataset.moment || "" : "",
+      lesson: lessonEl ? lessonEl.dataset.lesson || "" : "",
+      from: mapEl ? mapEl.dataset.ooFrom || "" : "",
+      to: mapEl ? mapEl.dataset.ooTo || "" : "",
+      stamps: [...document.querySelectorAll("[data-oo-stamp]")].map((node) => node.getAttribute("data-oo-stamp") || ""),
+      frame: frame ? frame.getAttribute("src") || "" : "",
+      wait: !!(momentEl && momentEl.dataset.moment === "wait"),
+    };
+  });
+}
+
+async function playThrough(page, budgetMs) {
+  const places = [];
+  const stampSets = [];
+  const start = Date.now();
+  let last = "";
+  while (Date.now() - start < budgetMs) {
+    const snap = await storySnap(page);
+    const place = snap.lesson || (snap.to && snap.to !== "home" ? snap.to : "") || "";
+    const mark = `${snap.moment}:${place}`;
+    if (mark !== last) {
+      places.push({ moment: snap.moment, place, from: snap.from, to: snap.to });
+      last = mark;
+    }
+    if (snap.stamps.length) stampSets.push({ to: snap.to, stamps: snap.stamps });
+    const seen = new Set(places.map((item) => item.place).filter(Boolean));
+    if (seen.has("L05") && seen.has("R01") && snap.stamps.includes("L04")) break;
+    if (/play\.html/.test(snap.frame)) {
+      const moved = await nudgeLesson(page);
+      const typing = moved === "key" || moved === "choice" || moved === "enter" || moved === "spell" || moved === "start";
+      await page.waitForTimeout(typing ? 160 : 220);
+    } else {
+      const moved = await clickForward(page);
+      await page.waitForTimeout(moved ? 40 : 120);
+    }
+  }
+  return { places, stampSets };
 }
 
 async function drive(page, budgetMs, stop) {
@@ -174,11 +315,22 @@ async function openShell(page, origin) {
 
 async function teacherJump(page, origin, doneIds) {
   await page.addInitScript((ids) => {
-    localStorage.setItem("oo-game-try-story-v1", JSON.stringify({
+    const finished = {};
+    const checked = {};
+    for (const id of ids) {
+      finished[id] = true;
+      checked[id] = true;
+    }
+    localStorage.setItem("oo-game-try-progress-v1", JSON.stringify({
       version: 1,
       language: "en",
       doneIds: ids,
-      soundOn: true,
+      soundOn: false,
+      finished,
+      checked,
+      partReached: {},
+      cursor: null,
+      lock: false,
     }));
   }, doneIds);
   await page.goto(`${origin}/oo-game-try/`, { waitUntil: "domcontentloaded", timeout: 20000 });
@@ -212,19 +364,39 @@ async function teacherGoTo(page, target) {
   if (!module) {
     await page.locator(".sheet select").selectOption(target);
     await page.locator(".sheet button", { hasText: "Jump" }).click();
-    return { module: false, moved: true };
+  } else {
+    await page.locator("#oo-teacher-lesson").selectOption(target);
+    await page.locator("#oo-teacher-goto").click();
   }
-  await page.locator("#oo-teacher-lesson").selectOption(target);
-  await page.locator("#oo-teacher-goto").click();
-  await page.waitForTimeout(400);
-  const moved = await page.evaluate(() => !!document.querySelector("[data-moment], [data-oo-from]"));
-  return { module: true, moved };
+  const moved = await page.waitForFunction((id) => {
+    const lesson = document.querySelector("[data-lesson]");
+    const map = document.querySelector("[data-oo-to]");
+    const frame = document.querySelector("iframe");
+    const src = frame ? frame.getAttribute("src") || "" : "";
+    const moment = document.querySelector("[data-moment]");
+    return (lesson && lesson.dataset.lesson === id)
+      || (map && map.dataset.ooTo === id)
+      || src.includes(`id=${id}`)
+      || (moment && moment.dataset.moment === id)
+      || (id === "ending" && !!document.querySelector("[data-ending]"));
+  }, target, { timeout: 20000 }).then(() => true).catch(() => false);
+  return { module, moved };
+}
+
+function watchMapMedia(page, hits) {
+  page.on("response", (response) => {
+    const url = response.url();
+    if (url.includes("balloon-map.webp")) hits.balloon = response.status();
+    if (url.includes("world-map-loop.mp4")) hits.loop = response.status();
+  });
 }
 
 export async function runShellChecks(browser, origin, budgetMs, track) {
   const checks = [];
+  const mediaHits = { balloon: 0, loop: 0 };
   const page = await browser.newPage({ viewport: { width: 1280, height: 720 } });
   track(page);
+  watchMapMedia(page, mediaHits);
   await openShell(page, origin);
 
   const labels = await page.locator(".lang-grid button").allTextContents();
@@ -235,10 +407,24 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
     missing.length === 0 ? `15 languages: ${Object.keys(LABELS).join(", ")}` : `NOT FOUND in the picker: ${missing.join(", ") || "(no picker)"}`,
   ));
 
-  await page.locator(".lang-grid button", { hasText: LABELS.ar }).click();
-  await page.waitForFunction(() => document.documentElement.dir === "rtl", { timeout: 8000 }).catch(() => {});
-  const rtl = await page.evaluate(() => document.documentElement.getAttribute("dir") || "");
-  checks.push(result("arabic-rtl", rtl === "rtl" ? "PASS" : "FAIL", rtl === "rtl" ? "Arabic sets dir=rtl" : `dir is "${rtl || "unset"}"`));
+  const languageFailures = await switchLanguages(page);
+  checks.push(result(
+    "languages-switch",
+    languageFailures.length === 0 ? "PASS" : "FAIL",
+    languageFailures.length === 0
+      ? "each of the 15 languages sets html lang and the Start label from that locale file"
+      : languageFailures.slice(0, 8).join(" | "),
+  ));
+  checks.push(result(
+    "arabic-rtl",
+    languageFailures.some((item) => item.startsWith("ar ")) ? "FAIL" : "PASS",
+    languageFailures.some((item) => item.startsWith("ar "))
+      ? languageFailures.find((item) => item.startsWith("ar "))
+      : "Arabic sets dir=rtl and lang=ar",
+  ));
+  await openLanguageGrid(page);
+  await page.locator(".lang-grid button", { hasText: LABELS.en }).click();
+  await page.waitForFunction(() => document.documentElement.lang === "en", { timeout: 8000 }).catch(() => {});
 
   await page.waitForSelector("[data-testid=test-banner]", { timeout: 8000 });
   const banner = await page.locator("[data-testid=test-banner]").innerText();
@@ -291,16 +477,17 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
     !names.includes("lesson") ? "NOT FOUND: L01 lesson" : stage.earlyShift ? "L01 shows Shift or ?" : "L01 does not show Shift or ?",
   ));
 
-  if (names.includes("lesson")) {
-    await page.evaluate(() => window.postMessage({ type: "oo-lesson-done", id: "L01" }, "*"));
-    const more = await drive(page, 20000, (items) => items.some((item) => item.scene === "l02" || item.scene === "wait"));
-    for (const item of more) {
-      if (!names.includes(item.scene)) {
-        seen.push(item);
-        names.push(item.scene);
-      }
+  const played = names.includes("lesson")
+    ? await playThrough(page, Math.max(budgetMs, 480000))
+    : { places: [], stampSets: [] };
+  const playedIds = played.places.map((item) => item.place).filter(Boolean);
+  for (const id of playedIds) {
+    if (id === "L02" && !names.includes("l02")) {
+      seen.push({ scene: "l02", to: "L02", text: "" });
+      names.push("l02");
     }
   }
+  if (played.places.some((item) => item.moment === "wait") && !names.includes("wait")) names.push("wait");
   const want = ["opening", "map", "arrival", "greeting", "friend", "history", "lesson", "key-won", "l02"];
   const flowOk = want.every((name) => names.includes(name));
   const waited = names.includes("wait") && !names.includes("l02");
@@ -324,10 +511,32 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
     map && !mapWalk ? "PASS" : "FAIL",
     map ? (mapWalk ? map.text.slice(0, 160) : "map caption has no walk") : "NOT FOUND: map caption",
   ));
-
+  const needPlaces = ["L02", "L03", "L04", "R01", "L05"];
+  const missingPlaces = needPlaces.filter((id) => !playedIds.includes(id));
+  checks.push(result(
+    "played-through-l05-r01",
+    missingPlaces.length === 0 ? "PASS" : "FAIL",
+    missingPlaces.length === 0
+      ? `opening → France → ${playedIds.join(" → ")}`
+      : `reached ${playedIds.join(" → ") || "nothing"}; still need ${missingPlaces.join(", ")}`,
+  ));
+  const l05Flight = played.stampSets.find((item) => item.to === "L05");
+  const stamped = l05Flight ? l05Flight.stamps : [];
+  const needStamps = ["L01", "L02", "L03", "L04"];
+  const missingStamps = needStamps.filter((id) => !stamped.includes(id));
+  checks.push(result(
+    "map-stamps",
+    l05Flight && missingStamps.length === 0 ? "PASS" : "FAIL",
+    l05Flight
+      ? (missingStamps.length === 0
+        ? `flight to L05 stamps ${stamped.join(", ")}`
+        : `flight to L05 is missing stamps ${missingStamps.join(", ")} (saw ${stamped.join(", ") || "none"})`)
+      : "NOT FOUND: flight to L05, so done-place stamps were not on screen",
+  ));
   const throughL36 = ORDER.slice(0, ORDER.indexOf("L37"));
   const teacher = await browser.newPage({ viewport: { width: 1280, height: 720 } });
   track(teacher);
+  watchMapMedia(teacher, mediaHits);
   let jump = { wrongStayedShut: false, options: [], module: false };
   let shiftDetail = "NOT FOUND: teacher jump to L37";
   let shiftOn = false;
@@ -337,16 +546,12 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
     jump = await teacherJump(teacher, origin, throughL36);
     const went = await teacherGoTo(teacher, "L37");
     gotoMoved = went.moved;
-    if (!went.moved) {
-      await teacher.evaluate(() => {
-        const start = document.querySelector("button[data-action=start]");
-        if (start) start.click();
-      });
+    if (went.moved) {
+      await drive(teacher, 25000, (items) => items.some((item) => item.scene === "lesson"));
     }
-    await drive(teacher, 40000, (items) => items.some((item) => item.scene === "lesson"));
     const frame = await lessonFrame(teacher, "L37");
     reachedLesson = !!frame;
-    if (!frame) shiftDetail = "L37 did not load lessons/play.html. teacher/teacher.js is still pending; this used the shell stub.";
+    if (!frame) shiftDetail = "L37 did not load lessons/play.html after Go to.";
     else {
       const start = frame.locator("#start");
       if (await start.count()) await start.click();
@@ -370,7 +575,7 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
         : `L37 Shift=${info.shift} ?=${info.question}.`;
     }
   } catch (error) {
-    shiftDetail = `teacher jump failed: ${error.message}. teacher/teacher.js is still pending.`;
+    shiftDetail = `teacher jump failed: ${error.message}`;
   }
   const at = jump.options.indexOf("L04");
   const next = at >= 0 ? jump.options[at + 1] || "" : "";
@@ -389,50 +594,51 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
     "teacher-goto-starts-story",
     gotoMoved ? "PASS" : "FAIL",
     gotoMoved
-      ? "Teacher Go to starts the story."
-      : "teacher.js Go to updates its own cursor and emits goto. game/shell/src/main.ts openTeacher calls api.open() and returns. Nothing in the shell listens for that event, so the story stays on the title. L37 above was opened with Start after the password, using saved doneIds.",
+      ? "Teacher password MRJ43, then Go to L37, starts L37."
+      : "Go to L37 did not start that place. The title Start button was not used as a fallback.",
   ));
 
   const throughR10 = ORDER.slice(0, ORDER.indexOf("ending"));
   const endingPage = await browser.newPage({ viewport: { width: 1280, height: 720 } });
   track(endingPage);
+  watchMapMedia(endingPage, mediaHits);
   let endingDetail = "NOT FOUND: ending";
   let endingOk = false;
   try {
     await teacherJump(endingPage, origin, throughR10);
     const went = await teacherGoTo(endingPage, "ending");
-    if (!went.moved) {
-      await endingPage.evaluate(() => {
-        const start = document.querySelector("button[data-action=start]");
-        if (start) start.click();
-      });
-    }
-    await drive(endingPage, 25000, (items) => items.some((item) => item.scene === "ending"));
-    await endingPage.waitForSelector("[data-moment=final]", { timeout: 8000 }).catch(() => {});
-    const ending = await endingPage.evaluate(() => {
+    if (!went.moved) throw new Error("Go to ending did not start the ending");
+    const card = endingPage.locator("[data-ending=type]");
+    await card.waitFor({ state: "visible", timeout: 90000 });
+    const shown = await endingPage.locator("[data-master]").innerText();
+    await endingPage.keyboard.type(MASTER_LINE, { delay: 8 });
+    await endingPage.waitForFunction((line) => {
+      const node = document.querySelector("[data-typed]");
+      return !!(node && node.getAttribute("data-typed") === line);
+    }, MASTER_LINE, { timeout: 15000 });
+    const ending = await endingPage.evaluate((line) => {
       const text = document.body.innerText || "";
-      const nodes = [...document.querySelectorAll("[role='timer'], .timer, .countdown, [data-countdown]")];
+      const nodes = [...document.querySelectorAll("[role='timer'], .countdown, [data-countdown]")];
       const tickingFlag = document.querySelector("[data-timer]");
+      const typed = document.querySelector("[data-typed]");
       return {
         moment: (document.querySelector("[data-moment]") || {}).dataset ? document.querySelector("[data-moment]").dataset.moment : "",
         timerFlag: tickingFlag ? tickingFlag.getAttribute("data-timer") : "",
         nodes: nodes.length,
-        text: text.slice(0, 240),
+        typed: typed ? typed.getAttribute("data-typed") || "" : "",
         clock: /\b(time left|time is up|seconds left|countdown|60 new seconds)\b/i.test(text),
+        line,
       };
-    });
-    const sample = async () => endingPage.evaluate(() => {
-      const match = (document.body.innerText || "").match(/\b\d{2,}\b/);
-      return match ? Number(match[0]) : null;
-    });
-    const first = await sample();
-    await endingPage.waitForTimeout(500);
-    const second = await sample();
-    const ticking = first != null && second != null && second < first;
-    endingOk = ending.moment === "final" && ending.timerFlag === "0" && ending.nodes === 0 && !ending.clock && !ticking;
+    }, MASTER_LINE);
+    endingOk = ending.moment === "ending"
+      && ending.timerFlag === "0"
+      && ending.nodes === 0
+      && !ending.clock
+      && ending.typed === MASTER_LINE
+      && shown === MASTER_LINE;
     endingDetail = endingOk
-      ? "final line is on screen, data-timer is 0, and no countdown ran"
-      : `moment=${ending.moment} data-timer=${ending.timerFlag || "unset"} nodes=${ending.nodes} clock=${ending.clock} ticking=${ticking} text="${ending.text.slice(0, 140)}"`;
+      ? `typed ${MASTER_LINE}; data-timer is 0; no countdown`
+      : `moment=${ending.moment} data-timer=${ending.timerFlag || "unset"} nodes=${ending.nodes} clock=${ending.clock} typed="${ending.typed}" shown="${shown}"`;
     const door = await endingPage.evaluate(() => /\b(door|house|skeleton|car)\s+keys?\b/i.test(document.body.innerText || ""));
     checks.push(result("no-door-key-dom", door ? "FAIL" : "PASS", door ? "visible door-key wording" : "no door-key wording on the ending screen"));
     const bodyTimer = await endingPage.evaluate(() => document.querySelectorAll("[role='timer'], .countdown, [data-countdown]").length);
@@ -443,5 +649,12 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
     checks.push(result("no-timer-dom", "FAIL", "ending screen was not reached"));
   }
   checks.push(result("ending-no-countdown", endingOk ? "PASS" : "FAIL", endingDetail));
+  const mediaOk = (mediaHits.balloon === 200 || mediaHits.balloon === 206)
+    && (mediaHits.loop === 200 || mediaHits.loop === 206);
+  checks.push(result(
+    "map-media-loaded",
+    mediaOk ? "PASS" : "FAIL",
+    `balloon-map.webp HTTP ${mediaHits.balloon || "NOT FOUND"}, world-map-loop.mp4 HTTP ${mediaHits.loop || "NOT FOUND"}`,
+  ));
   return checks;
 }

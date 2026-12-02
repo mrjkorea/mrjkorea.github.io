@@ -17,11 +17,29 @@ function git(cwd, args) {
 }
 
 /**
- * Detached worktree of origin/main plus any open cursor/oo-game-try-* branches.
+ * Detached worktree of origin/main.
+ * Pass { mergeOpen: true } to also merge open cursor/oo-game-try-* branches.
  * Merges stay in this directory. Nothing is pushed.
  */
-export async function prepareScratch(repo, dest) {
+export async function prepareScratch(repo, dest, options = {}) {
   await git(repo, ["fetch", "origin", "main"]);
+  const mergeOpen = options.mergeOpen === true;
+  if (!mergeOpen) {
+    fs.rmSync(dest, { recursive: true, force: true });
+    try {
+      await git(repo, ["worktree", "remove", "--force", dest]);
+    } catch {
+      /* no previous worktree */
+    }
+    await git(repo, ["worktree", "add", "--detach", dest, "origin/main"]);
+    const base = (await git(dest, ["rev-parse", "HEAD"])).trim();
+    return {
+      dir: path.resolve(dest),
+      base,
+      head: base,
+      merges: [{ branch: "origin/main", sha: base.slice(0, 12), result: "checked as-is" }],
+    };
+  }
   const remote = await git(repo, ["ls-remote", "--heads", "origin", "refs/heads/cursor/oo-game-try-*"]);
   const names = remote
     .split("\n")

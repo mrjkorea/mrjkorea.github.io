@@ -80,21 +80,40 @@ export function sourceStripsIsolates(source) {
 }
 
 /**
- * Files still being made. A 404 for one of these is pending, not a failure.
- * Greeting and friend films, and HAL 3 / Harper / balloon voice files, are
- * being pushed to operation-override-media/game-try/. teacher.js is agent 08.
- * The three review films are lessons/review/zap-transfer, explode-pop, rebuild.
+ * Teacher, the review films, and the game-try voices and films have landed.
+ * A 404 for any of them is a failure. This stays so older callers still have
+ * a function to ask.
  */
-export function pendingReason(url) {
-  const path = decodeURIComponent(String(url || "").split("?")[0]);
-  if (/\/teacher\/teacher\.js$/.test(path)) return "teacher.js is still coming (agent 08)";
-  if (/\/review\/(?:zap-transfer|explode-pop|rebuild)\.(?:mp4|webm|mov)$/.test(path)) return "review film is still coming";
-  if (/operation-override-media\/game-try\//.test(path)) {
-    if (/greeting|friend/.test(path)) return "greeting or friend film is still being pushed to operation-override-media";
-    if (/\.(?:mp3|wav|m4a|ogg)$/.test(path)) return "voice file is still being pushed to operation-override-media";
-  }
+export function pendingReason() {
   return "";
 }
+
+/**
+ * A clips.json or voice-map.json url, as the story page would request it.
+ * The page lives at /oo-game-try/, so ../oo-lessons-try/ and ../oslo-try/
+ * resolve on the same host as the operation-override paths.
+ */
+export function resolveListedUrl(url) {
+  const value = String(url || "");
+  if (/^https?:\/\//.test(value)) return value;
+  if (value.startsWith("../") || value.startsWith("./") || value.startsWith("/")) {
+    return new URL(value, "https://mrjkorea.github.io/oo-game-try/index.html").href;
+  }
+  return value;
+}
+
+export const MAP_MEDIA = [
+  "https://mrjkorea.github.io/operation-override-media/game-try/sprites/balloon-map.webp",
+  "https://mrjkorea.github.io/operation-override-media/game-try/map/world-map-loop.mp4",
+];
+
+export const REVIEW_FILMS = [
+  "https://mrjkorea.github.io/operation-override-media/game-try/lessons/review/zap-transfer.mp4",
+  "https://mrjkorea.github.io/operation-override-media/game-try/lessons/review/explode-pop.mp4",
+  "https://mrjkorea.github.io/operation-override-media/game-try/lessons/review/rebuild.mp4",
+];
+
+export const MASTER_LINE = "SUDO OVERRIDE SHUT DOWN ALL ROGUE AI NETWORKS NOW";
 
 export function doorKeyHits(text) {
   const hits = [];

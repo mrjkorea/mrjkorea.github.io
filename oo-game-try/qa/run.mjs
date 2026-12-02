@@ -5,17 +5,20 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { collectLessonAssets, lessonResolver, probeAssets } from "./lib/assets.mjs";
 import { loadClips, runBrowserChecks } from "./lib/browser.mjs";
+import { listedMedia, probeUrls } from "./lib/media.mjs";
 import {
   ACCEPTED_HISTORY,
   HOME_ROW_KEYS,
   LANGS,
   LESSON_ORDER,
+  MAP_MEDIA,
+  REVIEW_FILMS,
   TIMER_KEYS,
   doorKeyHits,
   isTravelCaption,
   lessonAllowsPeriod,
   lessonAllowsShift,
-  missingExpectedNulls,
+  nullFilmSlots,
   r01FollowsL04,
   sourceStripsIsolates,
   stageTypedKeys,
@@ -255,7 +258,6 @@ function clipAudit(root) {
   if (!fs.existsSync(file)) return { status: "NOT FOUND", detail: "oo-game-try/content/clips.json" };
   const clips = readJson(file);
   const unexpected = unexpectedNullSlots(clips);
-  const missing = missingExpectedNulls(clips);
   const films = clips.films || {};
   const stills = clips.stills || {};
   const noStill = Object.keys(films).filter((key) => {
@@ -267,13 +269,12 @@ function clipAudit(root) {
   const acceptedOk = accepted.join(",") === [...ACCEPTED_HISTORY].sort().join(",");
   const problems = [];
   if (unexpected.length) problems.push(`unexpected null films: ${unexpected.join(", ")}`);
-  if (missing.length) problems.push(`expected null films that have a file: ${missing.join(", ")}`);
   if (noStill.length) problems.push(`film slots with no still: ${noStill.slice(0, 12).join(", ")}`);
   if (!acceptedOk) problems.push(`accepted films are ${accepted.join(", ") || "none"}`);
   if (!fs.existsSync(stillsFile)) problems.push("stills.json NOT FOUND");
   const detail = problems.length
     ? problems.join("; ")
-    : `202-slot map. Null greeting/friend-loop only for places 13, 14, 15, 16, 17, 19, 20. Accepted history: ${accepted.join(", ")}.`;
+    : `${Object.keys(films).length}-slot map. ${nullFilmSlots(clips).length} null film slots. Accepted history: ${accepted.join(", ") || "none"}.`;
   return { status: problems.length ? "FAIL" : "PASS", detail, clips };
 }
 
@@ -308,6 +309,7 @@ function renderReport(model) {
   lines.push(`- Scratch base: \`origin/main\` @ \`${model.base}\``);
   lines.push(`- Scratch HEAD: \`${model.head}\``);
   lines.push(`- Live \`operation-override/\` index md5: \`${model.liveMd5}\` (required \`65a33891fcfc60b8e81198f0a208a23e\`)`);
+  lines.push(`- Deployed game: ${model.deployed}`);
   lines.push(`- Harness self-test: ${model.selfTest.ok ? "PASS" : "FAIL"}`);
   lines.push("");
   lines.push("## Scratch merges");
@@ -381,7 +383,7 @@ async function main() {
   }
 
   const scratchDest = "/tmp/oo-qa-scratch";
-  const scratch = await prepareScratch(repo, scratchDest);
+  const scratch = await prepareScratch(repo, scratchDest, { mergeOpen: process.argv.includes("--merge-open") });
   const checks = [];
   const missing = [];
   const impossible = [];
@@ -396,26 +398,14 @@ async function main() {
     liveMd5,
   ));
 
-  const contractMissing = contractAudit(scratch.dir).filter((rel) => rel !== "oo-game-try/teacher/teacher.js");
+  const contractMissing = contractAudit(scratch.dir);
   checks.push(check(
     "contract-files",
     contractMissing.length ? "FAIL" : "PASS",
-    contractMissing.length ? `NOT FOUND: ${contractMissing.join(", ")}` : "shell, content, lessons player, map, and notes are present",
+    contractMissing.length ? `NOT FOUND: ${contractMissing.join(", ")}` : "shell, content, lessons player, teacher, map, and notes are present",
   ));
   for (const rel of contractMissing) missing.push(`${rel} NOT FOUND`);
   const pending = [];
-  if (!exists(scratch.dir, "oo-game-try/teacher/teacher.js")) {
-    pending.push("oo-game-try/teacher/teacher.js is still coming (agent 08). The page loads the shell stub: password MRJ43, storage key oo-game-try-progress-v1.");
-    checks.push(check("teacher-module", "PENDING", "oo-game-try/teacher/teacher.js NOT FOUND. The shell stub is what runs."));
-  }
-  const reviewFilms = ["zap-transfer.mp4", "explode-pop.mp4", "rebuild.mp4"].filter((name) => !exists(scratch.dir, `oo-game-try/lessons/review/${name}`));
-  if (reviewFilms.length) {
-    pending.push(`Review films still coming: ${reviewFilms.map((name) => `oo-game-try/lessons/review/${name}`).join(", ")}.`);
-    checks.push(check("review-films", "PENDING", reviewFilms.join(", ")));
-  } else {
-    checks.push(check("review-films", "PASS", "zap-transfer, explode-pop, and rebuild are present"));
-  }
-  pending.push("New greeting and friend films, and HAL 3, Harper, and balloon voice files, are still being pushed to operation-override-media/game-try/. A 404 for those is pending.");
 
   const fixes = "oo-game-try/art-fixes/fixes.json";
   if (!exists(scratch.dir, fixes)) {
@@ -589,38 +579,45 @@ async function main() {
       ? "game/shell/src/main.ts playPlace calls flyTo on the fly beat (home to L01, then each next lesson)."
       : "game/shell/src/main.ts does not call flyTo between places",
   ));
-  const mapCall = mapFly.includes("mod.flyTo(host, fromId, toId, { balloonUrl: BALLOON_URL })");
-  const storyKey = storyProgress.includes('const KEY = "oo-game-try-story-v1"') && storyProgress.includes("doneIds");
-  const stubKey = teacherStub.includes('TEACHER_PROGRESS_KEY = "oo-game-try-progress-v1"') && teacherStub.includes("finished") && teacherStub.includes("checked");
-  const mapReadsList = mapJs.includes('PROGRESS_KEY = "oo-game-try-progress-v1"')
+  const teacherJs = readRel("oo-game-try/teacher/teacher.js");
+  const sharedKey = 'oo-game-try-progress-v1';
+  const shellShares = storyProgress.includes(`PROGRESS_KEY = "${sharedKey}"`)
+    && storyProgress.includes("doneIds")
+    && storyProgress.includes("finished")
+    && storyProgress.includes("checked");
+  const shellPassesVisited = mapFly.includes("visited: [...doneIds]");
+  const shellOpensNext = placeLoop.includes("markFinished");
+  const mapReadsList = mapJs.includes(`PROGRESS_KEY = "${sharedKey}"`)
     && mapJs.includes("data?.doneIds")
     && mapJs.includes("data?.visited")
-    && mapJs.includes("data?.stamps");
-  const teacherJs = readRel("oo-game-try/teacher/teacher.js");
-  const mapReadsFinished = /\bfinished\b/.test(mapJs) || /\bchecked\b/.test(mapJs);
-  const teacherWritesChecked = teacherJs.includes('STORAGE_KEY = "oo-game-try-progress-v1"') && teacherJs.includes("checked:");
-  const shellSkipsRealTeacher = placeLoop.includes('source === "shell-stub"') && placeLoop.includes("markChecked");
-  const disagree = mapCall && storyKey && mapReadsList && !mapReadsFinished && (stubKey || teacherWritesChecked);
-  const detail = !mapJs
-    ? "oo-game-try/map/map.js NOT FOUND"
-    : disagree
-      ? [
-        "Story progress is oo-game-try-story-v1 with doneIds (game/shell/src/progress.ts).",
-        teacherWritesChecked
-          ? "teacher/teacher.js save() writes {finished, checked, partReached, cursor} to oo-game-try-progress-v1, and canOpen is false until the previous id is checked."
-          : "The teacher stub writes {finished, checked} to oo-game-try-progress-v1 (game/shell/src/teacher.ts).",
-        "map/map.js readStoredVisited reads that key as an array or doneIds, visited, or stamps.",
-        "game/shell/src/map-fly.ts calls flyTo(host, fromId, toId, { balloonUrl }) and does not pass doneIds.",
-        shellSkipsRealTeacher ? "game/shell/src/main.ts calls markChecked only when OOTeacher.source is shell-stub, so a finished lesson does not open the next one while teacher.js is loaded." : "",
-      ].filter(Boolean).join(" ")
-      : "shell, map, and teacher read and write one progress shape";
+    && mapJs.includes("data?.stamps")
+    && mapJs.includes("oo-stamp");
+  const teacherShares = teacherJs.includes(`STORAGE_KEY = "${sharedKey}"`)
+    && teacherJs.includes("doneIds")
+    && teacherJs.includes("finished")
+    && teacherJs.includes("checked")
+    && teacherStub.includes(`TEACHER_PROGRESS_KEY = "${sharedKey}"`);
+  const lockOffOpens = teacherJs.includes("if (progress.lock) return !!progress.checked[id]")
+    && teacherJs.includes("progress.finished[id] || progress.checked[id]");
+  const agree = shellShares && shellPassesVisited && shellOpensNext && mapReadsList && teacherShares && lockOffOpens;
+  const missingParts = [
+    shellShares ? "" : "shell progress record",
+    shellPassesVisited ? "" : "flyTo visited list",
+    shellOpensNext ? "" : "markFinished",
+    mapReadsList ? "" : "map read of doneIds and stamps",
+    teacherShares ? "" : "teacher record",
+    lockOffOpens ? "" : "lock-off opens the next place",
+  ].filter(Boolean);
   checks.push(check(
     "progress-format",
-    !mapJs || !placeLoop ? "NOT FOUND" : disagree ? "FAIL" : "PASS",
-    detail,
+    !mapJs || !placeLoop || !teacherJs ? "NOT FOUND" : agree ? "PASS" : "FAIL",
+    agree
+      ? "shell, map, and teacher share oo-game-try-progress-v1 (doneIds, finished, checked). flyTo gets visited: doneIds. With the lock off, finishing a place opens the next one."
+      : `progress does not match: ${missingParts.join(", ") || "NOT FOUND"}`,
   ));
 
   const server = await startServer(scratch.dir);
+  let modelDeployed = "NOT RUN";
   let assetSummary = "NOT RUN";
   let assetSamples = [];
   let assetFull = [];
@@ -652,14 +649,61 @@ async function main() {
       missing.push(`${item.example} ${item.stored} → ${item.request} HTTP ${item.status} and NOT FOUND on disk`);
     }
 
+    const mediaItems = listedMedia(scratch.dir);
+    const reviewItems = REVIEW_FILMS.map((url) => ({ kind: "review", id: url.split("/").pop(), url }));
+    const mapItems = MAP_MEDIA.map((url) => ({ kind: "map", id: url.split("/").pop(), url }));
+    const mediaPromise = probeUrls(mediaItems.concat(reviewItems, mapItems));
+    const deployedPromise = fetch("https://mrjkorea.github.io/oo-game-try/", { redirect: "follow" })
+      .then(async (response) => ({ status: response.status, html: await response.text() }))
+      .catch((error) => ({ status: 0, html: "", error: error.message }));
+
     const { chromium } = await import("playwright");
     const browser = await runBrowserChecks({
       origin: server.origin,
       clips: clips.clips || { films: {} },
       chromium,
-      budgetMs: 120000,
+      budgetMs: 540000,
     });
     checks.push(...browser.checks);
+    const media = await mediaPromise;
+    const reviewFails = media.failures.filter((item) => item.kind === "review");
+    const mapFails = media.failures.filter((item) => item.kind === "map");
+    const filmFails = media.failures.filter((item) => item.kind === "film");
+    const voiceFails = media.failures.filter((item) => item.kind === "voice");
+    checks.push(check(
+      "review-films",
+      reviewFails.length ? "FAIL" : "PASS",
+      reviewFails.length
+        ? reviewFails.map((item) => `${item.id} HTTP ${item.status || "NOT FOUND"}`).join(", ")
+        : "zap-transfer.mp4, explode-pop.mp4, and rebuild.mp4 return 200",
+    ));
+    checks.push(check(
+      "clips-and-voices-200",
+      filmFails.length || voiceFails.length ? "FAIL" : "PASS",
+      filmFails.length || voiceFails.length
+        ? `${filmFails.length} film and ${voiceFails.length} voice URLs did not return 200. Example: ${(filmFails[0] || voiceFails[0]).url} HTTP ${(filmFails[0] || voiceFails[0]).status || "NOT FOUND"}`
+        : `${mediaItems.filter((item) => item.kind === "film").length} film URLs and ${mediaItems.filter((item) => item.kind === "voice").length} voice URLs returned 200`,
+    ));
+    checks.push(check(
+      "map-media-urls",
+      mapFails.length ? "FAIL" : "PASS",
+      mapFails.length
+        ? mapFails.map((item) => `${item.url} HTTP ${item.status || "NOT FOUND"}`).join(", ")
+        : "balloon-map.webp and world-map-loop.mp4 return 200",
+    ));
+    for (const item of media.failures.slice(0, 20)) {
+      missing.push(`${item.kind} ${item.id} ${item.url} HTTP ${item.status || "NOT FOUND"}`);
+    }
+    const deployed = await deployedPromise;
+    const deployedOk = deployed.status === 200 && /oo-game-try|Operation Override/i.test(deployed.html || "");
+    checks.push(check(
+      "deployed-site",
+      deployedOk ? "PASS" : "FAIL",
+      deployedOk
+        ? "https://mrjkorea.github.io/oo-game-try/ returned 200"
+        : `https://mrjkorea.github.io/oo-game-try/ HTTP ${deployed.status || "NOT FOUND"} ${deployed.error || ""}`.trim(),
+    ));
+    modelDeployed = deployedOk ? "https://mrjkorea.github.io/oo-game-try/ HTTP 200" : `HTTP ${deployed.status || "NOT FOUND"}`;
   } finally {
     await server.close();
   }
@@ -671,6 +715,12 @@ async function main() {
     ["clips-check", ["oo-game-try/content/media/build-clips.mjs", "--check"]],
     ["voice-map", ["oo-game-try/content/script/voice-map.test.mjs"]],
     ["phonics", ["oo-game-try/lessons/sounds/check.mjs"]],
+    ["lesson-embed", ["oo-game-try/lessons/test/embed.test.mjs"]],
+    ["lesson-logic", ["oo-game-try/lessons/test/logic.test.mjs"]],
+    ["lesson-teacher", ["oo-game-try/lessons/test/teacher.test.mjs"]],
+    ["map-fly", ["--test", "oo-game-try/map/test/fly.test.mjs"]],
+    ["teacher", ["oo-game-try/teacher/test/teacher.test.mjs"]],
+    ["worksheet", ["oo-game-try/worksheet/test/worksheet.test.mjs"]],
   ];
   for (const [name, args] of scripts) {
     const script = args[args.length - 1].endsWith(".mjs") ? args[args.length - 1] : args[0];
@@ -713,6 +763,7 @@ async function main() {
     head: scratch.head,
     merges: scratch.merges,
     liveMd5,
+    deployed: modelDeployed,
     selfTest,
     checks,
     assetSummary,

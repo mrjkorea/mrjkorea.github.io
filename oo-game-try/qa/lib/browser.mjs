@@ -220,7 +220,8 @@ export async function runBrowserChecks(opts) {
       let mirror = false;
       try {
         const parsed = new URL(url);
-        mirror = (parsed.hostname === "127.0.0.1" || parsed.hostname === "localhost") && parsed.pathname.includes("/operation-override-media/");
+        mirror = (parsed.hostname === "127.0.0.1" || parsed.hostname === "localhost")
+          && parsed.pathname.startsWith("/operation-override-media/");
       } catch { mirror = false; }
       if (urlMatchesNullSlot(url, clips || { films: {} })) allowed.push(url);
       else if (pendingReason(url)) pending.push(`${pendingReason(url)}: ${url}`);
@@ -231,7 +232,7 @@ export async function runBrowserChecks(opts) {
       "no-unexpected-404",
       unexpected.length === 0 ? "PASS" : "FAIL",
       unexpected.length === 0
-        ? `404s are only null film slots (${allowed.length}), pending files (${pending.length}), or local mirrors of operation-override-media (${mirrors.length}). balloon-map.webp and world-map-loop.mp4 return 200 on https://mrjkorea.github.io.`
+        ? `404s are only null film slots (${allowed.length}) or local mirrors of operation-override-media (${mirrors.length}). Live film and voice URLs are checked on their own.`
         : unexpected.slice(0, 12).join("\n"),
     ));
     if (pending.length) {
