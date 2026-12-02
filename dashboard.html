@@ -12,69 +12,60 @@
 html, body { height: 100%; margin: 0; overflow: hidden; }
 body {
   font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", "Segoe UI", Roboto, sans-serif;
-  background: #FBF7FB;
-  color: #1B1220;
-  display: grid;
-  grid-template-rows: auto 1fr auto;
-  gap: clamp(8px, 1.2vh, 16px);
-  padding: clamp(10px, 1.6vh, 20px) clamp(12px, 1.6vw, 26px);
+  background: #FBF7FB; color: #1B1220;
+  display: grid; grid-template-rows: auto 1fr auto; gap: clamp(8px, 1.2vh, 16px);
+  padding: clamp(10px, 1.5vh, 20px) clamp(12px, 1.5vw, 26px);
   -webkit-font-smoothing: antialiased;
 }
 
 /* ---------- top bar ---------- */
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 0; }
-.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -.02em; font-size: clamp(18px, 2.1vw, 26px); }
-.brand img { width: clamp(28px, 3vw, 40px); height: auto; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 800; letter-spacing: -.02em; font-size: clamp(17px, 2vw, 25px); }
+.brand img { width: clamp(26px, 2.8vw, 38px); height: auto; }
 .brand small { font-weight: 600; color: #8A7A92; font-size: clamp(11px, 1vw, 13px); letter-spacing: 0; }
 
 .menu-wrap { position: relative; }
 .menu-btn {
-  display: inline-flex; align-items: center; gap: 8px;
-  border: 1px solid #E4D5E6; background: #fff; color: #4A3B52;
+  display: inline-flex; align-items: center; gap: 8px; border: 1px solid #E4D5E6; background: #fff; color: #4A3B52;
   border-radius: 999px; padding: clamp(8px, 1.1vh, 12px) clamp(14px, 1.4vw, 20px);
   font: inherit; font-size: clamp(13px, 1.1vw, 16px); font-weight: 700; cursor: pointer;
 }
 .menu-btn:hover { border-color: #DB2777; color: #DB2777; }
 .menu {
-  position: absolute; right: 0; top: calc(100% + 8px); z-index: 30;
-  min-width: 240px; background: #fff; border: 1px solid #E4D5E6; border-radius: 16px;
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 30; min-width: 250px;
+  background: #fff; border: 1px solid #E4D5E6; border-radius: 16px;
   box-shadow: 0 18px 40px rgba(50, 20, 60, .14); padding: 8px; display: none;
 }
 .menu.open { display: block; }
-.menu a {
-  display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 10px;
-  text-decoration: none; color: #2A1B33; font-size: 16px; font-weight: 600;
-}
+.menu a { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-radius: 10px; text-decoration: none; color: #2A1B33; font-size: 16px; font-weight: 600; }
 .menu a:hover { background: #FCE7F3; color: #BE185D; }
 .menu .sep { height: 1px; background: #F0E3F2; margin: 6px 4px; }
 
-/* ---------- stage ---------- */
+/* ---------- stage: ten buttons, five by two ---------- */
 main { min-height: 0; display: grid; }
-.tiles { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); grid-template-rows: 1fr 1fr; gap: clamp(10px, 1.2vw, 20px); min-height: 0; }
-.tile.ph, .tile.cv, .tile.sd { grid-column: span 2; }
-.tile.rd, .tile.sc { grid-column: span 3; }
+.tiles { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-template-rows: 1fr 1fr; gap: clamp(8px, 1vw, 16px); min-height: 0; }
 
 .tile {
   position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  gap: clamp(6px, 1vh, 12px); text-align: center;
-  padding: clamp(14px, 2.2vh, 28px) clamp(16px, 1.6vw, 30px);
-  border: none; border-radius: clamp(16px, 1.5vw, 24px); cursor: pointer; font: inherit; text-align: left;
+  gap: clamp(4px, .7vh, 9px); text-align: center; min-height: 0; overflow: hidden;
+  padding: clamp(10px, 1.6vh, 20px) clamp(10px, 1vw, 18px);
+  border: none; border-radius: clamp(14px, 1.3vw, 20px); cursor: pointer; font: inherit;
   background: color-mix(in srgb, var(--c, #DB2777) 4%, #fff);
   box-shadow: 0 1px 0 rgba(40, 10, 50, .05), 0 10px 24px rgba(60, 20, 70, .07);
   transition: transform .16s ease, box-shadow .16s ease, background .16s ease;
-  overflow: hidden; min-height: 0;
+  text-decoration: none;
 }
-.tile::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 7px; background: var(--c, #DB2777); }
-.tile:hover, .tile:focus-visible { transform: translateY(-3px); background: color-mix(in srgb, var(--c, #DB2777) 7%, #fff); box-shadow: 0 8px 18px rgba(60, 20, 70, .10), 0 22px 40px rgba(60, 20, 70, .12); outline: none; }
-.tile img { width: clamp(56px, 9.4vh, 108px); height: auto; flex: none; filter: drop-shadow(0 8px 12px rgba(60,20,70,.14)); }
-.tile b { display: block; font-size: clamp(20px, 2.2vw, 36px); letter-spacing: -.025em; line-height: 1.1; color: #1B1220; }
-.tile i { display: block; font-style: normal; font-weight: 700; font-size: clamp(11px, .95vw, 15px); color: var(--c, #DB2777); margin-top: 4px; letter-spacing: .01em; }
-.tile span { display: block; font-size: clamp(12px, 1.02vw, 16px); color: #7C6A85; line-height: 1.35; margin-top: 5px; max-width: 40ch; }
+.tile::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 6px; background: var(--c, #DB2777); }
+.tile:hover, .tile:focus-visible { transform: translateY(-3px); background: color-mix(in srgb, var(--c, #DB2777) 8%, #fff); box-shadow: 0 8px 18px rgba(60, 20, 70, .10), 0 20px 36px rgba(60, 20, 70, .12); outline: none; }
+.tile img { width: clamp(40px, 6.6vh, 76px); height: auto; flex: none; filter: drop-shadow(0 7px 11px rgba(60,20,70,.14)); }
+.tile b { display: block; font-size: clamp(15px, 1.55vw, 25px); letter-spacing: -.025em; line-height: 1.12; color: #1B1220; }
+.tile i { display: block; font-style: normal; font-weight: 700; font-size: clamp(10.5px, .85vw, 13.5px); color: var(--c, #DB2777); margin-top: 3px; }
+.tile span { display: block; font-size: clamp(11px, .92vw, 14px); color: #7C6A85; line-height: 1.3; margin-top: 4px; }
 .tile > span { display: flex; flex-direction: column; align-items: center; }
-.tile-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-top: clamp(6px, 1vh, 12px); }
-.tile-chips u { text-decoration: none; font-size: clamp(10.5px, .82vw, 13px); font-weight: 700; color: var(--c, #DB2777);
+.tile-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; margin-top: clamp(5px, .8vh, 10px); }
+.tile-chips u { text-decoration: none; font-size: clamp(10px, .76vw, 12px); font-weight: 700; color: var(--c, #DB2777);
   background: color-mix(in srgb, var(--c, #DB2777) 8%, #fff); border: 1px solid color-mix(in srgb, var(--c, #DB2777) 22%, #fff);
-  padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+  padding: 3px 9px; border-radius: 999px; white-space: nowrap; }
 
 /* ---------- panel ---------- */
 #panel { display: none; grid-template-rows: auto 1fr; gap: clamp(8px, 1.2vh, 14px); min-height: 0; }
@@ -90,44 +81,38 @@ main { min-height: 0; display: grid; }
 .panel-title small { display: block; font-size: clamp(11px, .95vw, 14px); font-weight: 600; color: #8A7A92; letter-spacing: 0; }
 .panel-body { min-height: 0; height: 100%; display: flex; flex-direction: column; justify-content: flex-start; padding-top: clamp(6px, 1.8vh, 26px); gap: clamp(8px, 1.1vh, 14px); }
 
-.items { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); grid-auto-rows: clamp(140px, 25vh, 230px); gap: clamp(10px, 1.1vw, 18px); flex: none; width: 100%; max-width: 1180px; margin: 0 auto; }
+.items { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); grid-auto-rows: clamp(136px, 24vh, 220px);
+  gap: clamp(10px, 1.1vw, 18px); flex: none; width: 100%; max-width: 1180px; margin: 0 auto; }
 .item {
-  display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-  gap: clamp(6px, .9vh, 12px); padding: clamp(10px, 1.4vh, 18px) clamp(12px, 1.1vw, 18px);
+  position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
+  gap: clamp(5px, .8vh, 10px); padding: clamp(10px, 1.4vh, 18px) clamp(12px, 1.1vw, 18px);
   background: color-mix(in srgb, var(--c, #DB2777) 4%, #fff); border: 1px solid color-mix(in srgb, var(--c, #DB2777) 16%, #fff);
-  border-radius: 16px; text-decoration: none; color: #2A1B33;
-  font-weight: 800; font-size: clamp(15px, 1.25vw, 19px); transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease;
-  min-height: 0;
+  border-radius: 16px; text-decoration: none; color: #2A1B33; font-weight: 800; font-size: clamp(15px, 1.25vw, 19px);
+  transition: border-color .15s ease, transform .15s ease, box-shadow .15s ease; min-height: 0;
 }
 .item:hover { border-color: var(--c, #DB2777); transform: translateY(-2px); box-shadow: 0 10px 22px rgba(60,20,70,.10); }
-.item img { width: clamp(34px, 4.6vh, 56px); height: auto; flex: none; filter: drop-shadow(0 6px 10px rgba(60,20,70,.12)); }
-.item em { display: block; font-style: normal; font-weight: 600; font-size: clamp(11.5px, .92vw, 14px); color: #8A7A92; margin-top: 3px; }
-
-.letters { display: grid; grid-template-columns: repeat(13, minmax(0, 1fr)); gap: 6px; width: 100%; max-width: 1180px; margin: 0 auto; }
-.letters a {
-  display: flex; align-items: center; justify-content: center; padding: clamp(6px, 1vh, 10px) 0;
-  background: #fff; border: 1px solid #EEE1F0; border-radius: 10px; text-decoration: none;
-  color: #4A3B52; font-weight: 800; font-size: clamp(12px, 1vw, 15px);
-}
-.letters a:hover { border-color: var(--c, #DB2777); color: var(--c, #DB2777); }
+.item img { width: clamp(32px, 4.4vh, 54px); height: auto; flex: none; filter: drop-shadow(0 6px 10px rgba(60,20,70,.12)); }
+.item em { display: block; font-style: normal; font-weight: 700; font-size: clamp(11px, .9vw, 13.5px); color: var(--c, #DB2777); margin-top: 2px; }
+.item .note { display: block; font-style: normal; font-weight: 600; font-size: clamp(11px, .85vw, 13px); color: #8A7A92; margin-top: 2px; }
+.item.is-soon { border-style: dashed; border-color: #D8C9DC; background: #fff; cursor: default; color: #9C8AA4; }
+.item.is-soon:hover { transform: none; box-shadow: none; border-color: #D8C9DC; }
+.item.is-soon em { color: #9C8AA4; }
 .group-label { font-size: clamp(11px, .9vw, 13px); font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: #9C8AA4; margin: 0 auto 2px; width: 100%; max-width: 1180px; }
 
-/* ---------- bottom tools ---------- */
-.tools { display: flex; align-items: center; gap: clamp(6px, .8vw, 12px); min-height: 0; }
-.tools .spacer { flex: 1; }
+/* ---------- bottom tools: three, big ---------- */
+.tools { display: flex; align-items: center; justify-content: center; gap: clamp(10px, 1.4vw, 24px); min-height: 0; }
 .tool {
-  display: inline-flex; align-items: center; gap: 8px; padding: clamp(7px, 1vh, 11px) clamp(12px, 1.1vw, 18px);
+  display: inline-flex; align-items: center; gap: clamp(8px, .8vw, 12px);
+  padding: clamp(10px, 1.5vh, 16px) clamp(20px, 2.2vw, 36px);
   border-radius: 999px; background: #fff; border: 1px solid #E4D5E6; color: #2A1B33;
-  text-decoration: none; font-weight: 700; font-size: clamp(12px, 1vw, 15px);
+  text-decoration: none; font-weight: 800; font-size: clamp(14px, 1.25vw, 19px);
+  box-shadow: 0 2px 0 rgba(40,10,50,.04), 0 8px 18px rgba(60,20,70,.07);
 }
 .tool:hover { border-color: #DB2777; color: #DB2777; }
-.tool img { width: clamp(18px, 2vh, 24px); height: auto; }
-.tool-hint { font-size: clamp(11px, .9vw, 13px); color: #9C8AA4; }
+.tool img { width: clamp(22px, 2.4vh, 30px); height: auto; }
 
-@media (max-width: 900px) {
-  .tiles { grid-template-columns: 1fr; grid-template-rows: repeat(5, 1fr); }
-  .tile.ph, .tile.cv, .tile.sd, .tile.rd, .tile.sc { grid-column: span 1; }
-  .letters { grid-template-columns: repeat(9, minmax(0, 1fr)); }
+@media (max-width: 1100px) {
+  .tiles { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(4, 1fr); }
 }
 </style>
 </head>
@@ -139,40 +124,59 @@ main { min-height: 0; display: grid; }
   <div class="menu-wrap">
     <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-haspopup="true">👩‍🏫 Teacher tools ▾</button>
     <div class="menu" id="menu" role="menu">
-      <a role="menuitem" href="index.html#placement"><img src="img/tests.webp" alt="" width="22"> Placement test</a>
+      <a role="menuitem" href="index.html#placement" target="_blank" rel="noopener"><img src="img/tests.webp" alt="" width="22"> Placement test</a>
       <a role="menuitem" href="https://mrjkorea.github.io/mrj-signin/teacher-dashboard.html" target="_blank" rel="noopener"><img src="img/teacher.webp" alt="" width="22"> Teacher dashboard</a>
-      <div class="sep"></div>
-      <a role="menuitem" href="index.html#scores"><img src="img/scores.webp" alt="" width="22"> Student scores</a>
     </div>
   </div>
 </header>
 
 <main>
-  <!-- ONE SCREEN: five groups -->
+  <!-- ONE SCREEN: ten buttons, nothing to scroll -->
   <section class="tiles" id="home">
-    <button class="tile ph" style="--c:#DB2777" data-panel="phonics">
+    <button class="tile" style="--c:#DB2777" data-panel="phonics">
       <img src="img/decodable.webp" alt="">
-      <span><b>Phonics</b><i>Letters A–Z · Decodable books</i><span>Operation Override · Sound check</span><span class="tile-chips"><u>A–Z letters</u><u>Decodable</u><u>Override</u><u>Sound check</u></span></span>
+      <span><b>Phonics</b><i>3 levels</i><span>Sound Fighter · Override · Decodable</span></span>
     </button>
-    <button class="tile cv" style="--c:#2563EB" data-panel="conversation">
+    <button class="tile" style="--c:#2563EB" data-panel="conversation">
       <img src="img/conversation.webp" alt="">
-      <span><b>Conversation</b><i>Daily conversation · 9 levels</i><span>TOEIC Speaking</span><span class="tile-chips"><u>9 levels</u><u>TOEIC Speaking</u></span></span>
+      <span><b>Conversation</b><i>Daily conversation · TOEIC Speaking</i><span>and culture class</span></span>
     </button>
-    <button class="tile sd" style="--c:#15803D" data-panel="sdp">
+    <button class="tile" style="--c:#15803D" data-panel="sdp">
       <img src="img/typing.webp" alt="">
-      <span><b>Self-Development</b><i>Typing first</i><span>then Skill Builder</span><span class="tile-chips"><u>Typing</u><u>Skill Builder</u></span></span>
+      <span><b>Self-Development</b><i>Typing first</i><span>then Skill Builder</span></span>
     </button>
-    <button class="tile rd" style="--c:#B45309" data-panel="reading">
+    <button class="tile" style="--c:#B45309" data-panel="reading">
       <img src="img/reading.webp" alt="">
-      <span><b>Reading</b><i>Levelled readers · Kids A–Z</i><span>Words · 중학 영문법</span><span class="tile-chips"><u>Readers</u><u>Kids A–Z</u><u>Words</u><u>영문법</u></span></span>
+      <span><b>Reading</b><i>Levelled readers</i><span>and Kids A–Z</span></span>
     </button>
-    <button class="tile sc" style="--c:#7C3AED" data-panel="school">
+    <button class="tile" style="--c:#7C3AED" data-panel="grammar">
       <img src="img/grammar.webp" alt="">
-      <span><b>School &amp; Tests</b><i>Grammar books · School tests</i><span>TOEIC Bridge · Essay · Culture</span><span class="tile-chips"><u>Grammar</u><u>School tests</u><u>Bridge</u><u>Essay</u><u>Culture</u></span></span>
+      <span><b>Grammar</b><i>Grammar books</i><span>and 중학 영문법</span></span>
     </button>
+
+    <a class="tile" style="--c:#0F766E" href="https://mrjkorea.github.io/bekbal-unit-practice/" target="_blank" rel="noopener">
+      <img src="img/tests.webp" alt="">
+      <span><b>School Tests</b><i>100발 100중</i><span>Unit practice</span></span>
+    </a>
+    <a class="tile" style="--c:#BE185D" href="https://mrjkorea.github.io/essay/" target="_blank" rel="noopener">
+      <img src="img/essay.webp" alt="">
+      <span><b>Essay</b><i>Draft · correct · rewrite</i><span>Open in a new tab</span></span>
+    </a>
+    <button class="tile" style="--c:#0369A1" data-panel="toeic">
+      <img src="img/bridge.webp" alt="">
+      <span><b>TOEIC</b><i>TOEIC Bridge</i><span>Practice</span></span>
+    </button>
+    <a class="tile" style="--c:#A16207" href="https://mrjkorea.github.io/word-master/" target="_blank" rel="noopener">
+      <img src="img/words.webp" alt="">
+      <span><b>Words</b><i>Word Master</i><span>Open in a new tab</span></span>
+    </a>
+    <a class="tile" style="--c:#4F46E5" href="index.html#news" target="_blank" rel="noopener">
+      <img src="img/news.webp" alt="">
+      <span><b>News</b><i>This week’s story</i><span>Open in a new tab</span></span>
+    </a>
   </section>
 
-  <!-- Panel: opens in the same screen, still no scrolling -->
+  <!-- Panel: opens inside the same screen, still no scrolling -->
   <section id="panel" aria-live="polite">
     <div class="panel-head">
       <button class="back" id="backBtn">⬅ Back</button>
@@ -185,60 +189,43 @@ main { min-height: 0; display: grid; }
 <footer class="tools">
   <a class="tool" href="https://chatgpt.com/" target="_blank" rel="noopener"><img src="img/ai.webp" alt="">AI</a>
   <a class="tool" href="https://mrjkorea.github.io/pronounce/practice/" target="_blank" rel="noopener"><img src="img/speaking.webp" alt="">Pronunciation practice</a>
-  <a class="tool" href="index.html#news"><img src="img/news.webp" alt="">News</a>
-  <a class="tool" href="index.html#scores"><img src="img/scores.webp" alt="">My scores</a>
-  <span class="spacer"></span>
-  <span class="tool-hint">Pick one thing. Everything stays on this screen.</span>
+  <a class="tool" href="index.html#scores" target="_blank" rel="noopener"><img src="img/scores.webp" alt="">My scores</a>
 </footer>
 
 <script>
 (function () {
-  var L = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
   var panels = {
-    phonics: {
-      c: '#DB2777', title: 'Phonics', sub: 'Letters, sounds, decodable books',
-      groups: [
-        { label: 'Books and practice', items: [
-          { name: 'Decodable books', note: 'Level A–Z readers', href: 'https://mrjkorea.github.io/mrj-decodable-try/', img: 'decodable' },
-          { name: 'Operation Override', note: 'Sound game, lesson by lesson', href: 'operation-override/index.html', img: 'games' },
-          { name: 'Sound check', note: 'One sound at a time', href: 'phonics-test/index.html', img: 'song' }
-        ]},
-        { label: 'Letters A–Z', letters: L.split('') }
-      ]
-    },
-    conversation: {
-      c: '#2563EB', title: 'Conversation', sub: 'Daily conversation, then TOEIC Speaking',
-      groups: [{ label: 'Start here', items: [
-        { name: 'Daily conversation', note: 'Basic A → Int 2 · 9 levels', href: 'index.html#levels', img: 'conversation' },
-        { name: 'TOEIC Speaking', note: 'After the nine levels', href: 'https://mrjkorea.github.io/speakpass/', img: 'speaking' }
-      ]}]
-    },
-    sdp: {
-      c: '#15803D', title: 'Self-Development Program', sub: 'Typing first, then Skill Builder',
-      groups: [{ label: 'In this order', items: [
-        { name: 'Typing', note: 'Start here if typing is slow', href: 'https://www.typing.com/', img: 'typing' },
-        { name: 'Skill Builder', note: 'Vocabulary and grammar', href: 'https://mrjkorea.github.io/skill-builder-g1/', img: 'rocket' }
-      ]}]
-    },
-    reading: {
-      c: '#B45309', title: 'Reading', sub: 'Levelled readers and word work',
-      groups: [{ label: 'Open a book', items: [
-        { name: 'Levelled readers', note: 'Our library, level A–Z', href: 'readers/index.html', img: 'reading' },
-        { name: 'Kids A–Z', note: 'Class chart login', href: 'https://www.kidsa-z.com/ng/login/class-chart', img: 'reading' },
-        { name: 'Words', note: 'Word Master', href: 'https://mrjkorea.github.io/word-master/', img: 'words' },
-        { name: '중학 영문법', note: 'Middle school grammar notes', href: 'https://mrjkorea.github.io/middle-school/', img: 'grammar' }
-      ]}]
-    },
-    school: {
-      c: '#7C3AED', title: 'School & Tests', sub: 'Books, school tests, exam prep',
-      groups: [{ label: 'Open a book', items: [
-        { name: 'Grammar books', note: 'ZAP, ten levels', href: 'https://mrjkorea.github.io/MRJ-Zap-Grammar-Books/', img: 'grammar' },
-        { name: 'Middle school tests', note: '100발 100중 units', href: 'https://mrjkorea.github.io/bekbal-unit-practice/', img: 'tests' },
-        { name: 'Step Up TOEIC Bridge', note: 'Bridge practice', href: 'https://mrjkorea.github.io/step-up-toeic-bridge/', img: 'bridge' },
-        { name: 'Essay', note: 'Draft, correct, rewrite', href: 'https://mrjkorea.github.io/essay/', img: 'essay' },
-        { name: 'Culture class', note: 'This month’s theme', href: 'https://mrjkorea.github.io/culture-class/', img: 'culture' }
-      ]}]
-    }
+    phonics: { c: '#DB2777', title: 'Phonics', sub: 'Three levels, in this order',
+      items: [
+        { name: 'Sound Fighter', level: 'Level 1', note: 'Coming soon', soon: true, img: 'games' },
+        { name: 'Operation Override', level: 'Level 2', note: 'Sound game', href: 'operation-override/index.html', img: 'games' },
+        { name: 'Decodable Books', level: 'Level 3', note: 'Read by sound', href: 'https://mrjkorea.github.io/mrj-decodable-try/', img: 'decodable' }
+      ]},
+    conversation: { c: '#2563EB', title: 'Conversation', sub: 'Daily conversation, exam speaking, culture',
+      items: [
+        { name: 'Daily conversation', level: 'Basic A → Int 2 · 9 levels', href: 'index.html#levels', img: 'conversation' },
+        { name: 'TOEIC Speaking', level: 'After the nine levels', href: 'https://mrjkorea.github.io/speakpass/', img: 'speaking' },
+        { name: 'Culture class', level: 'This month’s theme', href: 'https://mrjkorea.github.io/culture-class/', img: 'culture' }
+      ]},
+    sdp: { c: '#15803D', title: 'Self-Development Program', sub: 'Typing first, then Skill Builder',
+      items: [
+        { name: 'Typing', level: 'Start here if typing is slow', href: 'https://www.typing.com/', img: 'typing' },
+        { name: 'Skill Builder', level: 'Vocabulary and grammar', href: 'https://mrjkorea.github.io/skill-builder-g1/', img: 'rocket' }
+      ]},
+    reading: { c: '#B45309', title: 'Reading', sub: 'Two reading libraries',
+      items: [
+        { name: 'Levelled readers', level: 'Our library, level A–Z', href: 'readers/index.html', img: 'reading' },
+        { name: 'Kids A–Z', level: 'Class chart login', href: 'https://www.kidsa-z.com/ng/login/class-chart', img: 'reading' }
+      ]},
+    grammar: { c: '#7C3AED', title: 'Grammar', sub: 'Books and middle school grammar',
+      items: [
+        { name: 'Grammar books', level: 'ZAP, ten levels', href: 'https://mrjkorea.github.io/MRJ-Zap-Grammar-Books/', img: 'grammar' },
+        { name: '중학 영문법', level: 'Middle school grammar notes', href: 'https://mrjkorea.github.io/middle-school/', img: 'grammar' }
+      ]},
+    toeic: { c: '#0369A1', title: 'TOEIC', sub: 'Bridge practice',
+      items: [
+        { name: 'TOEIC Bridge', level: 'Practice tests', href: 'https://mrjkorea.github.io/step-up-toeic-bridge/', img: 'bridge' }
+      ]}
   };
 
   var home = document.getElementById('home');
@@ -248,13 +235,15 @@ main { min-height: 0; display: grid; }
   var backBtn = document.getElementById('backBtn');
 
   function item(a, color) {
-    var link = document.createElement('a');
-    link.className = 'item';
-    link.href = a.href;
-    link.style.setProperty('--c', color);
-    if (/^https?:/i.test(a.href)) { link.target = '_blank'; link.rel = 'noopener'; }
-    link.innerHTML = '<img src="img/' + a.img + '.webp" alt=""><span>' + a.name + '<em>' + a.note + '</em></span>';
-    return link;
+    var el = document.createElement(a.soon ? 'div' : 'a');
+    el.className = 'item' + (a.soon ? ' is-soon' : '');
+    el.style.setProperty('--c', color);
+    if (!a.soon) {
+      el.href = a.href; el.target = '_blank'; el.rel = 'noopener';   // always a new tab, never lose the page
+    }
+    el.innerHTML = '<img src="img/' + a.img + '.webp" alt=""><span>' + a.name +
+      '<em>' + a.level + '</em>' + (a.note ? '<u class="note">' + a.note + '</u>' : '') + '</span>';
+    return el;
   }
 
   function open(id) {
@@ -263,26 +252,10 @@ main { min-height: 0; display: grid; }
     panel.style.setProperty('--c', p.c);
     titleEl.innerHTML = p.title + '<small>' + p.sub + '</small>';
     bodyEl.innerHTML = '';
-    p.groups.forEach(function (g) {
-      if (g.label) bodyEl.appendChild(Object.assign(document.createElement('p'), { className: 'group-label', textContent: g.label }));
-      if (g.items) {
-        var box = document.createElement('div');
-        box.className = 'items';
-        g.items.forEach(function (a) { box.appendChild(item(a, p.c)); });
-        bodyEl.appendChild(box);
-      }
-      if (g.letters) {
-        var row = document.createElement('div');
-        row.className = 'letters';
-        g.letters.forEach(function (ch) {
-          var a = document.createElement('a');
-          a.href = 'readers-index/' + ch + '.html';
-          a.textContent = ch;
-          row.appendChild(a);
-        });
-        bodyEl.appendChild(row);
-      }
-    });
+    var box = document.createElement('div');
+    box.className = 'items';
+    p.items.forEach(function (a) { box.appendChild(item(a, p.c)); });
+    bodyEl.appendChild(box);
     home.style.display = 'none';
     panel.classList.add('open');
     history.pushState({ panel: id }, '', '#' + id);
@@ -296,7 +269,7 @@ main { min-height: 0; display: grid; }
 
   home.addEventListener('click', function (e) {
     var t = e.target.closest('.tile');
-    if (t) open(t.dataset.panel);
+    if (t && t.dataset.panel) { e.preventDefault(); open(t.dataset.panel); }
   });
   backBtn.addEventListener('click', close);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
@@ -305,10 +278,13 @@ main { min-height: 0; display: grid; }
   var menu = document.getElementById('menu');
   menuBtn.addEventListener('click', function (e) {
     e.stopPropagation();
-    var open1 = menu.classList.toggle('open');
-    menuBtn.setAttribute('aria-expanded', open1 ? 'true' : 'false');
+    var isOpen = menu.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
   });
-  document.addEventListener('click', function () { menu.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); });
+  document.addEventListener('click', function () {
+    menu.classList.remove('open');
+    menuBtn.setAttribute('aria-expanded', 'false');
+  });
 
   if (location.hash) {
     var id = location.hash.slice(1);
