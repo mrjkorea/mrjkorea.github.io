@@ -1,17 +1,20 @@
-/* Rebuild the draft worksheets.
+/* Rebuild the Operation Override booklet.
    node build.mjs          writes index.html
-   node build.mjs --pdf    also writes oo-worksheets-DRAFT.pdf when Chrome is available */
+   node build.mjs --pdf    also writes operation-override-booklet.pdf */
 
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
-import { checkPages, loadPages, renderHtml } from "./render.mjs";
+import { checkBook, loadBook, renderHtml } from "./render.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const htmlPath = path.join(here, "index.html");
-const pdfPath = path.join(here, "oo-worksheets-DRAFT.pdf");
+const pdfPath = path.join(here, "operation-override-booklet.pdf");
+const EXPECTED_PAGES = 42;
+const MAX_BYTES = 25 * 1024 * 1024;
 
 function pdfPageCount(buf) {
   const text = buf.toString("latin1");
@@ -28,11 +31,9 @@ function chromeBin() {
 
 function writePdf() {
   const url = "file://" + htmlPath;
-  const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), "oo-worksheet-print-"));
-  /* Call the browser binary directly. The google-chrome wrapper keeps a
-     debugging port open, so headless print never exits. timeout is a backstop. */
+  const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), "oo-booklet-print-"));
   const result = spawnSync("timeout", [
-    "-k", "5", "40",
+    "-k", "5", "90",
     chromeBin(),
     "--headless",
     "--disable-gpu",
@@ -56,32 +57,41 @@ function writePdf() {
   const buf = fs.readFileSync(pdfPath);
   const pages = pdfPageCount(buf);
   const mb = buf.length / (1024 * 1024);
-  console.log("pdf bytes", buf.length, "pages", pages);
-  if (mb >= 10) {
+  const md5 = createHash("md5").update(buf).digest("hex");
+  console.log("pdf bytes", buf.length, "pages", pages, "md5", md5);
+  if (buf.length >= MAX_BYTES) {
     fs.unlinkSync(pdfPath);
-    console.error("PDF was " + mb.toFixed(2) + " MB. Not kept. Limit is 10 MB.");
+    console.error("PDF was " + mb.toFixed(2) + " MB. Not kept. Limit is 25 MB.");
     return false;
   }
-  if (pages !== 40) {
-    console.error("PDF page count is " + pages + ", expected 40.");
+  if (pages !== EXPECTED_PAGES) {
+    console.error("PDF page count is " + pages + ", expected " + EXPECTED_PAGES + ".");
     return false;
   }
   return true;
 }
 
 function main() {
-  const bundle = loadPages();
-  const errors = checkPages(bundle.pages);
+  const book = loadBook();
+  const errors = checkBook(book);
   if (errors.length) {
     console.error(errors.join("\n"));
     process.exit(1);
   }
-  fs.writeFileSync(htmlPath, renderHtml(bundle));
+  fs.writeFileSync(htmlPath, renderHtml(book));
   console.log("wrote index.html");
-  console.log("pages", bundle.pages.length);
-  console.log("engine", bundle.engine);
-  const sources = new Set(bundle.pages.map((page) => page.source.replace(/L\d\d\.json.*/, "")));
-  for (const source of sources) console.log("source", source.trim());
+  console.log("countries", book.lessons.length);
+  console.log("reviews", book.reviews.length);
+  if (book.dropped.length) {
+    console.log("dropped words", book.dropped.length);
+    for (const item of book.dropped) console.log("dropped", item.id, item.word);
+  } else {
+    console.log("dropped words 0");
+  }
+  for (const lesson of book.lessons) {
+    const shown = lesson.words.map((word) => word.text).join(", ");
+    console.log(lesson.id, lesson.country, lesson.realCount, shown);
+  }
   if (process.argv.includes("--pdf")) {
     const ok = writePdf();
     if (!ok) process.exit(1);

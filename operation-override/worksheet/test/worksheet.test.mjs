@@ -1,125 +1,182 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import vm from "node:vm";
 import { fileURLToPath } from "node:url";
 import {
-  QUESTION_STEMS,
   SOUNDS,
-  checkPages,
-  lessonCandidates,
-  loadPages,
+  SUBTITLE,
+  checkBook,
+  formsForSound,
+  isRealEntry,
+  isRealToken,
+  loadBook,
+  loadDictionary,
+  parseCsv,
+  pickWords,
   renderHtml,
-  typedFromKeys
+  scriptFile
 } from "../render.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, "..");
 const htmlPath = path.join(root, "index.html");
-const pdfPath = path.join(root, "oo-worksheets-DRAFT.pdf");
+const pdfPath = path.join(root, "operation-override-booklet.pdf");
+const draftPath = path.join(root, "oo-worksheets-DRAFT.pdf");
 
-function loadEngineFile(file) {
-  const context = { console, window: {}, globalThis: {} };
-  context.window = context;
-  context.globalThis = context;
-  vm.createContext(context);
-  vm.runInContext(fs.readFileSync(file, "utf8"), context);
-  return context.OO;
-}
-
-const bundle = loadPages();
-const { pages } = bundle;
+const book = loadBook();
 const html = fs.readFileSync(htmlPath, "utf8");
+const dict = loadDictionary();
 
-assert.equal(pages.length, 40);
-assert.deepEqual(pages.map((page) => page.id), Array.from({ length: 40 }, (_, i) => "L" + String(i + 1).padStart(2, "0")));
+assert.equal(book.lessons.length, 40);
+assert.deepEqual(book.lessons.map((lesson) => lesson.id), Array.from({ length: 40 }, (_, i) => "L" + String(i + 1).padStart(2, "0")));
 assert.deepEqual(SOUNDS, [
   "f", "short a", "t", "c", "j", "h", "short i", "s", "k", "th",
   "d", "n", "r", "short e", "ee", "a-e", "i-e", "sh", "ch", "short o",
   "o-e", "l", "p", "short u", "g", "u-e", "m", "b", "w", "wh",
   "v", "qu", "y", "z", "short oo", "long oo", "aw", "ou/ow", "ng", "x"
 ]);
+assert.equal(html, renderHtml(book));
+assert.deepEqual(checkBook(book), []);
 
-const errors = checkPages(pages);
-assert.deepEqual(errors, [], errors.join("\n"));
-
-assert.equal(html, renderHtml(bundle));
-assert.equal((html.match(/class="sheet"/g) || []).length, 40);
-assert.equal((html.match(/class="draft-flag">DRAFT/g) || []).length, 40);
-assert.equal((html.match(/Teacher signature/g) || []).length, 40);
-assert.equal((html.match(/these typed lines are not approved yet/g) || []).length, 40);
-assert.equal(html.includes("<img"), false);
-assert.equal(html.includes("<svg"), false);
-assert.equal(/\bEnter\b/.test(html), false);
-assert.equal(/\bShift\b/.test(html), false);
-assert.equal(/read\s*write/i.test(html), false);
-assert.equal(html.includes("/agent/"), false);
+assert.equal((html.match(/class="sheet cover"/g) || []).length, 1);
+assert.equal((html.match(/class="sheet contents"/g) || []).length, 1);
+assert.equal((html.match(/class="sheet country"/g) || []).length, 40);
+assert.equal(html.includes("<h1>Operation Override</h1>"), true);
+assert.equal(html.includes(SUBTITLE), true);
+assert.equal(html.includes("art/balloon-map.webp"), true);
+assert.equal(fs.existsSync(path.join(root, "art", "balloon-map.webp")), true);
+assert.equal(/teacher/i.test(html), false);
+assert.equal(html.includes("Teacher signature"), false);
 assert.equal(html.includes("@page { size: A4"), true);
 assert.equal(html.includes("page-break-after: always"), true);
+assert.equal(html.includes("/agent/"), false);
 
-const engineFile = path.resolve(root, "../../oo-lessons-try/engine.js");
-assert.equal(fs.existsSync(engineFile), true, "NOT FOUND engine");
-const OO = loadEngineFile(engineFile);
+const script = fs.readFileSync(scriptFile(), "utf8");
+const rows = parseCsv(script);
+const countries = new Set();
 
-for (const page of pages) {
-  assert.equal(page.file.startsWith("/"), true);
-  assert.equal(fs.existsSync(page.file), true, page.id);
-  const chosen = lessonCandidates(page.id).find((item) => fs.existsSync(item));
-  assert.equal(page.file, chosen, page.id + " did not use the first existing lesson file");
-  const raw = JSON.parse(fs.readFileSync(page.file, "utf8"));
-  const api = OO.createLesson(OO.compileLesson(raw));
-  for (const stageId of ["practice", "challenge"]) {
-    const stage = api.STAGES.find((item) => item.id === stageId);
-    const got = page[stageId].lines.map((line) => line.text);
-    const expected = stage.lines.map((line) => typedFromKeys(api.flatten(line).map((step) => step.key)));
-    assert.deepEqual(got, expected, page.id + " " + stageId);
-    assert.equal(page[stageId].name, stage.name);
+for (const lesson of book.lessons) {
+  assert.equal(lesson.file.startsWith("/"), true);
+  assert.equal(fs.existsSync(lesson.file), true, lesson.id);
+  const raw = JSON.parse(fs.readFileSync(lesson.file, "utf8"));
+  const parts = raw.title.split(" · ");
+  assert.equal(lesson.country, parts[1], lesson.id);
+  assert.equal(lesson.friend, parts[2], lesson.id);
+  assert.equal(lesson.sound, SOUNDS[lesson.n - 1], lesson.id);
+  assert.deepEqual(lesson.forms, formsForSound(lesson.sound), lesson.id);
+  assert.equal(countries.has(lesson.country), false, lesson.country);
+  countries.add(lesson.country);
+  assert.equal(lesson.words.length <= 5, true, lesson.id);
+  assert.equal(lesson.words.length >= 1, true, lesson.id);
+  const friendPath = path.resolve(root, lesson.friendSrc);
+  assert.equal(fs.existsSync(friendPath), true, lesson.friendSrc);
+  assert.equal(friendPath.endsWith("/friend.webp"), true, lesson.friendSrc);
+
+  const fromScript = rows
+    .filter((row) => row[1] === lesson.folder && String(row[2] || "").includes(".hist."))
+    .sort((a, b) => (a[2] < b[2] ? -1 : a[2] > b[2] ? 1 : 0))
+    .map((row) => row[5]);
+  assert.deepEqual(lesson.facts, fromScript, lesson.id + " history");
+  assert.equal(lesson.facts.length >= 1, true, lesson.id);
+
+  const start = html.indexOf('id="' + lesson.id + '"');
+  const end = html.indexOf("</article>", start);
+  const sheet = html.slice(start, end);
+  assert.equal((sheet.match(/class="fact"/g) || []).length, lesson.facts.length, lesson.id);
+  for (const fact of lesson.facts) assert.equal(sheet.includes(fact), true, lesson.id + " " + fact);
+  assert.equal(sheet.includes(lesson.country), true, lesson.id);
+  assert.equal(sheet.includes(lesson.friend), true, lesson.id);
+  assert.equal(sheet.includes(lesson.friendSrc), true, lesson.id);
+  const traceCells = sheet.match(/data-trace="/g) || [];
+  assert.equal(traceCells.length, lesson.forms.length * 6, lesson.id + " write slots");
+  const dotted = sheet.match(/data-model="dotted"/g) || [];
+  assert.equal(dotted.length, lesson.forms.length * 2, lesson.id + " trace models");
+  for (const form of lesson.forms) {
+    const cap = (sheet.match(new RegExp('data-trace="' + form.capital + '"', "g")) || []).length;
+    const low = (sheet.match(new RegExp('data-trace="' + form.lower + '"', "g")) || []).length;
+    assert.equal(cap, 3, lesson.id + " " + form.capital);
+    assert.equal(low, 3, lesson.id + " " + form.lower);
   }
-  const titleParts = raw.title.split(" · ");
-  assert.equal(page.country, titleParts[1], page.id);
-  assert.equal(page.friend, titleParts[2], page.id);
-  assert.equal(page.sound, SOUNDS[page.n - 1]);
-  const sheet = html.slice(html.indexOf('id="' + page.id + '"'), html.indexOf("</article>", html.indexOf('id="' + page.id + '"')));
-  assert.equal(sheet.includes(">" + page.country + " · " + page.friend + "<"), true, page.id);
-  assert.equal((sheet.match(/class="draft-flag">DRAFT/g) || []).length, 1);
-  const ghosts = sheet.match(/class="ghost"/g) || [];
-  assert.equal(ghosts.length, page.forms.length * 6, page.id + " trace count");
-  for (const form of page.forms) {
-    const cap = (sheet.match(new RegExp('class="ghost" data-trace="' + form.capital + '"', "g")) || []).length;
-    const low = (sheet.match(new RegExp('class="ghost" data-trace="' + form.lower + '"', "g")) || []).length;
-    assert.equal(cap, 3, page.id + " " + form.capital);
-    assert.equal(low, 3, page.id + " " + form.lower);
+  assert.equal((sheet.match(/<li /g) || []).length, lesson.words.length, lesson.id);
+  for (const word of lesson.words) {
+    assert.equal(sheet.includes('data-word="' + word.text + '"'), true, lesson.id + " " + word.text);
+    if (word.source === "list") {
+      assert.equal(isRealEntry(word.text, dict), true, lesson.id + " unreal word " + word.text);
+    } else {
+      assert.equal(word.text === lesson.country || word.text === lesson.friend, true, word.text);
+    }
   }
-  for (const line of page.practice.lines.concat(page.challenge.lines)) {
-    assert.equal(sheet.includes('data-typed="' + line.text + '"'), true, page.id + " " + line.text);
-  }
-  assert.deepEqual(page.questions.map((question) => question.stem), QUESTION_STEMS);
+  assert.equal(sheet.includes('data-page="' + (lesson.n + 2) + '"'), true, lesson.id);
 }
 
-assert.deepEqual(pages[0].forms, [{ capital: "F", lower: "f" }]);
-assert.deepEqual(pages[9].forms, [{ capital: "TH", lower: "th" }]);
-assert.deepEqual(pages[15].forms, [{ capital: "A", lower: "a" }]);
-assert.deepEqual(pages[31].forms, [{ capital: "QU", lower: "qu" }]);
-assert.deepEqual(pages[34].forms, [{ capital: "OO", lower: "oo" }]);
-assert.deepEqual(pages[35].forms, [{ capital: "OO", lower: "oo" }]);
-assert.equal(pages[34].sound, "short oo");
-assert.equal(pages[35].sound, "long oo");
-assert.deepEqual(pages[37].forms, [{ capital: "OU", lower: "ou" }, { capital: "OW", lower: "ow" }]);
-assert.deepEqual(pages[39].forms, [{ capital: "X", lower: "x" }]);
-assert.equal(pages[0].practice.lines[0].text, "fff ff fff ff");
-assert.equal(pages[36].practice.lines[0].text, "Can the hawk yawn at dawn?");
-assert.equal(pages[0].questions[1].about, "fff");
-assert.equal(pages[12].country, "Rio de Janeiro");
-assert.equal(pages[12].friend, "Rafael");
-assert.equal(pages[0].country, "France");
-assert.equal(pages[0].friend, "François");
+assert.deepEqual(book.lessons[0].forms, [{ capital: "F", lower: "f" }]);
+assert.deepEqual(book.lessons[9].forms, [{ capital: "TH", lower: "th" }]);
+assert.deepEqual(book.lessons[15].forms, [{ capital: "A", lower: "a" }]);
+assert.deepEqual(book.lessons[31].forms, [{ capital: "QU", lower: "qu" }]);
+assert.deepEqual(book.lessons[34].forms, [{ capital: "OO", lower: "oo" }]);
+assert.deepEqual(book.lessons[35].forms, [{ capital: "OO", lower: "oo" }]);
+assert.equal(book.lessons[34].sound, "short oo");
+assert.equal(book.lessons[35].sound, "long oo");
+assert.deepEqual(book.lessons[37].forms, [{ capital: "OU", lower: "ou" }, { capital: "OW", lower: "ow" }]);
+assert.deepEqual(book.lessons[39].forms, [{ capital: "X", lower: "x" }]);
+assert.equal(book.lessons[0].country, "France");
+assert.equal(book.lessons[0].friend, "François");
+assert.equal(book.lessons[12].country, "Rio de Janeiro");
+assert.equal(book.lessons[12].friend, "Rafael");
+assert.equal(book.lessons[0].facts[0], "Long ago, Paris was a tiny town on an island.");
 
-assert.equal(fs.existsSync(pdfPath), true, "NOT FOUND oo-worksheets-DRAFT.pdf");
+const tocStart = html.indexOf('id="contents"');
+const tocEnd = html.indexOf("</article>", tocStart);
+const toc = html.slice(tocStart, tocEnd);
+for (const lesson of book.lessons) {
+  assert.equal(toc.includes('data-lesson="' + lesson.id + '"'), true, lesson.id);
+  assert.equal(toc.includes(lesson.country + " · " + lesson.friend), true, lesson.id);
+}
+assert.equal((toc.match(/data-review="/g) || []).length, 10);
+assert.equal(toc.includes("Review 1 · f, a, t, c"), true);
+assert.equal(toc.includes("Review 10"), true);
+assert.equal(book.lessons[0].n + 2, 3);
+assert.equal(book.lessons[19].n + 2, 22);
+assert.equal(book.lessons[39].n + 2, 42);
+
+const coverStart = html.indexOf('<article class="sheet cover"');
+const coverEnd = html.indexOf("</article>", coverStart);
+const cover = html.slice(coverStart, coverEnd);
+assert.equal(cover.includes("<h1>Operation Override</h1>"), true);
+assert.equal(cover.includes(SUBTITLE), true);
+assert.equal((cover.match(/<i class="keycap/g) || []).length, 4);
+const coverText = cover.replace(/<[^>]+>/g, " ").replace(/Operation Override/g, "").replace(SUBTITLE, "");
+assert.equal(/[A-Za-z]/.test(coverText), false, JSON.stringify(coverText));
+
+assert.equal(isRealToken("fff", dict), false);
+assert.equal(isRealToken("ff", dict), false);
+assert.equal(isRealToken("fan", dict), true);
+assert.equal(isRealEntry("chili pepper", dict), true);
+const padded = pickWords(["fff", "ff", "fan"], "France", "François", dict);
+assert.deepEqual(padded.dropped, ["fff", "ff"]);
+assert.deepEqual(padded.words.map((word) => word.text), ["fan", "France", "François"]);
+assert.equal(padded.realCount, 1);
+const full = pickWords(["fan", "boat", "moon", "tree", "fork", "fff"], "France", "François", dict);
+assert.equal(full.words.length, 5);
+assert.equal(full.words.some((word) => word.source === "name"), false);
+assert.deepEqual(full.dropped, ["fff"]);
+const four = pickWords(["fan", "boat", "moon", "tree"], "France", "François", dict);
+assert.deepEqual(four.words.map((word) => word.text), ["fan", "boat", "moon", "tree", "France"]);
+
+const droppedList = book.dropped.map((item) => item.id + " " + item.word);
+assert.equal(droppedList.some((line) => /fff|ff /.test(line)), false);
+console.log("dropped", droppedList.length ? droppedList.join("; ") : "none");
+
+assert.equal(fs.existsSync(pdfPath), true, "NOT FOUND operation-override-booklet.pdf");
 const pdf = fs.readFileSync(pdfPath);
-assert.equal(pdf.length < 10 * 1024 * 1024, true, "pdf is " + pdf.length + " bytes");
+assert.equal(pdf.length < 25 * 1024 * 1024, true, "pdf is " + pdf.length + " bytes");
 const pdfPages = (pdf.toString("latin1").match(/\/Type\s*\/Page(?!s)/g) || []).length;
-assert.equal(pdfPages, 40, "pdf pages " + pdfPages);
+assert.equal(pdfPages, 42, "pdf pages " + pdfPages);
 
-console.log("worksheet tests passed");
-console.log("engine", bundle.engine);
-console.log("sources", [...new Set(pages.map((page) => page.source))].join(", "));
+assert.equal(fs.existsSync(draftPath), true, "NOT FOUND oo-worksheets-DRAFT.pdf");
+const draft = fs.readFileSync(draftPath);
+const draftPages = (draft.toString("latin1").match(/\/Type\s*\/Page(?!s)/g) || []).length;
+assert.equal(draftPages, 40, "draft pages " + draftPages);
+
+console.log("booklet tests passed");
+console.log("pdf bytes", pdf.length, "pages", pdfPages);
