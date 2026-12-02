@@ -13,7 +13,7 @@ The script does not name a colour. The close-up and the wider shots of the same 
 | Before | `../operation-override/assets/26-cuba/history-3.webp` | Close-up of the round front of a 1950s car. The body is pale cream in the sun and grey-blue in the shadow. |
 | After | `art-fixes/26-cuba-history-3.webp` | The same still, 1280×720. The body is recolored to the turquoise of the car in `greeting.webp` and `history-2.webp`. |
 
-Left as they were: the cream headlight lens, the chrome ring and bar, the cobblestones, and the brush texture. A small cream patch remains on the upper-left of the nose, where the fender meets the street. Those pixels are the same colour as the stones, so painting them also painted the street. That patch was left.
+The whole body, including the upper-left of the nose, is that same turquoise. Left as they were: the cream headlight lens, the chrome ring and bar, the cobblestones, and the brush texture.
 
 Checked and not replaced, because the car there is already turquoise: `26-cuba/greeting.webp`, `26-cuba/history-2.webp`. No car in `arrival.webp`, `friend.webp`, `key-won.webp`, `history-1.webp`, or `history-4.webp`. The game-try start stills (`stills/26-cuba/arrival-start.webp`, `stills/26-cuba/key-won-start.webp`) show the balloon and the ship, not a car. `assets/stages/L26-cuba.webp` also has a pink car and a white car. Those were not used as the target, because the other story stills of this car agree on turquoise.
 
