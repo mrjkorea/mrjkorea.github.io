@@ -36,6 +36,7 @@ const EXTRA: Record<string, string> = {
   "ui.lesson.loading": "The lesson is opening.",
   "ui.back": "Back",
   "ui.fly.caption": "Dad's balloon",
+  "ui.ending.type": "Type the last line. A wrong letter waits. There is no clock.",
 };
 
 const englishUi = uiEn as Record<string, string>;

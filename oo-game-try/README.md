@@ -10,7 +10,7 @@ The page is English until you pick another language. Arabic captions and buttons
 
 Opening, then each place in order, then the ending.
 
-For a place: balloon flight, the drone steals the keycap, the friend greets you, the friend names the letter, a short history, the lesson, then Dad's magnet pulls the keycap back. A review comes after every fourth lesson (after L04, L08, … L40). The ending shows its pictures and lines, then the final line on a card. There is no countdown and no typing on that card.
+For a place: balloon flight, the drone steals the keycap, the friend greets you, the friend names the letter, a short history, the lesson, then Dad's magnet pulls the keycap back. A review comes after every fourth lesson (after L04, L08, … L40). The ending is the v2 film. The voices start at the times in that film. Before the station falls, the boy types SUDO OVERRIDE SHUT DOWN ALL ROGUE AI NETWORKS NOW. A wrong letter waits. There is no clock. The page for that ending is `ending/`, which opens the game on the ending.
 
 Travel is Dad's red and cream balloon. If `map/map.js` is missing, the page draws the flight itself on the world map. The balloon picture is `operation-override-media/game-try/sprites/balloon-map.webp`.
 

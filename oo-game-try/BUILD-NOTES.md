@@ -49,7 +49,7 @@ Checked by the smoke test on this branch:
 
 `content/clips.json` has no film for greeting and friend-loop at Rio, Denmark, Freeport, Lake Titicaca, Iceland, Chile, and Oslo. Those moments use stills. Other greeting and friend-loop urls still point at the older media until the new films are listed. Five history films are marked accepted in that file (Mexico, Berlin, Zurich, Cook Islands, South Africa). The ending film is the older 27 November file, listed and not marked accepted.
 
-The ending card does not time the student. The script lines `ending.film.04` and `ending.film.06` still say "sixty seconds" if the script says so. `ending.film.07` (the line that only played after a countdown) is not played.
+The ending plays `operation-override-media` commit `62130f8`, folder `game-try/ending-v2/`. The shell uses that film and `voice/ending.film.01`–`13.mp3` directly. `content/clips.json` can still list the older ending film; this page does not play it. All 13 lines use the v2 words. Lines 01–07 play before the typing pause at 41458 ms. The boy types the master key there. Wrong letters do not advance and there is no countdown. After the line, the film resumes at shot s6 and the station falls. `ending/index.html` sends `/oo-game-try/ending` to `index.html?part=ending` so that address is not a 404. A missing film shows the ending stills and the same lines.
 
 Voice that is not in `voice-map.json` and not under `operation-override/assets/audio/` is silent. The browser's speech synthesizer is not used.
 

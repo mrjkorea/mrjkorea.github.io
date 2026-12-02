@@ -1,4 +1,5 @@
 import { resolveListedUrl } from "./clips";
+import { endingVoiceUrl, isEndingLine } from "./ending";
 import { asset } from "./media";
 import type { ScriptLine } from "./script";
 
@@ -26,6 +27,7 @@ export function parseVoiceMap(data: unknown): VoiceMap {
  * ../operation-override/assets/audio/<folder>/<line_id>.mp3
  */
 export function voiceUrls(map: VoiceMap, line: ScriptLine): string[] {
+  if (isEndingLine(line.lineId)) return [endingVoiceUrl(line.lineId)];
   const listed = map[line.lineId]?.url;
   const fallback = line.audioFile ? asset(line.audioFile) : "";
   const urls = [listed, fallback].filter((url): url is string => typeof url === "string" && url.length > 0).map(resolveListedUrl);

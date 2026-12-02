@@ -1,16 +1,16 @@
 import "./style.css";
 import { Soundboard } from "./audio";
-import { parseClips, type ClipsFile } from "./clips";
+import { listedStills, parseClips, type ClipsFile } from "./clips";
 import { buildMessages, localeInfo, LOCALES, t } from "./i18n";
 import { playLesson } from "./lesson-frame";
 import { flyTo } from "./map-fly";
 import { asset, SFX } from "./media";
 import { playMoment } from "./moment";
-import { finalLineDisplay, keycapLabel, lessonId, storyOrder } from "./places";
+import { playEndingScene } from "./ending-play";
+import { keycapLabel, lessonId, storyOrder } from "./places";
 import { loadProgress, markDone, saveProgress, undoDone } from "./progress";
 import { regionForLesson } from "./engine/music";
 import {
-  endingParts,
   linesIn,
   loadBundledScript,
   parseScript,
@@ -19,7 +19,7 @@ import {
   type ScriptLine,
 } from "./script";
 import { stealForLesson } from "./steal";
-import { momentFilm, momentStill, type MomentKind } from "./stills";
+import { fallbackStill, momentFilm, momentStill, type MomentKind } from "./stills";
 import { installTeacherStub, loadTeacherModule, signInStub, storyIds, teacherPasswordOk } from "./teacher";
 import { isLessonId, isReviewId, nextStoryId } from "./flow";
 import { parseVoiceMap, voiceUrls, type VoiceMap } from "./voice";
@@ -33,6 +33,7 @@ let lineText: Record<string, string> = {};
 let uiText: Record<string, string> = {};
 let jump: string | null = null;
 let unblock: (() => void) | null = null;
+let directEnding = false;
 
 function messages(): Record<string, string> {
   return buildMessages(progress.language ?? "en", script, lineText, uiText);
@@ -193,7 +194,7 @@ function showTitle(): void {
   play.addEventListener("click", () => {
     sound.unlock();
     sound.menu();
-    void runFrom(nextStudentStep());
+    void runFrom(directEnding ? "ending" : nextStudentStep());
   });
   language.addEventListener("click", () => void showLanguages());
   teacher.addEventListener("click", () => {
@@ -352,6 +353,7 @@ function showWait(id: string): Promise<"again" | "leave"> {
 
 async function ensureOpen(id: string): Promise<"ok" | "leave"> {
   const api = window.OOTeacher;
+  if (id === "ending" && (directEnding || progress.doneIds.includes("R10"))) return "ok";
   while (api && !api.canOpen(id)) {
     const choice = await showWait(id);
     if (choice === "leave") return "leave";
@@ -437,44 +439,11 @@ async function playReview(id: string): Promise<"done" | "leave"> {
   return playLines(reviewPass(script, id), "greeting", "review", "review-pass", "plain", "", () => asset("opening/opening-film.webp"));
 }
 
-function showFinalLine(): Promise<"done" | "leave"> {
-  const root = host();
-  root.replaceChildren();
-  const card = document.createElement("div");
-  card.className = "menu";
-  card.dataset.moment = "final";
-  card.dataset.timer = "0";
-  const title = document.createElement("h1");
-  title.textContent = t(messages(), "ui.final.shown");
-  const line = document.createElement("p");
-  line.className = "final-line";
-  line.dir = "ltr";
-  line.textContent = finalLineDisplay();
-  const next = document.createElement("button");
-  next.className = "choice";
-  next.type = "button";
-  next.dataset.action = "continue";
-  next.textContent = t(messages(), "ui.final.continue");
-  const back = document.createElement("button");
-  back.className = "choice";
-  back.type = "button";
-  back.textContent = t(messages(), "ui.back");
-  card.append(title, line, next, back);
-  root.append(card);
-  return new Promise((resolve) => {
-    next.addEventListener("click", () => resolve("done"));
-    back.addEventListener("click", () => resolve("leave"));
-  });
-}
-
 async function playEnding(): Promise<"done" | "leave"> {
   sound.playArea("ending");
-  const parts = endingParts(script);
-  let result = await playLines(parts.before, "ending", "ending", "ending", "plain");
-  if (result === "leave") return "leave";
-  result = await showFinalLine();
-  if (result === "leave") return "leave";
-  return playLines(parts.after, "ending", "ending", "ending-after", "plain");
+  const listed = listedStills(clips, "ending", "ending");
+  const stills = listed.length > 0 ? listed : [0, 1, 2, 3, 4].map((index) => fallbackStill("ending", "ending", undefined, index));
+  return playEndingScene(host(), sound, messages(), stills);
 }
 
 async function playOpening(): Promise<"done" | "leave"> {
@@ -540,7 +509,9 @@ async function runFrom(start: string): Promise<void> {
 }
 
 function readLangParam(): void {
-  const lang = new URLSearchParams(window.location.search).get("lang");
+  const params = new URLSearchParams(window.location.search);
+  if (params.get("part") === "ending") directEnding = true;
+  const lang = params.get("lang");
   if (!lang) return;
   if (!LOCALES.some((item) => item.id === lang)) return;
   progress.language = lang;
