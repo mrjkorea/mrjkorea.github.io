@@ -1,0 +1,338 @@
+{
+  "format": "operation-override-steal-styles",
+  "note": "How the drone takes the keyboard keycap at each place. Styles rotate so it is not the same grab every time. The prize is always a keyboard keycap, never a door key or a house key. Nothing here copies another game's move names.",
+  "order": [
+    "claws",
+    "rope",
+    "hook",
+    "teleport",
+    "net",
+    "sticky",
+    "scoop",
+    "bubble"
+  ],
+  "styles": {
+    "claws": {
+      "label": "Grabber claws",
+      "held": "held in its grabber claws",
+      "action": "swoops down and its grabber claws snatch the keyboard keycap from the friend's hands"
+    },
+    "rope": {
+      "label": "Rope",
+      "held": "cinched on its rope",
+      "action": "throws a soft rope loop that closes around the keyboard keycap and reels it up"
+    },
+    "hook": {
+      "label": "Hook",
+      "held": "caught on its hook",
+      "action": "lowers a blunt hook on a line, catches the keyboard keycap, and lifts it"
+    },
+    "teleport": {
+      "label": "Teleport",
+      "held": "sparkling after a teleport",
+      "action": "flashes once, and the keyboard keycap pops from the friend's hands onto the drone in a little sparkle of light"
+    },
+    "net": {
+      "label": "Net",
+      "held": "held in its soft net",
+      "action": "swoops with a soft net and scoops the keyboard keycap up"
+    },
+    "sticky": {
+      "label": "Sticky pad",
+      "held": "stuck to its sticky pad",
+      "action": "dabs a big sticky pad onto the keyboard keycap and peels it away"
+    },
+    "scoop": {
+      "label": "Scoop",
+      "held": "sitting in its scoop",
+      "action": "swings a round scoop under the keyboard keycap and lifts it"
+    },
+    "bubble": {
+      "label": "Bubble",
+      "held": "floating in its clear bubble",
+      "action": "blows a clear bubble around the keyboard keycap and floats it up"
+    }
+  },
+  "places": [
+    {
+      "n": 1,
+      "id": "L01",
+      "folder": "01-france",
+      "place": "France",
+      "style": "claws"
+    },
+    {
+      "n": 2,
+      "id": "L02",
+      "folder": "02-amsterdam",
+      "place": "Amsterdam, Netherlands",
+      "style": "rope"
+    },
+    {
+      "n": 3,
+      "id": "L03",
+      "folder": "03-taiwan",
+      "place": "Taiwan",
+      "style": "hook"
+    },
+    {
+      "n": 4,
+      "id": "L04",
+      "folder": "04-canada",
+      "place": "Canada",
+      "style": "teleport"
+    },
+    {
+      "n": 5,
+      "id": "L05",
+      "folder": "05-japan",
+      "place": "Japan",
+      "style": "net"
+    },
+    {
+      "n": 6,
+      "id": "L06",
+      "folder": "06-haiti",
+      "place": "Haiti",
+      "style": "sticky"
+    },
+    {
+      "n": 7,
+      "id": "L07",
+      "folder": "07-india",
+      "place": "India",
+      "style": "scoop"
+    },
+    {
+      "n": 8,
+      "id": "L08",
+      "folder": "08-singapore",
+      "place": "Singapore",
+      "style": "bubble"
+    },
+    {
+      "n": 9,
+      "id": "L09",
+      "folder": "09-korea",
+      "place": "Korea",
+      "style": "claws"
+    },
+    {
+      "n": 10,
+      "id": "L10",
+      "folder": "10-athens",
+      "place": "Athens, Greece",
+      "style": "rope"
+    },
+    {
+      "n": 11,
+      "id": "L11",
+      "folder": "11-dubai",
+      "place": "Dubai, United Arab Emirates",
+      "style": "hook"
+    },
+    {
+      "n": 12,
+      "id": "L12",
+      "folder": "12-nigeria",
+      "place": "Nigeria",
+      "style": "teleport"
+    },
+    {
+      "n": 13,
+      "id": "L13",
+      "folder": "13-rio-de-janeiro",
+      "place": "Rio de Janeiro, Brazil",
+      "style": "net"
+    },
+    {
+      "n": 14,
+      "id": "L14",
+      "folder": "14-denmark",
+      "place": "Denmark",
+      "style": "sticky"
+    },
+    {
+      "n": 15,
+      "id": "L15",
+      "folder": "15-freeport",
+      "place": "Freeport, the Bahamas",
+      "style": "scoop"
+    },
+    {
+      "n": 16,
+      "id": "L16",
+      "folder": "16-lake-titicaca",
+      "place": "Lake Titicaca, Peru",
+      "style": "bubble"
+    },
+    {
+      "n": 17,
+      "id": "L17",
+      "folder": "17-iceland",
+      "place": "Iceland",
+      "style": "claws"
+    },
+    {
+      "n": 18,
+      "id": "L18",
+      "folder": "18-shanghai",
+      "place": "Shanghai, China",
+      "style": "rope"
+    },
+    {
+      "n": 19,
+      "id": "L19",
+      "folder": "19-chile",
+      "place": "Chile",
+      "style": "hook"
+    },
+    {
+      "n": 20,
+      "id": "L20",
+      "folder": "20-oslo",
+      "place": "Oslo, Norway",
+      "style": "teleport"
+    },
+    {
+      "n": 21,
+      "id": "L21",
+      "folder": "21-rome",
+      "place": "Rome, Italy",
+      "style": "net"
+    },
+    {
+      "n": 22,
+      "id": "L22",
+      "folder": "22-lisbon",
+      "place": "Lisbon, Portugal",
+      "style": "sticky"
+    },
+    {
+      "n": 23,
+      "id": "L23",
+      "folder": "23-prague",
+      "place": "Prague, Czech Republic",
+      "style": "scoop"
+    },
+    {
+      "n": 24,
+      "id": "L24",
+      "folder": "24-hungary",
+      "place": "Hungary",
+      "style": "bubble"
+    },
+    {
+      "n": 25,
+      "id": "L25",
+      "folder": "25-ghana",
+      "place": "Ghana",
+      "style": "claws"
+    },
+    {
+      "n": 26,
+      "id": "L26",
+      "folder": "26-cuba",
+      "place": "Cuba",
+      "style": "rope"
+    },
+    {
+      "n": 27,
+      "id": "L27",
+      "folder": "27-mexico",
+      "place": "Mexico",
+      "style": "hook"
+    },
+    {
+      "n": 28,
+      "id": "L28",
+      "folder": "28-berlin",
+      "place": "Berlin, Germany",
+      "style": "teleport"
+    },
+    {
+      "n": 29,
+      "id": "L29",
+      "folder": "29-wellington",
+      "place": "Wellington, New Zealand",
+      "style": "net"
+    },
+    {
+      "n": 30,
+      "id": "L30",
+      "folder": "30-whitby",
+      "place": "Whitby, England",
+      "style": "sticky"
+    },
+    {
+      "n": 31,
+      "id": "L31",
+      "folder": "31-vietnam",
+      "place": "Vietnam",
+      "style": "scoop"
+    },
+    {
+      "n": 32,
+      "id": "L32",
+      "folder": "32-queensland",
+      "place": "Queensland, Australia",
+      "style": "bubble"
+    },
+    {
+      "n": 33,
+      "id": "L33",
+      "folder": "33-yemen",
+      "place": "Yemen",
+      "style": "claws"
+    },
+    {
+      "n": 34,
+      "id": "L34",
+      "folder": "34-zurich",
+      "place": "Zurich, Switzerland",
+      "style": "rope"
+    },
+    {
+      "n": 35,
+      "id": "L35",
+      "folder": "35-cook-islands",
+      "place": "Cook Islands",
+      "style": "hook"
+    },
+    {
+      "n": 36,
+      "id": "L36",
+      "folder": "36-waterloo",
+      "place": "Waterloo, Belgium",
+      "style": "teleport"
+    },
+    {
+      "n": 37,
+      "id": "L37",
+      "folder": "37-mawlamyine",
+      "place": "Mawlamyine, Myanmar",
+      "style": "net"
+    },
+    {
+      "n": 38,
+      "id": "L38",
+      "folder": "38-south-africa",
+      "place": "South Africa",
+      "style": "sticky"
+    },
+    {
+      "n": 39,
+      "id": "L39",
+      "folder": "39-bangkok",
+      "place": "Bangkok, Thailand",
+      "style": "scoop"
+    },
+    {
+      "n": 40,
+      "id": "L40",
+      "folder": "40-phoenix",
+      "place": "Phoenix, United States",
+      "style": "bubble"
+    }
+  ]
+}

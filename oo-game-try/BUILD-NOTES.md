@@ -1,0 +1,56 @@
+# Building the test-game shell
+
+The playable page is `oo-game-try/index.html`. It is one built file. The source that produces it is `oo-game-try/game/shell/`. That source started from the read-only engine branch `cursor/balloon-fly-magnet-story-649b` at `377e03d` (balloon flight, steal styles, magnet win, script). The shell keeps that music, the flight math, the script reader, and the steal-style list. It does not use the old typing lesson, the home-row "getting started" lesson, or the 60-second final line.
+
+Do not run `deploy-pages.sh`. Do not build into `operation-override/`.
+
+## Rebuild
+
+From `oo-game-try/game/shell` (Node 22):
+
+```
+npm install
+npm test
+npm run build
+cp dist/index.html ../../index.html
+```
+
+`npm test` runs the unit tests (story order, no countdown, lesson urls, clips, teacher password).
+
+The browser check needs Google Chrome and the Pages repo as the server root:
+
+```
+npm run smoke
+```
+
+It serves the repo, opens `/oo-game-try/?lang=en`, checks the test notice, skips the opening, and waits until the L01 lesson frame appears. It allows 404s only for `lessons/play.html`, `teacher/teacher.js`, `map/map.js`, film files, and favicon. Set `OO_PAGES_REPO` if the script is not inside this repo.
+
+`node scripts/build-game-try.mjs` also builds. Set `OO_GAME_TRY_INDEX` to the full path of `oo-game-try/index.html` and it will copy the built file there.
+
+## Drop in a new film
+
+Edit `oo-game-try/content/clips.json` only. Do not rebuild the shell for a new film.
+
+- To play a film, set `films["<folder>/<kind>"]` to `{ "url": "<path>", "accepted": false }`.
+- To show only stills, set that slot to `null`.
+- Put the matching still on `stills["<folder>/<kind>"]`. A string is one picture. An array is one picture per line (history and the ending use arrays).
+
+Kinds: `opening`, `ending`, `arrival`, `key-won`, `greeting`, `friend-loop`, `history-film`.
+
+A path starting with `../operation-override-media/` is loaded from `https://mrjkorea.github.io/operation-override-media/`. A path starting with `../operation-override/assets/` is loaded from this site. The shell plays a film whenever the slot has a url. It does not decide whether the film is accepted.
+
+## What is still a stand-in
+
+Checked by the smoke test on this branch:
+
+- `oo-game-try/lessons/play.html` — missing. Lessons use `../oo-lessons-try/play.html?id=…&embed=1&lang=…`. That published player ignores `embed` and `lang`. Its Index and All lessons links leave the player; the shell treats that as leave. It does not post `oo-lesson-done`. The shell treats the stage phase `all-clear` as done.
+- `oo-game-try/teacher/teacher.js` — missing. The stand-in opens the next part when the previous one is finished. Password MRJ43.
+- `oo-game-try/map/map.js` — missing. The shell flies the balloon on `../operation-override/assets/map/world-map.webp`.
+
+`content/clips.json` has no film for greeting and friend-loop at Rio, Denmark, Freeport, Lake Titicaca, Iceland, Chile, and Oslo. Those moments use stills. Other greeting and friend-loop urls still point at the older media until the new films are listed. Five history films are marked accepted in that file (Mexico, Berlin, Zurich, Cook Islands, South Africa). The ending film is the older 27 November file, listed and not marked accepted.
+
+The ending card does not time the student. The script lines `ending.film.04` and `ending.film.06` still say "sixty seconds" if the script says so. `ending.film.07` (the line that only played after a countdown) is not played.
+
+Voice that is not in `voice-map.json` and not under `operation-override/assets/audio/` is silent. The browser's speech synthesizer is not used.
+
+The bundled `game/shell/content/script/en.csv` is only the fallback inside the built page. While the site is being served, the page uses `content/script/en.csv` from this folder instead.
