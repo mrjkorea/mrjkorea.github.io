@@ -22,7 +22,7 @@ import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
-import { planTimeline, placeSegments, REVIEW_VOICE } from "../src/timeline.ts";
+import { planTimeline, holdPointMs, placeSegments, REVIEW_VOICE } from "../src/timeline.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const args = process.argv.slice(2);
@@ -141,14 +141,14 @@ function addMoment({ id, label, part, filmUrl, loop, lines, required = true }) {
   });
   if (filmMs && !loop) {
     plan.cues.forEach((c, i) => {
-      const nextAt = cues.slice(i + 1).find((x) => x.atMs != null && x.atMs > 0)?.atMs ?? null;
-      const shotEnd = nextAt != null ? Math.min(nextAt, filmMs) : filmMs;
+      const pictureEnd = holdPointMs(cues, i, filmMs);
+      const shotEnd = pictureEnd != null ? pictureEnd : filmMs;
       const held = plan.holds
         .filter((h) => h.startMs < c.endMs && h.startMs + h.ms > c.startMs)
         .reduce((sum, h) => sum + Math.min(c.endMs, h.startMs + h.ms) - Math.max(c.startMs, h.startMs), 0);
       const filmAtEnd = Math.min(filmMs, c.filmAtMs + (c.endMs - c.startMs) - held);
       const past = filmAtEnd - shotEnd;
-      if (past > HOLD_LIMIT_MS) problems.push(`${c.id}: voice runs ${past} ms past its picture with no hold`);
+      if (past > HOLD_LIMIT_MS) problems.push(`${c.id}: voice runs ${past} ms past its picture with no hold`); // 0.5 s past the hold point, no extra lead
     });
   }
   moments.push({
@@ -202,6 +202,7 @@ for (const m of [part1, part2]) {
 }
 part1.endingPauseMs = pauseMs;
 part2.endingResumeMs = pauseMs;
+part2.totalMs = Math.max(0, part2.totalMs - pauseMs);
 
 const failed = moments.filter((m) => !m.ok);
 const summary = {
@@ -224,7 +225,7 @@ const timeline = {
 };
 writeFileSync(join(dest, "timeline.json"), JSON.stringify(timeline) + "\n");
 const fmt = (ms) => (ms / 1000).toFixed(1) + " s";
-let md = `# Sound-timeline check\n\nChecked ${summary.checkedAt} (UTC) on \`${summary.site}\`.\n\n**${summary.passed} of ${summary.moments} moments pass, ${summary.failed} fail.** ${summary.voiceLines} voice lines checked.\n\nRules: a voice may not run more than 0.5 s past its picture unless the picture holds; no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.\n\n| Moment | Film | Plays for | Lines | Holds | Result |\n|---|---|---|---|---|---|\n`;
+let md = `# Sound-timeline check\n\nChecked ${summary.checkedAt} (UTC) on \`${summary.site}\`.\n\n**${summary.passed} of ${summary.moments} moments pass, ${summary.failed} fail.** ${summary.voiceLines} voice lines checked.\n\nRules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.\n\n| Moment | Film | Plays for | Lines | Holds | Result |\n|---|---|---|---|---|---|\n`;
 for (const m of moments) {
   md += `| ${m.label} | ${m.filmMs ? fmt(m.filmMs) + (m.loop ? " (repeats)" : "") : "stills"} | ${fmt(m.totalMs)} | ${m.cues.length} | ${m.holds.length ? m.holds.map((h) => fmt(h.ms)).join(", ") : "-"} | ${m.ok ? "pass" : "FAIL: " + m.problems.join("; ")} |\n`;
 }

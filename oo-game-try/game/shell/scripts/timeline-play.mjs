@@ -203,7 +203,7 @@ try {
     const planned = new Map();
     for (const m of timeline.moments) for (const [i, c] of m.cues.entries()) {
       const next = m.cues.slice(i + 1).find((x) => x.atMs != null && x.atMs > 0);
-      planned.set(c.url.replace(/^https?:\/\/[^/]+\//, ""), { moment: m.id, filmAtMs: c.filmAtMs, holdAt: next ? next.atMs : null, loop: m.loop });
+      planned.set(c.url.replace(/^https?:\/\/[^/]+\//, ""), { moment: m.id, filmAtMs: c.filmAtMs, holdAt: next ? Math.max(0, next.atMs - 300) : null, loop: m.loop }); // picture ends at the hold point, no extra lead
     }
     let past = 0;
     const ends = log.filter((x) => x.kind === "audio" && x.ev === "ended");
@@ -211,9 +211,9 @@ try {
       const plan = planned.get(e.src);
       if (!plan || plan.loop || !e.film || plan.holdAt == null) continue;
       if (!e.film.src.includes(".mp4")) continue;
-      if (e.film.ct > plan.holdAt + 500 && !e.film.ended) {
+      if (e.film.ct > plan.holdAt + 500 && !e.film.ended && !e.film.paused) {
         past += 1;
-        failures.push(`${target}: ${e.src} ended with the film at ${e.film.ct} ms, past the next shot at ${plan.holdAt} ms`);
+        failures.push(`${target}: ${e.src} ended with the film at ${e.film.ct} ms, past its picture at ${plan.holdAt} ms`);
       }
     }
     const want = target === "opening" ? ["opening"] : /^L/.test(target)

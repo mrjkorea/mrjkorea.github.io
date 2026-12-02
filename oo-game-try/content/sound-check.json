@@ -1,6 +1,6 @@
 {
  "summary": {
-  "checkedAt": "2026-12-02T20:02:07.098Z",
+  "checkedAt": "2026-12-02T20:28:12.390Z",
   "site": "oo-game-try",
   "moments": 303,
   "passed": 303,
@@ -15220,7 +15220,7 @@
    "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/ending-v2/ending-film.mp4",
    "filmMs": 70917,
    "loop": false,
-   "totalMs": 71217,
+   "totalMs": 29759,
    "cues": [
     {
      "id": "ending.film.08",
