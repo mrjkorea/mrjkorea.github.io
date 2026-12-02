@@ -1,6 +1,6 @@
 {
  "summary": {
-  "checkedAt": "2026-12-02T19:05:26.874Z",
+  "checkedAt": "2026-12-02T20:03:47.246Z",
   "site": "operation-override",
   "moments": 303,
   "passed": 303,
@@ -291,10 +291,10 @@
    "id": "01-france/arrival",
    "label": "01-france · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/01-france/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/01-france/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "01-france.land.01",
@@ -605,10 +605,10 @@
    "id": "02-amsterdam/arrival",
    "label": "02-amsterdam · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/02-amsterdam/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/02-amsterdam/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "02-amsterdam.land.01",
@@ -907,10 +907,10 @@
    "id": "03-taiwan/arrival",
    "label": "03-taiwan · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/03-taiwan/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/03-taiwan/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "03-taiwan.land.01",
@@ -1007,8 +1007,8 @@
    "id": "03-taiwan/greeting",
    "label": "03-taiwan · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/03-taiwan/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/03-taiwan/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 19988,
    "cues": [
@@ -1056,7 +1056,7 @@
      "text": "Right. Careful hands win keys, not fast wings.",
      "speaker": "dad",
      "meanDb": -24,
-     "filmAtMs": 6042,
+     "filmAtMs": 7403,
      "startMs": 14751,
      "endMs": 19688
     }
@@ -1075,9 +1075,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 13390,
-     "ms": 6298,
+     "filmAtMs": 8042,
+     "startMs": 15390,
+     "ms": 4298,
      "reason": "end"
     }
    ],
@@ -1209,10 +1209,10 @@
    "id": "04-canada/arrival",
    "label": "04-canada · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/04-canada/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/04-canada/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9026,
+   "totalMs": 7026,
    "cues": [
     {
      "id": "04-canada.land.01",
@@ -1789,10 +1789,10 @@
    "id": "05-japan/arrival",
    "label": "05-japan · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/05-japan/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/05-japan/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "05-japan.land.01",
@@ -2091,10 +2091,10 @@
    "id": "06-haiti/arrival",
    "label": "06-haiti · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/06-haiti/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/06-haiti/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "06-haiti.land.01",
@@ -2191,8 +2191,8 @@
    "id": "06-haiti/greeting",
    "label": "06-haiti · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/06-haiti/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/06-haiti/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15782,
    "cues": [
@@ -2240,7 +2240,7 @@
      "text": "One step, one key, one word at a time.",
      "speaker": "dad",
      "meanDb": -22.4,
-     "filmAtMs": 6042,
+     "filmAtMs": 6750,
      "startMs": 11198,
      "endMs": 15482
     }
@@ -2259,9 +2259,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 10490,
-     "ms": 4992,
+     "filmAtMs": 8042,
+     "startMs": 12490,
+     "ms": 2992,
      "reason": "end"
     }
    ],
@@ -2298,8 +2298,8 @@
    "id": "06-haiti/key-won",
    "label": "06-haiti · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/06-haiti/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/06-haiti/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 12453,
    "cues": [
@@ -2354,9 +2354,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 9571,
-     "ms": 2582,
+     "filmAtMs": 8042,
+     "startMs": 11571,
+     "ms": 582,
      "reason": "end"
     }
    ],
@@ -2393,10 +2393,10 @@
    "id": "07-india/arrival",
    "label": "07-india · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/07-india/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/07-india/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "07-india.land.01",
@@ -2493,8 +2493,8 @@
    "id": "07-india/greeting",
    "label": "07-india · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/07-india/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/07-india/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 19334,
    "cues": [
@@ -2542,7 +2542,7 @@
      "text": "Then let's earn it, one careful word after another.",
      "speaker": "dad",
      "meanDb": -22.3,
-     "filmAtMs": 6042,
+     "filmAtMs": 6985,
      "startMs": 14280,
      "endMs": 19034
     }
@@ -2561,9 +2561,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 13337,
-     "ms": 5697,
+     "filmAtMs": 8042,
+     "startMs": 15337,
+     "ms": 3697,
      "reason": "end"
     }
    ],
@@ -2695,10 +2695,10 @@
    "id": "08-singapore/arrival",
    "label": "08-singapore · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/08-singapore/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/08-singapore/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9470,
+   "totalMs": 7470,
    "cues": [
     {
      "id": "08-singapore.land.01",
@@ -2802,8 +2802,8 @@
    "id": "08-singapore/greeting",
    "label": "08-singapore · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/08-singapore/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/08-singapore/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15181,
    "cues": [
@@ -2870,9 +2870,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11509,
-     "ms": 3372,
+     "filmAtMs": 8042,
+     "startMs": 13509,
+     "ms": 1372,
      "reason": "end"
     }
    ],
@@ -3275,10 +3275,10 @@
    "id": "09-korea/arrival",
    "label": "09-korea · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/09-korea/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/09-korea/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "09-korea.land.01",
@@ -3375,8 +3375,8 @@
    "id": "09-korea/greeting",
    "label": "09-korea · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/09-korea/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/09-korea/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15703,
    "cues": [
@@ -3443,9 +3443,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11770,
-     "ms": 3633,
+     "filmAtMs": 8042,
+     "startMs": 13770,
+     "ms": 1633,
      "reason": "end"
     }
    ],
@@ -3577,10 +3577,10 @@
    "id": "10-athens/arrival",
    "label": "10-athens · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/10-athens/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/10-athens/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "10-athens.land.01",
@@ -3677,8 +3677,8 @@
    "id": "10-athens/greeting",
    "label": "10-athens · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/10-athens/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/10-athens/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15599,
    "cues": [
@@ -3745,9 +3745,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11927,
-     "ms": 3372,
+     "filmAtMs": 8042,
+     "startMs": 13927,
+     "ms": 1372,
      "reason": "end"
     }
    ],
@@ -3879,10 +3879,10 @@
    "id": "11-dubai/arrival",
    "label": "11-dubai · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/11-dubai/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/11-dubai/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6546,
    "cues": [
     {
      "id": "11-dubai.land.01",
@@ -3909,7 +3909,14 @@
      "endMs": 6246
     }
    ],
-   "holds": [],
+   "holds": [
+    {
+     "filmAtMs": 6042,
+     "startMs": 6042,
+     "ms": 204,
+     "reason": "end"
+    }
+   ],
    "problems": [],
    "ok": true
   },
@@ -3979,8 +3986,8 @@
    "id": "11-dubai/greeting",
    "label": "11-dubai · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/11-dubai/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/11-dubai/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15755,
    "cues": [
@@ -4028,7 +4035,7 @@
      "text": "Drink some water. Then we type.",
      "speaker": "dad",
      "meanDb": -22.5,
-     "filmAtMs": 6042,
+     "filmAtMs": 6932,
      "startMs": 12320,
      "endMs": 15455
     }
@@ -4047,9 +4054,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11430,
-     "ms": 4025,
+     "filmAtMs": 8042,
+     "startMs": 13430,
+     "ms": 2025,
      "reason": "end"
     }
    ],
@@ -4181,10 +4188,10 @@
    "id": "12-nigeria/arrival",
    "label": "12-nigeria · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/12-nigeria/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/12-nigeria/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9026,
+   "totalMs": 7026,
    "cues": [
     {
      "id": "12-nigeria.land.01",
@@ -4288,8 +4295,8 @@
    "id": "12-nigeria/greeting",
    "label": "12-nigeria · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/12-nigeria/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/12-nigeria/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 14815,
    "cues": [
@@ -4356,9 +4363,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 10882,
-     "ms": 3633,
+     "filmAtMs": 8042,
+     "startMs": 12882,
+     "ms": 1633,
      "reason": "end"
     }
    ],
@@ -4761,10 +4768,10 @@
    "id": "13-rio-de-janeiro/arrival",
    "label": "13-rio-de-janeiro · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/13-rio-de-janeiro/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/13-rio-de-janeiro/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "13-rio-de-janeiro.land.01",
@@ -4861,8 +4868,8 @@
    "id": "13-rio-de-janeiro/greeting",
    "label": "13-rio-de-janeiro · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/13-rio-de-janeiro/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/13-rio-de-janeiro/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15651,
    "cues": [
@@ -4910,7 +4917,7 @@
      "text": "That's my boy.",
      "speaker": "dad",
      "meanDb": -21.7,
-     "filmAtMs": 6042,
+     "filmAtMs": 7768,
      "startMs": 14123,
      "endMs": 15351
     }
@@ -4929,9 +4936,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 12397,
-     "ms": 2954,
+     "filmAtMs": 8042,
+     "startMs": 14397,
+     "ms": 954,
      "reason": "end"
     }
    ],
@@ -5063,10 +5070,10 @@
    "id": "14-denmark/arrival",
    "label": "14-denmark · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/14-denmark/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/14-denmark/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "14-denmark.land.01",
@@ -5163,8 +5170,8 @@
    "id": "14-denmark/greeting",
    "label": "14-denmark · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/14-denmark/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/14-denmark/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 16174,
    "cues": [
@@ -5212,7 +5219,7 @@
      "text": "He is right. Let's show it.",
      "speaker": "dad",
      "meanDb": -24.8,
-     "filmAtMs": 6042,
+     "filmAtMs": 6227,
      "startMs": 13392,
      "endMs": 15874
     }
@@ -5231,9 +5238,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 13207,
-     "ms": 2667,
+     "filmAtMs": 8042,
+     "startMs": 15207,
+     "ms": 667,
      "reason": "end"
     }
    ],
@@ -5365,10 +5372,10 @@
    "id": "15-freeport/arrival",
    "label": "15-freeport · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/15-freeport/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/15-freeport/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "15-freeport.land.01",
@@ -5465,10 +5472,10 @@
    "id": "15-freeport/greeting",
    "label": "15-freeport · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/15-freeport/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/15-freeport/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 12202,
+   "totalMs": 13155,
    "cues": [
     {
      "id": "15-freeport.greet.01",
@@ -5531,12 +5538,6 @@
      "startMs": 5415,
      "ms": 2598,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 10855,
-     "ms": 1047,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -5667,10 +5668,10 @@
    "id": "16-lake-titicaca/arrival",
    "label": "16-lake-titicaca · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/16-lake-titicaca/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/16-lake-titicaca/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9470,
+   "totalMs": 7470,
    "cues": [
     {
      "id": "16-lake-titicaca.land.01",
@@ -5774,8 +5775,8 @@
    "id": "16-lake-titicaca/greeting",
    "label": "16-lake-titicaca · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/16-lake-titicaca/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/16-lake-titicaca/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 16670,
    "cues": [
@@ -5823,7 +5824,7 @@
      "text": "Go slowly up here. Slow is good.",
      "speaker": "dad",
      "meanDb": -21.6,
-     "filmAtMs": 6042,
+     "filmAtMs": 6332,
      "startMs": 12582,
      "endMs": 16370
     }
@@ -5842,9 +5843,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 12292,
-     "ms": 4078,
+     "filmAtMs": 8042,
+     "startMs": 14292,
+     "ms": 2078,
      "reason": "end"
     }
    ],
@@ -5881,8 +5882,8 @@
    "id": "16-lake-titicaca/key-won",
    "label": "16-lake-titicaca · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/16-lake-titicaca/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/16-lake-titicaca/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 13472,
    "cues": [
@@ -5937,9 +5938,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11113,
-     "ms": 2059,
+     "filmAtMs": 8042,
+     "startMs": 13113,
+     "ms": 59,
      "reason": "end"
     }
    ],
@@ -6247,10 +6248,10 @@
    "id": "17-iceland/arrival",
    "label": "17-iceland · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/17-iceland/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/17-iceland/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "17-iceland.land.01",
@@ -6549,10 +6550,10 @@
    "id": "18-shanghai/arrival",
    "label": "18-shanghai · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/18-shanghai/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/18-shanghai/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "18-shanghai.land.01",
@@ -6851,10 +6852,10 @@
    "id": "19-chile/arrival",
    "label": "19-chile · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/19-chile/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/19-chile/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "19-chile.land.01",
@@ -6951,8 +6952,8 @@
    "id": "19-chile/greeting",
    "label": "19-chile · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/19-chile/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/19-chile/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 14972,
    "cues": [
@@ -7019,9 +7020,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 12136,
-     "ms": 2536,
+     "filmAtMs": 8042,
+     "startMs": 14136,
+     "ms": 536,
      "reason": "end"
     }
    ],
@@ -7058,10 +7059,10 @@
    "id": "19-chile/key-won",
    "label": "19-chile · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/19-chile/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/19-chile/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 10651,
+   "totalMs": 11558,
    "cues": [
     {
      "id": "19-chile.won.01",
@@ -7112,12 +7113,6 @@
      "startMs": 5419,
      "ms": 1497,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 9258,
-     "ms": 1093,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -7153,10 +7148,10 @@
    "id": "20-oslo/arrival",
    "label": "20-oslo · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/20-oslo/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/20-oslo/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9026,
+   "totalMs": 7026,
    "cues": [
     {
      "id": "20-oslo.land.01",
@@ -7733,10 +7728,10 @@
    "id": "21-rome/arrival",
    "label": "21-rome · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/21-rome/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/21-rome/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "21-rome.land.01",
@@ -7833,8 +7828,8 @@
    "id": "21-rome/greeting",
    "label": "21-rome · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/21-rome/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/21-rome/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 17139,
    "cues": [
@@ -7882,7 +7877,7 @@
      "text": "You listened. That makes me proud.",
      "speaker": "dad",
      "meanDb": -23.5,
-     "filmAtMs": 6042,
+     "filmAtMs": 7350,
      "startMs": 13887,
      "endMs": 16839
     }
@@ -7901,9 +7896,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 12579,
-     "ms": 4260,
+     "filmAtMs": 8042,
+     "startMs": 14579,
+     "ms": 2260,
      "reason": "end"
     }
    ],
@@ -7940,10 +7935,10 @@
    "id": "21-rome/key-won",
    "label": "21-rome · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/21-rome/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/21-rome/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 12793,
+   "totalMs": 13152,
    "cues": [
     {
      "id": "21-rome.won.01",
@@ -7994,12 +7989,6 @@
      "startMs": 6046,
      "ms": 2464,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 10852,
-     "ms": 1641,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -8035,10 +8024,10 @@
    "id": "22-lisbon/arrival",
    "label": "22-lisbon · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/22-lisbon/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/22-lisbon/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "22-lisbon.land.01",
@@ -8337,10 +8326,10 @@
    "id": "23-prague/arrival",
    "label": "23-prague · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/23-prague/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/23-prague/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6599,
    "cues": [
     {
      "id": "23-prague.land.01",
@@ -8367,7 +8356,14 @@
      "endMs": 6299
     }
    ],
-   "holds": [],
+   "holds": [
+    {
+     "filmAtMs": 6042,
+     "startMs": 6042,
+     "ms": 257,
+     "reason": "end"
+    }
+   ],
    "problems": [],
    "ok": true
   },
@@ -8437,8 +8433,8 @@
    "id": "23-prague/greeting",
    "label": "23-prague · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/23-prague/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/23-prague/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 14893,
    "cues": [
@@ -8486,7 +8482,7 @@
      "text": "And I believe him.",
      "speaker": "dad",
      "meanDb": -22.6,
-     "filmAtMs": 6042,
+     "filmAtMs": 7350,
      "startMs": 13235,
      "endMs": 14593
     }
@@ -8505,9 +8501,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11927,
-     "ms": 2666,
+     "filmAtMs": 8042,
+     "startMs": 13927,
+     "ms": 666,
      "reason": "end"
     }
    ],
@@ -8639,10 +8635,10 @@
    "id": "24-hungary/arrival",
    "label": "24-hungary · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/24-hungary/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/24-hungary/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9470,
+   "totalMs": 7470,
    "cues": [
     {
      "id": "24-hungary.land.01",
@@ -8746,10 +8742,10 @@
    "id": "24-hungary/greeting",
    "label": "24-hungary · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/24-hungary/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/24-hungary/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 12542,
+   "totalMs": 12764,
    "cues": [
     {
      "id": "24-hungary.greet.01",
@@ -8812,12 +8808,6 @@
      "startMs": 5703,
      "ms": 1919,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 10464,
-     "ms": 1778,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -9219,10 +9209,10 @@
    "id": "25-ghana/arrival",
    "label": "25-ghana · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/25-ghana/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/25-ghana/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6860,
    "cues": [
     {
      "id": "25-ghana.land.01",
@@ -9249,7 +9239,14 @@
      "endMs": 6560
     }
    ],
-   "holds": [],
+   "holds": [
+    {
+     "filmAtMs": 6042,
+     "startMs": 6042,
+     "ms": 518,
+     "reason": "end"
+    }
+   ],
    "problems": [],
    "ok": true
   },
@@ -9319,8 +9316,8 @@
    "id": "25-ghana/greeting",
    "label": "25-ghana · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/25-ghana/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/25-ghana/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15704,
    "cues": [
@@ -9368,7 +9365,7 @@
      "text": "Easy, son. We'll win it back the right way.",
      "speaker": "dad",
      "meanDb": -30.4,
-     "filmAtMs": 6042,
+     "filmAtMs": 6750,
      "startMs": 12008,
      "endMs": 15404
     }
@@ -9387,9 +9384,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11300,
-     "ms": 4104,
+     "filmAtMs": 8042,
+     "startMs": 13300,
+     "ms": 2104,
      "reason": "end"
     }
    ],
@@ -9521,10 +9518,10 @@
    "id": "26-cuba/arrival",
    "label": "26-cuba · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/26-cuba/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/26-cuba/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "26-cuba.land.01",
@@ -9621,8 +9618,8 @@
    "id": "26-cuba/greeting",
    "label": "26-cuba · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/26-cuba/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/26-cuba/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 16774,
    "cues": [
@@ -9670,7 +9667,7 @@
      "text": "Ha! Well said, son.",
      "speaker": "dad",
      "meanDb": -31.4,
-     "filmAtMs": 6042,
+     "filmAtMs": 6645,
      "startMs": 14123,
      "endMs": 16474
     }
@@ -9689,9 +9686,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 13520,
-     "ms": 2954,
+     "filmAtMs": 8042,
+     "startMs": 15520,
+     "ms": 954,
      "reason": "end"
     }
    ],
@@ -9823,10 +9820,10 @@
    "id": "27-mexico/arrival",
    "label": "27-mexico · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/27-mexico/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/27-mexico/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "27-mexico.land.01",
@@ -9923,8 +9920,8 @@
    "id": "27-mexico/greeting",
    "label": "27-mexico · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/27-mexico/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/27-mexico/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 16800,
    "cues": [
@@ -9991,9 +9988,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 14486,
-     "ms": 2014,
+     "filmAtMs": 8042,
+     "startMs": 16486,
+     "ms": 14,
      "reason": "end"
     }
    ],
@@ -10125,10 +10122,10 @@
    "id": "28-berlin/arrival",
    "label": "28-berlin · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/28-berlin/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/28-berlin/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9026,
+   "totalMs": 7026,
    "cues": [
     {
      "id": "28-berlin.land.01",
@@ -10232,10 +10229,10 @@
    "id": "28-berlin/greeting",
    "label": "28-berlin · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/28-berlin/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/28-berlin/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 12203,
+   "totalMs": 13313,
    "cues": [
     {
      "id": "28-berlin.greet.01",
@@ -10298,12 +10295,6 @@
      "startMs": 6121,
      "ms": 2050,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 11013,
-     "ms": 890,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -10705,10 +10696,10 @@
    "id": "29-wellington/arrival",
    "label": "29-wellington · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/29-wellington/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/29-wellington/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "29-wellington.land.01",
@@ -11007,10 +10998,10 @@
    "id": "30-whitby/arrival",
    "label": "30-whitby · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/30-whitby/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/30-whitby/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "30-whitby.land.01",
@@ -11107,8 +11098,8 @@
    "id": "30-whitby/greeting",
    "label": "30-whitby · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/30-whitby/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/30-whitby/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15206,
    "cues": [
@@ -11156,7 +11147,7 @@
      "text": "And old things can still teach us.",
      "speaker": "dad",
      "meanDb": -34.5,
-     "filmAtMs": 6042,
+     "filmAtMs": 6227,
      "startMs": 12294,
      "endMs": 14906
     }
@@ -11175,9 +11166,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 12109,
-     "ms": 2797,
+     "filmAtMs": 8042,
+     "startMs": 14109,
+     "ms": 797,
      "reason": "end"
     }
    ],
@@ -11309,10 +11300,10 @@
    "id": "31-vietnam/arrival",
    "label": "31-vietnam · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/31-vietnam/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/31-vietnam/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "31-vietnam.land.01",
@@ -11611,10 +11602,10 @@
    "id": "32-queensland/arrival",
    "label": "32-queensland · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/32-queensland/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/32-queensland/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9470,
+   "totalMs": 7470,
    "cues": [
     {
      "id": "32-queensland.land.01",
@@ -11718,10 +11709,10 @@
    "id": "32-queensland/greeting",
    "label": "32-queensland · Greeting (the drone steals the key)",
    "part": "greeting",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/32-queensland/greeting.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/32-queensland/greeting-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 13952,
+   "totalMs": 15245,
    "cues": [
     {
      "id": "32-queensland.greet.01",
@@ -11784,12 +11775,6 @@
      "startMs": 6434,
      "ms": 3669,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 12945,
-     "ms": 707,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -11825,10 +11810,10 @@
    "id": "32-queensland/key-won",
    "label": "32-queensland · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/32-queensland/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/32-queensland/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 13289,
+   "totalMs": 13308,
    "cues": [
     {
      "id": "32-queensland.won.01",
@@ -11879,12 +11864,6 @@
      "startMs": 5262,
      "ms": 3404,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 11008,
-     "ms": 1981,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -12191,10 +12170,10 @@
    "id": "33-yemen/arrival",
    "label": "33-yemen · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/33-yemen/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/33-yemen/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "33-yemen.land.01",
@@ -12398,10 +12377,10 @@
    "id": "33-yemen/key-won",
    "label": "33-yemen · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/33-yemen/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/33-yemen/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 12218,
+   "totalMs": 12943,
    "cues": [
     {
      "id": "33-yemen.won.01",
@@ -12452,12 +12431,6 @@
      "startMs": 5863,
      "ms": 2438,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 10643,
-     "ms": 1275,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -12493,10 +12466,10 @@
    "id": "34-zurich/arrival",
    "label": "34-zurich · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/34-zurich/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/34-zurich/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "34-zurich.land.01",
@@ -12700,8 +12673,8 @@
    "id": "34-zurich/key-won",
    "label": "34-zurich · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/34-zurich/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/34-zurich/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 13002,
    "cues": [
@@ -12756,9 +12729,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 9624,
-     "ms": 3078,
+     "filmAtMs": 8042,
+     "startMs": 11624,
+     "ms": 1078,
      "reason": "end"
     }
    ],
@@ -12795,10 +12768,10 @@
    "id": "35-cook-islands/arrival",
    "label": "35-cook-islands · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/35-cook-islands/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/35-cook-islands/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "35-cook-islands.land.01",
@@ -13002,8 +12975,8 @@
    "id": "35-cook-islands/key-won",
    "label": "35-cook-islands · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/35-cook-islands/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/35-cook-islands/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 14622,
    "cues": [
@@ -13058,9 +13031,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 11061,
-     "ms": 3261,
+     "filmAtMs": 8042,
+     "startMs": 13061,
+     "ms": 1261,
      "reason": "end"
     }
    ],
@@ -13097,10 +13070,10 @@
    "id": "36-waterloo/arrival",
    "label": "36-waterloo · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/36-waterloo/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/36-waterloo/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9026,
+   "totalMs": 7026,
    "cues": [
     {
      "id": "36-waterloo.land.01",
@@ -13311,10 +13284,10 @@
    "id": "36-waterloo/key-won",
    "label": "36-waterloo · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/36-waterloo/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/36-waterloo/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 12165,
+   "totalMs": 12890,
    "cues": [
     {
      "id": "36-waterloo.won.01",
@@ -13365,12 +13338,6 @@
      "startMs": 5863,
      "ms": 2385,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 10590,
-     "ms": 1275,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -13677,10 +13644,10 @@
    "id": "37-mawlamyine/arrival",
    "label": "37-mawlamyine · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/37-mawlamyine/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/37-mawlamyine/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "37-mawlamyine.land.01",
@@ -13884,8 +13851,8 @@
    "id": "37-mawlamyine/key-won",
    "label": "37-mawlamyine · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/37-mawlamyine/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/37-mawlamyine/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 12479,
    "cues": [
@@ -13940,9 +13907,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 9284,
-     "ms": 2895,
+     "filmAtMs": 8042,
+     "startMs": 11284,
+     "ms": 895,
      "reason": "end"
     }
    ],
@@ -13979,10 +13946,10 @@
    "id": "38-south-africa/arrival",
    "label": "38-south-africa · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/38-south-africa/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/38-south-africa/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "38-south-africa.land.01",
@@ -14186,10 +14153,10 @@
    "id": "38-south-africa/key-won",
    "label": "38-south-africa · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/38-south-africa/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/38-south-africa/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 11017,
+   "totalMs": 11506,
    "cues": [
     {
      "id": "38-south-africa.won.01",
@@ -14240,12 +14207,6 @@
      "startMs": 5837,
      "ms": 1027,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 9206,
-     "ms": 1511,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -14281,10 +14242,10 @@
    "id": "39-bangkok/arrival",
    "label": "39-bangkok · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/39-bangkok/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/39-bangkok/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 8342,
+   "totalMs": 6342,
    "cues": [
     {
      "id": "39-bangkok.land.01",
@@ -14488,10 +14449,10 @@
    "id": "39-bangkok/key-won",
    "label": "39-bangkok · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/39-bangkok/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/39-bangkok/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
-   "totalMs": 11330,
+   "totalMs": 11689,
    "cues": [
     {
      "id": "39-bangkok.won.01",
@@ -14542,12 +14503,6 @@
      "startMs": 5628,
      "ms": 1419,
      "reason": "voice"
-    },
-    {
-     "filmAtMs": 6042,
-     "startMs": 9389,
-     "ms": 1641,
-     "reason": "end"
     }
    ],
    "problems": [],
@@ -14583,10 +14538,10 @@
    "id": "40-phoenix/arrival",
    "label": "40-phoenix · Arrival",
    "part": "arrival",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/40-phoenix/arrival.mp4",
-   "filmMs": 8042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/40-phoenix/arrival-v3.mp4",
+   "filmMs": 6042,
    "loop": false,
-   "totalMs": 9470,
+   "totalMs": 7470,
    "cues": [
     {
      "id": "40-phoenix.land.01",
@@ -14797,8 +14752,8 @@
    "id": "40-phoenix/key-won",
    "label": "40-phoenix · Key won",
    "part": "key-won",
-   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/40-phoenix/key-won.mp4",
-   "filmMs": 6042,
+   "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/40-phoenix/key-won-v3.mp4",
+   "filmMs": 8042,
    "loop": false,
    "totalMs": 15118,
    "cues": [
@@ -14853,9 +14808,9 @@
      "reason": "voice"
     },
     {
-     "filmAtMs": 6042,
-     "startMs": 10904,
-     "ms": 3914,
+     "filmAtMs": 8042,
+     "startMs": 12904,
+     "ms": 1914,
      "reason": "end"
     }
    ],
