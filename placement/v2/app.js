@@ -178,8 +178,10 @@ function renderStart() {
     if (!signedIn && !previewOn) {
       const box = appEl.querySelector('#sign-in-note');
       box.hidden = false;
-      box.textContent =
-        'Sign in on Study World first, so this result is saved to your score book. / 결과 저장을 위해 Study World에서 먼저 로그인하세요.';
+      box.innerHTML =
+        'Sign in on Study World first, so this result is saved to your score book. ' +
+        '<a href="../../#home"><strong>Open Study World and sign in / 로그인하기</strong></a><br>' +
+        '<span class="ko">결과 저장을 위해 Study World에서 먼저 로그인하세요.</span>';
       return;
     }
     startSession();
