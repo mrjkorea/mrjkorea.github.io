@@ -401,7 +401,14 @@ export function createTeacher(options) {
     return true;
   }
 
+  function refresh() {
+    progress = load();
+  }
+
   function canOpen(id) {
+    // The shell writes the same key from this tab, which does not fire a
+    // storage event, so the copy loaded at startup can be behind the disk.
+    refresh();
     if (!canonical(id)) return false;
     if (progress.teacher) return true;
     return openForStudent(id);
@@ -604,7 +611,8 @@ export function createTeacher(options) {
   function markFinished(id) {
     const canon = canonical(id);
     if (!canon) return false;
-    if (!progress.teacher && !canOpen(canon)) return false;
+    refresh();
+    if (!progress.teacher && !openForStudent(canon)) return false;
     progress.finished[canon] = true;
     const list = partsOf(canon);
     if (list.length) progress.reached[canon] = list.length - 1;
