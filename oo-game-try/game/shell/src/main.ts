@@ -5,7 +5,7 @@ import { buildMessages, localeInfo, LOCALES, t } from "./i18n";
 import { playLesson } from "./lesson-frame";
 import { flyTo } from "./map-fly";
 import { asset, SFX } from "./media";
-import { playMoment } from "./moment";
+import { playMoment, primeFilm } from "./moment";
 import { playEndingScene } from "./ending-play";
 import { keycapLabel, lessonId, storyOrder } from "./places";
 import { loadProgress, markDone, saveProgress, undoDone } from "./progress";
@@ -95,31 +95,6 @@ async function loadLanguagePack(): Promise<void> {
   lineText = lang === "en" ? {} : stringMap(await fetchJson(`content/locale/${lang}.json`));
 }
 
-function mountSound(): void {
-  let button = document.getElementById("sound-toggle");
-  if (!button) {
-    const made = document.createElement("button");
-    made.id = "sound-toggle";
-    made.type = "button";
-    button = made;
-    document.body.append(button);
-    button.addEventListener("click", () => {
-      sound.unlock();
-      const off = sound.toggleMuted();
-      progress.soundOn = !off;
-      saveProgress(progress);
-      paintSound();
-    });
-  }
-  paintSound();
-}
-
-function paintSound(): void {
-  const button = document.getElementById("sound-toggle");
-  if (!button) return;
-  button.textContent = sound.musicMuted ? t(messages(), "ui.sound.off") : t(messages(), "ui.sound.on");
-}
-
 function caption(line: ScriptLine): string {
   return (messages()[line.lineId] ?? line.text).replace(/\s+/g, " ").trim();
 }
@@ -196,10 +171,18 @@ function showTitle(): void {
   teacher.textContent = t(messages(), "ui.teacher.button");
   play.addEventListener("click", () => {
     sound.unlock();
+    const step = directEnding ? "ending" : nextStudentStep();
+    if (step === "opening") {
+      const opening = momentFilm(clips, "opening", "opening");
+      if (opening) primeFilm(opening);
+    }
     sound.menu();
-    beginStory(directEnding ? "ending" : nextStudentStep());
+    beginStory(step);
   });
-  language.addEventListener("click", () => void showLanguages());
+  language.addEventListener("click", () => {
+    sound.unlock();
+    void showLanguages();
+  });
   teacher.addEventListener("click", () => {
     sound.unlock();
     sound.menu();
@@ -208,7 +191,6 @@ function showTitle(): void {
   card.append(title, banner, play, language, teacher);
   root.append(card);
   sound.playArea("title");
-  paintSound();
 }
 
 function nextStudentStep(): string {
@@ -543,8 +525,6 @@ async function main(): Promise<void> {
     if (detail?.action !== "goto" || !detail.id) return;
     beginStory(detail.id);
   });
-  if (progress.soundOn === false && !sound.musicMuted) sound.toggleMuted();
-  mountSound();
   void sound.warmClips(SFX);
   await loadLanguagePack();
   applyDir();

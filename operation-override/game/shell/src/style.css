@@ -50,6 +50,11 @@ button, select {
   object-fit: cover;
 }
 
+/* The still is the poster. The film sits above it once it is actually playing. */
+.scene img.still { z-index: 1; }
+.scene video.film { z-index: 2; opacity: 0; }
+.stage.is-playing video.film { opacity: 1; }
+
 .hold {
   position: absolute;
   right: 6%;

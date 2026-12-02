@@ -60,6 +60,15 @@ export function cuesAfterTyping(): EndingCue[] {
  * A wrong letter does not move the line and does not reset it.
  * Letters match either case. The stored line is the uppercase master key.
  */
+const HECKLE_URLS = Array.from({ length: 10 }, (_, index) => media(`voice/hal3/lesson/tease-${String(index + 1).padStart(2, "0")}.mp3`));
+
+/** One drone heckle at a time. A wrong key while one is playing does not start another. */
+export function nextHeckle(playing: boolean, index: number): { index: number; url: string } | null {
+  if (playing) return null;
+  const next = (index + 1) % HECKLE_URLS.length;
+  return { index: next, url: HECKLE_URLS[next] ?? HECKLE_URLS[0] };
+}
+
 export function nextTyped(soFar: string, key: string): string {
   if (soFar.length >= MASTER_LINE.length) return soFar;
   const want = MASTER_LINE[soFar.length] ?? "";

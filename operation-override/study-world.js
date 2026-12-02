@@ -95,6 +95,24 @@
     return items;
   }
 
+  function hookStorage(storage, name, wrapped) {
+    var proto = Object.getPrototypeOf(storage);
+    var raw = proto && proto[name];
+    try {
+      Object.defineProperty(storage, name, { configurable: true, writable: true, value: wrapped });
+      if (storage[name] === wrapped) return;
+    } catch (err) { /* Safari ignores an own-property override */ }
+    if (!proto || typeof raw !== "function") return;
+    Object.defineProperty(proto, name, {
+      configurable: true,
+      writable: true,
+      value: function () {
+        if (this !== storage) return raw.apply(this, arguments);
+        return wrapped.apply(storage, arguments);
+      }
+    });
+  }
+
   function installStorage(storage, options) {
     if (!storage || storage.__ooStudyPatched) return { claim: function () { return false; } };
     var opts = options || {};
@@ -151,7 +169,7 @@
       }
     }
 
-    storage.getItem = function (key) {
+    var wrappedGet = function (key) {
       if (key === LEGACY_STORY) return null;
       if (key === LEGACY_PROGRESS) {
         var student = String(studentId() || "").trim();
@@ -160,12 +178,11 @@
       }
       return getItem(key);
     };
-    storage.setItem = function (key, value) {
+    var wrappedSet = function (key, value) {
       if (key === LEGACY_PROGRESS) {
         var student = String(studentId() || "").trim();
         if (!student) return;
         var real = progressKey(student);
-        var prev = getItem(real);
         var text = stamp(value);
         setItem(real, text);
         onWrite(text);
@@ -173,7 +190,7 @@
       }
       return setItem(key, value);
     };
-    storage.removeItem = function (key) {
+    var wrappedRemove = function (key) {
       if (key === LEGACY_STORY) return;
       if (key === LEGACY_PROGRESS) {
         var student = String(studentId() || "").trim();
@@ -182,6 +199,11 @@
       }
       return removeItem(key);
     };
+    // Safari keeps the native localStorage methods, so an assignment does not
+    // stick. Define the method on the object, and on its prototype if needed.
+    hookStorage(storage, "getItem", wrappedGet);
+    hookStorage(storage, "setItem", wrappedSet);
+    hookStorage(storage, "removeItem", wrappedRemove);
     try {
       Object.defineProperty(storage, "__ooStudyPatched", { value: true });
     } catch (err) {

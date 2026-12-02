@@ -32,7 +32,7 @@ Inside an embedded lesson the game shell chooses the lesson, so the lesson list 
 
 ## Play rules that stay locked
 
-There is no timer and no typing-speed score. France is f and space only. A wrong key in Meet the key sends the boy back to the start of that stage. In Practice and Challenge a wrong key is not accepted and does not push him back. Pictures use two places. Enter means the word does not have the sound. The stage name stays up for 1.6 seconds.
+There is no timer and no typing-speed score. France is f and space only. A wrong key never restarts the word or the line. The drone plays one heckle, and the game waits for the right key. Pictures use two places. Enter means the word does not have the sound. The stage name stays up for 1.6 seconds.
 
 Very fast typing no longer skips the boy-happy line or the next prompt. A key sound that is cut off still finishes its turn in the queue, so the happy line and the next prompt run. At the end of a stage the page waits until the boy-happy line, the drone upset line, and the stage sting have finished before the next stage starts. An upset line is not cut off.
 

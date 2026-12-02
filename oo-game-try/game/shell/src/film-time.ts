@@ -25,9 +25,16 @@ export function waitForFilmTime(video: HTMLMediaElement, atMs: number, cancelled
         return;
       }
       const waited = performance.now() - started;
-      if (video.paused && video.currentTime === 0 && waited > 1200) {
-        done();
-        return;
+      if (video.paused && video.currentTime === 0 && waited > 400) {
+        if (video.error) {
+          done();
+          return;
+        }
+        void video.play?.().catch(() => undefined);
+        if (waited > 8000) {
+          done();
+          return;
+        }
       }
       if (waited > atMs + 4000) {
         done();
