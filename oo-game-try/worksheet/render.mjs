@@ -1,11 +1,12 @@
-/* Draft worksheets for the 40 letter lessons.
-   Typed lines come from Practice and Challenge in the lesson JSON.
-   Lessons data: ../lessons/data/<id>.json, else ../../oo-lessons-try/data/.
-   Keys are read with the lesson engine so the line is the one the student typed. */
+/* Operation Override booklet.
+   Cover, contents, then one A4 page for each of the 40 countries.
+   History lines are the spoken .hist lines in ../content/script/en.csv.
+   Words come from the lesson word list and picture words.
+   Friend pictures are the friend.webp stills the game shows. */
 
 import fs from "node:fs";
 import path from "node:path";
-import vm from "node:vm";
+import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
@@ -23,59 +24,41 @@ const UPPER = {
   s: "S", t: "T", u: "U", v: "V", w: "W", x: "X", y: "Y", z: "Z"
 };
 
-export const QUESTION_STEMS = [
-  "Ask the student to write this practice line one more time.",
-  "Ask the student to point to this in the lines they typed today.",
-  "Ask the student to read this challenge line, then write it once."
-];
+const STOP = new Set("the a an is of and to for or with in".split(" "));
+
+export const SUBTITLE = "A typing adventure around the world";
 
 export function lessonId(n) {
   return "L" + String(n).padStart(2, "0");
 }
 
-export function lessonNumber(id) {
-  return Number(String(id).slice(1));
+export function reviewId(n) {
+  return "R" + String(n).padStart(2, "0");
 }
 
-export function lessonCandidates(id) {
-  return [
+function firstExisting(paths) {
+  return paths.find((item) => fs.existsSync(item)) || null;
+}
+
+export function lessonFile(id) {
+  return firstExisting([
     path.resolve(here, "../lessons/data", id + ".json"),
     path.resolve(here, "../../oo-lessons-try/data", id + ".json")
-  ];
+  ]);
 }
 
-export function engineCandidates() {
-  return [
-    path.resolve(here, "../lessons/engine.js"),
-    path.resolve(here, "../../oo-lessons-try/engine.js")
-  ];
+export function scriptFile() {
+  return firstExisting([
+    path.resolve(here, "../content/script/en.csv"),
+    path.resolve(here, "../../oo-game-try/content/script/en.csv")
+  ]);
 }
 
-export function sourceLabel(file) {
-  const norm = String(file).split(path.sep).join("/");
-  const base = path.basename(file);
-  if (norm.includes("/oo-game-try/lessons/data/")) return "lessons/data/" + base;
-  if (norm.includes("/oo-lessons-try/data/")) return "oo-lessons-try/data/" + base + " (fallback)";
-  return "NOT FOUND";
-}
-
-function engineLabel(file) {
-  const norm = String(file).split(path.sep).join("/");
-  if (norm.endsWith("/oo-game-try/lessons/engine.js")) return "lessons/engine.js";
-  if (norm.endsWith("/oo-lessons-try/engine.js")) return "oo-lessons-try/engine.js";
-  return "NOT FOUND";
-}
-
-export function loadEngine() {
-  const file = engineCandidates().find((item) => fs.existsSync(item));
-  if (!file) return null;
-  const context = { console, window: {}, globalThis: {} };
-  context.window = context;
-  context.globalThis = context;
-  vm.createContext(context);
-  vm.runInContext(fs.readFileSync(file, "utf8"), context);
-  if (!context.OO || typeof context.OO.compileLesson !== "function") return null;
-  return { OO: context.OO, file, label: engineLabel(file) };
+export function assetsRoot() {
+  return firstExisting([
+    path.resolve(here, "../../operation-override/assets"),
+    path.resolve(here, "../assets")
+  ]);
 }
 
 export function upperSpell(spell) {
@@ -99,229 +82,256 @@ export function formsForSound(sound) {
   });
 }
 
-/* What the student actually produced. Shift makes the next letter a capital.
-   A space key is one space. Period and ? are the keys themselves. */
-export function typedFromKeys(keys) {
-  let shift = false;
-  let out = "";
-  for (const key of keys) {
-    if (key === "Shift") {
-      if (shift) throw new Error("Shift twice in a row");
-      shift = true;
-      continue;
-    }
-    if (key === " ") {
-      if (shift) throw new Error("Shift before space");
-      out += " ";
-      continue;
-    }
-    if (key === "." || key === "?") {
-      if (shift && key === ".") throw new Error("Shift before period");
-      out += key;
-      shift = false;
-      continue;
-    }
-    if (!/^[a-z]$/.test(key)) throw new Error("Unexpected key " + key);
-    out += shift ? UPPER[key] : key;
-    shift = false;
-  }
-  if (shift) throw new Error("Shift at the end of a line");
-  return out;
+export function soundLabel(sound, titleSound) {
+  if (titleSound && /as in/i.test(titleSound)) return titleSound;
+  return sound;
 }
 
-function stageLines(api, stageId) {
-  const stage = api.STAGES.find((item) => item.id === stageId);
-  if (!stage || stage.kind !== "type" || !Array.isArray(stage.lines) || !stage.lines.length) {
-    return null;
+export function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let cur = "";
+  let quoted = false;
+  for (let i = 0; i < text.length; i += 1) {
+    const ch = text[i];
+    if (quoted) {
+      if (ch === '"') {
+        if (text[i + 1] === '"') {
+          cur += '"';
+          i += 1;
+        } else quoted = false;
+      } else cur += ch;
+    } else if (ch === '"') quoted = true;
+    else if (ch === ",") {
+      row.push(cur);
+      cur = "";
+    } else if (ch === "\n") {
+      row.push(cur);
+      rows.push(row);
+      row = [];
+      cur = "";
+    } else if (ch !== "\r") cur += ch;
   }
-  return {
-    id: stage.id,
-    name: stage.name,
-    lines: stage.lines.map((line) => {
-      const keys = api.flatten(line).map((step) => step.key);
-      return { text: typedFromKeys(keys), keys };
-    })
+  if (cur.length || row.length) {
+    row.push(cur);
+    rows.push(row);
+  }
+  return rows;
+}
+
+export function loadDictionary() {
+  const file = path.join(here, "data", "words_alpha.txt.gz");
+  if (!fs.existsSync(file)) throw new Error("NOT FOUND dictionary " + file);
+  const text = zlib.gunzipSync(fs.readFileSync(file)).toString("utf8");
+  return new Set(text.split(/\s+/).map((word) => word.toLowerCase()).filter(Boolean));
+}
+
+/* A token is a dictionary word, and not a phonics fragment such as fff or ff.
+   Single letters other than a and i are fragments. */
+export function isRealToken(token, dict) {
+  const text = String(token).toLowerCase();
+  if (!/^[a-z]+(?:-[a-z]+)*$/.test(text)) return false;
+  if (text.length === 1) return text === "a" || text === "i";
+  if (/^(.)\1+$/.test(text)) return false;
+  if (dict.has(text)) return true;
+  if (text.includes("-")) {
+    const flat = text.replace(/-/g, "");
+    if (flat.length > 1 && !/^(.)\1+$/.test(flat) && dict.has(flat)) return true;
+    const bits = text.split("-");
+    if (bits.length > 1 && bits.every((bit) => isRealToken(bit, dict))) return true;
+  }
+  return false;
+}
+
+export function isRealEntry(text, dict) {
+  const parts = String(text).trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (!parts.length) return false;
+  return parts.every((part) => isRealToken(part, dict));
+}
+
+export function wordCandidates(raw) {
+  const items = [];
+  const push = (word) => {
+    if (word == null) return;
+    const text = String(word).trim();
+    if (text) items.push(text);
   };
+  for (const key of Object.keys(raw.words || {})) push(key);
+  for (const stage of raw.stages || []) {
+    for (const pic of stage.pictures || []) push(pic && pic.word);
+  }
+  if (raw.pictures && typeof raw.pictures === "object" && !Array.isArray(raw.pictures)) {
+    for (const list of Object.values(raw.pictures)) {
+      if (!Array.isArray(list)) continue;
+      for (const pic of list) push(pic && pic.word);
+    }
+  }
+  return items;
 }
 
-function wholeWords(text) {
-  return (String(text).match(/[A-Za-z]+/g) || []);
-}
-
-function pictureWords(raw) {
+/* Up to five real words. Function words wait behind content words.
+   Country and friend are added only when fewer than five real words were found. */
+export function pickWords(candidates, country, friend, dict) {
+  const dropped = [];
+  const real = [];
+  const seen = new Set();
+  for (const item of candidates) {
+    const text = String(item).trim();
+    const key = text.toLowerCase();
+    if (!key || seen.has(key)) continue;
+    seen.add(key);
+    if (isRealEntry(text, dict)) real.push(text);
+    else dropped.push(text);
+  }
+  const content = real.filter((word) => !STOP.has(word.toLowerCase()));
+  const functionWords = real.filter((word) => STOP.has(word.toLowerCase()));
   const words = [];
-  const take = (list) => {
-    if (!Array.isArray(list)) return;
-    for (const pic of list) {
-      if (pic && pic.word) words.push(String(pic.word).toLowerCase());
-    }
+  const push = (text, source) => {
+    if (words.length >= 5) return;
+    const key = String(text).toLowerCase();
+    if (!key || words.some((word) => word.text.toLowerCase() === key)) return;
+    words.push({ text: String(text), source });
   };
-  for (const stage of raw.stages || []) take(stage.pictures);
-  for (const list of Object.values(raw.pictures || {})) take(list);
-  return words;
-}
-
-export function teacherQuestions(practice, challenge, forms) {
-  const focus = new Set(forms.flatMap((form) => [...form.lower]));
-  const chunks = [];
-  for (const line of practice.concat(challenge)) {
-    for (const word of wholeWords(line.text)) {
-      if (word.length >= 2) chunks.push(word);
-    }
+  for (const word of content) push(word, "list");
+  for (const word of functionWords) push(word, "list");
+  if (real.length < 5) {
+    push(country, "name");
+    push(friend, "name");
   }
-  let pointed = forms[0].lower;
-  if (chunks.length) {
-    const rank = (word) => {
-      const hit = [...word.toLowerCase()].some((ch) => focus.has(ch)) ? 1 : 0;
-      return hit * 1000 + word.length;
-    };
-    chunks.sort((a, b) => rank(b) - rank(a) || (a < b ? -1 : a > b ? 1 : 0));
-    pointed = chunks[0];
+  return { words, dropped, realCount: real.length };
+}
+
+function placeFolder(n, root) {
+  const prefix = String(n).padStart(2, "0") + "-";
+  const names = fs.readdirSync(root).filter((name) => name.startsWith(prefix));
+  if (names.length !== 1) throw new Error("NOT FOUND place folder " + prefix);
+  return names[0];
+}
+
+function historyFor(rows, section) {
+  const lines = [];
+  for (const row of rows) {
+    const lineId = row[2] || "";
+    if (row[1] !== section || !lineId.includes(".hist.")) continue;
+    lines.push({ id: lineId, text: row[5] || "" });
   }
-  return [
-    { stem: QUESTION_STEMS[0], about: practice[0].text },
-    { stem: QUESTION_STEMS[1], about: pointed },
-    { stem: QUESTION_STEMS[2], about: challenge[0].text }
-  ];
+  lines.sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+  return lines.map((line) => line.text);
 }
 
-function placeFromTitle(title) {
-  const parts = String(title || "").split(" · ");
-  if (parts.length < 4) return { country: "NOT FOUND", friend: "NOT FOUND" };
-  return { country: parts[1], friend: parts[2] };
+function loadReviews() {
+  const reviews = [];
+  for (let n = 1; n <= 10; n += 1) {
+    const id = reviewId(n);
+    const file = lessonFile(id);
+    if (!file) throw new Error("NOT FOUND " + id);
+    const raw = JSON.parse(fs.readFileSync(file, "utf8"));
+    const parts = String(raw.title || "").split(" · ");
+    if (parts.length < 3) throw new Error(id + " title NOT FOUND");
+    reviews.push({
+      id,
+      n,
+      title: raw.title,
+      after: n * 4,
+      letters: parts[2].trim(),
+      where: parts[1].trim()
+    });
+  }
+  return reviews;
 }
 
-export function buildPage(raw, api, file) {
-  const id = raw.id;
-  const n = lessonNumber(id);
-  const sound = SOUNDS[n - 1];
-  if (!sound) throw new Error("NOT FOUND sound for " + id);
-  const practice = stageLines(api, "practice");
-  const challenge = stageLines(api, "challenge");
-  if (!practice) throw new Error(id + " practice lines NOT FOUND");
-  if (!challenge) throw new Error(id + " challenge lines NOT FOUND");
-  const forms = formsForSound(sound);
-  const place = placeFromTitle(raw.title);
-  const questions = teacherQuestions(practice.lines, challenge.lines, forms);
-  return {
-    id,
-    n,
-    title: raw.title || "",
-    country: place.country,
-    friend: place.friend,
-    sound,
-    answerKey: raw.answerKey || "",
-    allowedLetters: raw.allowedLetters || "",
-    forms,
-    practice,
-    challenge,
-    questions,
-    pictures: pictureWords(raw),
-    file,
-    source: sourceLabel(file)
-  };
-}
-
-export function loadPages() {
-  const engine = loadEngine();
-  if (!engine) throw new Error("NOT FOUND lesson engine");
-  const pages = [];
+export function loadBook() {
+  const root = assetsRoot();
+  if (!root) throw new Error("NOT FOUND country art");
+  const script = scriptFile();
+  if (!script) throw new Error("NOT FOUND history script");
+  const dict = loadDictionary();
+  const rows = parseCsv(fs.readFileSync(script, "utf8"));
+  const balloon = path.join(here, "art", "balloon-map.webp");
+  if (!fs.existsSync(balloon)) throw new Error("NOT FOUND balloon art");
+  const lessons = [];
+  const dropped = [];
   for (let n = 1; n <= 40; n += 1) {
     const id = lessonId(n);
-    const file = lessonCandidates(id).find((item) => fs.existsSync(item));
+    const file = lessonFile(id);
     if (!file) throw new Error("NOT FOUND " + id + " lesson json");
     const raw = JSON.parse(fs.readFileSync(file, "utf8"));
     if (raw.id !== id) throw new Error(file + " is " + raw.id + ", not " + id);
-    const api = engine.OO.createLesson(engine.OO.compileLesson(raw));
-    pages.push(buildPage(raw, api, file));
-  }
-  return { pages, engine: engine.label };
-}
-
-function lettersOf(text) {
-  return [...String(text)].filter((ch) => /[A-Za-z]/.test(ch)).map((ch) => ch.toLowerCase());
-}
-
-function aboutIsTyped(about, lines) {
-  if (lines.some((line) => line.text === about)) return true;
-  if (!/^[A-Za-z]+$/.test(about)) return false;
-  const re = new RegExp("(?:^|[^A-Za-z])" + about + "(?:[^A-Za-z]|$)");
-  return lines.some((line) => re.test(line.text));
-}
-
-export function checkPages(pages) {
-  const errors = [];
-  if (pages.length !== 40) errors.push("expected 40 pages, got " + pages.length);
-  let learned = new Set();
-  pages.forEach((page, index) => {
-    const id = page.id;
-    if (id !== lessonId(index + 1)) errors.push("page order " + id);
-    const allowed = new Set(page.allowedLetters);
-    for (const ch of learned) {
-      if (!allowed.has(ch)) errors.push(id + " dropped learned letter " + ch);
-    }
-    learned = allowed;
-    const n = page.n;
-    if (page.country === "NOT FOUND" || page.friend === "NOT FOUND") {
-      errors.push(id + " country or friend NOT FOUND");
-    }
-    if (!page.forms.length) errors.push(id + " has no letter to trace");
-    for (const ch of lettersOf(page.answerKey)) {
-      const covered = page.forms.some((form) => form.lower.includes(ch));
-      if (!covered) errors.push(id + " trace misses answer key " + ch);
-    }
-    for (const form of page.forms) {
-      for (const ch of lettersOf(form.capital + form.lower)) {
-        if (!allowed.has(ch)) errors.push(id + " trace uses unlearned " + ch);
-      }
-      if (form.capital !== upperSpell(form.lower)) errors.push(id + " capital mismatch " + form.capital);
-    }
-    const lines = page.practice.lines.concat(page.challenge.lines);
-    if (page.practice.name !== "Practice") errors.push(id + " practice name " + page.practice.name);
-    if (page.challenge.name !== "Challenge") errors.push(id + " challenge name " + page.challenge.name);
-    for (const line of lines) {
-      if (typedFromKeys(line.keys) !== line.text) errors.push(id + " typed text drifted");
-      for (const key of line.keys) {
-        if (key === " ") continue;
-        if (key === ".") {
-          if (n < 13) errors.push(id + " period before L13");
-          continue;
-        }
-        if (key === "Shift" || key === "?") {
-          if (n < 37) errors.push(id + " " + key + " before L37");
-          continue;
-        }
-        if (!/^[a-z]$/.test(key) || !allowed.has(key)) errors.push(id + " unlearned key " + key);
-      }
-      for (const ch of line.text) {
-        if (ch === " " || ch === "." || ch === "?") continue;
-        const lower = ch.toLowerCase();
-        if (!UPPER[lower] || !allowed.has(lower)) errors.push(id + " unlearned letter " + ch);
-        if (ch !== lower && n < 37) errors.push(id + " capital before Shift lesson: " + ch);
-      }
-      if (n < 13 && line.text.includes(".")) errors.push(id + " period in text");
-      if (n < 37 && line.text.includes("?")) errors.push(id + " question mark in text");
-    }
-    if (page.questions.length !== 3) errors.push(id + " question count");
-    page.questions.forEach((question, qi) => {
-      if (question.stem !== QUESTION_STEMS[qi]) errors.push(id + " question stem changed");
-      if (!aboutIsTyped(question.about, lines)) errors.push(id + " question is not about a typed line: " + question.about);
-      for (const ch of lettersOf(question.about)) {
-        if (!allowed.has(ch)) errors.push(id + " question quotes unlearned " + ch);
-      }
+    const parts = String(raw.title || "").split(" · ");
+    if (parts.length < 4) throw new Error(id + " country or friend NOT FOUND");
+    const country = parts[1];
+    const friend = parts[2];
+    const sound = SOUNDS[n - 1];
+    if (!sound) throw new Error("NOT FOUND sound for " + id);
+    const folder = placeFolder(n, root);
+    const friendFile = path.join(root, folder, "friend.webp");
+    if (!fs.existsSync(friendFile)) throw new Error("NOT FOUND friend art " + folder);
+    const facts = historyFor(rows, folder);
+    if (!facts.length) throw new Error("NOT FOUND history for " + folder);
+    const picked = pickWords(wordCandidates(raw), country, friend, dict);
+    for (const word of picked.dropped) dropped.push({ id, word });
+    lessons.push({
+      id,
+      n,
+      title: raw.title,
+      country,
+      friend,
+      sound,
+      soundLabel: soundLabel(sound, parts[3]),
+      forms: formsForSound(sound),
+      folder,
+      friendSrc: path.relative(here, friendFile).split(path.sep).join("/"),
+      facts,
+      words: picked.words,
+      realCount: picked.realCount,
+      file
     });
-    const typedWhole = new Set();
-    for (const line of lines) {
-      for (const word of wholeWords(line.text)) typedWhole.add(word.toLowerCase());
+  }
+  return {
+    lessons,
+    reviews: loadReviews(),
+    dropped,
+    balloonSrc: "art/balloon-map.webp",
+    script,
+    assets: root
+  };
+}
+
+export function checkBook(book) {
+  const errors = [];
+  if (!book || book.lessons.length !== 40) errors.push("expected 40 countries");
+  if (!book.reviews || book.reviews.length !== 10) errors.push("expected 10 reviews on the contents page");
+  const countries = new Set();
+  book.lessons.forEach((lesson, index) => {
+    if (lesson.id !== lessonId(index + 1)) errors.push("order " + lesson.id);
+    if (lesson.n !== index + 1) errors.push(lesson.id + " number");
+    if (!lesson.country || !lesson.friend) errors.push(lesson.id + " missing place");
+    if (countries.has(lesson.country)) errors.push("repeated country " + lesson.country);
+    countries.add(lesson.country);
+    if (!lesson.forms.length) errors.push(lesson.id + " has no letter");
+    if (!lesson.facts.length) errors.push(lesson.id + " has no history");
+    for (const fact of lesson.facts) {
+      if (!String(fact).trim()) errors.push(lesson.id + " empty history line");
     }
-    for (const word of page.pictures) {
-      const inTyped = typedWhole.has(word);
-      const inQuestion = page.questions.some((question) => wholeWords(question.about).some((item) => item.toLowerCase() === word));
-      if (!inTyped && inQuestion) errors.push(id + " question uses picture word " + word);
+    if (lesson.words.length > 5) errors.push(lesson.id + " has more than five words");
+    if (lesson.words.length === 0) errors.push(lesson.id + " has no words");
+    let names = 0;
+    for (const word of lesson.words) {
+      if (word.source === "name") {
+        names += 1;
+        if (word.text !== lesson.country && word.text !== lesson.friend) {
+          errors.push(lesson.id + " name filler is not the country or friend: " + word.text);
+        }
+      } else if (word.source !== "list") errors.push(lesson.id + " bad word source");
     }
+    if (lesson.realCount >= 5 && names > 0) errors.push(lesson.id + " added names though five real words exist");
+    if (lesson.realCount < 5 && names === 0) errors.push(lesson.id + " missing name filler");
+    if (lesson.pdfPage !== lesson.n + 2 && lesson.pdfPage != null) errors.push(lesson.id + " page number");
   });
-  const last = pages[pages.length - 1];
-  if (last && last.allowedLetters.indexOf("x") < 0) errors.push("L40 allowed letters are missing x");
+  book.reviews.forEach((review, index) => {
+    if (review.after !== (index + 1) * 4) errors.push(review.id + " is not after its four lessons");
+    if (!review.letters) errors.push(review.id + " letters NOT FOUND");
+  });
   return errors;
 }
 
@@ -333,62 +343,119 @@ function esc(text) {
     .replace(/"/g, "&quot;");
 }
 
-function letterBlock(form) {
-  const cap = esc(form.capital);
-  const low = esc(form.lower);
-  const ghosts = (letters) => '<div class="ghosts">'
-    + '<span class="ghost" data-trace="' + letters + '">' + letters + "</span>"
-    + '<span class="ghost" data-trace="' + letters + '">' + letters + "</span>"
-    + '<span class="ghost" data-trace="' + letters + '">' + letters + "</span>"
-    + "</div>";
+function traceSvg(letters) {
+  const size = letters.length > 1 ? 64 : 86;
+  return '<svg class="glyph" viewBox="0 0 220 140" aria-hidden="true">'
+    + '<text x="110" y="104" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="'
+    + size + '" fill="none" stroke="#5c4632" stroke-width="1.7" stroke-dasharray="1.15 2.5" stroke-linecap="round">'
+    + esc(letters) + "</text></svg>";
+}
+
+function writeRow(form) {
+  const cells = (letters, dotted) => {
+    let html = "";
+    for (let i = 0; i < 3; i += 1) {
+      const trace = i === 0;
+      html += '<div class="cell' + (trace ? " trace" : " blank") + '" data-trace="' + esc(letters) + '" data-model="' + (trace ? "dotted" : "blank") + '">'
+        + (trace ? traceSvg(dotted) : "")
+        + "</div>";
+    }
+    return html;
+  };
   return ""
     + '<div class="pair">'
-    + '<p class="model" data-trace="' + cap + '">' + cap + "</p>"
-    + '<p class="times">× 3</p>'
-    + ghosts(cap)
+    + '<p class="case">Capital</p>'
+    + '<div class="cells">' + cells(form.capital, form.capital) + "</div>"
     + "</div>"
     + '<div class="pair">'
-    + '<p class="model" data-trace="' + low + '">' + low + "</p>"
-    + '<p class="times">× 3</p>'
-    + ghosts(low)
+    + '<p class="case">Small</p>'
+    + '<div class="cells">' + cells(form.lower, form.lower) + "</div>"
     + "</div>";
 }
 
-function lineList(lines) {
-  return "<ol>" + lines.map((line, index) => {
-    const text = esc(line.text);
-    return '<li class="row"><span class="n">' + (index + 1) + "</span>"
-      + '<div><p class="line" data-typed="' + text + '">' + text + "</p>"
-      + '<div class="write"></div></div></li>';
-  }).join("") + "</ol>";
+function letterChips(forms) {
+  return forms.map((form) => esc(form.capital) + " " + esc(form.lower)).join(" · ");
 }
 
-function sheetHtml(page) {
-  const forms = page.forms.map(letterBlock).join("");
-  const questions = page.questions.map((question, index) => {
-    const about = esc(question.about);
-    return "<li><p class=\"stem\">" + (index + 1) + ". " + esc(question.stem) + "</p>"
-      + '<p class="about" data-about="' + about + '">' + about + "</p>"
-      + '<div class="write"></div></li>';
+function soundLine(lesson) {
+  const spelled = lesson.forms.map((form) => form.lower).join("/");
+  if (lesson.soundLabel.toLowerCase() === spelled) return "";
+  return '<p class="sound">' + esc(lesson.soundLabel) + "</p>";
+}
+
+function countryHtml(lesson) {
+  const facts = lesson.facts.map((fact) => '<p class="fact">' + esc(fact) + "</p>").join("");
+  const words = lesson.words.map((word) => {
+    return '<li data-word="' + esc(word.text) + '" data-source="' + word.source + '">' + esc(word.text) + "</li>";
   }).join("");
+  const page = lesson.n + 2;
+  lesson.pdfPage = page;
   return ""
-    + '<article class="sheet" id="' + page.id + '" data-id="' + page.id + '" data-forms="' + page.forms.length + '" data-source="' + esc(page.source) + '" data-letters="' + esc(page.allowedLetters) + '">'
-    + '<header class="banner">'
-    + '<p class="draft-flag">DRAFT</p>'
-    + '<p class="brand">Operation Override</p>'
-    + '<p class="lesson-no">' + page.id + "</p>"
+    + '<article class="sheet country" id="' + lesson.id + '" data-id="' + lesson.id + '" data-country="' + esc(lesson.country) + '" data-friend="' + esc(lesson.friend) + '" data-forms="' + lesson.forms.length + '" data-page="' + page + '" data-folder="' + esc(lesson.folder) + '">'
+    + '<header class="top">'
+    + '<div class="titles">'
+    + '<p class="kicker">Lesson ' + lesson.n + "</p>"
+    + "<h1>" + esc(lesson.country) + "</h1>"
+    + '<p class="friend-name">' + esc(lesson.friend) + "</p>"
+    + "</div>"
+    + '<div class="letterbox">'
+    + '<p class="shown">' + letterChips(lesson.forms) + "</p>"
+    + soundLine(lesson)
+    + "</div>"
     + "</header>"
-    + '<p class="place">' + esc(page.country) + " · " + esc(page.friend) + "</p>"
-    + '<p class="sound">Sound · ' + esc(page.sound) + "</p>"
-    + '<section class="letters" aria-label="Trace the letter">' + forms + "</section>"
-    + "<section><h2>" + esc(page.practice.name) + "</h2>" + lineList(page.practice.lines) + "</section>"
-    + "<section><h2>" + esc(page.challenge.name) + "</h2>" + lineList(page.challenge.lines) + "</section>"
-    + '<section class="teacher"><h2>Teacher questions</h2>'
-    + '<p class="hint">Only about the lines typed today.</p><ol>' + questions + "</ol>"
-    + '<p class="sign">Teacher signature <span class="rule"></span> Date <span class="rule short"></span></p>'
-    + "</section>"
-    + '<footer class="foot"><p>DRAFT · these typed lines are not approved yet</p>'
-    + "<p>" + esc(page.source) + "</p></footer>"
+    + '<div class="story">'
+    + '<figure class="portrait"><img src="' + esc(lesson.friendSrc) + '" alt="' + esc(lesson.friend) + '"></figure>'
+    + '<div class="facts">' + facts + "</div>"
+    + "</div>"
+    + '<section class="hand" aria-label="Write the letter">' + lesson.forms.map(writeRow).join("") + "</section>"
+    + '<ul class="words">' + words + "</ul>"
+    + '<footer class="foot"><p>Operation Override</p><p>' + page + "</p></footer>"
+    + "</article>";
+}
+
+function contentsHtml(book) {
+  const rows = [];
+  for (const lesson of book.lessons) {
+    const page = lesson.n + 2;
+    rows.push(
+      '<div class="toc-row" data-lesson="' + lesson.id + '">'
+      + '<span class="pg">' + page + "</span>"
+      + '<span class="toc-place">' + esc(lesson.country) + " · " + esc(lesson.friend) + "</span>"
+      + '<span class="toc-letters">' + letterChips(lesson.forms) + "</span>"
+      + "</div>"
+    );
+    const review = book.reviews.find((item) => item.after === lesson.n);
+    if (review) {
+      rows.push(
+        '<div class="toc-review" data-review="' + review.id + '">'
+        + '<span class="pg"> </span>'
+        + "<span>Review " + review.n + " · " + esc(review.letters) + "</span>"
+        + "</div>"
+      );
+    }
+  }
+  const mid = Math.ceil(rows.length / 2);
+  const column = (slice) => '<div class="toc-col">' + slice.join("") + "</div>";
+  return ""
+    + '<article class="sheet contents" id="contents" data-page="2">'
+    + '<header class="toc-head">'
+    + '<p class="kicker">Operation Override</p>'
+    + "<h1>Contents</h1>"
+    + '<p class="toc-note">Forty countries. A review in the game follows every four lessons.</p>'
+    + "</header>"
+    + '<div class="toc">' + column(rows.slice(0, mid)) + column(rows.slice(mid)) + "</div>"
+    + '<footer class="foot"><p>Operation Override</p><p>2</p></footer>'
+    + "</article>";
+}
+
+function coverHtml(book) {
+  const caps = [1, 2, 3, 4].map((n) => '<i class="keycap k' + n + '" aria-hidden="true"></i>').join("");
+  return ""
+    + '<article class="sheet cover" id="cover" data-page="1">'
+    + "<h1>Operation Override</h1>"
+    + '<p class="subtitle">' + esc(SUBTITLE) + "</p>"
+    + '<div class="balloon-wrap"><img src="' + esc(book.balloonSrc) + '" alt=""></div>'
+    + caps
     + "</article>";
 }
 
@@ -396,8 +463,8 @@ const CSS = `
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {
-  background: #d4d4d0;
-  color: #161616;
+  background: #d7d0c6;
+  color: #241c14;
   font-family: "Noto Sans", "Liberation Sans", sans-serif;
 }
 .noprint {
@@ -405,181 +472,380 @@ body {
   margin: 6mm auto;
   padding: 0 4mm;
   font-size: 11pt;
-  line-height: 1.4;
+  line-height: 1.45;
+  color: #241c14;
 }
-.noprint button, .noprint a { color: #111; font: inherit; }
-.jumps a { margin-right: 0.6em; text-decoration: none; border-bottom: 1px solid #888; }
+.noprint a, .noprint button { color: #241c14; font: inherit; }
 @page { size: A4; margin: 0; }
 .sheet {
   width: 210mm;
   height: 297mm;
-  padding: 8mm 10mm 7mm;
-  background: #fff;
-  color: #161616;
+  background: #fffaf3;
+  color: #241c14;
   position: relative;
-  overflow: hidden;
   page-break-after: always;
   break-after: page;
+  page-break-inside: avoid;
+  break-inside: avoid;
+  overflow: hidden;
 }
 .sheet:last-child { page-break-after: auto; break-after: auto; }
-.banner {
+.cover {
   display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 4mm;
-  border-bottom: 2px solid #161616;
-  padding-bottom: 1.4mm;
+  flex-direction: column;
+  align-items: center;
+  padding: 16mm 14mm 12mm;
+  background:
+    radial-gradient(ellipse 52mm 18mm at 16% 24%, rgba(255,255,255,.95), rgba(255,255,255,0) 72%),
+    radial-gradient(ellipse 78mm 24mm at 82% 16%, rgba(255,255,255,.92), rgba(255,255,255,0) 74%),
+    radial-gradient(ellipse 36mm 14mm at 64% 34%, rgba(255,255,255,.7), rgba(255,255,255,0) 70%),
+    linear-gradient(180deg, #b7def2 0%, #e7f4fb 40%, #fbf6ee 76%, #f4e7d0 100%);
 }
-.draft-flag {
+.cover h1 {
   margin: 0;
-  border: 2px solid #161616;
-  font-weight: 800;
-  letter-spacing: 0.16em;
-  font-size: 11pt;
-  padding: 0 2.2mm;
-  line-height: 1.35;
-}
-.brand { margin: 0; font-size: 11pt; letter-spacing: 0.04em; }
-.lesson-no { margin: 0; font-weight: 700; font-size: 12pt; }
-.place { margin: 2.2mm 0 0; font-size: 18pt; font-weight: 700; line-height: 1.15; }
-.sound { margin: 0.4mm 0 1.2mm; font-size: 12pt; }
-.letters { margin: 0 0 1mm; }
-.pair {
-  display: grid;
-  grid-template-columns: 38mm 14mm 1fr;
-  align-items: end;
-  column-gap: 2mm;
-  margin: 0 0 1.2mm;
-}
-.model, .ghost {
-  font-family: "Noto Serif", "Times New Roman", Times, serif;
+  font-family: "Noto Serif Display", "Noto Serif", "Liberation Serif", serif;
   font-weight: 700;
-  font-variant-ligatures: none;
-  font-feature-settings: "liga" 0, "calt" 0;
-  line-height: 0.82;
+  font-size: 34pt;
+  line-height: 1.05;
+  letter-spacing: 0.005em;
+  color: #2a2118;
+  text-align: center;
 }
-.model {
+.cover .subtitle {
+  margin: 3mm 0 0;
+  font-family: "Noto Serif", "Liberation Serif", serif;
+  font-size: 14pt;
+  line-height: 1.3;
+  color: #4a382a;
+  text-align: center;
+}
+.balloon-wrap {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin-top: 2mm;
+  z-index: 1;
+}
+.balloon-wrap img {
+  height: 100%;
+  width: auto;
+  max-width: 92%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+.cover .keycap {
+  position: absolute;
+  z-index: 2;
+  border-radius: 3.2mm;
+  background: linear-gradient(#fff6d2, #e2b340);
+  border: 1mm solid #8a6418;
+  box-shadow: inset 0 -1.8mm 0 rgba(120, 80, 10, 0.28), 0 1.6mm 0 rgba(70, 48, 12, 0.18);
+}
+.cover .keycap::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  top: 10%;
+  height: 26%;
+  border-radius: 1.6mm;
+  background: rgba(255, 255, 255, 0.45);
+}
+.k1 { left: 16mm; bottom: 42mm; width: 22mm; height: 20mm; transform: rotate(-8deg); }
+.k2 { left: 30mm; bottom: 18mm; width: 15mm; height: 14mm; transform: rotate(8deg); }
+.k3 { right: 18mm; bottom: 36mm; width: 20mm; height: 18mm; transform: rotate(10deg); }
+.k4 { right: 24mm; top: 58mm; width: 13mm; height: 12mm; transform: rotate(-14deg); }
+.contents {
+  display: flex;
+  flex-direction: column;
+  padding: 12mm 12mm 8mm;
+  background:
+    linear-gradient(#f7e7c8, #f7e7c8) 0 0 / 100% 8mm no-repeat,
+    #fffaf3;
+}
+.toc-head { margin: 4mm 0 4mm; }
+.toc-head h1 {
   margin: 0;
-  font-size: 46pt;
-  color: #161616;
-  border-bottom: 1px solid #9a9a9a;
-  padding: 0 1mm 0.6mm;
+  font-family: "Noto Serif Display", "Noto Serif", serif;
+  font-size: 28pt;
+  line-height: 1.05;
+  color: #2a2118;
 }
-.ghosts {
+.kicker {
+  margin: 0 0 1mm;
+  font-size: 9.5pt;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #7a4e16;
+  font-weight: 700;
+}
+.toc-note {
+  margin: 1.5mm 0 0;
+  font-family: "Noto Serif", serif;
+  font-size: 11pt;
+  color: #3d3126;
+}
+.toc {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 8mm;
+  align-items: stretch;
+}
+.toc-col {
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.toc-row, .toc-review {
+  display: grid;
+  grid-template-columns: 8mm 1fr auto;
+  column-gap: 1.6mm;
+  align-items: baseline;
+  padding: 0.4mm 0;
+  border-bottom: 0.2mm solid #eadcc4;
+  font-size: 10.5pt;
+  line-height: 1.25;
+  color: #241c14;
+}
+.toc-review {
+  grid-template-columns: 8mm 1fr;
+  color: #6a4a28;
+  font-family: "Noto Serif", serif;
+  font-style: italic;
+  border-bottom-color: transparent;
+}
+.pg { font-variant-numeric: tabular-nums; font-weight: 700; color: #8a5a16; }
+.toc-place { min-width: 0; }
+.toc-letters {
+  font-family: "Liberation Serif", "Noto Serif", serif;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #3a2a18;
+}
+.country {
+  display: flex;
+  flex-direction: column;
+  padding: 8mm 10mm 6mm;
+  background:
+    linear-gradient(#c4472f, #c4472f) 0 0 / 100% 3.2mm no-repeat,
+    #fffaf3;
+}
+.top {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  border-bottom: 1px solid #b5b5b5;
-  min-height: 16mm;
-  padding: 0 4mm 0.4mm;
+  gap: 6mm;
+  padding: 2.5mm 0 2.2mm;
+  border-bottom: 0.45mm solid #e0c48a;
 }
-.ghost { font-size: 36pt; color: #8a8a8a; }
-.times {
+.titles { min-width: 0; }
+.country h1 {
+  margin: 0;
+  font-family: "Noto Serif Display", "Noto Serif", "Liberation Serif", serif;
+  font-size: 22pt;
+  line-height: 1.05;
+  font-weight: 700;
+  color: #2a2118;
+}
+.friend-name {
+  margin: 0.6mm 0 0;
+  font-family: "Noto Serif", "Liberation Serif", serif;
+  font-size: 13pt;
+  font-style: italic;
+  color: #5c3d22;
+}
+.letterbox { text-align: right; flex: 0 0 auto; }
+.shown {
+  margin: 0;
+  font-family: "Liberation Serif", "Noto Serif", serif;
+  font-weight: 700;
+  font-size: 16pt;
+  line-height: 1.1;
+  color: #2a2118;
+}
+.sound {
+  margin: 0.4mm 0 0;
+  font-size: 9.5pt;
+  letter-spacing: 0.04em;
+  color: #5c4632;
+}
+.story {
+  flex: 0 0 114mm;
+  display: grid;
+  grid-template-columns: 114mm 1fr;
+  gap: 6mm;
+  align-items: center;
+  margin-top: 3mm;
+}
+.sheet[data-forms="2"] .story {
+  flex-basis: 98mm;
+  grid-template-columns: 98mm 1fr;
+}
+.portrait {
+  margin: 0;
+  width: 114mm;
+  height: 114mm;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: #f6efe4;
+  border-radius: 4mm;
+  border: 0.4mm solid #e4d2ae;
+  overflow: hidden;
+}
+.sheet[data-forms="2"] .portrait { width: 98mm; height: 98mm; }
+.portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+}
+.facts {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 3.4mm;
+}
+.fact {
+  margin: 0;
+  font-family: "Noto Serif", "Liberation Serif", serif;
+  font-size: 13pt;
+  line-height: 1.38;
+  color: #241c14;
+}
+.hand {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2mm;
+  margin-top: 3.5mm;
+}
+.pair {
+  height: 46mm;
+  display: grid;
+  grid-template-columns: 18mm 1fr;
+  column-gap: 2mm;
+  align-items: stretch;
+}
+.sheet[data-forms="2"] .pair { height: 28mm; }
+.case {
   margin: 0;
   align-self: center;
-  font-size: 9pt;
-  letter-spacing: 0.04em;
-  color: #444;
-  text-align: center;
-}
-.sheet[data-forms="2"] .model { font-size: 30pt; }
-.sheet[data-forms="2"] .ghost { font-size: 24pt; }
-.sheet[data-forms="2"] .ghosts { min-height: 11mm; }
-.sheet[data-forms="2"] .pair { grid-template-columns: 28mm 12mm 1fr; margin-bottom: 0.5mm; }
-h2 {
-  margin: 1.6mm 0 1mm;
-  font-size: 10.5pt;
+  font-size: 8pt;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  border-bottom: 1px solid #161616;
-  line-height: 1.3;
+  font-weight: 700;
+  color: #6b5428;
 }
-ol { list-style: none; margin: 0; padding: 0; }
-.row {
+.cells {
+  height: 100%;
   display: grid;
-  grid-template-columns: 7mm 1fr;
-  column-gap: 1.5mm;
-  margin: 0 0 0.7mm;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 2.2mm;
+  min-height: 0;
 }
-.n { font-size: 9pt; color: #333; padding-top: 0.4mm; }
-.line, .about {
-  margin: 0;
-  font-family: "JetBrains Mono", "Noto Sans Mono", ui-monospace, monospace;
-  font-variant-ligatures: none;
-  font-feature-settings: "liga" 0, "calt" 0;
-  font-size: 11.5pt;
-  line-height: 1.25;
-  letter-spacing: 0;
+.cell {
+  position: relative;
+  min-height: 0;
+  border-radius: 1.6mm;
+  background-color: #fffdf8;
+  background-image:
+    linear-gradient(#2c241c, #2c241c),
+    repeating-linear-gradient(90deg, #c4534a 0 1.2mm, transparent 1.2mm 2.3mm),
+    linear-gradient(#2c241c, #2c241c),
+    linear-gradient(#8d7458, #8d7458);
+  background-size: 100% 0.32mm, 100% 0.32mm, 100% 0.48mm, 100% 0.32mm;
+  background-position: 0 10%, 0 42%, 0 74%, 0 94%;
+  background-repeat: no-repeat;
+  box-shadow: inset 0 0 0 0.28mm #e6d5b6;
+  overflow: hidden;
 }
-.write {
-  height: 6.2mm;
-  border-bottom: 1px solid #222;
-  margin-top: 0.3mm;
+.glyph {
+  position: absolute;
+  left: 50%;
+  bottom: 4%;
+  height: 92%;
+  width: auto;
+  transform: translateX(-50%);
 }
-.teacher { margin-top: 1mm; }
-.hint { margin: 0 0 1mm; font-size: 9.5pt; color: #333; }
-.teacher li { margin: 0 0 0.8mm; }
-.stem { margin: 0; font-size: 10pt; line-height: 1.25; }
-.about { margin-top: 0.3mm; }
-.sign { margin: 1.4mm 0 0; font-size: 11pt; }
-.sign .rule {
+.words {
+  list-style: none;
+  margin: 2.2mm 0 0;
+  padding: 1.6mm 0 0;
+  border-top: 0.35mm solid #e0c48a;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1mm 6mm;
+  flex: 0 0 auto;
+}
+.words li {
+  font-family: "Noto Serif", "Liberation Serif", serif;
+  font-size: 13pt;
+  line-height: 1.2;
+  color: #241c14;
+}
+.words li::before {
+  content: "";
   display: inline-block;
-  width: 62mm;
-  border-bottom: 1px solid #161616;
-  height: 0.85em;
-  vertical-align: baseline;
-  margin: 0 4mm 0 1mm;
+  width: 1.5mm;
+  height: 1.5mm;
+  margin-right: 1.6mm;
+  border-radius: 50%;
+  background: #c4472f;
+  vertical-align: 0.12em;
 }
-.sign .rule.short { width: 36mm; margin-right: 0; }
 .foot {
+  flex: 0 0 auto;
   display: flex;
   justify-content: space-between;
-  gap: 4mm;
-  margin-top: 2mm;
-  padding-top: 1.2mm;
-  border-top: 1px solid #161616;
-  font-size: 8pt;
-  line-height: 1.3;
+  margin-top: auto;
+  padding-top: 1.4mm;
+  border-top: 0.25mm solid #e0c48a;
+  font-size: 8.5pt;
+  color: #4a382a;
 }
 .foot p { margin: 0; }
 @media screen {
   .sheet { margin: 0 auto 8mm; box-shadow: 0 1px 8px rgba(0, 0, 0, 0.28); }
 }
-@media screen and (max-width: 820px) {
-  .sheet { zoom: 0.45; margin: 0 auto 2mm; }
-  .noprint { max-width: none; }
-}
 @media print {
   body { background: #fff; }
   .noprint { display: none !important; }
   .sheet { margin: 0; box-shadow: none; }
-  .model, .ghost, .line, .about { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .cover, .country, .contents, .portrait, .cell, .cover .keycap {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
 }
 `;
 
-export function renderHtml(bundle) {
-  const pages = bundle.pages;
-  const jumps = pages.map((page) => '<a href="#' + page.id + '">' + page.id + "</a>").join("");
-  const sheets = pages.map(sheetHtml).join("\n");
-  const engine = esc(bundle.engine || "NOT FOUND");
+export function renderHtml(book) {
+  for (const lesson of book.lessons) lesson.pdfPage = lesson.n + 2;
+  const jumps = book.lessons.map((lesson) => '<a href="#' + lesson.id + '">' + lesson.id + "</a>").join(" ");
   return "<!DOCTYPE html>\n"
-    + '<html lang="en" translate="no">\n'
-    + "<head>\n"
+    + '<html lang="en">\n<head>\n'
     + '<meta charset="utf-8">\n'
     + '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-    + "<title>Operation Override worksheets (DRAFT)</title>\n"
-    + "<style>\n" + CSS + "</style>\n"
-    + "</head>\n"
-    + "<body>\n"
+    + "<title>Operation Override</title>\n"
+    + "<style>\n" + CSS + "</style>\n</head>\n<body>\n"
     + '<div class="noprint">\n'
-    + "<p><strong>DRAFT.</strong> One A4 page for each of the 40 letters. "
-    + "The typed lines are not approved yet. Print this page, or open "
-    + '<a href="oo-worksheets-DRAFT.pdf">oo-worksheets-DRAFT.pdf</a>.</p>\n'
-    + "<p>Built from lesson files. Engine: " + engine + ". "
-    + "Where <code>lessons/data</code> is missing, the page uses <code>oo-lessons-try/data</code>.</p>\n"
+    + "<p><strong>Operation Override.</strong> "
+    + esc(SUBTITLE) + ". "
+    + 'Print these pages, or open <a href="operation-override-booklet.pdf">operation-override-booklet.pdf</a>.</p>\n'
     + '<p><button type="button" onclick="window.print()">Print</button></p>\n'
     + '<p class="jumps">' + jumps + "</p>\n"
     + "</div>\n"
-    + sheets + "\n"
+    + coverHtml(book) + "\n"
+    + contentsHtml(book) + "\n"
+    + book.lessons.map(countryHtml).join("\n") + "\n"
     + "</body>\n</html>\n";
 }
