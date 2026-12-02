@@ -65,8 +65,8 @@ const ids = script.map((row) => row.line_id);
 const idSet = new Set(ids);
 const voices = new Set(["hal3", "harper", "dad", "boy", "friend"]);
 
-check("script has 1223 lines", script.length === 1223);
-check("voice map has 1243 entries", Object.keys(voiceMap).length === 1243);
+check("script has 1303 lines (80 landing lines added 3 Dec 2026)", script.length === 1303);
+check("voice map has 1337 entries", Object.keys(voiceMap).length === 1337);
 check("ids are unique", idSet.size === ids.length);
 
 for (const row of script) {
@@ -75,7 +75,7 @@ for (const row of script) {
   if (!entry) continue;
   check(`url ${row.line_id}`, typeof entry.url === "string" && entry.url.endsWith(".mp3"));
   check(`voice role ${row.line_id}`, voices.has(entry.voice));
-  check(`source ${row.line_id}`, ["rerecord-57", "fish-21", "old", "harper", "hal3", "balloon"].includes(entry.source));
+  check(`source ${row.line_id}`, ["rerecord-57", "fish-21", "old", "harper", "hal3", "balloon", "fish-1203", "old-trimmed-1203"].includes(entry.source));
   check(`duration ${row.line_id}`, Number.isInteger(entry.duration_ms) && entry.duration_ms > 0);
   if (row.speaker === "ai") {
     check(`ai voice is hal3 ${row.line_id}`, entry.voice === "hal3");
@@ -101,7 +101,8 @@ for (const kind of ["tease", "upset"]) {
     check(`lesson is not Harper ${id}`, entry && !entry.url.includes("harper") && entry.voice !== "harper");
   }
 }
-const extras = Object.keys(voiceMap).filter((id) => !idSet.has(id) && !lessonIds.includes(id));
+const shared = (id) => /^land\.boy\.0[1-8]$/.test(id) || /^review\.(zap|transfer|inside|explode|pop|rebuild)\.01$/.test(id);
+const extras = Object.keys(voiceMap).filter((id) => !idSet.has(id) && !lessonIds.includes(id) && !shared(id));
 check("no extra voice-map ids", extras.length === 0);
 
 const pending = Object.entries(voiceMap).filter(([, entry]) => entry.pending_push);
@@ -126,14 +127,17 @@ for (const id of balloon) {
 }
 
 const byId = new Map(script.map((row) => [row.line_id, row]));
-check("film cue arrive stays 3000", byId.get("01-france.arrive.01").at_ms === "3000");
+check("no wrong-key line restarts the word", script.filter((row) => /\.wrong\.0/.test(row.line_id)).every((row) => !/start (the word|over|again)|back to the start|from the beginning|restart/i.test(row.text)));
+check("every place has a landing pair", script.filter((row) => /\.land\.0[12]$/.test(row.line_id)).length === 80);
+check("review beats have voices", ["zap", "transfer", "inside", "explode", "pop", "rebuild"].every((beat) => voiceMap[`review.${beat}.01`]?.url?.endsWith(".mp3")));
+check("film cue arrive is 2000 (voice-first, the film holds)", byId.get("01-france.arrive.01").at_ms === "2000");
 check("film cue won stays 2000", byId.get("01-france.won.02").at_ms === "2000");
 check("balloon sentence kept", byId.get("opening.film.17").text === "Stay close to me. We have a long flight in the balloon ahead.");
 check("typing word claw kept", byId.get("words.claw").text === "claw");
 check("no door key wording", script.every((row) => !/door key|house key|skeleton key/i.test(row.text)));
 
 const urls = Object.values(voiceMap).map((entry) => entry.url);
-const nonHarper = Object.values(voiceMap).filter((entry) => entry.voice !== "harper").map((entry) => entry.url);
+const nonHarper = Object.entries(voiceMap).filter(([id, entry]) => entry.voice !== "harper" && !/\.land\.01$/.test(id)).map(([, entry]) => entry.url);
 check("non-Harper playable urls are unique", new Set(nonHarper).size === nonHarper.length);
 
 const words = script.filter((row) => row.flags === "WORD");

@@ -28,23 +28,21 @@ export class Soundboard {
   private musicTimer = 0;
   private cue = 0;
   private ducks = 0;
-  private muted = false;
   musicVolume = 0.7;
 
   constructor() {
     try {
       const saved = JSON.parse(localStorage.getItem(MUSIC_KEY) ?? "") as { volume?: number };
-      if (typeof saved.volume === "number") this.musicVolume = Math.min(1, Math.max(0, saved.volume));
+      // Sound is always on: a saved volume can lower the music but never silence it.
+      if (typeof saved.volume === "number") this.musicVolume = Math.min(1, Math.max(0.3, saved.volume));
     } catch {
       /* keep the defaults */
     }
-    this.muted = false;
   }
 
   unlock(): void {
     const ctx = this.ensure();
     if (ctx && ctx.state === "suspended") void ctx.resume().catch(() => undefined);
-    this.muted = false;
     try {
       const ping = new Audio();
       ping.muted = true;
@@ -289,25 +287,16 @@ export class Soundboard {
     this.playTune(region);
   }
 
-  get musicMuted(): boolean {
-    return this.muted;
-  }
-
-  toggleMuted(): boolean {
-    this.muted = false;
-    this.applyMusicGain();
-    return false;
-  }
-
+  /** Sound is always on. There is no mute. */
   setMusicVolume(value: number): void {
-    this.musicVolume = Math.min(1, Math.max(0, value));
+    this.musicVolume = Math.min(1, Math.max(0.3, value));
     this.remember();
     this.applyMusicGain();
   }
 
   private remember(): void {
     try {
-      localStorage.setItem(MUSIC_KEY, JSON.stringify({ muted: this.muted, volume: this.musicVolume }));
+      localStorage.setItem(MUSIC_KEY, JSON.stringify({ volume: this.musicVolume }));
     } catch {
       /* private mode */
     }
@@ -376,7 +365,7 @@ export class Soundboard {
     const ctx = this.ctx;
     const gain = this.musicGain;
     if (!ctx || !gain) return;
-    const level = this.muted || this.musicVolume <= 0 ? 0.0001 : 0.05 * this.musicVolume * (this.ducks > 0 ? 0.22 : 1);
+    const level = 0.05 * this.musicVolume * (this.ducks > 0 ? 0.22 : 1);
     gain.gain.cancelScheduledValues(ctx.currentTime);
     gain.gain.setTargetAtTime(level, ctx.currentTime, 0.06);
   }

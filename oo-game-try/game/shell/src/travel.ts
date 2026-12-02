@@ -1,7 +1,11 @@
 export type Spot = [number, number];
 
-/** Place parts, in order. Travel between countries is fly (Dad's balloon), not a walk. */
-export const PLACE_PARTS = ["fly", "arrival", "greet", "key", "history", "lesson", "won"] as const;
+/**
+ * Place parts, in order (3 Dec 2026). Travel between countries is fly (Dad's balloon), not a walk.
+ * Landing, then the friend tells the history, then the friend walks up with the key and the drone
+ * snatches it, then the friend talks on the friend loop, the lesson, the key won, and goodbye.
+ */
+export const PLACE_PARTS = ["fly", "arrival", "history", "greet", "key", "lesson", "won", "bye"] as const;
 
 /**
  * Quadratic arc above the straight line between two map spots.
