@@ -162,6 +162,63 @@ test("France F-key line matches the current script in every language", () => {
   assert.equal(lines.id["29-wellington.key.01"].includes("tomboku"), false);
 });
 
+const ENDING_V2 = {
+  "ending.film.01": "Forty friends, forty keys. Our super keyboard is back together!",
+  "ending.film.02": "Clever. But you can't reach me up here, in my station.",
+  "ending.film.03": "My station is full of computers. Here, I am stronger than ever.",
+  "ending.film.04": "Now type the master key, the last line, on our super keyboard. Go slowly. Every letter, just right.",
+  "ending.film.05": "Dad, I can do this.",
+  "ending.film.06": "Type all you like, little typist. One wrong letter, and I win.",
+  "ending.film.07": "Don't listen to it. Look at each letter. Slow and careful.",
+  "ending.film.08": "No. No! My station is falling! This cannot be!",
+  "ending.film.09": "Dad, is anyone up there?",
+  "ending.film.10": "No one. Only machines. Everyone is safe.",
+  "ending.film.11": "Look! The keyboards are working again!",
+  "ending.film.12": "You did it, son. Our super keyboard switched it off, and every keyboard on Earth is back.",
+  "ending.film.13": "And guess what, Dad? Now I really know some world history!",
+};
+
+const TIMER_WORDS = {
+  en: ["sixty", "second", "time is up", "countdown", "timer"],
+  ko: ["육십", "초", "시간"],
+  "zh-Hans": ["六十", "秒", "时间"],
+  ja: ["六十", "秒", "時間"],
+  es: ["sesenta", "segundo", "tiempo"],
+  hi: ["साठ", "सेकंड", "समय"],
+  de: ["sechzig", "sekunde", "zeit"],
+  vi: ["sáu mươi", "giây", "hết giờ"],
+  "pt-BR": ["sessenta", "segundo", "tempo"],
+  id: ["enam puluh", "detik", "waktu"],
+  fr: ["soixante", "seconde", "temps"],
+  ar: ["ستون", "ثانية", "الوقت"],
+  tr: ["altmış", "saniye", "süre"],
+  it: ["sessanta", "second", "tempo"],
+  pl: ["sześćdziesiąt", "sekund", "czas"],
+};
+
+const MASTER_KEY = "SUDO OVERRIDE SHUT DOWN ALL ROGUE AI NETWORKS NOW";
+
+test("ending lines match script v2 and have no timer", () => {
+  for (const [key, text] of Object.entries(ENDING_V2)) {
+    assert.equal(lines.en[key], text);
+  }
+  for (const lang of LANGS) {
+    for (let n = 1; n <= 13; n += 1) {
+      const key = `ending.film.${String(n).padStart(2, "0")}`;
+      const bare = lines[lang][key].replaceAll(LRI, "").replaceAll(PDI, "");
+      const lower = bare.toLowerCase();
+      for (const word of TIMER_WORDS[lang]) {
+        assert.equal(lower.includes(word), false, `${lang} ${key} has timer word ${word}`);
+      }
+      if (bare.toUpperCase().includes("SUDO OVERRIDE")) {
+        assert.equal(bare, MASTER_KEY, `${lang} ${key} translated the typed master key`);
+      }
+    }
+    assert.notEqual(lines[lang]["ending.film.04"], "Now type the last line on our keyboard. You have sixty seconds.");
+    assert.notEqual(lines[lang]["ending.film.07"], "Time is up. That's okay! Breathe. Here are sixty new seconds.");
+  }
+});
+
 test("Arabic captions isolate every Latin letter and keep punctuation outside", () => {
   for (const pack of [lines.ar, ui.ar, fallback.ar]) {
     for (const [key, value] of Object.entries(pack)) {

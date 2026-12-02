@@ -50,6 +50,16 @@ Strip U+2066 and U+2069 before comparing a caption to a key the child types. The
 
 `01-france.key.01` was also wrong in all 14 translations. English has said "The drone took my F key! Our sound is f, like in France." since the translation commit, but every language still said that Dad had trusted the friend with the F key. Those 14 lines now follow the current English. Indonesian `29-wellington.key.01` had `tomboku`; it is now `tombolku`.
 
+## Ending, no timer
+
+`ending.film.01` through `ending.film.13` follow `game-try/ending-v2/ending-script-v2.tsv` (operation-override-media `62130f8`). The spoken lines do not mention a clock, seconds, or a countdown.
+
+The line the child types stays English in every language:
+
+`SUDO OVERRIDE SHUT DOWN ALL ROGUE AI NETWORKS NOW`
+
+It is not a translated caption. The shell draws that sentence itself.
+
 ## Check
 
 ```bash
