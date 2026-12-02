@@ -6,7 +6,7 @@
     { id: 'grammar', label: 'Grammar', img: 'grammar', data: 'placement/data/grammar.json', ko: '문법' },
     { id: 'phonics', label: 'Phonics', img: 'decodable', data: 'placement/data/phonics.json', ko: '파닉스/발음' },
     { id: 'reading', label: 'Reading', img: 'reading', data: 'placement/data/reading.json', ko: '읽기' },
-    { id: 'typing', label: 'Typing', img: 'typing', ko: '타이핑' }
+    { id: 'typing', label: 'Typing (practice)', img: 'typing', ko: '타이핑 연습' }
   ];
 
   var BLURBS = {
@@ -15,7 +15,7 @@
     grammar: { en: 'Grammar from MRJ Grammar Books.', ko: 'MRJ Grammar Books 문법입니다.' },
     phonics: { en: 'Letters and decoding from Decodable Books.', ko: 'Decodable Books 글자/파닉스입니다.' },
     reading: { en: 'Original MRJ passages (Level A–F).', ko: 'MRJ 원문 지문 (Level A–F)입니다.' },
-    typing: { en: 'Practice on typing.com; we record when you open it.', ko: 'typing.com 연습 — 열었는지 기록합니다.' }
+    typing: { en: 'Practice on typing.com. It is not part of the scored placement test.', ko: 'typing.com 연습 — 배치 평가 점수에는 포함되지 않습니다.' }
   };
 
   var PARENT = {
@@ -55,8 +55,9 @@
 
   /* One finished part -> one row in the shared score book, then the student index (noteScore).
    * Item id is "<part>|band-<n>"; the human level label rides in metadata.placementLevel because the
-   * sheet has no level column. Nothing is posted with no student, or in the local preview. */
-  function postPartScore(part, r) {
+   * sheet has no level column. metadata.items keeps the exact questions asked (id=1/0), so a
+   * question's real difficulty can be learned later. Nothing is posted with no student, or in preview. */
+  function postPartScore(part, r, itemLog) {
     var S = g.MRJ_SCORES;
     if (!S || !S.post || !student() || preview()) return Promise.resolve(null);
     var attempt = nextAttempt(part.id);
@@ -77,7 +78,8 @@
       correctness: r.correct === r.total ? 'correct' : (r.correct ? 'partial' : 'incorrect'),
       attemptIndex: attempt,
       completed: true,
-      metadata: { part: part.id, placementLevel: r.bandLabel, band: r.band, correct: r.correct, total: r.total, attempt: attempt }
+      metadata: { part: part.id, placementLevel: r.bandLabel, band: r.band, correct: r.correct, total: r.total, attempt: attempt,
+        items: (itemLog || []).join(';'), itemLogFormat: 'itemId=1;itemId=0 (1 = correct)' }
     }).catch(function () { return null; });
   }
 
@@ -118,7 +120,12 @@
   function hub(A, C) {
     var pl = P().getPlacement();
     A.innerHTML = back('#home', 'Placement') +
-      '<p class="pl-intro">Take any part in any order. Results save when you are signed in.</p>' +
+      '<div class="card pl-card"><h3>Placement test</h3>' +
+      '<p>One adaptive test across conversation, vocabulary, grammar, reading and phonics. ' +
+      'It adjusts to each answer, asks between about 40 and 72 questions, then prints one parent report with a book for each subject.</p>' +
+      '<p class="ko">회화·어휘·문법·읽기·파닉스를 한 번에 보는 맞춤형 배치 평가입니다. 약 40~72문항 후 학부모용 결과표가 출력됩니다.</p>' +
+      '<div class="acts"><a class="btn3d go" href="placement/v2/index.html">Start the placement test</a></div></div>' +
+      '<p class="pl-intro">Single-skill quick checks (optional). Results save when you are signed in.</p>' +
       '<div class="pl-actions"><button class="btn3d purple" id="pl-results">View results</button>' +
       '<button class="btn3d gold sc-print" id="pl-print">Print parent report</button></div>' +
       '<div class="grid pl-grid">' + PARTS.map(function (p) {
@@ -200,11 +207,18 @@
   }
 
   function runQuiz(A, C, part, bank) {
+    var asked = [];
+    // A two-choice question is a coin toss, not a test item.
+    if (bank && bank.items) {
+      bank.items = bank.items.filter(function (it) {
+        return !it.choices || it.choices.length !== 2;
+      });
+    }
     var session = new g.PlacementAdaptive.AdaptiveSession(bank);
     var item = session.current();
     var render = function () {
       if (!item) {
-        finishQuiz(A, C, part, session);
+        finishQuiz(A, C, part, session, asked);
         return;
       }
       var n = session.history.length + 1;
@@ -218,6 +232,7 @@
       A.querySelectorAll('.pl-choice').forEach(function (btn) {
         btn.onclick = function () {
           var idx = +btn.dataset.i;
+          asked.push((item.id || (part.id + ':b' + item.band + ':' + String(item.q).length)) + '=' + (idx === item.answer ? 1 : 0));
           session.answer(idx, item);
           item = session.current();
           render();
@@ -227,7 +242,7 @@
     render();
   }
 
-  function finishQuiz(A, C, part, session) {
+  function finishQuiz(A, C, part, session, asked) {
     var r = session.getResult();
     var par = PARENT[part.id];
     P().setPlacementPart(part.id, {
@@ -238,7 +253,7 @@
       pct: r.pct,
       at: Date.now()
     }).then(function () {
-      postPartScore(part, r);                       // book + index; never blocks the screen
+      postPartScore(part, r, asked);                // book + index; never blocks the screen
       A.innerHTML = back('#placement', part.label + ' — done') +
         '<div class="card pl-card"><h3>Your level</h3>' +
         '<p class="pl-level">' + esc(r.bandLabel) + '</p>' +
