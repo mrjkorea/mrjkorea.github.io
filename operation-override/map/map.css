@@ -1,0 +1,269 @@
+/* Balloon travel. The map itself stays left to right. Words follow the section dir. */
+.oo-map {
+  position: relative;
+  height: 100%;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: linear-gradient(#b9e3f8, #6eafd6 42%, #4d94c2);
+  color: #243038;
+  font-family: "Arial Rounded MT Bold", Nunito, "Trebuchet MS", "Segoe UI", sans-serif;
+}
+.oo-map-stage {
+  flex: 1;
+  min-height: 0;
+  padding: 58px 12px 4px;
+}
+.oo-map-fit {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+}
+.oo-map-world {
+  position: relative;
+  flex: none;
+  overflow: hidden;
+  border-radius: 18px;
+  background: #7eb6d6 center / 100% 100% no-repeat;
+  box-shadow: 0 14px 28px rgba(20, 52, 78, 0.28);
+}
+.oo-map-still,
+.oo-map-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  z-index: 0;
+}
+.oo-map-video { opacity: 0; }
+.oo-map-video.is-on { opacity: 1; }
+.oo-route {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.oo-route-shadow,
+.oo-route-line {
+  fill: none;
+  vector-effect: non-scaling-stroke;
+  stroke-linecap: round;
+}
+.oo-route-shadow { stroke: rgba(36, 48, 56, 0.35); stroke-width: 7px; }
+.oo-route-line {
+  stroke: #fff6d8;
+  stroke-width: 3px;
+  stroke-dasharray: 8 8;
+}
+.oo-pin,
+.oo-home,
+.oo-flag-to {
+  position: absolute;
+  z-index: 2;
+}
+.oo-pin,
+.oo-home { width: 0; height: 0; }
+.oo-dot,
+.oo-stamp {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, -50%);
+}
+.oo-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(36, 48, 56, 0.55);
+}
+.oo-stamp {
+  width: 16px;
+  height: 15px;
+  border-radius: 4px;
+  background: linear-gradient(#fff8dc, #f3d56a 52%, #e2b340);
+  box-shadow: inset 0 -3px 0 rgba(110, 75, 10, 0.38), inset 0 1px 0 #fff, 0 1px 2px rgba(36, 48, 56, 0.35);
+}
+.oo-stamp::after {
+  content: "";
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  top: 3px;
+  height: 2px;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.75);
+}
+.oo-pin.is-here { z-index: 3; }
+.oo-pin.is-here .oo-dot,
+.oo-pin.is-here .oo-stamp {
+  outline: 3px solid #ffd36a;
+  outline-offset: 2px;
+}
+.oo-flag {
+  position: absolute;
+  z-index: 6;
+  left: 0;
+  top: 0;
+  transform: translate(-50%, 8px);
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: rgba(255, 250, 243, 0.95);
+  color: #243038;
+  font-size: 0.82rem;
+  font-weight: 800;
+  line-height: 1.3;
+  white-space: nowrap;
+  box-shadow: 0 2px 0 rgba(36, 48, 56, 0.12);
+}
+.oo-flag.is-side { transform: translate(12px, -50%); }
+.oo-flag.is-side.is-left { transform: translate(calc(-100% - 12px), -50%); }
+.oo-token {
+  position: absolute;
+  z-index: 4;
+  display: block;
+}
+.oo-balloon {
+  z-index: 5;
+  width: clamp(36px, 5.2%, 78px);
+  aspect-ratio: 466 / 1106;
+  transform: translate(-50%, -100%);
+}
+.oo-drone {
+  z-index: 6;
+  width: clamp(40px, 6.2%, 76px);
+  aspect-ratio: 560 / 472;
+  transform: translate(-50%, -100%);
+}
+.oo-bob {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  animation: oo-bob 2.6s ease-in-out infinite;
+}
+.oo-drone .oo-bob { animation-duration: 1.5s; }
+@keyframes oo-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-7px); }
+}
+.oo-sprite,
+.oo-draw {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.oo-sprite {
+  object-fit: contain;
+  filter: drop-shadow(0 8px 6px rgba(16, 24, 32, 0.28));
+}
+.oo-token.face-left .oo-sprite,
+.oo-token.face-left .oo-draw { transform: scaleX(-1); }
+.oo-draw { display: none; }
+.oo-token.is-fallback .oo-sprite { visibility: hidden; }
+.oo-token.is-fallback .oo-draw { display: block; }
+.oo-balloon .oo-draw {
+  background:
+    linear-gradient(#c9842f, #c9842f) center 92% / 46% 10% no-repeat,
+    linear-gradient(#e7d3a2, #e7d3a2) center 78% / 2px 16% no-repeat,
+    linear-gradient(90deg, #e25b4a 0 20%, #f6e7c1 20% 34%, #e25b4a 34% 50%, #f6e7c1 50% 66%, #e25b4a 66% 80%, #f6e7c1 80% 100%) center 8% / 100% 62% no-repeat;
+  border-radius: 40% 40% 36% 36%;
+}
+.oo-drone .oo-draw {
+  background:
+    radial-gradient(circle at 18% 28%, #e7eef2 0 16%, transparent 17%),
+    radial-gradient(circle at 82% 28%, #e7eef2 0 16%, transparent 17%),
+    radial-gradient(circle at 18% 72%, #e7eef2 0 16%, transparent 17%),
+    radial-gradient(circle at 82% 72%, #e7eef2 0 16%, transparent 17%),
+    linear-gradient(#f4f7f8, #d5dee4) center 46% / 46% 28% no-repeat,
+    linear-gradient(#e2b340, #e2b340) center 78% / 22% 16% no-repeat;
+  border-radius: 40%;
+}
+.oo-map-world,
+.oo-map-world * { pointer-events: none; }
+.oo-dock {
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px calc(14px + env(safe-area-inset-bottom, 0px));
+  text-align: center;
+}
+.oo-title {
+  margin: 0;
+  max-width: 40rem;
+  color: #fffaf3;
+  font-size: clamp(1.35rem, 3vw, 2rem);
+  line-height: 1.15;
+  text-shadow: 0 2px 0 rgba(20, 48, 72, 0.25);
+}
+.oo-subtitle {
+  margin: 0;
+  max-width: 38rem;
+  color: #f7f2e8;
+  font-size: 1.02rem;
+  line-height: 1.35;
+}
+.oo-continue,
+.oo-leave {
+  font: 800 1rem/1 "Trebuchet MS", "Segoe UI", sans-serif;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.oo-continue {
+  margin-top: 4px;
+  min-width: min(92vw, 280px);
+  min-height: 64px;
+  padding: 0 22px;
+  border: 0;
+  border-radius: 999px;
+  background: #ffd36a;
+  color: #243038;
+  font-size: 1.35rem;
+  box-shadow: 0 6px 0 #c9861a;
+}
+.oo-continue:active { transform: translateY(2px); box-shadow: 0 4px 0 #c9861a; }
+.oo-map.is-landed .oo-continue {
+  box-shadow: 0 6px 0 #c9861a, 0 0 0 4px rgba(255, 255, 255, 0.75);
+}
+.oo-leave {
+  position: absolute;
+  z-index: 7;
+  top: max(10px, env(safe-area-inset-top, 0px));
+  left: 12px;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(247, 242, 232, 0.94);
+  color: #243038;
+  box-shadow: 0 2px 0 rgba(36, 48, 56, 0.12);
+}
+.oo-map[dir="rtl"] .oo-leave { left: auto; right: 12px; }
+.oo-map[dir="rtl"] .oo-dock { direction: rtl; }
+.oo-continue:focus-visible,
+.oo-leave:focus-visible {
+  outline: 3px solid #243038;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .oo-bob { animation: none; }
+  .oo-map-video { display: none; }
+  .oo-continue:active { transform: none; }
+}
+.oo-map.is-reduced .oo-bob { animation: none; }
+.oo-map.is-reduced .oo-map-video { display: none; }
+@media (max-width: 520px) {
+  .oo-map-stage { padding: 52px 8px 2px; }
+  .oo-map-world { border-radius: 12px; }
+  .oo-subtitle { font-size: 0.95rem; }
+}

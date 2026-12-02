@@ -1,0 +1,351 @@
+{
+  "id": "R02",
+  "kind": "review",
+  "title": "Review 2 · inside the drone · j, h, i, s",
+  "done": "Review 2 is done. The drone put itself back together.",
+  "gateHint": "One tap starts the music. The drone zaps the boy and takes him inside. The review plays there. No new key.",
+  "answerKey": "j",
+  "isolated": "hisfatc",
+  "allowedLetters": "acfhijst",
+  "letterNameAlone": [
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/R02.json (local converter, not reviewed by Jay)",
+  "father": null,
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "j",
+          " ",
+          "h",
+          " ",
+          "i",
+          " ",
+          "s"
+        ],
+        [
+          "s",
+          " ",
+          "i",
+          " ",
+          "h",
+          " ",
+          "j"
+        ],
+        [
+          "f",
+          " ",
+          "a",
+          " ",
+          "t",
+          " ",
+          "c",
+          " ",
+          "s"
+        ],
+        [
+          "h",
+          " ",
+          "i",
+          " ",
+          "j",
+          " ",
+          "s",
+          " ",
+          "a"
+        ],
+        [
+          "s",
+          " ",
+          "h",
+          " ",
+          "j",
+          " ",
+          "i",
+          " ",
+          "t"
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "s",
+          " ",
+          "sat",
+          " ",
+          "sit",
+          " ",
+          "fast",
+          " ",
+          "fist",
+          " ",
+          "hat"
+        ],
+        [
+          "j",
+          " ",
+          "hit",
+          " ",
+          "fit",
+          " ",
+          "if",
+          " ",
+          "it",
+          " ",
+          "sat"
+        ],
+        [
+          "h",
+          " ",
+          "hat",
+          " ",
+          "sift",
+          " ",
+          "cast",
+          " ",
+          "its",
+          " ",
+          "fact"
+        ],
+        [
+          "staff",
+          " ",
+          "stiff",
+          " ",
+          "fist",
+          " ",
+          "fast",
+          " ",
+          "sit",
+          " ",
+          "j"
+        ],
+        [
+          "i",
+          " ",
+          "if",
+          " ",
+          "it",
+          " ",
+          "hit",
+          " ",
+          "fit",
+          " ",
+          "hat",
+          " ",
+          "s"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "j",
+      "pictures": [
+        {
+          "word": "jacket",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-jacket.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "jar",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-jar.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "jellyfish",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-jellyfish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "juice",
+          "answer": "j",
+          "file": "../operation-override/assets/objects/L05-juice.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "s",
+      "pictures": [
+        {
+          "word": "bus",
+          "answer": "s",
+          "file": "../operation-override/assets/objects/L08-bus.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "octopus",
+          "answer": "s",
+          "file": "../operation-override/assets/objects/L20-octopus.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "horse",
+          "answer": "s",
+          "file": "../operation-override/assets/objects/L06-horse.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "house",
+          "answer": "s",
+          "file": "../operation-override/assets/objects/L06-house.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "j",
+          " ",
+          "hat",
+          " ",
+          "sit"
+        ],
+        [
+          "fast",
+          " ",
+          "fist"
+        ],
+        [
+          "s",
+          " ",
+          "if",
+          " ",
+          "it"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    }
+  },
+  "letters": {
+    "j": {
+      "id": "letter-j",
+      "text": "the letter J"
+    }
+  },
+  "words": {
+    "sat": {},
+    "sit": {},
+    "fast": {},
+    "fist": {},
+    "hat": {},
+    "hit": {},
+    "fit": {},
+    "if": {},
+    "it": {},
+    "sift": {},
+    "cast": {},
+    "its": {},
+    "fact": {},
+    "staff": {},
+    "stiff": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the j sound, press j. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the s sound, press s. If it does not, press Enter."
+  }
+}
