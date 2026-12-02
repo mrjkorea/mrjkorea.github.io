@@ -1,0 +1,2690 @@
+{
+ "sheets": [
+  {
+   "n": 1,
+   "topic": "Capital letters, vowels, and consonants",
+   "words": [
+    {
+     "en": "capital",
+     "ko": "대문자",
+     "accept": [
+      "capital"
+     ]
+    },
+    {
+     "en": "small",
+     "ko": "소문자",
+     "accept": [
+      "small"
+     ]
+    },
+    {
+     "en": "vowel",
+     "ko": "모음",
+     "accept": [
+      "vowel"
+     ]
+    },
+    {
+     "en": "consonant",
+     "ko": "자음",
+     "accept": [
+      "consonant"
+     ]
+    },
+    {
+     "en": "alphabet",
+     "ko": "알파벳",
+     "accept": [
+      "alphabet"
+     ]
+    },
+    {
+     "en": "letter",
+     "ko": "글자",
+     "accept": [
+      "letter"
+     ]
+    },
+    {
+     "en": "word",
+     "ko": "단어",
+     "accept": [
+      "word"
+     ]
+    },
+    {
+     "en": "name",
+     "ko": "이름",
+     "accept": [
+      "name"
+     ]
+    },
+    {
+     "en": "box",
+     "ko": "상자",
+     "accept": [
+      "box"
+     ]
+    },
+    {
+     "en": "train",
+     "ko": "기차",
+     "accept": [
+      "train"
+     ]
+    }
+   ],
+   "img": "img/ws01.png",
+   "pdf": "pdf/ws01.pdf"
+  },
+  {
+   "n": 2,
+   "topic": "Nouns: people, places, things, and animals",
+   "words": [
+    {
+     "en": "noun",
+     "ko": "명사",
+     "accept": [
+      "noun"
+     ]
+    },
+    {
+     "en": "person",
+     "ko": "사람",
+     "accept": [
+      "person"
+     ]
+    },
+    {
+     "en": "place",
+     "ko": "장소",
+     "accept": [
+      "place"
+     ]
+    },
+    {
+     "en": "thing",
+     "ko": "사물",
+     "accept": [
+      "thing"
+     ]
+    },
+    {
+     "en": "animal",
+     "ko": "동물",
+     "accept": [
+      "animal"
+     ]
+    },
+    {
+     "en": "countable",
+     "ko": "셀 수 있는",
+     "accept": [
+      "countable"
+     ]
+    },
+    {
+     "en": "uncountable",
+     "ko": "셀 수 없는",
+     "accept": [
+      "uncountable"
+     ]
+    },
+    {
+     "en": "man",
+     "ko": "남자",
+     "accept": [
+      "man"
+     ]
+    },
+    {
+     "en": "school",
+     "ko": "학교",
+     "accept": [
+      "school"
+     ]
+    },
+    {
+     "en": "water",
+     "ko": "물",
+     "accept": [
+      "water"
+     ]
+    }
+   ],
+   "img": "img/ws02.png",
+   "pdf": "pdf/ws02.pdf"
+  },
+  {
+   "n": 3,
+   "topic": "a, one, and plural -s",
+   "words": [
+    {
+     "en": "a",
+     "ko": "하나의",
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "en": "one",
+     "ko": "하나",
+     "accept": [
+      "one"
+     ]
+    },
+    {
+     "en": "two",
+     "ko": "둘",
+     "accept": [
+      "two"
+     ]
+    },
+    {
+     "en": "three",
+     "ko": "셋",
+     "accept": [
+      "three"
+     ]
+    },
+    {
+     "en": "plural",
+     "ko": "복수",
+     "accept": [
+      "plural"
+     ]
+    },
+    {
+     "en": "cat",
+     "ko": "고양이",
+     "accept": [
+      "cat"
+     ]
+    },
+    {
+     "en": "cats",
+     "ko": "고양이들",
+     "accept": [
+      "cats"
+     ]
+    },
+    {
+     "en": "book",
+     "ko": "책",
+     "accept": [
+      "book"
+     ]
+    },
+    {
+     "en": "books",
+     "ko": "책들",
+     "accept": [
+      "books"
+     ]
+    },
+    {
+     "en": "dog",
+     "ko": "개",
+     "accept": [
+      "dog"
+     ]
+    }
+   ],
+   "img": "img/ws03.png",
+   "pdf": "pdf/ws03.pdf"
+  },
+  {
+   "n": 4,
+   "topic": "Irregular plurals",
+   "words": [
+    {
+     "en": "irregular",
+     "ko": "불규칙",
+     "accept": [
+      "irregular"
+     ]
+    },
+    {
+     "en": "plural",
+     "ko": "복수",
+     "accept": [
+      "plural"
+     ]
+    },
+    {
+     "en": "sheep",
+     "ko": "양(복수도 sheep)",
+     "accept": [
+      "sheep"
+     ]
+    },
+    {
+     "en": "mice",
+     "ko": "쥐들",
+     "accept": [
+      "mice"
+     ]
+    },
+    {
+     "en": "fish",
+     "ko": "물고기(복수도 fish)",
+     "accept": [
+      "fish"
+     ]
+    },
+    {
+     "en": "children",
+     "ko": "아이들",
+     "accept": [
+      "children"
+     ]
+    },
+    {
+     "en": "wives",
+     "ko": "아내들",
+     "accept": [
+      "wives"
+     ]
+    },
+    {
+     "en": "stories",
+     "ko": "이야기들",
+     "accept": [
+      "stories"
+     ]
+    },
+    {
+     "en": "geese",
+     "ko": "거위들",
+     "accept": [
+      "geese"
+     ]
+    },
+    {
+     "en": "men",
+     "ko": "남자들",
+     "accept": [
+      "men"
+     ]
+    }
+   ],
+   "img": "img/ws04.png",
+   "pdf": "pdf/ws04.pdf"
+  },
+  {
+   "n": 5,
+   "topic": "Articles a, an, and the",
+   "words": [
+    {
+     "en": "a",
+     "ko": "하나의 (자음 앞)",
+     "accept": [
+      "a"
+     ]
+    },
+    {
+     "en": "an",
+     "ko": "하나의 (모음 앞)",
+     "accept": [
+      "an"
+     ]
+    },
+    {
+     "en": "the",
+     "ko": "그",
+     "accept": [
+      "the"
+     ]
+    },
+    {
+     "en": "an apple",
+     "ko": "사과 하나",
+     "accept": [
+      "an apple"
+     ]
+    },
+    {
+     "en": "a book",
+     "ko": "책 한 권",
+     "accept": [
+      "a book"
+     ]
+    },
+    {
+     "en": "an orange",
+     "ko": "오렌지 하나",
+     "accept": [
+      "an orange"
+     ]
+    },
+    {
+     "en": "a man",
+     "ko": "남자 한 명",
+     "accept": [
+      "a man"
+     ]
+    },
+    {
+     "en": "the sun",
+     "ko": "저 태양",
+     "accept": [
+      "the sun"
+     ]
+    },
+    {
+     "en": "umbrella",
+     "ko": "우산",
+     "accept": [
+      "umbrella"
+     ]
+    },
+    {
+     "en": "elephant",
+     "ko": "코끼리",
+     "accept": [
+      "elephant"
+     ]
+    }
+   ],
+   "img": "img/ws05.png",
+   "pdf": "pdf/ws05.pdf"
+  },
+  {
+   "n": 6,
+   "topic": "it and this",
+   "words": [
+    {
+     "en": "it",
+     "ko": "그것",
+     "accept": [
+      "it"
+     ]
+    },
+    {
+     "en": "this",
+     "ko": "이것",
+     "accept": [
+      "this"
+     ]
+    },
+    {
+     "en": "that",
+     "ko": "저것",
+     "accept": [
+      "that"
+     ]
+    },
+    {
+     "en": "this is",
+     "ko": "이것은 ~이다",
+     "accept": [
+      "this is"
+     ]
+    },
+    {
+     "en": "that is",
+     "ko": "저것은 ~이다",
+     "accept": [
+      "that is"
+     ]
+    },
+    {
+     "en": "what is",
+     "ko": "~은 무엇인가?",
+     "accept": [
+      "what is"
+     ]
+    },
+    {
+     "en": "apple",
+     "ko": "사과",
+     "accept": [
+      "apple"
+     ]
+    },
+    {
+     "en": "book",
+     "ko": "책",
+     "accept": [
+      "book"
+     ]
+    },
+    {
+     "en": "cat",
+     "ko": "고양이",
+     "accept": [
+      "cat"
+     ]
+    },
+    {
+     "en": "box",
+     "ko": "상자",
+     "accept": [
+      "box"
+     ]
+    }
+   ],
+   "img": "img/ws06.png",
+   "pdf": "pdf/ws06.pdf"
+  },
+  {
+   "n": 7,
+   "topic": "this and that with adjectives",
+   "words": [
+    {
+     "en": "this",
+     "ko": "이",
+     "accept": [
+      "this"
+     ]
+    },
+    {
+     "en": "that",
+     "ko": "저",
+     "accept": [
+      "that"
+     ]
+    },
+    {
+     "en": "big",
+     "ko": "큰",
+     "accept": [
+      "big"
+     ]
+    },
+    {
+     "en": "small",
+     "ko": "작은",
+     "accept": [
+      "small"
+     ]
+    },
+    {
+     "en": "fat",
+     "ko": "뚱뚱한",
+     "accept": [
+      "fat"
+     ]
+    },
+    {
+     "en": "thin",
+     "ko": "마른",
+     "accept": [
+      "thin"
+     ]
+    },
+    {
+     "en": "new",
+     "ko": "새로운",
+     "accept": [
+      "new"
+     ]
+    },
+    {
+     "en": "old",
+     "ko": "오래된",
+     "accept": [
+      "old"
+     ]
+    },
+    {
+     "en": "this book",
+     "ko": "이 책",
+     "accept": [
+      "this book"
+     ]
+    },
+    {
+     "en": "that cat",
+     "ko": "저 고양이",
+     "accept": [
+      "that cat"
+     ]
+    }
+   ],
+   "img": "img/ws07.png",
+   "pdf": "pdf/ws07.pdf"
+  },
+  {
+   "n": 8,
+   "topic": "This is and That is",
+   "words": [
+    {
+     "en": "this is",
+     "ko": "이것은 ~이다",
+     "accept": [
+      "this is"
+     ]
+    },
+    {
+     "en": "that is",
+     "ko": "저것은 ~이다",
+     "accept": [
+      "that is"
+     ]
+    },
+    {
+     "en": "these are",
+     "ko": "이것들은 ~이다",
+     "accept": [
+      "these are"
+     ]
+    },
+    {
+     "en": "those are",
+     "ko": "저것들은 ~이다",
+     "accept": [
+      "those are"
+     ]
+    },
+    {
+     "en": "is",
+     "ko": "~이다 (단수)",
+     "accept": [
+      "is"
+     ]
+    },
+    {
+     "en": "are",
+     "ko": "~이다 (복수)",
+     "accept": [
+      "are"
+     ]
+    },
+    {
+     "en": "apple",
+     "ko": "사과",
+     "accept": [
+      "apple"
+     ]
+    },
+    {
+     "en": "grape",
+     "ko": "포도",
+     "accept": [
+      "grape"
+     ]
+    },
+    {
+     "en": "melon",
+     "ko": "멜론",
+     "accept": [
+      "melon"
+     ]
+    },
+    {
+     "en": "watermelon",
+     "ko": "수박",
+     "accept": [
+      "watermelon"
+     ]
+    }
+   ],
+   "img": "img/ws08.png",
+   "pdf": "pdf/ws08.pdf"
+  },
+  {
+   "n": 9,
+   "topic": "Personal pronouns",
+   "words": [
+    {
+     "en": "I",
+     "ko": "나는",
+     "accept": [
+      "I"
+     ]
+    },
+    {
+     "en": "you",
+     "ko": "너는",
+     "accept": [
+      "you"
+     ]
+    },
+    {
+     "en": "he",
+     "ko": "그는",
+     "accept": [
+      "he"
+     ]
+    },
+    {
+     "en": "she",
+     "ko": "그녀는",
+     "accept": [
+      "she"
+     ]
+    },
+    {
+     "en": "it",
+     "ko": "그것은",
+     "accept": [
+      "it"
+     ]
+    },
+    {
+     "en": "we",
+     "ko": "우리는",
+     "accept": [
+      "we"
+     ]
+    },
+    {
+     "en": "they",
+     "ko": "그들은",
+     "accept": [
+      "they"
+     ]
+    },
+    {
+     "en": "my",
+     "ko": "나의",
+     "accept": [
+      "my"
+     ]
+    },
+    {
+     "en": "your",
+     "ko": "너의",
+     "accept": [
+      "your"
+     ]
+    },
+    {
+     "en": "their",
+     "ko": "그들의",
+     "accept": [
+      "their"
+     ]
+    }
+   ],
+   "img": "img/ws09.png",
+   "pdf": "pdf/ws09.pdf"
+  },
+  {
+   "n": 10,
+   "topic": "Subject and object pronouns",
+   "words": [
+    {
+     "en": "I",
+     "ko": "나는 (주격)",
+     "accept": [
+      "I"
+     ]
+    },
+    {
+     "en": "me",
+     "ko": "나를 (목적격)",
+     "accept": [
+      "me"
+     ]
+    },
+    {
+     "en": "you",
+     "ko": "너를",
+     "accept": [
+      "you"
+     ]
+    },
+    {
+     "en": "him",
+     "ko": "그를",
+     "accept": [
+      "him"
+     ]
+    },
+    {
+     "en": "her",
+     "ko": "그녀를",
+     "accept": [
+      "her"
+     ]
+    },
+    {
+     "en": "us",
+     "ko": "우리를",
+     "accept": [
+      "us"
+     ]
+    },
+    {
+     "en": "them",
+     "ko": "그들을",
+     "accept": [
+      "them"
+     ]
+    },
+    {
+     "en": "he",
+     "ko": "그는",
+     "accept": [
+      "he"
+     ]
+    },
+    {
+     "en": "we",
+     "ko": "우리는",
+     "accept": [
+      "we"
+     ]
+    },
+    {
+     "en": "they",
+     "ko": "그들은",
+     "accept": [
+      "they"
+     ]
+    }
+   ],
+   "img": "img/ws10.png",
+   "pdf": "pdf/ws10.pdf"
+  },
+  {
+   "n": 11,
+   "topic": "Possessive pronouns",
+   "words": [
+    {
+     "en": "my",
+     "ko": "나의",
+     "accept": [
+      "my"
+     ]
+    },
+    {
+     "en": "mine",
+     "ko": "나의 것",
+     "accept": [
+      "mine"
+     ]
+    },
+    {
+     "en": "your",
+     "ko": "너의",
+     "accept": [
+      "your"
+     ]
+    },
+    {
+     "en": "yours",
+     "ko": "너의 것",
+     "accept": [
+      "yours"
+     ]
+    },
+    {
+     "en": "his",
+     "ko": "그의 것",
+     "accept": [
+      "his"
+     ]
+    },
+    {
+     "en": "hers",
+     "ko": "그녀의 것",
+     "accept": [
+      "hers"
+     ]
+    },
+    {
+     "en": "our",
+     "ko": "우리의",
+     "accept": [
+      "our"
+     ]
+    },
+    {
+     "en": "ours",
+     "ko": "우리의 것",
+     "accept": [
+      "ours"
+     ]
+    },
+    {
+     "en": "theirs",
+     "ko": "그들의 것",
+     "accept": [
+      "theirs"
+     ]
+    },
+    {
+     "en": "book",
+     "ko": "책",
+     "accept": [
+      "book"
+     ]
+    }
+   ],
+   "img": "img/ws11.png",
+   "pdf": "pdf/ws11.pdf"
+  },
+  {
+   "n": 12,
+   "topic": "Be-verb affirmative",
+   "words": [
+    {
+     "en": "I am",
+     "ko": "나는 ~이다",
+     "accept": [
+      "I am",
+      "i'm"
+     ]
+    },
+    {
+     "en": "you are",
+     "ko": "너는 ~이다",
+     "accept": [
+      "you are",
+      "you're"
+     ]
+    },
+    {
+     "en": "he is",
+     "ko": "그는 ~이다",
+     "accept": [
+      "he is",
+      "he's"
+     ]
+    },
+    {
+     "en": "she is",
+     "ko": "그녀는 ~이다",
+     "accept": [
+      "she is",
+      "she's"
+     ]
+    },
+    {
+     "en": "it is",
+     "ko": "그것은 ~이다",
+     "accept": [
+      "it is",
+      "it's"
+     ]
+    },
+    {
+     "en": "we are",
+     "ko": "우리는 ~이다",
+     "accept": [
+      "we are",
+      "we're"
+     ]
+    },
+    {
+     "en": "they are",
+     "ko": "그들은 ~이다",
+     "accept": [
+      "they are",
+      "they're"
+     ]
+    },
+    {
+     "en": "am",
+     "ko": "~이다 (I)",
+     "accept": [
+      "am"
+     ]
+    },
+    {
+     "en": "is",
+     "ko": "~이다 (he)",
+     "accept": [
+      "is"
+     ]
+    },
+    {
+     "en": "are",
+     "ko": "~이다 (they)",
+     "accept": [
+      "are"
+     ]
+    }
+   ],
+   "img": "img/ws12.png",
+   "pdf": "pdf/ws12.pdf"
+  },
+  {
+   "n": 13,
+   "topic": "Be-verb practice",
+   "words": [
+    {
+     "en": "am",
+     "ko": "~이다 (I)",
+     "accept": [
+      "am"
+     ]
+    },
+    {
+     "en": "is",
+     "ko": "~이다 (he)",
+     "accept": [
+      "is"
+     ]
+    },
+    {
+     "en": "are",
+     "ko": "~이다 (they)",
+     "accept": [
+      "are"
+     ]
+    },
+    {
+     "en": "I am",
+     "ko": "나는 ~이다",
+     "accept": [
+      "I am",
+      "i'm"
+     ]
+    },
+    {
+     "en": "he is",
+     "ko": "그는 ~이다",
+     "accept": [
+      "he is",
+      "he's"
+     ]
+    },
+    {
+     "en": "they are",
+     "ko": "그들은 ~이다",
+     "accept": [
+      "they are",
+      "they're"
+     ]
+    },
+    {
+     "en": "it is",
+     "ko": "그것은 ~이다",
+     "accept": [
+      "it is",
+      "it's"
+     ]
+    },
+    {
+     "en": "we are",
+     "ko": "우리는 ~이다",
+     "accept": [
+      "we are",
+      "we're"
+     ]
+    },
+    {
+     "en": "you are",
+     "ko": "너는 ~이다",
+     "accept": [
+      "you are",
+      "you're"
+     ]
+    },
+    {
+     "en": "not",
+     "ko": "아니다",
+     "accept": [
+      "not"
+     ]
+    }
+   ],
+   "img": "img/ws13.png",
+   "pdf": "pdf/ws13.pdf"
+  },
+  {
+   "n": 14,
+   "topic": "Adjectives",
+   "words": [
+    {
+     "en": "adjective",
+     "ko": "형용사",
+     "accept": [
+      "adjective"
+     ]
+    },
+    {
+     "en": "big",
+     "ko": "큰",
+     "accept": [
+      "big"
+     ]
+    },
+    {
+     "en": "small",
+     "ko": "작은",
+     "accept": [
+      "small"
+     ]
+    },
+    {
+     "en": "long",
+     "ko": "긴",
+     "accept": [
+      "long"
+     ]
+    },
+    {
+     "en": "short",
+     "ko": "짧은",
+     "accept": [
+      "short"
+     ]
+    },
+    {
+     "en": "hot",
+     "ko": "뜨거운",
+     "accept": [
+      "hot"
+     ]
+    },
+    {
+     "en": "cold",
+     "ko": "차가운",
+     "accept": [
+      "cold"
+     ]
+    },
+    {
+     "en": "new",
+     "ko": "새로운",
+     "accept": [
+      "new"
+     ]
+    },
+    {
+     "en": "old",
+     "ko": "오래된",
+     "accept": [
+      "old"
+     ]
+    },
+    {
+     "en": "good",
+     "ko": "좋은",
+     "accept": [
+      "good"
+     ]
+    }
+   ],
+   "img": "img/ws14.png",
+   "pdf": "pdf/ws14.pdf"
+  },
+  {
+   "n": 15,
+   "topic": "Simple present affirmative",
+   "words": [
+    {
+     "en": "play",
+     "ko": "놀다",
+     "accept": [
+      "play"
+     ]
+    },
+    {
+     "en": "plays",
+     "ko": "논다 (3인칭)",
+     "accept": [
+      "plays"
+     ]
+    },
+    {
+     "en": "I play",
+     "ko": "나는 논다",
+     "accept": [
+      "I play"
+     ]
+    },
+    {
+     "en": "he plays",
+     "ko": "그는 논다",
+     "accept": [
+      "he plays"
+     ]
+    },
+    {
+     "en": "go",
+     "ko": "가다",
+     "accept": [
+      "go"
+     ]
+    },
+    {
+     "en": "goes",
+     "ko": "간다 (3인칭)",
+     "accept": [
+      "goes"
+     ]
+    },
+    {
+     "en": "like",
+     "ko": "좋아하다",
+     "accept": [
+      "like"
+     ]
+    },
+    {
+     "en": "likes",
+     "ko": "좋아한다 (3인칭)",
+     "accept": [
+      "likes"
+     ]
+    },
+    {
+     "en": "eat",
+     "ko": "먹다",
+     "accept": [
+      "eat"
+     ]
+    },
+    {
+     "en": "eats",
+     "ko": "먹는다 (3인칭)",
+     "accept": [
+      "eats"
+     ]
+    }
+   ],
+   "img": "img/ws15.png",
+   "pdf": "pdf/ws15.pdf"
+  },
+  {
+   "n": 16,
+   "topic": "Simple present questions and negatives",
+   "words": [
+    {
+     "en": "do",
+     "ko": "~하니?",
+     "accept": [
+      "do"
+     ]
+    },
+    {
+     "en": "does",
+     "ko": "~하니? (3인칭)",
+     "accept": [
+      "does"
+     ]
+    },
+    {
+     "en": "don't",
+     "ko": "~하지 않는다",
+     "accept": [
+      "don't",
+      "do not"
+     ]
+    },
+    {
+     "en": "doesn't",
+     "ko": "~하지 않는다 (3인칭)",
+     "accept": [
+      "doesn't",
+      "does not"
+     ]
+    },
+    {
+     "en": "Do you",
+     "ko": "너는 ~하니?",
+     "accept": [
+      "Do you"
+     ]
+    },
+    {
+     "en": "Does he",
+     "ko": "그는 ~하니?",
+     "accept": [
+      "Does he"
+     ]
+    },
+    {
+     "en": "I don't",
+     "ko": "나는 ~하지 않는다",
+     "accept": [
+      "I don't",
+      "i do not"
+     ]
+    },
+    {
+     "en": "he doesn't",
+     "ko": "그는 ~하지 않는다",
+     "accept": [
+      "he doesn't",
+      "he does not"
+     ]
+    },
+    {
+     "en": "play",
+     "ko": "놀다",
+     "accept": [
+      "play"
+     ]
+    },
+    {
+     "en": "plays",
+     "ko": "논다",
+     "accept": [
+      "plays"
+     ]
+    }
+   ],
+   "img": "img/ws16.png",
+   "pdf": "pdf/ws16.pdf"
+  },
+  {
+   "n": 17,
+   "topic": "have and has",
+   "words": [
+    {
+     "en": "have",
+     "ko": "가지다",
+     "accept": [
+      "have"
+     ]
+    },
+    {
+     "en": "has",
+     "ko": "가진다 (3인칭)",
+     "accept": [
+      "has"
+     ]
+    },
+    {
+     "en": "I have",
+     "ko": "나는 ~이 있다",
+     "accept": [
+      "I have"
+     ]
+    },
+    {
+     "en": "he has",
+     "ko": "그는 ~이 있다",
+     "accept": [
+      "he has"
+     ]
+    },
+    {
+     "en": "money",
+     "ko": "돈",
+     "accept": [
+      "money"
+     ]
+    },
+    {
+     "en": "time",
+     "ko": "시간",
+     "accept": [
+      "time"
+     ]
+    },
+    {
+     "en": "lunch",
+     "ko": "점심",
+     "accept": [
+      "lunch"
+     ]
+    },
+    {
+     "en": "love",
+     "ko": "사랑",
+     "accept": [
+      "love"
+     ]
+    },
+    {
+     "en": "friend",
+     "ko": "친구",
+     "accept": [
+      "friend"
+     ]
+    },
+    {
+     "en": "work",
+     "ko": "일",
+     "accept": [
+      "work"
+     ]
+    }
+   ],
+   "img": "img/ws17.png",
+   "pdf": "pdf/ws17.pdf"
+  },
+  {
+   "n": 18,
+   "topic": "Be or do",
+   "words": [
+    {
+     "en": "am",
+     "ko": "~이다 (I)",
+     "accept": [
+      "am"
+     ]
+    },
+    {
+     "en": "is",
+     "ko": "~이다 (he)",
+     "accept": [
+      "is"
+     ]
+    },
+    {
+     "en": "are",
+     "ko": "~이다 (they)",
+     "accept": [
+      "are"
+     ]
+    },
+    {
+     "en": "do",
+     "ko": "하다",
+     "accept": [
+      "do"
+     ]
+    },
+    {
+     "en": "does",
+     "ko": "한다 (3인칭)",
+     "accept": [
+      "does"
+     ]
+    },
+    {
+     "en": "don't",
+     "ko": "하지 않는다",
+     "accept": [
+      "don't",
+      "do not"
+     ]
+    },
+    {
+     "en": "doesn't",
+     "ko": "하지 않는다 (3인칭)",
+     "accept": [
+      "doesn't",
+      "does not"
+     ]
+    },
+    {
+     "en": "I am",
+     "ko": "나는 ~이다",
+     "accept": [
+      "I am",
+      "i'm"
+     ]
+    },
+    {
+     "en": "Do you",
+     "ko": "너는 ~하니?",
+     "accept": [
+      "Do you"
+     ]
+    },
+    {
+     "en": "Is he",
+     "ko": "그는 ~이니?",
+     "accept": [
+      "Is he"
+     ]
+    }
+   ],
+   "img": "img/ws18.png",
+   "pdf": "pdf/ws18.pdf"
+  },
+  {
+   "n": 19,
+   "topic": "Present continuous affirmative",
+   "words": [
+    {
+     "en": "playing",
+     "ko": "노는 중 (play)",
+     "accept": [
+      "playing"
+     ]
+    },
+    {
+     "en": "running",
+     "ko": "달리는 중 (run)",
+     "accept": [
+      "running"
+     ]
+    },
+    {
+     "en": "swimming",
+     "ko": "수영하는 중 (swim)",
+     "accept": [
+      "swimming"
+     ]
+    },
+    {
+     "en": "making",
+     "ko": "만드는 중 (make)",
+     "accept": [
+      "making"
+     ]
+    },
+    {
+     "en": "sitting",
+     "ko": "앉는 중 (sit)",
+     "accept": [
+      "sitting"
+     ]
+    },
+    {
+     "en": "eating",
+     "ko": "먹는 중 (eat)",
+     "accept": [
+      "eating"
+     ]
+    },
+    {
+     "en": "riding",
+     "ko": "타는 중 (ride)",
+     "accept": [
+      "riding"
+     ]
+    },
+    {
+     "en": "cutting",
+     "ko": "자르는 중 (cut)",
+     "accept": [
+      "cutting"
+     ]
+    },
+    {
+     "en": "lying",
+     "ko": "눕는 중 (lie)",
+     "accept": [
+      "lying"
+     ]
+    },
+    {
+     "en": "studying",
+     "ko": "공부하는 중 (study)",
+     "accept": [
+      "studying"
+     ]
+    }
+   ],
+   "img": "img/ws19.png",
+   "pdf": "pdf/ws19.pdf"
+  },
+  {
+   "n": 20,
+   "topic": "Present continuous all forms",
+   "words": [
+    {
+     "en": "am ~ing",
+     "ko": "~하는 중이다 (I)",
+     "accept": [
+      "am ~ing"
+     ]
+    },
+    {
+     "en": "is ~ing",
+     "ko": "~하는 중이다 (he)",
+     "accept": [
+      "is ~ing"
+     ]
+    },
+    {
+     "en": "are ~ing",
+     "ko": "~하는 중이다 (they)",
+     "accept": [
+      "are ~ing"
+     ]
+    },
+    {
+     "en": "Are you ~ing?",
+     "ko": "너는 ~하는 중이니?",
+     "accept": [
+      "Are you ~ing?"
+     ]
+    },
+    {
+     "en": "Is he ~ing?",
+     "ko": "그는 ~하는 중이니?",
+     "accept": [
+      "Is he ~ing?"
+     ]
+    },
+    {
+     "en": "not ~ing",
+     "ko": "~하는 중이 아니다",
+     "accept": [
+      "not ~ing"
+     ]
+    },
+    {
+     "en": "playing",
+     "ko": "노는 중",
+     "accept": [
+      "playing"
+     ]
+    },
+    {
+     "en": "running",
+     "ko": "달리는 중",
+     "accept": [
+      "running"
+     ]
+    },
+    {
+     "en": "swimming",
+     "ko": "수영하는 중",
+     "accept": [
+      "swimming"
+     ]
+    },
+    {
+     "en": "eating",
+     "ko": "먹는 중",
+     "accept": [
+      "eating"
+     ]
+    }
+   ],
+   "img": "img/ws20.png",
+   "pdf": "pdf/ws20.pdf"
+  },
+  {
+   "n": 21,
+   "topic": "can",
+   "words": [
+    {
+     "en": "can",
+     "ko": "~할 수 있다",
+     "accept": [
+      "can"
+     ]
+    },
+    {
+     "en": "can't",
+     "ko": "~할 수 없다",
+     "accept": [
+      "can't",
+      "cannot",
+      "can not"
+     ]
+    },
+    {
+     "en": "Can you",
+     "ko": "너는 ~할 수 있니?",
+     "accept": [
+      "Can you"
+     ]
+    },
+    {
+     "en": "I can",
+     "ko": "나는 ~할 수 있다",
+     "accept": [
+      "I can"
+     ]
+    },
+    {
+     "en": "he can",
+     "ko": "그는 ~할 수 있다",
+     "accept": [
+      "he can"
+     ]
+    },
+    {
+     "en": "play",
+     "ko": "놀다",
+     "accept": [
+      "play"
+     ]
+    },
+    {
+     "en": "swim",
+     "ko": "수영하다",
+     "accept": [
+      "swim"
+     ]
+    },
+    {
+     "en": "run",
+     "ko": "달리다",
+     "accept": [
+      "run"
+     ]
+    },
+    {
+     "en": "sing",
+     "ko": "노래하다",
+     "accept": [
+      "sing"
+     ]
+    },
+    {
+     "en": "jump",
+     "ko": "뛰다",
+     "accept": [
+      "jump"
+     ]
+    }
+   ],
+   "img": "img/ws21.png",
+   "pdf": "pdf/ws21.pdf"
+  },
+  {
+   "n": 22,
+   "topic": "what and how questions",
+   "words": [
+    {
+     "en": "what",
+     "ko": "무엇",
+     "accept": [
+      "what"
+     ]
+    },
+    {
+     "en": "how",
+     "ko": "어떻게",
+     "accept": [
+      "how"
+     ]
+    },
+    {
+     "en": "how much",
+     "ko": "얼마나 (양)",
+     "accept": [
+      "how much"
+     ]
+    },
+    {
+     "en": "how many",
+     "ko": "몇 개",
+     "accept": [
+      "how many"
+     ]
+    },
+    {
+     "en": "what is",
+     "ko": "~은 무엇인가?",
+     "accept": [
+      "what is"
+     ]
+    },
+    {
+     "en": "who",
+     "ko": "누구",
+     "accept": [
+      "who"
+     ]
+    },
+    {
+     "en": "where",
+     "ko": "어디",
+     "accept": [
+      "where"
+     ]
+    },
+    {
+     "en": "when",
+     "ko": "언제",
+     "accept": [
+      "when"
+     ]
+    },
+    {
+     "en": "why",
+     "ko": "왜",
+     "accept": [
+      "why"
+     ]
+    },
+    {
+     "en": "which",
+     "ko": "어느",
+     "accept": [
+      "which"
+     ]
+    }
+   ],
+   "img": "img/ws22.png",
+   "pdf": "pdf/ws22.pdf"
+  },
+  {
+   "n": 23,
+   "topic": "Time words and adverbs",
+   "words": [
+    {
+     "en": "at",
+     "ko": "~에 (시각)",
+     "accept": [
+      "at"
+     ]
+    },
+    {
+     "en": "on",
+     "ko": "~에 (요일·날짜)",
+     "accept": [
+      "on"
+     ]
+    },
+    {
+     "en": "in",
+     "ko": "~에 (월·년)",
+     "accept": [
+      "in"
+     ]
+    },
+    {
+     "en": "always",
+     "ko": "항상",
+     "accept": [
+      "always"
+     ]
+    },
+    {
+     "en": "usually",
+     "ko": "보통",
+     "accept": [
+      "usually"
+     ]
+    },
+    {
+     "en": "often",
+     "ko": "자주",
+     "accept": [
+      "often"
+     ]
+    },
+    {
+     "en": "sometimes",
+     "ko": "때때로",
+     "accept": [
+      "sometimes"
+     ]
+    },
+    {
+     "en": "never",
+     "ko": "절대 ~않다",
+     "accept": [
+      "never"
+     ]
+    },
+    {
+     "en": "now",
+     "ko": "지금",
+     "accept": [
+      "now"
+     ]
+    },
+    {
+     "en": "yesterday",
+     "ko": "어제",
+     "accept": [
+      "yesterday"
+     ]
+    }
+   ],
+   "img": "img/ws23.png",
+   "pdf": "pdf/ws23.pdf"
+  },
+  {
+   "n": 24,
+   "topic": "Commands, do not, and let us",
+   "words": [
+    {
+     "en": "sit down",
+     "ko": "앉아라",
+     "accept": [
+      "sit down"
+     ]
+    },
+    {
+     "en": "stand up",
+     "ko": "일어나라",
+     "accept": [
+      "stand up"
+     ]
+    },
+    {
+     "en": "come here",
+     "ko": "이리 와라",
+     "accept": [
+      "come here"
+     ]
+    },
+    {
+     "en": "be quiet",
+     "ko": "조용히 해라",
+     "accept": [
+      "be quiet"
+     ]
+    },
+    {
+     "en": "open the door",
+     "ko": "문을 열어라",
+     "accept": [
+      "open the door"
+     ]
+    },
+    {
+     "en": "close the door",
+     "ko": "문을 닫아라",
+     "accept": [
+      "close the door"
+     ]
+    },
+    {
+     "en": "don't",
+     "ko": "~하지 마라",
+     "accept": [
+      "don't",
+      "do not"
+     ]
+    },
+    {
+     "en": "let's",
+     "ko": "~하자",
+     "accept": [
+      "let's",
+      "let us"
+     ]
+    },
+    {
+     "en": "please",
+     "ko": "제발",
+     "accept": [
+      "please"
+     ]
+    },
+    {
+     "en": "listen",
+     "ko": "들어라",
+     "accept": [
+      "listen"
+     ]
+    }
+   ],
+   "img": "img/ws24.png",
+   "pdf": "pdf/ws24.pdf"
+  },
+  {
+   "n": 25,
+   "topic": "There is and there are",
+   "words": [
+    {
+     "en": "there is",
+     "ko": "~이 있다 (단수)",
+     "accept": [
+      "there is"
+     ]
+    },
+    {
+     "en": "there are",
+     "ko": "~이 있다 (복수)",
+     "accept": [
+      "there are"
+     ]
+    },
+    {
+     "en": "Is there",
+     "ko": "~이 있니? (단수)",
+     "accept": [
+      "Is there"
+     ]
+    },
+    {
+     "en": "Are there",
+     "ko": "~들이 있니? (복수)",
+     "accept": [
+      "Are there"
+     ]
+    },
+    {
+     "en": "some",
+     "ko": "몇몇의",
+     "accept": [
+      "some"
+     ]
+    },
+    {
+     "en": "any",
+     "ko": "어떤",
+     "accept": [
+      "any"
+     ]
+    },
+    {
+     "en": "a lot of",
+     "ko": "많은",
+     "accept": [
+      "a lot of"
+     ]
+    },
+    {
+     "en": "cat",
+     "ko": "고양이",
+     "accept": [
+      "cat"
+     ]
+    },
+    {
+     "en": "dogs",
+     "ko": "개들",
+     "accept": [
+      "dogs"
+     ]
+    },
+    {
+     "en": "water",
+     "ko": "물",
+     "accept": [
+      "water"
+     ]
+    }
+   ],
+   "img": "img/ws25.png",
+   "pdf": "pdf/ws25.pdf"
+  },
+  {
+   "n": 26,
+   "topic": "Yes-no questions and short answers",
+   "words": [
+    {
+     "en": "Are you",
+     "ko": "너는 ~이니?",
+     "accept": [
+      "Are you"
+     ]
+    },
+    {
+     "en": "Is he",
+     "ko": "그는 ~이니?",
+     "accept": [
+      "Is he"
+     ]
+    },
+    {
+     "en": "Do you",
+     "ko": "너는 ~하니?",
+     "accept": [
+      "Do you"
+     ]
+    },
+    {
+     "en": "Does he",
+     "ko": "그는 ~하니?",
+     "accept": [
+      "Does he"
+     ]
+    },
+    {
+     "en": "Yes, I am.",
+     "ko": "응, 그래 (I am)",
+     "accept": [
+      "Yes, I am.",
+      "yes i am"
+     ]
+    },
+    {
+     "en": "No, I'm not.",
+     "ko": "아니 (I am not)",
+     "accept": [
+      "No, I'm not.",
+      "no i am not",
+      "no, i am not"
+     ]
+    },
+    {
+     "en": "Yes, he is.",
+     "ko": "응, 그래 (he is)",
+     "accept": [
+      "Yes, he is.",
+      "yes he is"
+     ]
+    },
+    {
+     "en": "No, he isn't.",
+     "ko": "아니 (he is not)",
+     "accept": [
+      "No, he isn't.",
+      "no he is not"
+     ]
+    },
+    {
+     "en": "Yes, I do.",
+     "ko": "응, 그래 (~한다)",
+     "accept": [
+      "Yes, I do.",
+      "yes i do"
+     ]
+    },
+    {
+     "en": "No, I don't.",
+     "ko": "아니 (~하지 않는다)",
+     "accept": [
+      "No, I don't.",
+      "no i do not"
+     ]
+    }
+   ],
+   "img": "img/ws26.png",
+   "pdf": "pdf/ws26.pdf"
+  },
+  {
+   "n": 27,
+   "topic": "will",
+   "words": [
+    {
+     "en": "will",
+     "ko": "~할 것이다",
+     "accept": [
+      "will"
+     ]
+    },
+    {
+     "en": "won't",
+     "ko": "~하지 않을 것이다",
+     "accept": [
+      "won't",
+      "will not"
+     ]
+    },
+    {
+     "en": "Will you",
+     "ko": "너는 ~할 것이니?",
+     "accept": [
+      "Will you"
+     ]
+    },
+    {
+     "en": "I will",
+     "ko": "나는 ~할 것이다",
+     "accept": [
+      "I will"
+     ]
+    },
+    {
+     "en": "he will",
+     "ko": "그는 ~할 것이다",
+     "accept": [
+      "he will"
+     ]
+    },
+    {
+     "en": "tomorrow",
+     "ko": "내일",
+     "accept": [
+      "tomorrow"
+     ]
+    },
+    {
+     "en": "next week",
+     "ko": "다음 주",
+     "accept": [
+      "next week"
+     ]
+    },
+    {
+     "en": "soon",
+     "ko": "곧",
+     "accept": [
+      "soon"
+     ]
+    },
+    {
+     "en": "later",
+     "ko": "나중에",
+     "accept": [
+      "later"
+     ]
+    },
+    {
+     "en": "go",
+     "ko": "가다",
+     "accept": [
+      "go"
+     ]
+    }
+   ],
+   "img": "img/ws27.png",
+   "pdf": "pdf/ws27.pdf"
+  },
+  {
+   "n": 28,
+   "topic": "be going to",
+   "words": [
+    {
+     "en": "be going to",
+     "ko": "~할 예정이다",
+     "accept": [
+      "be going to",
+      "going to"
+     ]
+    },
+    {
+     "en": "I am going to",
+     "ko": "나는 ~할 예정이다",
+     "accept": [
+      "I am going to"
+     ]
+    },
+    {
+     "en": "is going to",
+     "ko": "~할 예정이다 (3인칭)",
+     "accept": [
+      "is going to"
+     ]
+    },
+    {
+     "en": "are going to",
+     "ko": "~할 예정이다 (복수)",
+     "accept": [
+      "are going to"
+     ]
+    },
+    {
+     "en": "not going to",
+     "ko": "~할 예정이 아니다",
+     "accept": [
+      "not going to"
+     ]
+    },
+    {
+     "en": "tomorrow",
+     "ko": "내일",
+     "accept": [
+      "tomorrow"
+     ]
+    },
+    {
+     "en": "plan",
+     "ko": "계획",
+     "accept": [
+      "plan"
+     ]
+    },
+    {
+     "en": "going",
+     "ko": "가는 중",
+     "accept": [
+      "going"
+     ]
+    },
+    {
+     "en": "will",
+     "ko": "~할 것이다",
+     "accept": [
+      "will"
+     ]
+    },
+    {
+     "en": "want",
+     "ko": "원하다",
+     "accept": [
+      "want"
+     ]
+    }
+   ],
+   "img": "img/ws28.png",
+   "pdf": "pdf/ws28.pdf"
+  },
+  {
+   "n": 29,
+   "topic": "Past tense with -ed",
+   "words": [
+    {
+     "en": "played",
+     "ko": "놀았다 (play)",
+     "accept": [
+      "played"
+     ]
+    },
+    {
+     "en": "worked",
+     "ko": "일했다 (work)",
+     "accept": [
+      "worked"
+     ]
+    },
+    {
+     "en": "wanted",
+     "ko": "원했다 (want)",
+     "accept": [
+      "wanted"
+     ]
+    },
+    {
+     "en": "studied",
+     "ko": "공부했다 (study)",
+     "accept": [
+      "studied"
+     ]
+    },
+    {
+     "en": "stopped",
+     "ko": "멈췄다 (stop)",
+     "accept": [
+      "stopped"
+     ]
+    },
+    {
+     "en": "tried",
+     "ko": "시도했다 (try)",
+     "accept": [
+      "tried"
+     ]
+    },
+    {
+     "en": "lived",
+     "ko": "살았다 (live)",
+     "accept": [
+      "lived"
+     ]
+    },
+    {
+     "en": "moved",
+     "ko": "움직였다 (move)",
+     "accept": [
+      "moved"
+     ]
+    },
+    {
+     "en": "called",
+     "ko": "불렀다 (call)",
+     "accept": [
+      "called"
+     ]
+    },
+    {
+     "en": "asked",
+     "ko": "물었다 (ask)",
+     "accept": [
+      "asked"
+     ]
+    }
+   ],
+   "img": "img/ws29.png",
+   "pdf": "pdf/ws29.pdf"
+  },
+  {
+   "n": 30,
+   "topic": "Irregular past tense",
+   "words": [
+    {
+     "en": "went",
+     "ko": "갔다 (go)",
+     "accept": [
+      "went"
+     ]
+    },
+    {
+     "en": "saw",
+     "ko": "봤다 (see)",
+     "accept": [
+      "saw"
+     ]
+    },
+    {
+     "en": "ate",
+     "ko": "먹었다 (eat)",
+     "accept": [
+      "ate"
+     ]
+    },
+    {
+     "en": "came",
+     "ko": "왔다 (come)",
+     "accept": [
+      "came"
+     ]
+    },
+    {
+     "en": "made",
+     "ko": "만들었다 (make)",
+     "accept": [
+      "made"
+     ]
+    },
+    {
+     "en": "slept",
+     "ko": "잤다 (sleep)",
+     "accept": [
+      "slept"
+     ]
+    },
+    {
+     "en": "bought",
+     "ko": "샀다 (buy)",
+     "accept": [
+      "bought"
+     ]
+    },
+    {
+     "en": "said",
+     "ko": "말했다 (say)",
+     "accept": [
+      "said"
+     ]
+    },
+    {
+     "en": "knew",
+     "ko": "알았다 (know)",
+     "accept": [
+      "knew"
+     ]
+    },
+    {
+     "en": "gave",
+     "ko": "줬다 (give)",
+     "accept": [
+      "gave"
+     ]
+    }
+   ],
+   "img": "img/ws30.png",
+   "pdf": "pdf/ws30.pdf"
+  },
+  {
+   "n": 31,
+   "topic": "used to",
+   "words": [
+    {
+     "en": "used to",
+     "ko": "~하곤 했다",
+     "accept": [
+      "used to"
+     ]
+    },
+    {
+     "en": "didn't use to",
+     "ko": "~하곤 하지 않았다",
+     "accept": [
+      "didn't use to",
+      "did not use to"
+     ]
+    },
+    {
+     "en": "Did you use to",
+     "ko": "너는 ~하곤 했니?",
+     "accept": [
+      "Did you use to"
+     ]
+    },
+    {
+     "en": "I used to",
+     "ko": "나는 ~하곤 했다",
+     "accept": [
+      "I used to"
+     ]
+    },
+    {
+     "en": "past",
+     "ko": "과거",
+     "accept": [
+      "past"
+     ]
+    },
+    {
+     "en": "ago",
+     "ko": "~ 전에",
+     "accept": [
+      "ago"
+     ]
+    },
+    {
+     "en": "when I was young",
+     "ko": "내가 어렸을 때",
+     "accept": [
+      "when I was young"
+     ]
+    },
+    {
+     "en": "never",
+     "ko": "한 번도 ~않았다",
+     "accept": [
+      "never"
+     ]
+    },
+    {
+     "en": "study",
+     "ko": "공부하다",
+     "accept": [
+      "study"
+     ]
+    },
+    {
+     "en": "play",
+     "ko": "놀다",
+     "accept": [
+      "play"
+     ]
+    }
+   ],
+   "img": "img/ws31.png",
+   "pdf": "pdf/ws31.pdf"
+  },
+  {
+   "n": 32,
+   "topic": "Present perfect",
+   "words": [
+    {
+     "en": "have seen",
+     "ko": "봤다 (경험)",
+     "accept": [
+      "have seen"
+     ]
+    },
+    {
+     "en": "has gone",
+     "ko": "가버렸다 (has gone)",
+     "accept": [
+      "has gone"
+     ]
+    },
+    {
+     "en": "have",
+     "ko": "~한 적이 있다 (have)",
+     "accept": [
+      "have"
+     ]
+    },
+    {
+     "en": "has",
+     "ko": "~한 적이 있다 (has)",
+     "accept": [
+      "has"
+     ]
+    },
+    {
+     "en": "just",
+     "ko": "방금",
+     "accept": [
+      "just"
+     ]
+    },
+    {
+     "en": "already",
+     "ko": "이미",
+     "accept": [
+      "already"
+     ]
+    },
+    {
+     "en": "yet",
+     "ko": "아직",
+     "accept": [
+      "yet"
+     ]
+    },
+    {
+     "en": "never",
+     "ko": "한 번도 ~않다",
+     "accept": [
+      "never"
+     ]
+    },
+    {
+     "en": "ever",
+     "ko": "지금까지",
+     "accept": [
+      "ever"
+     ]
+    },
+    {
+     "en": "since",
+     "ko": "~ 이래로",
+     "accept": [
+      "since"
+     ]
+    }
+   ],
+   "img": "img/ws32.png",
+   "pdf": "pdf/ws32.pdf"
+  },
+  {
+   "n": 33,
+   "topic": "Comparatives with -er and more",
+   "words": [
+    {
+     "en": "bigger",
+     "ko": "더 큰 (big)",
+     "accept": [
+      "bigger"
+     ]
+    },
+    {
+     "en": "smaller",
+     "ko": "더 작은 (small)",
+     "accept": [
+      "smaller"
+     ]
+    },
+    {
+     "en": "longer",
+     "ko": "더 긴 (long)",
+     "accept": [
+      "longer"
+     ]
+    },
+    {
+     "en": "more difficult",
+     "ko": "더 어려운 (difficult)",
+     "accept": [
+      "more difficult"
+     ]
+    },
+    {
+     "en": "than",
+     "ko": "~보다",
+     "accept": [
+      "than"
+     ]
+    },
+    {
+     "en": "as ~ as",
+     "ko": "~만큼 ~한",
+     "accept": [
+      "as ~ as"
+     ]
+    },
+    {
+     "en": "better",
+     "ko": "더 좋은 (good)",
+     "accept": [
+      "better"
+     ]
+    },
+    {
+     "en": "worse",
+     "ko": "더 나쁜 (bad)",
+     "accept": [
+      "worse"
+     ]
+    },
+    {
+     "en": "more",
+     "ko": "더 (긴 형용사)",
+     "accept": [
+      "more"
+     ]
+    },
+    {
+     "en": "the best",
+     "ko": "최고의",
+     "accept": [
+      "the best"
+     ]
+    }
+   ],
+   "img": "img/ws33.png",
+   "pdf": "pdf/ws33.pdf"
+  },
+  {
+   "n": 34,
+   "topic": "Superlatives with -est and most",
+   "words": [
+    {
+     "en": "biggest",
+     "ko": "가장 큰 (big)",
+     "accept": [
+      "biggest"
+     ]
+    },
+    {
+     "en": "smallest",
+     "ko": "가장 작은 (small)",
+     "accept": [
+      "smallest"
+     ]
+    },
+    {
+     "en": "longest",
+     "ko": "가장 긴 (long)",
+     "accept": [
+      "longest"
+     ]
+    },
+    {
+     "en": "the most difficult",
+     "ko": "가장 어려운 (difficult)",
+     "accept": [
+      "the most difficult"
+     ]
+    },
+    {
+     "en": "the most",
+     "ko": "가장 (긴 형용사)",
+     "accept": [
+      "the most"
+     ]
+    },
+    {
+     "en": "in",
+     "ko": "~ 안에서",
+     "accept": [
+      "in"
+     ]
+    },
+    {
+     "en": "of",
+     "ko": "~ 중에서",
+     "accept": [
+      "of"
+     ]
+    },
+    {
+     "en": "the best",
+     "ko": "최고의",
+     "accept": [
+      "the best"
+     ]
+    },
+    {
+     "en": "the worst",
+     "ko": "최악의",
+     "accept": [
+      "the worst"
+     ]
+    },
+    {
+     "en": "person",
+     "ko": "사람",
+     "accept": [
+      "person"
+     ]
+    }
+   ],
+   "img": "img/ws34.png",
+   "pdf": "pdf/ws34.pdf"
+  }
+ ]
+}
