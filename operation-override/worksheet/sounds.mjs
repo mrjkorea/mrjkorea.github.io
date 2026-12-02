@@ -1,7 +1,7 @@
 /* Six picturable words for each lesson sound.
    Three begin with that sound. Three have it at the end or in the middle.
-   Short oo, ng, and x do not begin English words, so those pages
-   use the middle and the end, which is where the sound really is. */
+   Short oo, long oo, ng, and x do not begin common English words, so those
+   pages use the middle and the end, which is where the sound really is. */
 
 export const SOUND_PAGES = [
   { name: "f", groups: [
@@ -82,7 +82,7 @@ export const SOUND_PAGES = [
   ]},
   { name: "short o", groups: [
     { place: "begin", words: ["octopus", "otter", "ox"] },
-    { place: "middle", words: ["pot", "box", "dog"] }
+    { place: "middle", words: ["pot", "box", "clock"] }
   ]},
   { name: "long o", groups: [
     { place: "begin", words: ["oat", "ocean", "oval"] },
@@ -122,7 +122,7 @@ export const SOUND_PAGES = [
   ]},
   { name: "wh", groups: [
     { place: "begin", words: ["whale", "wheel", "whistle"] },
-    { place: "middle", words: ["pinwheel", "cartwheel", "eggwhisk"] }
+    { place: "middle", words: ["pinwheel", "cartwheel", "cogwheel"] }
   ]},
   { name: "v", groups: [
     { place: "begin", words: ["van", "vase", "volcano"] },
@@ -133,7 +133,7 @@ export const SOUND_PAGES = [
     { place: "middle", words: ["squid", "squirrel", "liquid"] }
   ]},
   { name: "y", groups: [
-    { place: "begin", words: ["yak", "yarn", "yo-yo"] },
+    { place: "begin", words: ["yak", "yarn", "yard"] },
     { place: "middle", words: ["canyon", "onion", "stallion"] }
   ]},
   { name: "z", groups: [
@@ -144,8 +144,8 @@ export const SOUND_PAGES = [
     { place: "middle", words: ["book", "foot", "hook", "cook", "wood", "wool"] }
   ]},
   { name: "long oo", groups: [
-    { place: "begin", words: ["ooze", "oolong", "oodles"] },
-    { place: "middle", words: ["moon", "spoon", "boot"] }
+    { place: "middle", words: ["moon", "spoon", "boot"] },
+    { place: "end", words: ["zoo", "igloo", "bamboo"] }
   ]},
   { name: "aw", groups: [
     { place: "begin", words: ["awning", "autumn", "auto"] },
@@ -160,7 +160,7 @@ export const SOUND_PAGES = [
     { place: "end", words: ["king", "wing", "gong"] }
   ]},
   { name: "x", groups: [
-    { place: "middle", words: ["taxi", "exit", "boxer"] },
+    { place: "middle", words: ["taxi", "mixer", "boxer"] },
     { place: "end", words: ["box", "fox", "six"] }
   ]}
 ];

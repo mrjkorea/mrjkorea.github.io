@@ -284,7 +284,8 @@ export function loadBook() {
       }
     }
     if (soundWords.length !== 6) throw new Error(id + " needs six sound pictures");
-    const picked = pickDecodable(n, dict, freq);
+    const avoid = new Set(soundWords.map((item) => item.word.toLowerCase()));
+    const picked = pickDecodable(n, dict, freq, avoid);
     if (picked.words.length !== 5) throw new Error(id + " needs five decodable words");
     lessons.push({
       id,
@@ -343,8 +344,24 @@ export function checkBook(book) {
       const pattern = word.source === "real" ? isPatternWord(word.text, lesson.n) : taughtFill(word.text, lesson.n);
       if (!pattern) errors.push(lesson.id + " word is not decodable: " + word.text);
     }
-    const pictured = (lesson.soundGroups || []).reduce((sum, group) => sum + group.words.length, 0);
-    if (pictured !== 6) errors.push(lesson.id + " needs six sound pictures");
+    const pictured = [];
+    for (const group of lesson.soundGroups || []) {
+      for (const word of group.words) pictured.push(String(word).toLowerCase());
+    }
+    if (pictured.length !== 6) errors.push(lesson.id + " needs six sound pictures");
+    const seen = new Set();
+    for (const word of pictured.concat(lesson.words.map((word) => word.text.toLowerCase()))) {
+      if (!/^[a-z]+$/.test(word)) errors.push(lesson.id + " is not one word: " + word);
+      if (seen.has(word)) errors.push(lesson.id + " repeats " + word);
+      seen.add(word);
+    }
+    if (lesson.n === 10) {
+      for (const word of lesson.words) {
+        if (!word.text.includes("th") || /^(that|this|them|then|than|thus)$/.test(word.text)) {
+          errors.push(lesson.id + " th word: " + word.text);
+        }
+      }
+    }
     if (!lesson.historySrc) errors.push(lesson.id + " missing history picture");
     if (lesson.pdfPage !== lesson.n + 2 && lesson.pdfPage != null) errors.push(lesson.id + " page number");
   });

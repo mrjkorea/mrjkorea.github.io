@@ -23,9 +23,13 @@ jun vip quad node wan max old non ide
 hist chan con del les com volt kong
 stat dan sin don lan hong jon cal min
 ave ron lat tom tim sam ben kim alt
+off sol ell lol
+that this them then than thus those these though with hath kith cath sith
+nat ind des ref res ken def dos hon dod cos col len til nil
+ext sox tex pix prix
 `.split(/\s+/).filter(Boolean));
 
-const SHORT_OO = new Set("book cook foot good hook look wood wool hood took stood brook crook soot".split(" "));
+const SHORT_OO = new Set("book cook foot good hook look wood wool hood took stood brook crook".split(" "));
 const LONG_OO = new Set("moon food room spoon cool boot zoo broom pool tool roof tooth noon soon hoop loop mood boom coop doom loom toot zoom".split(" "));
 
 const ONSETS = [
@@ -166,6 +170,7 @@ export function patternsFor(lesson) {
     return out;
   }
   addClosed(out, lesson);
+  addListed(out, lesson, ["fifth"], 10, letterReady);
   addTeam(out, lesson, "ee", 15, true);
   addMagic(out, lesson, "a", 16);
   addMagic(out, lesson, "i", 17);
@@ -257,14 +262,32 @@ export function loadCommon(file) {
     const key = word.toLowerCase();
     if (key && !freq.has(key)) freq.set(key, index);
   });
+  /* Common words the frequency file skips. A later rank means
+     "use this once the more familiar words are already taken." */
+  for (const [word, index] of [["tact", 4500], ["whip", 3100], ["yell", 2800], ["yam", 4200]]) {
+    if (!freq.has(word)) freq.set(word, index);
+  }
   return freq;
 }
 
-export function pickDecodable(lesson, dict, freq) {
+export function pickDecodable(lesson, dict, freq, avoid) {
+  const skip = new Set(avoid || []);
   if (lesson < 2) {
     return {
       words: ["fff", "ffff", "fffff", "ffffff", "fffffff"].map((text) => ({ text, source: "nonsense" })),
       realCount: 0
+    };
+  }
+  /* Lesson 10 teaches the th in thin. that and this are the other th. */
+  if (lesson === 10) {
+    const chosen = ["thick", "fifth", "thif", "thaf", "fith"].filter((word) => !skip.has(word));
+    const words = chosen.map((text) => ({
+      text,
+      source: dict.has(text) && freq.has(text) ? "real" : "nonsense"
+    }));
+    return {
+      words,
+      realCount: words.filter((word) => word.source === "real").length
     };
   }
   const made = patternsFor(lesson);
@@ -276,19 +299,21 @@ export function pickDecodable(lesson, dict, freq) {
   }
   if (real.length < 5) {
     for (const word of extraFake(lesson, dict)) {
-      if (!fake.includes(word)) fake.push(word);
+      if (!fake.includes(word) && !skip.has(word)) fake.push(word);
     }
   }
   const realSorted = rank(real, lesson, freq);
+  const usable = realSorted.filter((word) => !skip.has(word));
   const words = [];
   if (realSorted.length >= 5) {
-    for (const text of realSorted) {
+    for (const text of usable) {
       if (words.length >= 5) break;
       words.push({ text, source: "real" });
     }
   } else {
-    for (const text of realSorted) words.push({ text, source: "real" });
+    for (const text of usable) words.push({ text, source: "real" });
     for (const text of rank(fake, lesson, freq)) {
+      if (skip.has(text) || words.some((word) => word.text === text)) continue;
       if (words.length >= 5) break;
       words.push({ text, source: "nonsense" });
     }
