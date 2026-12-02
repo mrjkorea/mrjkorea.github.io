@@ -284,9 +284,45 @@ html[dir="rtl"] .menu {
   text-align: right;
 }
 
-.final-line {
+.final-line,
+.type-target,
+.type-progress {
   font-size: clamp(22px, 3vw, 36px);
   letter-spacing: 0.04em;
   direction: ltr;
   unicode-bidi: isolate;
+}
+
+.type-card {
+  position: absolute;
+  left: 50%;
+  bottom: 8%;
+  transform: translateX(-50%);
+  width: min(920px, 94%);
+  z-index: 4;
+  background: rgba(255, 250, 240, 0.94);
+  border-radius: 18px;
+  padding: 14px 16px 16px;
+  text-align: center;
+  box-shadow: 0 10px 24px rgba(40, 28, 10, 0.18);
+}
+
+.type-hint {
+  margin: 0 0 8px;
+}
+
+.type-target {
+  margin: 0;
+  color: #8a7352;
+}
+
+.type-progress {
+  margin: 6px 0 0;
+  min-height: 1.3em;
+  color: #2d6a4f;
+}
+
+.ending-scene .caption p {
+  direction: ltr;
+  text-align: center;
 }

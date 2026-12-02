@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { filmUrl, listedStills, parseClips, resolveListedUrl } from "./clips";
 import { countdownSeconds, finalLineUsesTimer, lessonUrls, placeParts } from "./flow";
 import { KEYCAP_LABELS, keycapLabel, storyOrder } from "./places";
+import { ENDING_CUES, ENDING_FILM_URL, MASTER_LINE } from "./ending";
 import { endingParts, loadBundledScript } from "./script";
 import { fallbackStill } from "./stills";
 import { stealForLesson, stealPlaces } from "./steal";
@@ -33,10 +34,17 @@ describe("story order", () => {
     expect(finalLineUsesTimer()).toBe(false);
     expect(countdownSeconds()).toBe(0);
     const parts = endingParts(loadBundledScript());
-    const ids = [...parts.before, ...parts.after].map((line) => line.lineId);
-    expect(ids).not.toContain("ending.film.07");
-    expect(parts.before.map((line) => line.lineId)).toContain("ending.film.01");
+    const lines = [...parts.before, ...parts.after];
+    const ids = lines.map((line) => line.lineId);
+    expect(ids).toEqual(ENDING_CUES.map((cue) => cue.lineId));
+    expect(parts.before.map((line) => line.lineId)).toContain("ending.film.07");
     expect(parts.after.map((line) => line.lineId)).toContain("ending.film.08");
+    expect(lines.some((line) => /sixty|countdown|time is up/i.test(line.text))).toBe(false);
+    expect(ENDING_FILM_URL).toContain("ending-v2/ending-film.mp4");
+    expect(MASTER_LINE).toBe("SUDO OVERRIDE SHUT DOWN ALL ROGUE AI NETWORKS NOW");
+    const source = readFileSync(new URL("./main.ts", import.meta.url), "utf8");
+    expect(source).not.toContain("ui.final.timeout");
+    expect(source).not.toContain("showFinalLine");
   });
 });
 

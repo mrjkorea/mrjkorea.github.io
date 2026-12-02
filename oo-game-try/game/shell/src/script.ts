@@ -52,14 +52,14 @@ export function stillFromNote(note: string): string | null {
   return match ? match[1] : null;
 }
 
-/** The timeout line plays only after a countdown. This shell has no countdown. */
+/** Lines 01–07 play before the master-key typing pause. Lines 08–13 play as the station falls. */
 export function endingParts(lines: ScriptLine[]): { before: ScriptLine[]; after: ScriptLine[] } {
   const film = linesIn(lines, "ending").filter((line) => line.lineId.startsWith("ending.film."));
   const nOf = (line: ScriptLine) => Number(line.lineId.split(".").pop());
   return {
     before: film.filter((line) => {
       const n = nOf(line);
-      return n >= 1 && n <= 6;
+      return n >= 1 && n <= 7;
     }),
     after: film.filter((line) => nOf(line) >= 8),
   };
