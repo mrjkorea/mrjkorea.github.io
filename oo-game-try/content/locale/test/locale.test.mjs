@@ -109,7 +109,7 @@ test("every language has every English key, with no empty strings", () => {
     };
   }
   console.log(JSON.stringify(summary, null, 2));
-  assert.equal(summary.en.line, 1223);
+  assert.equal(summary.en.line, 1309);
   assert.equal(summary.en.ui, 147);
   assert.equal(summary.ko.translatedLine > 800, true);
 });
@@ -245,4 +245,25 @@ test("Arabic captions isolate every Latin letter and keep punctuation outside", 
   assert.equal(ui.ar["ui.start.press"].includes("{finger}"), true);
   assert.equal(fallback.ar["16-lake-titicaca.sound.01"].includes(`${LRI}a-e${PDI}`), true);
   assert.equal(fallback.ar["38-south-africa.sound.01"].includes(`${LRI}ou/ow${PDI}`), true);
+});
+
+test("new 3 Dec 2026 lines are present and translated", () => {
+  const keys = Object.keys(lines.en).filter((key) =>
+    key.includes(".land.") || key.startsWith("review.") || key === "01-france.greet.02" || key.includes(".wrong.")
+  );
+  assert.equal(lines.en["01-france.land.01"], "Dad, where are we?");
+  assert.equal(lines.en["01-france.land.02"], "We're in France!");
+  assert.equal(lines.en["23-prague.land.02"], "We are in the Czech Republic!");
+  assert.equal(lines.en["25-ghana.land.02"], "We're in Ghana, in Africa!");
+  assert.equal(lines.en["review.zap.01"], "You haven't won yet!");
+  assert.equal(lines.en["01-france.greet.02"], "Don't worry about my key.");
+  assert.equal(lines.en["01-france.wrong.01"], "Wrong key, little typist! Keep looking.");
+  for (const lang of LANGS) {
+    if (lang === "en") continue;
+    for (const key of keys) {
+      const bare = lines[lang][key].replaceAll(LRI, "").replaceAll(PDI, "");
+      assert.notEqual(bare, "", `${lang} ${key} empty`);
+      assert.notEqual(bare, lines.en[key], `${lang} ${key} was left in English`);
+    }
+  }
 });
