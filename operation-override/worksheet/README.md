@@ -4,11 +4,12 @@ A printable A4 booklet for the 40 countries. Colour is fine. It is meant to be l
 
 1. Cover. The game's red-and-cream balloon (father and boy in the basket) and blank gold keycaps, drawn with black outlines so the page stays clear in grayscale. The words are the title, "A typing adventure around the world", and a line for the student's name.
 2. Contents. Every lesson with its country, friend, letter, and page. A review line follows every four lessons. Those reviews are played in the game. They are not extra country pages.
-3. One page for each country, in lesson order.
-   - The friend's picture, `friend.webp` from that place
-   - The history lines that friend speaks in `content/script/en.csv`
+3. One page for each country, in lesson order. Drawn so it stays clear in black and white.
+   - A small picture of the friend, with the friend's name beside it
+   - The history lines that friend speaks in `content/script/en.csv`, and one history still from the game (`history-2`, the picture made for those lines)
    - The capital written three times and the small letter three times, on four-line guides. The first of each three is a dotted trace. Nothing else is for copying
-   - Up to five real English words from that lesson's word list and picture words. A repeated-letter fragment such as `fff` is left out. If a lesson has fewer than five real words, the country name and the friend's name fill the line, still stopping at five
+   - Six small line drawings: three words that begin with the lesson sound, and three that have it at the end or in the middle. Short oo, ng, and x do not begin English words, so those pages use the middle and the end
+   - Five words to sound out, with no pictures. They use only letters taught up to and including this lesson. The first lessons fill the line with made-up words. Once five real words exist, only real words are used
 
 `oo-worksheets-DRAFT.pdf` is the older 40-page draft. It stays in this folder. The booklet is `operation-override-booklet.pdf`.
 
@@ -22,7 +23,7 @@ node build.mjs --pdf
 node --test test/worksheet.test.mjs
 ```
 
-`build.mjs` reads `../lessons/data/L01.json` through `L40.json`, and the history script at `../content/script/en.csv`. Friend pictures come from `operation-override/assets/<place>/friend.webp`. The balloon picture is `art/balloon-map.webp`, the game sprite from the media site. Words are checked against `data/words_alpha.txt.gz` (the public-domain English word list published with [dwyl/english-words](https://github.com/dwyl/english-words)).
+`build.mjs` reads `../lessons/data/L01.json` through `L40.json`, and the history script at `../content/script/en.csv`. Friend pictures come from `operation-override/assets/<place>/friend.webp`. Each history picture is `art/history/<place>.jpg`, made from that place's `history-2.webp`. The balloon picture is `art/balloon-map.webp`. Real words are the ones that are both in `data/words_alpha.txt.gz` and in `data/words_common.txt` (a common-word list), and that follow the letters taught so far.
 
 Headless Chrome writes the PDF. It is kept only when it is 42 pages and under 25 MB. The same PDF is copied to `operation-override/worksheet/`.
 
