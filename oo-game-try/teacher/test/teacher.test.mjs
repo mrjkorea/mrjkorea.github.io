@@ -191,6 +191,7 @@ assert.equal(disk.teacher, undefined);
 assert.equal(disk.reached, undefined);
 assert.equal(disk.partReached.L01, 10);
 assert.equal(disk.cursor.id, "L01");
+assert.deepEqual(disk.doneIds, ["L01"]);
 assert.equal(JSON.stringify(disk).includes("MRJ43"), false);
 assert.equal(session.getItem("oo-game-try-teacher-v1"), "yes");
 const reloaded = createTeacher({ localStorage: store, sessionStorage: session, fetch: null });

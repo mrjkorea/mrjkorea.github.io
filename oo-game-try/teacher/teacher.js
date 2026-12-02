@@ -286,11 +286,21 @@ export function createTeacher(options) {
     return next;
   }
 
+  function doneIds() {
+    const ids = [];
+    order().forEach(function (id) {
+      if (id === "opening" || id === "ending") return;
+      if (progress.finished[id]) ids.push(id);
+    });
+    return ids;
+  }
+
   function save() {
     const disk = {
       version: 1,
       finished: Object.assign({}, progress.finished),
       checked: Object.assign({}, progress.checked),
+      doneIds: doneIds(),
       partReached: Object.assign({}, progress.reached),
       cursor: progress.cursor ? { id: progress.cursor.id, part: progress.cursor.part } : null
     };

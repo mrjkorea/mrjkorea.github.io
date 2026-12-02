@@ -2,7 +2,7 @@
 
 One teacher control for the whole test game. Students finish one letter, then wait. The next letter, including a review, stays closed until a teacher checks the one they just finished. There is no timer.
 
-The password is `MRJ43`. It is case-sensitive. Spaces at the ends are ignored. A wrong password does not open the tools. The tools stay on only in this tab (`sessionStorage`). Closing the tab turns them off. Finished letters and checks stay in `localStorage` under `oo-game-try-progress-v1` (`version`, `finished`, `checked`, `partReached`, `cursor`). Story parts are stored as `partReached`, so they do not collide with the lesson player's stage indexes. The password is never saved.
+The password is `MRJ43`. It is case-sensitive. Spaces at the ends are ignored. A wrong password does not open the tools. The tools stay on only in this tab (`sessionStorage`). Closing the tab turns them off. Finished letters and checks stay in `localStorage` under `oo-game-try-progress-v1` (`version`, `finished`, `checked`, `doneIds`, `partReached`, `cursor`). `doneIds` is the list of finished lesson ids, which is the list the map reads for blank keycaps. Story parts are stored as `partReached`, so they do not collide with the lesson player's stage indexes. The password is never saved.
 
 ## Mount
 
