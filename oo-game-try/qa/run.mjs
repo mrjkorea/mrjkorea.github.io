@@ -18,6 +18,8 @@ import {
   isTravelCaption,
   lessonAllowsPeriod,
   lessonAllowsShift,
+  arrivalFilmIsSilent,
+  greetingCueProblems,
   nullFilmSlots,
   r01FollowsL04,
   sourceStripsIsolates,
@@ -267,14 +269,16 @@ function clipAudit(root) {
   });
   const accepted = Object.entries(films).filter(([, film]) => film && film.accepted).map(([key]) => key).sort();
   const acceptedOk = accepted.join(",") === [...ACCEPTED_HISTORY].sort().join(",");
+  const empty = Object.entries(films).filter(([, film]) => !film || !film.url);
   const problems = [];
+  if (empty.length) problems.push(`${empty.length} empty film slots: ${empty.slice(0, 12).map(([key]) => key).join(", ")}`);
   if (unexpected.length) problems.push(`unexpected null films: ${unexpected.join(", ")}`);
   if (noStill.length) problems.push(`film slots with no still: ${noStill.slice(0, 12).join(", ")}`);
   if (!acceptedOk) problems.push(`accepted films are ${accepted.join(", ") || "none"}`);
   if (!fs.existsSync(stillsFile)) problems.push("stills.json NOT FOUND");
   const detail = problems.length
     ? problems.join("; ")
-    : `${Object.keys(films).length}-slot map. ${nullFilmSlots(clips).length} null film slots. Accepted history: ${accepted.join(", ") || "none"}.`;
+    : `${Object.keys(films).length}-slot map. ${empty.length} empty film slots. Accepted history: ${accepted.join(", ") || "none"}.`;
   return { status: problems.length ? "FAIL" : "PASS", detail, clips };
 }
 
@@ -417,6 +421,29 @@ async function main() {
 
   const clips = clipAudit(scratch.dir);
   checks.push(check("clips-null-slots", clips.status, clips.detail));
+  const cueFile = path.join(scratch.dir, "oo-game-try/content/script/en.csv");
+  const cueProblems = fs.existsSync(cueFile) ? greetingCueProblems(fs.readFileSync(cueFile, "utf8")) : ["en.csv NOT FOUND"];
+  checks.push(check(
+    "greeting-cues-script",
+    cueProblems.length ? "FAIL" : "PASS",
+    cueProblems.length
+      ? cueProblems.slice(0, 8).join("; ")
+      : "all 40 places play greet.01 then the snatch at 3000ms and the next line at 5000ms on the greeting film. No line uses an arrival scene file.",
+  ));
+  const mainSource = exists(scratch.dir, "oo-game-try/game/shell/src/main.ts")
+    ? fs.readFileSync(path.join(scratch.dir, "oo-game-try/game/shell/src/main.ts"), "utf8")
+    : "";
+  const momentSource = exists(scratch.dir, "oo-game-try/game/shell/src/moment.ts")
+    ? fs.readFileSync(path.join(scratch.dir, "oo-game-try/game/shell/src/moment.ts"), "utf8")
+    : "";
+  const silentSource = arrivalFilmIsSilent(mainSource, momentSource);
+  checks.push(check(
+    "arrival-silent-source",
+    silentSource ? "PASS" : "FAIL",
+    silentSource
+      ? "The arrival beat plays its film with no lines. Greeting lines wait for the film clock."
+      : "NOT FOUND: playLines([], \"arrival\"), greetingLines, and waitForFilmTime",
+  ));
 
   const localeDir = path.join(scratch.dir, "oo-game-try/content/locale");
   const localeMissing = LANGS.flatMap((lang) => ["", ".ui", ".fallback"].map((kind) => `${lang}${kind}.json`))

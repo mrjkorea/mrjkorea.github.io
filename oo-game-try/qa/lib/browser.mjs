@@ -1,5 +1,16 @@
 import fs from "node:fs";
 import path from "node:path";
+
+const CHROME_CANDIDATES = [
+  process.env.CHROME_PATH,
+  "/opt/google/chrome/chrome",
+  "/usr/bin/google-chrome-stable",
+  "/usr/bin/google-chrome",
+].filter(Boolean);
+
+function chromeExecutable() {
+  return CHROME_CANDIDATES.find((file) => fs.existsSync(file)) || "";
+}
 import { LANGS, pendingReason, urlMatchesNullSlot } from "./rules.mjs";
 import { runShellChecks } from "./shell.mjs";
 
@@ -191,7 +202,12 @@ async function openTeacher(page, password) {
 
 export async function runBrowserChecks(opts) {
   const { origin, clips, chromium, budgetMs = 20000 } = opts;
-  const browser = await chromium.launch({ headless: true });
+  const executablePath = chromeExecutable();
+  const browser = await chromium.launch({
+    headless: true,
+    args: ["--autoplay-policy=no-user-gesture-required"],
+    ...(executablePath ? { executablePath } : {}),
+  });
   const checks = [];
   const consoleErrors = [];
   const http404 = [];

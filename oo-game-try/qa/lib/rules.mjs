@@ -267,3 +267,77 @@ export function lessonAllowsPeriod(id) {
   if (String(id).startsWith("L")) return Number(String(id).slice(1)) >= 13;
   return String(id).startsWith("R") && Number(String(id).slice(1)) >= 4;
 }
+
+export function parseCsv(text) {
+  const rows = [];
+  let row = [];
+  let cell = "";
+  let quoted = false;
+  const source = String(text || "");
+  for (let i = 0; i < source.length; i += 1) {
+    const ch = source[i];
+    if (quoted) {
+      if (ch === '"') {
+        if (source[i + 1] === '"') {
+          cell += '"';
+          i += 1;
+        } else quoted = false;
+      } else cell += ch;
+      continue;
+    }
+    if (ch === '"') quoted = true;
+    else if (ch === ",") {
+      row.push(cell);
+      cell = "";
+    } else if (ch === "\n") {
+      row.push(cell);
+      rows.push(row);
+      row = [];
+      cell = "";
+    } else if (ch !== "\r") cell += ch;
+  }
+  if (cell.length > 0 || row.length > 0) {
+    row.push(cell);
+    rows.push(row);
+  }
+  const header = rows[0] || [];
+  return rows.slice(1).filter((cells) => cells.some((value) => value.length > 0)).map((cells) => {
+    const record = {};
+    header.forEach((name, index) => {
+      record[name] = cells[index] || "";
+    });
+    return record;
+  });
+}
+
+/** Steal lines live on the greeting film: snatch at 3000ms, the next line at 5000ms. */
+export function greetingCueProblems(csvText) {
+  const rows = parseCsv(csvText).filter((row) => row.flags !== "PHONE-ONLY");
+  const sections = [...new Set(rows.map((row) => row.section).filter((section) => /^\d{2}-[a-z0-9-]+$/.test(section || "")))].sort();
+  const problems = [];
+  if (sections.length !== 40) problems.push(`expected 40 place sections, saw ${sections.length}`);
+  for (const section of sections) {
+    const lines = rows.filter((row) => row.section === section);
+    const greet = lines.find((row) => String(row.line_id || "").endsWith(".greet.01"));
+    const snatch = lines.find((row) => String(row.line_id || "").endsWith(".arrive.01"));
+    const next = lines.find((row) => String(row.line_id || "").endsWith(".arrive.02"));
+    const after = lines.find((row) => String(row.line_id || "").endsWith(".arrive.03"));
+    const greetingScene = `${section}/greeting`;
+    if (!greet || greet.scene_file !== greetingScene) problems.push(`${section} greet.01 is not on ${greetingScene}`);
+    if (!snatch || snatch.scene_file !== greetingScene || Number(snatch.at_ms) !== 3000) problems.push(`${section} arrive.01 must be on the greeting film at 3000ms`);
+    if (!next || next.scene_file !== greetingScene || Number(next.at_ms) !== 5000) problems.push(`${section} arrive.02 must be on the greeting film at 5000ms`);
+    if (!after || after.scene_file !== greetingScene) problems.push(`${section} arrive.03 is not on ${greetingScene}`);
+    const onArrival = lines.filter((row) => String(row.scene_file || "").endsWith("/arrival"));
+    if (onArrival.length) problems.push(`${section} still has ${onArrival.length} lines on the arrival film`);
+  }
+  return problems;
+}
+
+export function arrivalFilmIsSilent(mainSource, momentSource) {
+  const main = String(mainSource || "");
+  const moment = String(momentSource || "");
+  return main.includes('playLines([], "arrival"')
+    && main.includes("greetingLines(")
+    && moment.includes("waitForFilmTime")
+    && moment.includes("options.lines.length === 0");
+}

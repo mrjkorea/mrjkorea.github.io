@@ -1,5 +1,5 @@
 import assert from "node:assert/strict";
-import { captionMatchesTyped, doorKeyHits, isTravelCaption, lessonAllowsPeriod, lessonAllowsShift, pendingReason, playerCandidates, playerSrc, r01FollowsL04, resolveListedUrl, sourceStripsIsolates, stripIsolates, unexpectedNullSlots, urlMatchesNullSlot, walkHits } from "../lib/rules.mjs";
+import { arrivalFilmIsSilent, captionMatchesTyped, doorKeyHits, greetingCueProblems, isTravelCaption, lessonAllowsPeriod, lessonAllowsShift, pendingReason, playerCandidates, playerSrc, r01FollowsL04, resolveListedUrl, sourceStripsIsolates, stripIsolates, unexpectedNullSlots, urlMatchesNullSlot, walkHits } from "../lib/rules.mjs";
 
 const order = r01FollowsL04(["L01", "L02", "L03", "L04", "R01", "L05"]);
 assert.equal(order.ok, true);
@@ -38,6 +38,19 @@ assert.equal(doorKeyHits("The drone stole the door key.").length, 1);
 assert.equal(doorKeyHits("Dad's magnet pulls the keycap.").length, 0);
 assert.equal(walkHits("We have a long walk ahead.").length, 1);
 assert.equal(lessonAllowsShift("L36"), false);
+const header = "play_order,section,line_id,speaker,direction,text,spoken,audio_file,scene_file,scene_note,a,b,c,at_ms,flags\n";
+let cueCsv = header;
+for (let n = 1; n <= 40; n += 1) {
+  const section = `${String(n).padStart(2, "0")}-place`;
+  cueCsv += `1,${section},${section}.greet.01,friend,,Hello,,a.mp3,${section}/greeting,note,,,,,\n`;
+  cueCsv += `2,${section},${section}.arrive.01,ai,,Mine,,b.mp3,${section}/greeting,note,,,,3000,\n`;
+  cueCsv += `3,${section},${section}.arrive.02,boy,,Hey,,c.mp3,${section}/greeting,note,,,,5000,\n`;
+  cueCsv += `4,${section},${section}.arrive.03,dad,,Follow,,d.mp3,${section}/greeting,note,,,,,\n`;
+}
+assert.deepEqual(greetingCueProblems(cueCsv), []);
+assert.equal(greetingCueProblems(`${header}1,01-france,01-france.arrive.01,ai,,Mine,,b.mp3,01-france/arrival,note,,,,3000,\n`).some((item) => item.includes("arrival")), true);
+assert.equal(arrivalFilmIsSilent('playLines([], "arrival"\ngreetingLines(', "waitForFilmTime\noptions.lines.length === 0"), true);
+assert.equal(arrivalFilmIsSilent('playLines(linesIn(script, folder, "arrive")', "waitForFilmTime"), false);
 assert.equal(lessonAllowsShift("L37"), true);
 assert.equal(lessonAllowsShift("R10"), true);
 assert.equal(lessonAllowsShift("R09"), false);

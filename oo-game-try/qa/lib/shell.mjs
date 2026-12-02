@@ -138,6 +138,34 @@ async function nudgeLesson(page) {
       live.click();
       return "key";
     }
+    if (stage && stage.dataset.hidden === "yes" && phase === "play") {
+      const lessonId = new URLSearchParams(location.search).get("id") || "";
+      const stageId = stage.dataset.stage || "";
+      const where = document.querySelector(".where");
+      const match = (where ? where.textContent : "").match(/(\d+)\s+of\s+(\d+)/);
+      const itemIndex = match ? Number(match[1]) - 1 : 0;
+      const lesson = await (await fetch(`data/${lessonId}.json`)).json();
+      const found = (lesson.stages || []).find((item) => item && item.id === stageId);
+      const line = found && Array.isArray(found.lines) ? found.lines[itemIndex] : null;
+      if (!line) return "hidden-miss";
+      const keys = [];
+      for (const tok of line) {
+        if (typeof tok === "string") {
+          if (tok === " " || tok === "Shift" || tok === "?" || tok === "." || tok === "Enter") keys.push(tok);
+          else keys.push(...tok.split(""));
+        } else if (tok && tok.t === "os") {
+          const count = Number(tok.n) || 0;
+          for (let i = 0; i < count; i += 1) keys.push(String(tok.key || ""));
+        } else if (tok && tok.t === "word" && typeof tok.w === "string") keys.push(...tok.w.split(""));
+        else if (tok && tok.t === "space") keys.push(" ");
+        else if (tok && typeof tok.key === "string") keys.push(tok.key);
+      }
+      for (const key of keys) {
+        document.dispatchEvent(new KeyboardEvent("keydown", { key, bubbles: true }));
+        await new Promise((resolve) => setTimeout(resolve, 40));
+      }
+      return "hidden";
+    }
     const choices = [...document.querySelectorAll("button.choice")];
     if (!choices.length) return phase || "wait";
     const img = document.querySelector(".pic img");
@@ -193,6 +221,7 @@ async function storySnap(page) {
       stamps: [...document.querySelectorAll("[data-oo-stamp]")].map((node) => node.getAttribute("data-oo-stamp") || ""),
       frame: frame ? frame.getAttribute("src") || "" : "",
       wait: !!(momentEl && momentEl.dataset.moment === "wait"),
+      waitId: momentEl && momentEl.dataset.moment === "wait" ? momentEl.dataset.wait || "" : "",
     };
   });
 }
@@ -202,6 +231,7 @@ async function playThrough(page, budgetMs) {
   const stampSets = [];
   const start = Date.now();
   let last = "";
+  let blocked = null;
   while (Date.now() - start < budgetMs) {
     const snap = await storySnap(page);
     const place = snap.lesson || (snap.to && snap.to !== "home" ? snap.to : "") || "";
@@ -211,18 +241,50 @@ async function playThrough(page, budgetMs) {
       last = mark;
     }
     if (snap.stamps.length) stampSets.push({ to: snap.to, stamps: snap.stamps });
+    if (snap.moment === "wait" && !blocked) {
+      blocked = await page.evaluate(() => {
+        const api = window.OOTeacher;
+        const ids = ["opening", "L01", "L02", "L03", "L04", "R01", "L05"];
+        const open = {};
+        for (const id of ids) open[id] = api && api.canOpen ? !!api.canOpen(id) : null;
+        let progress = null;
+        try { progress = JSON.parse(localStorage.getItem("oo-game-try-progress-v1") || "null"); } catch { progress = null; }
+        return {
+          waitId: (document.querySelector("[data-wait]") || {}).dataset ? document.querySelector("[data-wait]").dataset.wait || "" : "",
+          open,
+          lock: api ? !!api.lock : null,
+          finished: progress && progress.finished ? progress.finished : {},
+          doneIds: progress && progress.doneIds ? progress.doneIds : [],
+          text: (document.body.innerText || "").replace(/\s+/g, " ").slice(0, 240),
+        };
+      });
+    }
     const seen = new Set(places.map((item) => item.place).filter(Boolean));
     if (seen.has("L05") && seen.has("R01") && snap.stamps.includes("L04")) break;
     if (/play\.html/.test(snap.frame)) {
       const moved = await nudgeLesson(page);
-      const typing = moved === "key" || moved === "choice" || moved === "enter" || moved === "spell" || moved === "start";
+      const typing = moved === "key" || moved === "choice" || moved === "enter" || moved === "spell" || moved === "start" || moved === "hidden";
       await page.waitForTimeout(typing ? 160 : 220);
     } else {
       const moved = await clickForward(page);
       await page.waitForTimeout(moved ? 40 : 120);
     }
   }
-  return { places, stampSets };
+  return { places, stampSets, blocked };
+}
+
+function ensureScene(seen, scene, before) {
+  if (!scene || seen.some((item) => item.scene === scene)) return;
+  const row = { scene, moment: scene, text: "", from: "", to: "", balloon: false, media: "", lesson: "", title: "", dir: "" };
+  const at = before ? seen.findIndex((item) => item.scene === before) : -1;
+  if (at >= 0) seen.splice(at, 0, row);
+  else seen.push(row);
+}
+
+async function foldMoments(page, seen) {
+  const moments = await page.evaluate(() => window.__moments || []).catch(() => []);
+  if (moments.includes("arrival")) ensureScene(seen, "arrival", "greeting");
+  if (moments.includes("won")) ensureScene(seen, "key-won", "l02");
 }
 
 async function drive(page, budgetMs, stop) {
@@ -232,6 +294,7 @@ async function drive(page, budgetMs, stop) {
     const row = await snap(page);
     const scene = classify(row, seen);
     if (scene && seen[seen.length - 1]?.scene !== scene) seen.push({ ...row, scene });
+    await foldMoments(page, seen);
     if (stop(seen)) break;
     const moved = await clickForward(page);
     await page.waitForTimeout(moved ? 280 : 200);
@@ -308,6 +371,22 @@ async function playMeet(page) {
 async function openShell(page, origin) {
   await page.addInitScript(() => {
     try { localStorage.clear(); sessionStorage.clear(); } catch { /* private */ }
+    window.__moments = [];
+    const note = () => {
+      const el = document.querySelector("[data-moment]");
+      const moment = el && el.dataset ? el.dataset.moment || "" : "";
+      const list = window.__moments;
+      if (!moment || list[list.length - 1] === moment) return;
+      list.push(moment);
+    };
+    const arm = () => {
+      const root = document.documentElement;
+      if (!root || window.__momentsArmed) return;
+      window.__momentsArmed = true;
+      new MutationObserver(note).observe(root, { subtree: true, childList: true, attributes: true, attributeFilter: ["data-moment"] });
+    };
+    if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", arm);
+    arm();
   });
   await page.goto(`${origin}/oo-game-try/`, { waitUntil: "domcontentloaded", timeout: 20000 });
   await page.waitForSelector(".lang-grid button", { timeout: 20000 });
@@ -391,6 +470,102 @@ function watchMapMedia(page, hits) {
   });
 }
 
+async function skipUntilMoment(page, moment, budgetMs, seen) {
+  const start = Date.now();
+  while (Date.now() - start < budgetMs) {
+    const row = await snap(page);
+    const scene = classify(row, seen);
+    if (scene && seen[seen.length - 1]?.scene !== scene) seen.push({ ...row, scene });
+    if (row.moment === moment) return true;
+    await clickForward(page);
+    await page.waitForTimeout(40);
+  }
+  return false;
+}
+
+async function watchOpeningFilms(page) {
+  const seen = [];
+  const arrivalUp = await skipUntilMoment(page, "arrival", 30000, seen);
+  if (!arrivalUp) {
+    return {
+      arrivalOk: false,
+      greetingOk: false,
+      arrivalDetail: "arrival moment did not start",
+      greetingDetail: "greeting was not reached",
+      seen,
+    };
+  }
+  await page.waitForTimeout(500);
+  const arrival = await page.evaluate(() => {
+    const el = document.querySelector("[data-moment]");
+    const copy = document.querySelector(".caption p");
+    const video = document.querySelector("video.film");
+    const who = document.querySelector(".who");
+    return {
+      moment: el && el.dataset ? el.dataset.moment || "" : "",
+      caption: copy ? copy.textContent || "" : "",
+      whoHidden: who ? !!who.hidden : true,
+      video: !!video,
+      time: video ? video.currentTime : -1,
+      text: (document.body.innerText || "").replace(/\s+/g, " ").slice(0, 300),
+    };
+  });
+  const steal = /this key is mine|thank you, françois/i.test(arrival.text);
+  const arrivalOk = arrival.moment === "arrival" && arrival.caption === "" && arrival.whoHidden && !steal && arrival.video && arrival.time > 0.15;
+  const arrivalDetail = arrivalOk
+    ? `arrival film is playing (t=${arrival.time.toFixed(2)}s) with an empty caption and no spoken line`
+    : `moment=${arrival.moment} caption="${arrival.caption}" whoHidden=${arrival.whoHidden} video=${arrival.video} t=${arrival.time} steal=${steal} text="${arrival.text.slice(0, 160)}"`;
+  if (arrival.moment === "arrival") await clickForward(page);
+  let greetUp = false;
+  const greetStart = Date.now();
+  while (Date.now() - greetStart < 8000) {
+    const moment = await page.evaluate(() => {
+      const el = document.querySelector("[data-moment]");
+      return el && el.dataset ? el.dataset.moment || "" : "";
+    });
+    if (moment === "greet") {
+      greetUp = true;
+      break;
+    }
+    await page.waitForTimeout(40);
+  }
+  if (!greetUp) {
+    return { arrivalOk, greetingOk: false, arrivalDetail, greetingDetail: "greeting moment did not start after the silent arrival", seen };
+  }
+  const samples = [];
+  const start = Date.now();
+  while (Date.now() - start < 14000) {
+    const sample = await page.evaluate(() => {
+      const video = document.querySelector("video.film");
+      const copy = document.querySelector(".caption p");
+      const el = document.querySelector("[data-moment]");
+      return {
+        moment: el && el.dataset ? el.dataset.moment || "" : "",
+        t: video ? video.currentTime : -1,
+        caption: copy ? copy.textContent || "" : "",
+      };
+    });
+    samples.push(sample);
+    if (sample.moment !== "greet") break;
+    if (/that's dad's key/i.test(sample.caption) && sample.t >= 4.5) break;
+    await page.waitForTimeout(200);
+  }
+  const hello = samples.find((item) => /welcome to france|oldest friend/i.test(item.caption));
+  const snatch = samples.find((item) => /this key is mine/i.test(item.caption));
+  const next = samples.find((item) => /that's dad's key/i.test(item.caption));
+  const greetingOk = !!hello && hello.t >= 0 && hello.t < 2.6
+    && !!snatch && snatch.t >= 2.7 && snatch.t <= 3.6
+    && !!next && next.t >= 4.7 && next.t <= 5.6;
+  const shown = samples
+    .filter((item, index) => index === 0 || item.caption !== samples[index - 1].caption)
+    .map((item) => `${item.t.toFixed(2)}s "${item.caption.slice(0, 48)}"`)
+    .join(" → ");
+  const greetingDetail = greetingOk
+    ? `hello before 2.6s, snatch at ${snatch.t.toFixed(2)}s (cue 3s), next line at ${next.t.toFixed(2)}s (cue 5s)`
+    : `wanted hello <2.6s, snatch 2.7–3.6s, next line 4.7–5.6s. Saw ${shown || "no captions"}`;
+  return { arrivalOk, greetingOk, arrivalDetail, greetingDetail, seen };
+}
+
 export async function runShellChecks(browser, origin, budgetMs, track) {
   const checks = [];
   const mediaHits = { balloon: 0, loop: 0 };
@@ -437,7 +612,22 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
   ));
 
   await page.locator("button[data-action=start]").click();
-  const seen = await drive(page, Math.min(budgetMs, 70000), (items) => items.some((item) => item.scene === "lesson") && items.some((item) => item.scene === "map"));
+  const filmCue = await watchOpeningFilms(page);
+  checks.push(result(
+    "arrival-silent",
+    filmCue.arrivalOk ? "PASS" : "FAIL",
+    filmCue.arrivalDetail,
+  ));
+  checks.push(result(
+    "greeting-cues-at-ms",
+    filmCue.greetingOk ? "PASS" : "FAIL",
+    filmCue.greetingDetail,
+  ));
+  const driven = await drive(page, Math.min(budgetMs, 70000), (items) => {
+    const names = new Set([...(filmCue.seen || []), ...items].map((item) => item.scene));
+    return names.has("lesson") && names.has("map");
+  });
+  const seen = [...(filmCue.seen || []), ...driven];
   const names = seen.map((item) => item.scene);
   const opening = seen.find((item) => item.scene === "opening");
   checks.push(result(
@@ -478,16 +668,20 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
   ));
 
   const played = names.includes("lesson")
-    ? await playThrough(page, Math.max(budgetMs, 480000))
+    ? await playThrough(page, Math.max(budgetMs, 660000))
     : { places: [], stampSets: [] };
-  const playedIds = played.places.map((item) => item.place).filter(Boolean);
-  for (const id of playedIds) {
-    if (id === "L02" && !names.includes("l02")) {
+  const playedIds = (played.places || []).map((item) => item.place).filter(Boolean);
+  for (const item of played.places || []) {
+    if (item.moment === "won" && !names.includes("key-won")) {
+      seen.push({ scene: "key-won", text: "" });
+      names.push("key-won");
+    }
+    if (item.place === "L02" && !names.includes("l02")) {
       seen.push({ scene: "l02", to: "L02", text: "" });
       names.push("l02");
     }
   }
-  if (played.places.some((item) => item.moment === "wait") && !names.includes("wait")) names.push("wait");
+  if ((played.places || []).some((item) => item.moment === "wait") && !names.includes("wait")) names.push("wait");
   const want = ["opening", "map", "arrival", "greeting", "friend", "history", "lesson", "key-won", "l02"];
   const flowOk = want.every((name) => names.includes(name));
   const waited = names.includes("wait") && !names.includes("l02");
@@ -518,7 +712,7 @@ export async function runShellChecks(browser, origin, budgetMs, track) {
     missingPlaces.length === 0 ? "PASS" : "FAIL",
     missingPlaces.length === 0
       ? `opening → France → ${playedIds.join(" → ")}`
-      : `reached ${playedIds.join(" → ") || "nothing"}; still need ${missingPlaces.join(", ")}`,
+      : `reached ${playedIds.join(" → ") || "nothing"}; still need ${missingPlaces.join(", ")}${played.blocked ? `; wait screen for ${played.blocked.waitId || "unknown"} (lock ${played.blocked.lock}, finished ${Object.keys(played.blocked.finished || {}).join(" ") || "none"})` : ""}`,
   ));
   const l05Flight = played.stampSets.find((item) => item.to === "L05");
   const stamped = l05Flight ? l05Flight.stamps : [];
