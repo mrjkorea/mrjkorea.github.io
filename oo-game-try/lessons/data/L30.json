@@ -1,0 +1,586 @@
+{
+  "id": "L30",
+  "kind": "lesson",
+  "title": "Lesson 30 · Whitby · Whitney · wh",
+  "done": "Lesson 30 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "wh",
+  "isolated": "",
+  "allowedLetters": "abcdefghijklmnoprstuw",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j",
+    "w"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L30.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For wh, type W then H.",
+    "url": "voice/dad/father-l30.mp3",
+    "demoKey": "w",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "wh",
+            "digraphs": [
+              "wh"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "when",
+          " ",
+          "the",
+          " ",
+          "whale",
+          " ",
+          "swam",
+          ".",
+          " ",
+          "which",
+          " ",
+          "white"
+        ],
+        [
+          "while",
+          " ",
+          "the",
+          " ",
+          "wheel",
+          " ",
+          "spun",
+          ".",
+          " ",
+          "which",
+          " ",
+          "whale"
+        ],
+        [
+          "which",
+          " ",
+          "wheel",
+          " ",
+          "will",
+          " ",
+          "win",
+          ".",
+          " ",
+          "when",
+          " ",
+          "it",
+          " ",
+          "swam"
+        ],
+        [
+          "the",
+          " ",
+          "white",
+          " ",
+          "whale",
+          " ",
+          "went",
+          ".",
+          " ",
+          "which",
+          " ",
+          "whisk"
+        ],
+        [
+          "while",
+          " ",
+          "the",
+          " ",
+          "whale",
+          " ",
+          "swam",
+          ".",
+          " ",
+          "which",
+          " ",
+          "wheel"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "wh",
+      "pictures": [
+        {
+          "word": "whale",
+          "answer": "wh",
+          "file": "../operation-override/assets/objects/L30-whale.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "wheat",
+          "answer": "wh",
+          "file": "../operation-override/assets/objects/L30-wheat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "wheel",
+          "answer": "wh",
+          "file": "../operation-override/assets/objects/L30-wheel.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "whisk",
+          "answer": "wh",
+          "file": "../operation-override/assets/objects/L30-whisk.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "wh",
+      "pictures": [
+        {
+          "word": "pinwheel",
+          "answer": "wh",
+          "file": "pictures/pinwheel.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cartwheel",
+          "answer": "wh",
+          "file": "pictures/cartwheel.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cogwheel",
+          "answer": "wh",
+          "file": "pictures/cogwheel.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "eggwhisk",
+          "answer": "wh",
+          "file": "pictures/eggwhisk.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "when",
+          " ",
+          "the",
+          " ",
+          "whale",
+          "."
+        ],
+        [
+          "which",
+          " ",
+          "wheel"
+        ],
+        [
+          "white",
+          " ",
+          "whisk"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "w": {
+      "url": "../oslo-try/harper/the-letter-w.mp3",
+      "text": "the letter W"
+    },
+    "wh": {
+      "url": "../oslo-try/sounds/30-wh.mp3",
+      "text": "[w]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "w": {
+      "id": "letter-w",
+      "text": "the letter W"
+    }
+  },
+  "words": {
+    "when": {
+      "digraphs": [
+        "wh"
+      ]
+    },
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "whale": {
+      "digraphs": [
+        "wh"
+      ]
+    },
+    "swam": {},
+    "which": {
+      "digraphs": [
+        "ch",
+        "wh"
+      ]
+    },
+    "white": {
+      "digraphs": [
+        "wh"
+      ]
+    },
+    "while": {
+      "digraphs": [
+        "wh"
+      ]
+    },
+    "whisk": {
+      "digraphs": [
+        "wh"
+      ]
+    },
+    "spun": {},
+    "whack": {
+      "digraphs": [
+        "wh"
+      ]
+    },
+    "wheel": {
+      "digraphs": [
+        "ee",
+        "wh"
+      ]
+    },
+    "will": {},
+    "win": {},
+    "it": {},
+    "went": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the wh sound, press w, then h. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the wh sound, press w, then h. If it does not, press Enter."
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "id": "L09",
+  "kind": "lesson",
+  "title": "Lesson 9 · Korea · Kim · k",
+  "done": "Lesson 9 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "k",
+  "isolated": "k",
+  "allowedLetters": "acfhijkst",
+  "letterNameAlone": [
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L09.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the K key, use your right middle finger.",
+    "url": "voice/dad/father-l09.mp3",
+    "demoKey": "k",
+    "finger": "right middle finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "k"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "k"
+          },
+          " ",
+          "k"
+        ],
+        [
+          "k",
+          " ",
+          "k",
+          " ",
+          "k",
+          " ",
+          "k"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "k"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "k"
+          },
+          " ",
+          "k"
+        ],
+        [
+          "k",
+          " ",
+          " ",
+          "k",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "k"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "k",
+          " ",
+          "kit",
+          " ",
+          "kick",
+          " ",
+          "jack",
+          " ",
+          "ask"
+        ],
+        [
+          "k",
+          " ",
+          "stick",
+          " ",
+          "stack",
+          " ",
+          "sack",
+          " ",
+          "tick"
+        ],
+        [
+          "sick",
+          " ",
+          "tack",
+          " ",
+          "kiss",
+          " ",
+          "skit",
+          " ",
+          "k"
+        ],
+        [
+          "task",
+          " ",
+          "ask",
+          " ",
+          "kit",
+          " ",
+          "sack",
+          " ",
+          "stick"
+        ],
+        [
+          "jack",
+          " ",
+          "kick",
+          " ",
+          "k",
+          " ",
+          "stack",
+          " ",
+          "sick"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "k",
+      "pictures": [
+        {
+          "word": "kite",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L08-kite.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "kettle",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L09-kettle.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "key",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L09-key.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "kimchi",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L09-kimchi.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "k",
+      "pictures": [
+        {
+          "word": "sock",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L08-sock.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "rock",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L20-rock.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fork",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L01-fork.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "book",
+          "answer": "k",
+          "file": "../operation-override/assets/objects/L09-book.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "k",
+          " ",
+          "kit",
+          " ",
+          "kick"
+        ],
+        [
+          "k",
+          " ",
+          "ask"
+        ],
+        [
+          "jack",
+          " ",
+          "k"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    }
+  },
+  "letters": {},
+  "words": {
+    "kit": {},
+    "kick": {},
+    "jack": {},
+    "ask": {},
+    "stick": {},
+    "stack": {},
+    "sack": {},
+    "tick": {},
+    "sick": {},
+    "tack": {},
+    "kiss": {},
+    "skit": {},
+    "task": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the k sound, press k. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the k sound, press k. If it does not, press Enter."
+  }
+}

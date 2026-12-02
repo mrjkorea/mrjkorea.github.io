@@ -1,0 +1,302 @@
+{
+  "id": "R01",
+  "kind": "review",
+  "title": "Review 1 · inside the drone · f, a, t, c",
+  "done": "Review 1 is done. The drone put itself back together.",
+  "gateHint": "One tap starts the music. The drone zaps the boy and takes him inside. The review plays there. No new key.",
+  "answerKey": "a",
+  "isolated": "fatc",
+  "allowedLetters": "acft",
+  "letterNameAlone": [],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/R01.json (local converter, not reviewed by Jay)",
+  "father": null,
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "f",
+          " ",
+          "a",
+          " ",
+          "t",
+          " ",
+          "c"
+        ],
+        [
+          "c",
+          " ",
+          "t",
+          " ",
+          "a",
+          " ",
+          "f"
+        ],
+        [
+          "a",
+          " ",
+          "f",
+          " ",
+          "c",
+          " ",
+          "t"
+        ],
+        [
+          "t",
+          " ",
+          "c",
+          " ",
+          "f",
+          " ",
+          "a"
+        ],
+        [
+          "f",
+          " ",
+          "t",
+          " ",
+          "c",
+          " ",
+          "a"
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "c",
+          " ",
+          "cat",
+          " ",
+          "fat",
+          " ",
+          "act",
+          " ",
+          "fact"
+        ],
+        [
+          "t",
+          " ",
+          "at",
+          " ",
+          "cat",
+          " ",
+          "fat",
+          " ",
+          "fact"
+        ],
+        [
+          "f",
+          " ",
+          "fat",
+          " ",
+          "fact",
+          " ",
+          "cat",
+          " ",
+          "at"
+        ],
+        [
+          "a",
+          " ",
+          "act",
+          " ",
+          "cat",
+          " ",
+          "fat",
+          " ",
+          "at"
+        ],
+        [
+          "cat",
+          " ",
+          "fact",
+          " ",
+          "act",
+          " ",
+          "fat",
+          " ",
+          "at"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "a",
+      "pictures": [
+        {
+          "word": "apple",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/L02-apple.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "attic",
+          "answer": "a",
+          "file": "../operation-override/assets/objects/R02-attic.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ant",
+          "answer": "a",
+          "file": "pictures/ant.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "alligator",
+          "answer": "a",
+          "file": "pictures/alligator.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "t",
+      "pictures": [
+        {
+          "word": "hat",
+          "answer": "t",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "pot",
+          "answer": "t",
+          "file": "../operation-override/assets/objects/L20-pot.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "net",
+          "answer": "t",
+          "file": "../operation-override/assets/objects/L12-net.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tent",
+          "answer": "t",
+          "file": "../operation-override/assets/objects/L03-tent.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "c",
+          " ",
+          "cat",
+          " ",
+          "at"
+        ],
+        [
+          "fat",
+          " ",
+          "fact"
+        ],
+        [
+          "act",
+          " ",
+          "cat"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    }
+  },
+  "letters": {},
+  "words": {
+    "cat": {},
+    "fat": {},
+    "act": {},
+    "fact": {},
+    "at": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the a sound, press a. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the t sound, press t. If it does not, press Enter."
+  }
+}

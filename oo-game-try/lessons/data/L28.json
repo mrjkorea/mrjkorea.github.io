@@ -1,0 +1,480 @@
+{
+  "id": "L28",
+  "kind": "lesson",
+  "title": "Lesson 28 · Berlin · Bruno · b",
+  "done": "Lesson 28 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "b",
+  "isolated": "",
+  "allowedLetters": "abcdefghijklmnoprstu",
+  "letterNameAlone": [
+    "b",
+    "d",
+    "g",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L28.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For the B key, use your left pointer finger.",
+    "url": "voice/dad/father-l28.mp3",
+    "demoKey": "b",
+    "finger": "left pointer finger"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          "b"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 3,
+            "key": "b"
+          },
+          " ",
+          "b"
+        ],
+        [
+          "b",
+          " ",
+          "b",
+          " ",
+          "b",
+          " ",
+          "b"
+        ],
+        [
+          {
+            "t": "os",
+            "n": 2,
+            "key": "b"
+          },
+          " ",
+          {
+            "t": "os",
+            "n": 2,
+            "key": "b"
+          },
+          " ",
+          "b"
+        ],
+        [
+          "b",
+          " ",
+          " ",
+          "b",
+          " ",
+          {
+            "t": "os",
+            "n": 3,
+            "key": "b"
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "b",
+          " ",
+          "the",
+          " ",
+          "bee",
+          " ",
+          "sat",
+          ".",
+          " ",
+          "bed",
+          " ",
+          "bus",
+          " ",
+          "bug",
+          " ",
+          "bell",
+          " ",
+          "bath"
+        ],
+        [
+          "b",
+          " ",
+          "grab",
+          " ",
+          "the",
+          " ",
+          "crab",
+          ".",
+          " ",
+          "cube",
+          " ",
+          "back",
+          " ",
+          "bike",
+          " ",
+          "bell"
+        ],
+        [
+          "back",
+          " ",
+          "black",
+          " ",
+          "block",
+          ".",
+          " ",
+          "job",
+          " ",
+          "rub",
+          " ",
+          "bun",
+          " ",
+          "cab",
+          " ",
+          "b"
+        ],
+        [
+          "b",
+          " ",
+          "the",
+          " ",
+          "bench",
+          " ",
+          "and",
+          " ",
+          "the",
+          " ",
+          "brush",
+          ".",
+          " ",
+          "beet",
+          " ",
+          "beef"
+        ],
+        [
+          "the",
+          " ",
+          "fat",
+          " ",
+          "bug",
+          " ",
+          "got",
+          " ",
+          "the",
+          " ",
+          "bun",
+          ".",
+          " ",
+          "brick",
+          " ",
+          "b"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "b",
+      "pictures": [
+        {
+          "word": "ball",
+          "answer": "b",
+          "file": "../operation-override/assets/objects/L28-ball.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bear",
+          "answer": "b",
+          "file": "../operation-override/assets/objects/L28-bear.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "boat",
+          "answer": "b",
+          "file": "../operation-override/assets/objects/L01-boat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "bus",
+          "answer": "b",
+          "file": "../operation-override/assets/objects/L08-bus.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "b",
+      "pictures": [
+        {
+          "word": "crab",
+          "answer": "b",
+          "file": "../operation-override/assets/objects/L28-crab.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "web",
+          "answer": "b",
+          "file": "../operation-override/assets/objects/L29-web.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cube",
+          "answer": "b",
+          "file": "../operation-override/assets/objects/L26-cube.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "b",
+          " ",
+          "the",
+          " ",
+          "bee",
+          "."
+        ],
+        [
+          "crab",
+          " ",
+          "cube"
+        ],
+        [
+          "bell",
+          " ",
+          "bed"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "l": {
+      "url": "../oslo-try/sounds/22-l.mp3",
+      "text": "[l]"
+    },
+    "m": {
+      "url": "../oslo-try/sounds/27-m.mp3",
+      "text": "[m]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "p": {
+      "url": "../oslo-try/sounds/23-p.mp3",
+      "text": "[p]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "u": {
+      "url": "../oslo-try/sounds/24-short-u.mp3",
+      "text": "[u]"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "b": {
+      "url": "../oslo-try/harper/the-letter-b.mp3",
+      "text": "the letter B"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    },
+    "b": {
+      "id": "letter-b",
+      "text": "the letter B"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "bee": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "sat": {},
+    "bed": {},
+    "bus": {},
+    "bug": {},
+    "bath": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "grab": {},
+    "crab": {},
+    "cube": {},
+    "bike": {},
+    "bell": {},
+    "back": {},
+    "black": {},
+    "block": {},
+    "job": {},
+    "rub": {},
+    "cab": {},
+    "bench": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "and": {},
+    "brush": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "beet": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "beef": {
+      "digraphs": [
+        "ee"
+      ]
+    },
+    "fat": {},
+    "got": {},
+    "bun": {},
+    "brick": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the b sound, press b. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the b sound, press b. If it does not, press Enter."
+  }
+}

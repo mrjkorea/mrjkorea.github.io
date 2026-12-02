@@ -1,0 +1,603 @@
+{
+  "id": "L19",
+  "kind": "lesson",
+  "title": "Lesson 19 · Chile · Nacho · ch",
+  "done": "Lesson 19 is done. You can tap a stage name to try it again.",
+  "gateHint": "One tap starts the music, then the father shows the key. The lesson plays from the beginning to the end.",
+  "answerKey": "ch",
+  "isolated": "",
+  "allowedLetters": "acdefhijknrst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/L19.json (local converter, not reviewed by Jay)",
+  "father": {
+    "text": "For ch, type C then H.",
+    "url": "voice/dad/father-l19.mp3",
+    "demoKey": "c",
+    "finger": "no new key"
+  },
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "the",
+          " ",
+          "chick",
+          ".",
+          " ",
+          "cheese",
+          " ",
+          "chat",
+          " ",
+          "chin",
+          " ",
+          "check"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "chest",
+          " ",
+          "and",
+          " ",
+          "chess",
+          ".",
+          " ",
+          "cheek",
+          " ",
+          "cheer"
+        ],
+        [
+          "rich",
+          " ",
+          "inch",
+          " ",
+          "and",
+          " ",
+          "the",
+          " ",
+          "chick",
+          ".",
+          " ",
+          "chat",
+          " ",
+          "chin"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "the",
+          " ",
+          "cheese",
+          " ",
+          "sat",
+          ".",
+          " ",
+          "check",
+          " ",
+          "the",
+          " ",
+          "chest"
+        ],
+        [
+          "cheer",
+          " ",
+          "the",
+          " ",
+          "chick",
+          ".",
+          " ",
+          "chin",
+          " ",
+          "chat",
+          " ",
+          "chess",
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          }
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "ch",
+      "pictures": [
+        {
+          "word": "chair",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/L18-chair.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cheese",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/L19-cheese.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "cherry",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/L19-cherry.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "chili pepper",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/L19-chili-pepper.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "end",
+      "name": "Pictures end",
+      "kind": "picture",
+      "ask": "end",
+      "target": "ch",
+      "pictures": [
+        {
+          "word": "bench",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/L19-bench.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "beach",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/L15-beach.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sandwich",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/L08-sandwich.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "ostrich",
+          "answer": "ch",
+          "file": "../operation-override/assets/objects/R05-ostrich.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "the",
+          " ",
+          "chick",
+          "."
+        ],
+        [
+          "cheese",
+          " ",
+          "chat"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "chin"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "chick": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "cheese": {
+      "digraphs": [
+        "ch",
+        "ee"
+      ]
+    },
+    "chat": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "chin": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "check": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "chest": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "and": {},
+    "chess": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "cheek": {
+      "digraphs": [
+        "ch",
+        "ee"
+      ]
+    },
+    "cheer": {
+      "digraphs": [
+        "ch",
+        "ee"
+      ]
+    },
+    "rich": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "inch": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "sat": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the ch sound, press c, then h. If it does not, press Enter.",
+    "end": "Hear the word. Do not type the word. If it ends with the ch sound, press c, then h. If it does not, press Enter."
+  }
+}
