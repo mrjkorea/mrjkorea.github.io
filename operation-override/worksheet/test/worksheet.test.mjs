@@ -98,14 +98,18 @@ for (const lesson of book.lessons) {
     assert.equal(low, 3, lesson.id + " " + form.lower);
   }
   assert.equal((sheet.match(/<li /g) || []).length, lesson.words.length, lesson.id);
+  assert.equal(lesson.words.length, 5, lesson.id);
+  const nonsense = lesson.words.filter((word) => word.source === "nonsense");
+  if (lesson.realCount >= 5) assert.equal(nonsense.length, 0, lesson.id + " made-up word");
+  else assert.equal(nonsense.length, 5 - lesson.realCount, lesson.id);
   for (const word of lesson.words) {
     assert.equal(sheet.includes('data-word="' + word.text + '"'), true, lesson.id + " " + word.text);
-    if (word.source === "list") {
-      assert.equal(isRealEntry(word.text, dict), true, lesson.id + " unreal word " + word.text);
-    } else {
-      assert.equal(word.text === lesson.country || word.text === lesson.friend, true, word.text);
-    }
+    if (word.source === "real") assert.equal(isRealEntry(word.text, dict), true, lesson.id + " " + word.text);
   }
+  assert.equal((sheet.match(/data-sound-word="/g) || []).length, 6, lesson.id + " sound pictures");
+  assert.equal(sheet.includes(lesson.historySrc), true, lesson.id + " history");
+  assert.equal(sheet.includes('class="who-name"'), true, lesson.id);
+  assert.equal(fs.existsSync(path.resolve(root, lesson.historySrc)), true, lesson.historySrc);
   assert.equal(sheet.includes('data-page="' + (lesson.n + 2) + '"'), true, lesson.id);
 }
 

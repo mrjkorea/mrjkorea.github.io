@@ -8,6 +8,9 @@ import fs from "node:fs";
 import path from "node:path";
 import zlib from "node:zlib";
 import { fileURLToPath } from "node:url";
+import { isPatternWord, loadCommon, pickDecodable, taughtFill } from "./decode.mjs";
+import { iconSvg } from "./icons.mjs";
+import { SOUND_PAGES, placeLabel } from "./sounds.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 
@@ -246,6 +249,7 @@ export function loadBook() {
   const script = scriptFile();
   if (!script) throw new Error("NOT FOUND history script");
   const dict = loadDictionary();
+  const freq = loadCommon(fs.readFileSync(path.join(here, "data", "words_common.txt"), "utf8"));
   const rows = parseCsv(fs.readFileSync(script, "utf8"));
   const balloon = path.join(here, "art", "balloon-map.webp");
   if (!fs.existsSync(balloon)) throw new Error("NOT FOUND balloon art");
@@ -268,8 +272,20 @@ export function loadBook() {
     if (!fs.existsSync(friendFile)) throw new Error("NOT FOUND friend art " + folder);
     const facts = historyFor(rows, folder);
     if (!facts.length) throw new Error("NOT FOUND history for " + folder);
-    const picked = pickWords(wordCandidates(raw), country, friend, dict);
-    for (const word of picked.dropped) dropped.push({ id, word });
+    const historyFile = path.join(here, "art", "history", folder + ".jpg");
+    if (!fs.existsSync(historyFile)) throw new Error("NOT FOUND history art " + folder);
+    const soundPage = SOUND_PAGES[n - 1];
+    if (!soundPage) throw new Error("NOT FOUND sound pictures for " + id);
+    const soundWords = [];
+    for (const group of soundPage.groups) {
+      for (const word of group.words) {
+        iconSvg(word);
+        soundWords.push({ word, place: group.place });
+      }
+    }
+    if (soundWords.length !== 6) throw new Error(id + " needs six sound pictures");
+    const picked = pickDecodable(n, dict, freq);
+    if (picked.words.length !== 5) throw new Error(id + " needs five decodable words");
     lessons.push({
       id,
       n,
@@ -277,11 +293,14 @@ export function loadBook() {
       country,
       friend,
       sound,
+      soundName: soundPage.name,
       soundLabel: soundLabel(sound, parts[3]),
       forms: formsForSound(sound),
       folder,
       friendSrc: path.relative(here, friendFile).split(path.sep).join("/"),
+      historySrc: "art/history/" + folder + ".jpg",
       facts,
+      soundGroups: soundPage.groups,
       words: picked.words,
       realCount: picked.realCount,
       file
@@ -313,19 +332,20 @@ export function checkBook(book) {
     for (const fact of lesson.facts) {
       if (!String(fact).trim()) errors.push(lesson.id + " empty history line");
     }
-    if (lesson.words.length > 5) errors.push(lesson.id + " has more than five words");
-    if (lesson.words.length === 0) errors.push(lesson.id + " has no words");
-    let names = 0;
+    if (lesson.words.length !== 5) errors.push(lesson.id + " needs five words");
+    const nonsense = lesson.words.filter((word) => word.source === "nonsense").length;
+    const realShown = lesson.words.filter((word) => word.source === "real").length;
+    if (lesson.realCount >= 5 && nonsense > 0) errors.push(lesson.id + " used a made-up word after five real words");
+    if (lesson.realCount < 5 && nonsense !== 5 - realShown) errors.push(lesson.id + " made-up words do not fill the five");
+    if (realShown !== Math.min(5, lesson.realCount)) errors.push(lesson.id + " real word count");
     for (const word of lesson.words) {
-      if (word.source === "name") {
-        names += 1;
-        if (word.text !== lesson.country && word.text !== lesson.friend) {
-          errors.push(lesson.id + " name filler is not the country or friend: " + word.text);
-        }
-      } else if (word.source !== "list") errors.push(lesson.id + " bad word source");
+      if (word.source !== "real" && word.source !== "nonsense") errors.push(lesson.id + " bad word source");
+      const pattern = word.source === "real" ? isPatternWord(word.text, lesson.n) : taughtFill(word.text, lesson.n);
+      if (!pattern) errors.push(lesson.id + " word is not decodable: " + word.text);
     }
-    if (lesson.realCount >= 5 && names > 0) errors.push(lesson.id + " added names though five real words exist");
-    if (lesson.realCount < 5 && names === 0) errors.push(lesson.id + " missing name filler");
+    const pictured = (lesson.soundGroups || []).reduce((sum, group) => sum + group.words.length, 0);
+    if (pictured !== 6) errors.push(lesson.id + " needs six sound pictures");
+    if (!lesson.historySrc) errors.push(lesson.id + " missing history picture");
     if (lesson.pdfPage !== lesson.n + 2 && lesson.pdfPage != null) errors.push(lesson.id + " page number");
   });
   book.reviews.forEach((review, index) => {
@@ -347,7 +367,7 @@ function traceSvg(letters) {
   const size = letters.length > 1 ? 64 : 86;
   return '<svg class="glyph" viewBox="0 0 220 140" aria-hidden="true">'
     + '<text x="110" y="104" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="'
-    + size + '" fill="none" stroke="#5c4632" stroke-width="1.7" stroke-dasharray="1.15 2.5" stroke-linecap="round">'
+    + size + '" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="1.15 2.5" stroke-linecap="round">'
     + esc(letters) + "</text></svg>";
 }
 
@@ -388,6 +408,16 @@ function countryHtml(lesson) {
   const words = lesson.words.map((word) => {
     return '<li data-word="' + esc(word.text) + '" data-source="' + word.source + '">' + esc(word.text) + "</li>";
   }).join("");
+  const groups = lesson.soundGroups.map((group) => {
+    const pics = group.words.map((word) => {
+      return '<figure class="pic" data-sound-word="' + esc(word) + '" data-place="' + group.place + '">'
+        + iconSvg(word)
+        + "<figcaption>" + esc(word) + "</figcaption></figure>";
+    }).join("");
+    return '<div class="sound-group" data-place="' + group.place + '">'
+      + "<h2>" + esc(placeLabel(group.place, lesson.soundName)) + "</h2>"
+      + '<div class="pics">' + pics + "</div></div>";
+  }).join("");
   const page = lesson.n + 2;
   lesson.pdfPage = page;
   return ""
@@ -396,7 +426,6 @@ function countryHtml(lesson) {
     + '<div class="titles">'
     + '<p class="kicker">Lesson ' + lesson.n + "</p>"
     + "<h1>" + esc(lesson.country) + "</h1>"
-    + '<p class="friend-name">' + esc(lesson.friend) + "</p>"
     + "</div>"
     + '<div class="letterbox">'
     + '<p class="shown">' + letterChips(lesson.forms) + "</p>"
@@ -404,10 +433,13 @@ function countryHtml(lesson) {
     + "</div>"
     + "</header>"
     + '<div class="story">'
-    + '<figure class="portrait"><img src="' + esc(lesson.friendSrc) + '" alt="' + esc(lesson.friend) + '"></figure>'
+    + '<div class="who"><img class="friend" src="' + esc(lesson.friendSrc) + '" alt="' + esc(lesson.friend) + '">'
+    + '<p class="who-name">' + esc(lesson.friend) + "</p></div>"
+    + '<figure class="history"><img src="' + esc(lesson.historySrc) + '" alt=""></figure>'
     + '<div class="facts">' + facts + "</div>"
     + "</div>"
     + '<section class="hand" aria-label="Write the letter">' + lesson.forms.map(writeRow).join("") + "</section>"
+    + '<section class="sounds" aria-label="The sound">' + groups + "</section>"
     + '<ul class="words">' + words + "</ul>"
     + '<footer class="foot"><p>Operation Override</p><p>' + page + "</p></footer>"
     + "</article>";
@@ -667,34 +699,29 @@ body {
 .country {
   display: flex;
   flex-direction: column;
-  padding: 8mm 10mm 6mm;
+  padding: 7mm 9mm 5mm;
   background:
-    linear-gradient(#c4472f, #c4472f) 0 0 / 100% 3.2mm no-repeat,
-    #fffaf3;
+    linear-gradient(#111, #111) 0 0 / 100% 2.6mm no-repeat,
+    #fff;
+  color: #111;
 }
 .top {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
   gap: 6mm;
-  padding: 2.5mm 0 2.2mm;
-  border-bottom: 0.45mm solid #e0c48a;
+  padding: 2mm 0 1.6mm;
+  border-bottom: 0.6mm solid #111;
 }
+.country .kicker { color: #111; }
 .titles { min-width: 0; }
 .country h1 {
   margin: 0;
   font-family: "Noto Serif Display", "Noto Serif", "Liberation Serif", serif;
-  font-size: 22pt;
-  line-height: 1.05;
+  font-size: 20pt;
+  line-height: 1.02;
   font-weight: 700;
-  color: #2a2118;
-}
-.friend-name {
-  margin: 0.6mm 0 0;
-  font-family: "Noto Serif", "Liberation Serif", serif;
-  font-size: 13pt;
-  font-style: italic;
-  color: #5c3d22;
+  color: #111;
 }
 .letterbox { text-align: right; flex: 0 0 auto; }
 .shown {
@@ -702,75 +729,97 @@ body {
   font-family: "Liberation Serif", "Noto Serif", serif;
   font-weight: 700;
   font-size: 16pt;
-  line-height: 1.1;
-  color: #2a2118;
+  line-height: 1.05;
+  color: #111;
 }
 .sound {
-  margin: 0.4mm 0 0;
-  font-size: 9.5pt;
-  letter-spacing: 0.04em;
-  color: #5c4632;
+  margin: 0.3mm 0 0;
+  font-size: 9pt;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #111;
 }
 .story {
-  flex: 0 0 114mm;
+  flex: 0 0 auto;
   display: grid;
-  grid-template-columns: 114mm 1fr;
-  gap: 6mm;
-  align-items: center;
-  margin-top: 3mm;
+  grid-template-columns: 1fr 68mm;
+  grid-template-rows: auto auto;
+  column-gap: 4mm;
+  row-gap: 1.2mm;
+  margin-top: 2.2mm;
+  align-items: start;
 }
-.sheet[data-forms="2"] .story {
-  flex-basis: 98mm;
-  grid-template-columns: 98mm 1fr;
-}
-.portrait {
-  margin: 0;
-  width: 114mm;
-  height: 114mm;
+.who {
+  grid-column: 1;
+  grid-row: 1;
   display: flex;
-  align-items: flex-end;
-  justify-content: center;
-  background: #f6efe4;
-  border-radius: 4mm;
-  border: 0.4mm solid #e4d2ae;
-  overflow: hidden;
+  align-items: center;
+  gap: 3mm;
+  min-width: 0;
 }
-.sheet[data-forms="2"] .portrait { width: 98mm; height: 98mm; }
-.portrait img {
-  width: 100%;
-  height: 100%;
+.who .friend {
+  width: 22mm;
+  height: 22mm;
   object-fit: contain;
   object-position: center bottom;
+  flex: 0 0 auto;
+}
+.who-name {
+  margin: 0;
+  font-family: "Noto Serif", "Liberation Serif", serif;
+  font-size: 16pt;
+  font-weight: 700;
+  line-height: 1.05;
+  color: #111;
+}
+.history {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  margin: 0;
+  height: 46mm;
+  border: 0.7mm solid #111;
+  overflow: hidden;
+  background: #fff;
+}
+.history img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
 }
 .facts {
+  grid-column: 1;
+  grid-row: 2;
   min-width: 0;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 3.4mm;
+  gap: 1.5mm;
 }
 .fact {
   margin: 0;
   font-family: "Noto Serif", "Liberation Serif", serif;
-  font-size: 13pt;
-  line-height: 1.38;
-  color: #241c14;
+  font-size: 10.5pt;
+  line-height: 1.25;
+  color: #111;
 }
+.sheet[data-forms="2"] .history { height: 36mm; }
+.sheet[data-forms="2"] .fact { font-size: 9.5pt; }
 .hand {
   flex: 0 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 2mm;
-  margin-top: 3.5mm;
+  gap: 1.4mm;
+  margin-top: 2.2mm;
 }
 .pair {
-  height: 46mm;
+  height: 28mm;
   display: grid;
   grid-template-columns: 18mm 1fr;
   column-gap: 2mm;
   align-items: stretch;
 }
-.sheet[data-forms="2"] .pair { height: 28mm; }
+.sheet[data-forms="2"] .pair { height: 16mm; }
 .case {
   margin: 0;
   align-self: center;
@@ -778,7 +827,7 @@ body {
   letter-spacing: 0.08em;
   text-transform: uppercase;
   font-weight: 700;
-  color: #6b5428;
+  color: #111;
 }
 .cells {
   height: 100%;
@@ -811,31 +860,72 @@ body {
   width: auto;
   transform: translateX(-50%);
 }
+.sounds {
+  flex: 0 0 auto;
+  display: flex;
+  gap: 4mm;
+  margin-top: 2mm;
+}
+.sound-group { flex: 1; min-width: 0; }
+.sound-group h2 {
+  margin: 0 0 1mm;
+  font-family: "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 8.5pt;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: #111;
+}
+.pics {
+  display: flex;
+  gap: 1.4mm;
+}
+.pic {
+  flex: 1;
+  min-width: 0;
+  margin: 0;
+  text-align: center;
+}
+.pic .ico {
+  width: 18mm;
+  height: 16mm;
+  display: block;
+  margin: 0 auto;
+}
+.sound-group[data-place="middle"]:only-child .pic .ico { width: 20mm; height: 18mm; }
+.pic figcaption {
+  margin-top: 0.4mm;
+  font-family: "Noto Sans", "Liberation Sans", sans-serif;
+  font-size: 8.5pt;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #111;
+}
 .words {
   list-style: none;
-  margin: 2.2mm 0 0;
-  padding: 1.6mm 0 0;
-  border-top: 0.35mm solid #e0c48a;
+  margin: 1.8mm 0 0;
+  padding: 1.4mm 0 0;
+  border-top: 0.45mm solid #111;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 1mm 6mm;
+  gap: 1mm 7mm;
   flex: 0 0 auto;
 }
 .words li {
   font-family: "Noto Serif", "Liberation Serif", serif;
   font-size: 13pt;
-  line-height: 1.2;
-  color: #241c14;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #111;
 }
 .words li::before {
   content: "";
   display: inline-block;
-  width: 1.5mm;
-  height: 1.5mm;
+  width: 1.6mm;
+  height: 1.6mm;
   margin-right: 1.6mm;
   border-radius: 50%;
-  background: #c4472f;
+  background: #111;
   vertical-align: 0.12em;
 }
 .foot {
@@ -843,10 +933,10 @@ body {
   display: flex;
   justify-content: space-between;
   margin-top: auto;
-  padding-top: 1.4mm;
-  border-top: 0.25mm solid #e0c48a;
+  padding-top: 1.2mm;
+  border-top: 0.35mm solid #111;
   font-size: 8.5pt;
-  color: #4a382a;
+  color: #111;
 }
 .foot p { margin: 0; }
 @media screen {
@@ -856,7 +946,7 @@ body {
   body { background: #fff; }
   .noprint { display: none !important; }
   .sheet { margin: 0; box-shadow: none; }
-  .cover, .country, .contents, .portrait, .cell, .cover .keycap {
+  .cover, .country, .contents, .cell, .cover .keycap, .history {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
