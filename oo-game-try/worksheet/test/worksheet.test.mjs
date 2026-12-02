@@ -144,8 +144,10 @@ const coverEnd = html.indexOf("</article>", coverStart);
 const cover = html.slice(coverStart, coverEnd);
 assert.equal(cover.includes("<h1>Operation Override</h1>"), true);
 assert.equal(cover.includes(SUBTITLE), true);
+assert.equal(cover.includes("Name:"), true);
+assert.equal(cover.includes('class="name-rule"'), true);
 assert.equal((cover.match(/<i class="keycap/g) || []).length, 4);
-const coverText = cover.replace(/<[^>]+>/g, " ").replace(/Operation Override/g, "").replace(SUBTITLE, "");
+const coverText = cover.replace(/<[^>]+>/g, " ").replace(/Operation Override/g, "").replace(SUBTITLE, "").replace(/Name:/g, "");
 assert.equal(/[A-Za-z]/.test(coverText), false, JSON.stringify(coverText));
 
 assert.equal(isRealToken("fff", dict), false);

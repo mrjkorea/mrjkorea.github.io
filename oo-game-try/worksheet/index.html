@@ -40,29 +40,35 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 16mm 14mm 12mm;
-  background:
-    radial-gradient(ellipse 52mm 18mm at 16% 24%, rgba(255,255,255,.95), rgba(255,255,255,0) 72%),
-    radial-gradient(ellipse 78mm 24mm at 82% 16%, rgba(255,255,255,.92), rgba(255,255,255,0) 74%),
-    radial-gradient(ellipse 36mm 14mm at 64% 34%, rgba(255,255,255,.7), rgba(255,255,255,0) 70%),
-    linear-gradient(180deg, #b7def2 0%, #e7f4fb 40%, #fbf6ee 76%, #f4e7d0 100%);
+  padding: 11mm 12mm 10mm;
+  background: #fff;
+  color: #000;
+}
+.cover-head {
+  flex: 0 0 auto;
+  width: 100%;
+  text-align: center;
+  padding-bottom: 2mm;
+  border-bottom: 0.8mm solid #000;
 }
 .cover h1 {
   margin: 0;
   font-family: "Noto Serif Display", "Noto Serif", "Liberation Serif", serif;
   font-weight: 700;
-  font-size: 34pt;
-  line-height: 1.05;
-  letter-spacing: 0.005em;
-  color: #2a2118;
+  font-size: 36pt;
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  color: #000;
   text-align: center;
 }
 .cover .subtitle {
-  margin: 3mm 0 0;
-  font-family: "Noto Serif", "Liberation Serif", serif;
-  font-size: 14pt;
-  line-height: 1.3;
-  color: #4a382a;
+  margin: 2.2mm 0 0;
+  font-family: "Noto Sans", "Liberation Sans", sans-serif;
+  font-weight: 700;
+  font-size: 13pt;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  color: #000;
   text-align: center;
 }
 .balloon-wrap {
@@ -70,7 +76,7 @@ body {
   min-height: 0;
   width: 100%;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   margin-top: 2mm;
   z-index: 1;
@@ -78,32 +84,58 @@ body {
 .balloon-wrap img {
   height: 100%;
   width: auto;
-  max-width: 92%;
+  max-width: 78%;
   object-fit: contain;
-  object-position: center bottom;
+  object-position: center center;
+  filter:
+    drop-shadow(0.55mm 0 0 #000)
+    drop-shadow(-0.55mm 0 0 #000)
+    drop-shadow(0 0.55mm 0 #000)
+    drop-shadow(0 -0.55mm 0 #000);
 }
 .cover .keycap {
   position: absolute;
   z-index: 2;
-  border-radius: 3.2mm;
-  background: linear-gradient(#fff6d2, #e2b340);
-  border: 1mm solid #8a6418;
-  box-shadow: inset 0 -1.8mm 0 rgba(120, 80, 10, 0.28), 0 1.6mm 0 rgba(70, 48, 12, 0.18);
+  border-radius: 2.4mm;
+  background: linear-gradient(#fffef8, #f0c84a);
+  border: 1.15mm solid #000;
+  box-shadow: inset 0 -1.7mm 0 #1a1a1a, inset 0 0.7mm 0 #fff;
 }
 .cover .keycap::after {
   content: "";
   position: absolute;
-  left: 10%;
-  right: 10%;
-  top: 10%;
-  height: 26%;
-  border-radius: 1.6mm;
-  background: rgba(255, 255, 255, 0.45);
+  left: 12%;
+  right: 12%;
+  top: 12%;
+  height: 22%;
+  border-radius: 1.2mm;
+  background: #fff;
 }
-.k1 { left: 16mm; bottom: 42mm; width: 22mm; height: 20mm; transform: rotate(-8deg); }
-.k2 { left: 30mm; bottom: 18mm; width: 15mm; height: 14mm; transform: rotate(8deg); }
-.k3 { right: 18mm; bottom: 36mm; width: 20mm; height: 18mm; transform: rotate(10deg); }
-.k4 { right: 24mm; top: 58mm; width: 13mm; height: 12mm; transform: rotate(-14deg); }
+.k1 { left: 14mm; bottom: 58mm; width: 24mm; height: 22mm; transform: rotate(-8deg); }
+.k2 { left: 22mm; bottom: 32mm; width: 16mm; height: 15mm; transform: rotate(7deg); }
+.k3 { right: 14mm; bottom: 48mm; width: 22mm; height: 20mm; transform: rotate(9deg); }
+.k4 { right: 28mm; top: 52mm; width: 15mm; height: 14mm; transform: rotate(-12deg); }
+.name-line {
+  flex: 0 0 auto;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  gap: 3mm;
+  width: 168mm;
+  margin: 3mm 0 0;
+  padding-top: 1mm;
+  font-family: "Noto Sans", "Liberation Sans", sans-serif;
+  font-weight: 700;
+  font-size: 16pt;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: #000;
+}
+.name-rule {
+  flex: 1;
+  border-bottom: 0.7mm solid #000;
+  height: 0.85em;
+}
 .contents {
   display: flex;
   flex-direction: column;
@@ -380,7 +412,7 @@ body {
 <p><button type="button" onclick="window.print()">Print</button></p>
 <p class="jumps"><a href="#L01">L01</a> <a href="#L02">L02</a> <a href="#L03">L03</a> <a href="#L04">L04</a> <a href="#L05">L05</a> <a href="#L06">L06</a> <a href="#L07">L07</a> <a href="#L08">L08</a> <a href="#L09">L09</a> <a href="#L10">L10</a> <a href="#L11">L11</a> <a href="#L12">L12</a> <a href="#L13">L13</a> <a href="#L14">L14</a> <a href="#L15">L15</a> <a href="#L16">L16</a> <a href="#L17">L17</a> <a href="#L18">L18</a> <a href="#L19">L19</a> <a href="#L20">L20</a> <a href="#L21">L21</a> <a href="#L22">L22</a> <a href="#L23">L23</a> <a href="#L24">L24</a> <a href="#L25">L25</a> <a href="#L26">L26</a> <a href="#L27">L27</a> <a href="#L28">L28</a> <a href="#L29">L29</a> <a href="#L30">L30</a> <a href="#L31">L31</a> <a href="#L32">L32</a> <a href="#L33">L33</a> <a href="#L34">L34</a> <a href="#L35">L35</a> <a href="#L36">L36</a> <a href="#L37">L37</a> <a href="#L38">L38</a> <a href="#L39">L39</a> <a href="#L40">L40</a></p>
 </div>
-<article class="sheet cover" id="cover" data-page="1"><h1>Operation Override</h1><p class="subtitle">A typing adventure around the world</p><div class="balloon-wrap"><img src="art/balloon-map.webp" alt=""></div><i class="keycap k1" aria-hidden="true"></i><i class="keycap k2" aria-hidden="true"></i><i class="keycap k3" aria-hidden="true"></i><i class="keycap k4" aria-hidden="true"></i></article>
+<article class="sheet cover" id="cover" data-page="1"><header class="cover-head"><h1>Operation Override</h1><p class="subtitle">A typing adventure around the world</p></header><div class="balloon-wrap"><img src="art/balloon-map.webp" alt=""></div><i class="keycap k1" aria-hidden="true"></i><i class="keycap k2" aria-hidden="true"></i><i class="keycap k3" aria-hidden="true"></i><i class="keycap k4" aria-hidden="true"></i><p class="name-line">Name:<span class="name-rule"></span></p></article>
 <article class="sheet contents" id="contents" data-page="2"><header class="toc-head"><p class="kicker">Operation Override</p><h1>Contents</h1><p class="toc-note">Forty countries. A review in the game follows every four lessons.</p></header><div class="toc"><div class="toc-col"><div class="toc-row" data-lesson="L01"><span class="pg">3</span><span class="toc-place">France · François</span><span class="toc-letters">F f</span></div><div class="toc-row" data-lesson="L02"><span class="pg">4</span><span class="toc-place">Amsterdam · Alice</span><span class="toc-letters">A a</span></div><div class="toc-row" data-lesson="L03"><span class="pg">5</span><span class="toc-place">Taiwan · Ting</span><span class="toc-letters">T t</span></div><div class="toc-row" data-lesson="L04"><span class="pg">6</span><span class="toc-place">Canada · Carl</span><span class="toc-letters">C c</span></div><div class="toc-review" data-review="R01"><span class="pg"> </span><span>Review 1 · f, a, t, c</span></div><div class="toc-row" data-lesson="L05"><span class="pg">7</span><span class="toc-place">Japan · Jun</span><span class="toc-letters">J j</span></div><div class="toc-row" data-lesson="L06"><span class="pg">8</span><span class="toc-place">Haiti · Henri</span><span class="toc-letters">H h</span></div><div class="toc-row" data-lesson="L07"><span class="pg">9</span><span class="toc-place">India · Indira</span><span class="toc-letters">I i</span></div><div class="toc-row" data-lesson="L08"><span class="pg">10</span><span class="toc-place">Singapore · Siti</span><span class="toc-letters">S s</span></div><div class="toc-review" data-review="R02"><span class="pg"> </span><span>Review 2 · j, h, i, s</span></div><div class="toc-row" data-lesson="L09"><span class="pg">11</span><span class="toc-place">Korea · Kim</span><span class="toc-letters">K k</span></div><div class="toc-row" data-lesson="L10"><span class="pg">12</span><span class="toc-place">Athens · Thea</span><span class="toc-letters">TH th</span></div><div class="toc-row" data-lesson="L11"><span class="pg">13</span><span class="toc-place">Dubai · Dana</span><span class="toc-letters">D d</span></div><div class="toc-row" data-lesson="L12"><span class="pg">14</span><span class="toc-place">Nigeria · Ngozi</span><span class="toc-letters">N n</span></div><div class="toc-review" data-review="R03"><span class="pg"> </span><span>Review 3 · k, th, d, n</span></div><div class="toc-row" data-lesson="L13"><span class="pg">15</span><span class="toc-place">Rio de Janeiro · Rafael</span><span class="toc-letters">R r</span></div><div class="toc-row" data-lesson="L14"><span class="pg">16</span><span class="toc-place">Denmark · Emma</span><span class="toc-letters">E e</span></div><div class="toc-row" data-lesson="L15"><span class="pg">17</span><span class="toc-place">Freeport · Lee</span><span class="toc-letters">EE ee</span></div><div class="toc-row" data-lesson="L16"><span class="pg">18</span><span class="toc-place">Lake Titicaca · Abel</span><span class="toc-letters">A a</span></div><div class="toc-review" data-review="R04"><span class="pg"> </span><span>Review 4 · r, e, ee, a-e</span></div><div class="toc-row" data-lesson="L17"><span class="pg">19</span><span class="toc-place">Iceland · Ida</span><span class="toc-letters">I i</span></div><div class="toc-row" data-lesson="L18"><span class="pg">20</span><span class="toc-place">Shanghai · Shan</span><span class="toc-letters">SH sh</span></div><div class="toc-row" data-lesson="L19"><span class="pg">21</span><span class="toc-place">Chile · Nacho</span><span class="toc-letters">CH ch</span></div><div class="toc-row" data-lesson="L20"><span class="pg">22</span><span class="toc-place">Oslo · Otto</span><span class="toc-letters">O o</span></div><div class="toc-review" data-review="R05"><span class="pg"> </span><span>Review 5 · i-e, sh, ch, o</span></div></div><div class="toc-col"><div class="toc-row" data-lesson="L21"><span class="pg">23</span><span class="toc-place">Rome · Rosa</span><span class="toc-letters">O o</span></div><div class="toc-row" data-lesson="L22"><span class="pg">24</span><span class="toc-place">Lisbon · Lia</span><span class="toc-letters">L l</span></div><div class="toc-row" data-lesson="L23"><span class="pg">25</span><span class="toc-place">Prague · Petra</span><span class="toc-letters">P p</span></div><div class="toc-row" data-lesson="L24"><span class="pg">26</span><span class="toc-place">Hungary · Hunor</span><span class="toc-letters">U u</span></div><div class="toc-review" data-review="R06"><span class="pg"> </span><span>Review 6 · o-e, l, p, u</span></div><div class="toc-row" data-lesson="L25"><span class="pg">27</span><span class="toc-place">Ghana · Gifty</span><span class="toc-letters">G g</span></div><div class="toc-row" data-lesson="L26"><span class="pg">28</span><span class="toc-place">Cuba · Hugo</span><span class="toc-letters">U u</span></div><div class="toc-row" data-lesson="L27"><span class="pg">29</span><span class="toc-place">Mexico · Miguel</span><span class="toc-letters">M m</span></div><div class="toc-row" data-lesson="L28"><span class="pg">30</span><span class="toc-place">Berlin · Bruno</span><span class="toc-letters">B b</span></div><div class="toc-review" data-review="R07"><span class="pg"> </span><span>Review 7 · g, u-e, m, b</span></div><div class="toc-row" data-lesson="L29"><span class="pg">31</span><span class="toc-place">Wellington · Wendy</span><span class="toc-letters">W w</span></div><div class="toc-row" data-lesson="L30"><span class="pg">32</span><span class="toc-place">Whitby · Whitney</span><span class="toc-letters">WH wh</span></div><div class="toc-row" data-lesson="L31"><span class="pg">33</span><span class="toc-place">Vietnam · Vinh</span><span class="toc-letters">V v</span></div><div class="toc-row" data-lesson="L32"><span class="pg">34</span><span class="toc-place">Queensland · Quinn</span><span class="toc-letters">QU qu</span></div><div class="toc-review" data-review="R08"><span class="pg"> </span><span>Review 8 · w, wh, v, qu</span></div><div class="toc-row" data-lesson="L33"><span class="pg">35</span><span class="toc-place">Yemen · Yusuf</span><span class="toc-letters">Y y</span></div><div class="toc-row" data-lesson="L34"><span class="pg">36</span><span class="toc-place">Zurich · Zoe</span><span class="toc-letters">Z z</span></div><div class="toc-row" data-lesson="L35"><span class="pg">37</span><span class="toc-place">Cook Islands · Brook</span><span class="toc-letters">OO oo</span></div><div class="toc-row" data-lesson="L36"><span class="pg">38</span><span class="toc-place">Waterloo · Joost</span><span class="toc-letters">OO oo</span></div><div class="toc-review" data-review="R09"><span class="pg"> </span><span>Review 9 · y, z, oo, oo</span></div><div class="toc-row" data-lesson="L37"><span class="pg">39</span><span class="toc-place">Mawlamyine · Zaw</span><span class="toc-letters">AW aw</span></div><div class="toc-row" data-lesson="L38"><span class="pg">40</span><span class="toc-place">South Africa · Louw</span><span class="toc-letters">OU ou · OW ow</span></div><div class="toc-row" data-lesson="L39"><span class="pg">41</span><span class="toc-place">Bangkok · Pong</span><span class="toc-letters">NG ng</span></div><div class="toc-row" data-lesson="L40"><span class="pg">42</span><span class="toc-place">Phoenix · Max</span><span class="toc-letters">X x</span></div><div class="toc-review" data-review="R10"><span class="pg"> </span><span>Review 10 · aw, ou/ow, ng, x</span></div></div></div><footer class="foot"><p>Operation Override</p><p>2</p></footer></article>
 <article class="sheet country" id="L01" data-id="L01" data-country="France" data-friend="François" data-forms="1" data-page="3" data-folder="01-france"><header class="top"><div class="titles"><p class="kicker">Lesson 1</p><h1>France</h1><p class="friend-name">François</p></div><div class="letterbox"><p class="shown">F f</p></div></header><div class="story"><figure class="portrait"><img src="../../operation-override/assets/01-france/friend.webp" alt="François"></figure><div class="facts"><p class="fact">Long ago, Paris was a tiny town on an island.</p><p class="fact">The Eiffel Tower was built for a big fair.</p><p class="fact">It has thousands of iron pieces. Look up!</p><p class="fact">Workers built it in only about two years.</p></div></div><section class="hand" aria-label="Write the letter"><div class="pair"><p class="case">Capital</p><div class="cells"><div class="cell trace" data-trace="F" data-model="dotted"><svg class="glyph" viewBox="0 0 220 140" aria-hidden="true"><text x="110" y="104" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="86" fill="none" stroke="#5c4632" stroke-width="1.7" stroke-dasharray="1.15 2.5" stroke-linecap="round">F</text></svg></div><div class="cell blank" data-trace="F" data-model="blank"></div><div class="cell blank" data-trace="F" data-model="blank"></div></div></div><div class="pair"><p class="case">Small</p><div class="cells"><div class="cell trace" data-trace="f" data-model="dotted"><svg class="glyph" viewBox="0 0 220 140" aria-hidden="true"><text x="110" y="104" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="86" fill="none" stroke="#5c4632" stroke-width="1.7" stroke-dasharray="1.15 2.5" stroke-linecap="round">f</text></svg></div><div class="cell blank" data-trace="f" data-model="blank"></div><div class="cell blank" data-trace="f" data-model="blank"></div></div></div></section><ul class="words"><li data-word="fan" data-source="list">fan</li><li data-word="boat" data-source="list">boat</li><li data-word="feather" data-source="list">feather</li><li data-word="moon" data-source="list">moon</li><li data-word="fork" data-source="list">fork</li></ul><footer class="foot"><p>Operation Override</p><p>3</p></footer></article>
 <article class="sheet country" id="L02" data-id="L02" data-country="Amsterdam" data-friend="Alice" data-forms="1" data-page="4" data-folder="02-amsterdam"><header class="top"><div class="titles"><p class="kicker">Lesson 2</p><h1>Amsterdam</h1><p class="friend-name">Alice</p></div><div class="letterbox"><p class="shown">A a</p><p class="sound">short a</p></div></header><div class="story"><figure class="portrait"><img src="../../operation-override/assets/02-amsterdam/friend.webp" alt="Alice"></figure><div class="facts"><p class="fact">Amsterdam began as a fishing village with a dam.</p><p class="fact">People dug these canals about 400 years ago.</p><p class="fact">See the hook on top? It lifts big furniture.</p><p class="fact">Today, people ride bikes over the little bridges.</p></div></div><section class="hand" aria-label="Write the letter"><div class="pair"><p class="case">Capital</p><div class="cells"><div class="cell trace" data-trace="A" data-model="dotted"><svg class="glyph" viewBox="0 0 220 140" aria-hidden="true"><text x="110" y="104" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="86" fill="none" stroke="#5c4632" stroke-width="1.7" stroke-dasharray="1.15 2.5" stroke-linecap="round">A</text></svg></div><div class="cell blank" data-trace="A" data-model="blank"></div><div class="cell blank" data-trace="A" data-model="blank"></div></div></div><div class="pair"><p class="case">Small</p><div class="cells"><div class="cell trace" data-trace="a" data-model="dotted"><svg class="glyph" viewBox="0 0 220 140" aria-hidden="true"><text x="110" y="104" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="86" fill="none" stroke="#5c4632" stroke-width="1.7" stroke-dasharray="1.15 2.5" stroke-linecap="round">a</text></svg></div><div class="cell blank" data-trace="a" data-model="blank"></div><div class="cell blank" data-trace="a" data-model="blank"></div></div></div></section><ul class="words"><li data-word="apple" data-source="list">apple</li><li data-word="fan" data-source="list">fan</li><li data-word="attic" data-source="list">attic</li><li data-word="fish" data-source="list">fish</li><li data-word="ant" data-source="list">ant</li></ul><footer class="foot"><p>Operation Override</p><p>4</p></footer></article>

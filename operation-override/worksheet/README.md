@@ -2,7 +2,7 @@
 
 A printable A4 booklet for the 40 countries. Colour is fine. It is meant to be looked at, with a short handwriting line for the day's letter.
 
-1. Cover. The game's red-and-cream balloon (father and boy in the basket) and blank gold keycaps, the same keycaps the game draws. The only words are the title and "A typing adventure around the world".
+1. Cover. The game's red-and-cream balloon (father and boy in the basket) and blank gold keycaps, drawn with black outlines so the page stays clear in grayscale. The words are the title, "A typing adventure around the world", and a line for the student's name.
 2. Contents. Every lesson with its country, friend, letter, and page. A review line follows every four lessons. Those reviews are played in the game. They are not extra country pages.
 3. One page for each country, in lesson order.
    - The friend's picture, `friend.webp` from that place

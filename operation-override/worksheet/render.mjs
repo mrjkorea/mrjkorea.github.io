@@ -452,10 +452,13 @@ function coverHtml(book) {
   const caps = [1, 2, 3, 4].map((n) => '<i class="keycap k' + n + '" aria-hidden="true"></i>').join("");
   return ""
     + '<article class="sheet cover" id="cover" data-page="1">'
+    + '<header class="cover-head">'
     + "<h1>Operation Override</h1>"
     + '<p class="subtitle">' + esc(SUBTITLE) + "</p>"
+    + "</header>"
     + '<div class="balloon-wrap"><img src="' + esc(book.balloonSrc) + '" alt=""></div>'
     + caps
+    + '<p class="name-line">Name:<span class="name-rule"></span></p>'
     + "</article>";
 }
 
@@ -494,29 +497,35 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 16mm 14mm 12mm;
-  background:
-    radial-gradient(ellipse 52mm 18mm at 16% 24%, rgba(255,255,255,.95), rgba(255,255,255,0) 72%),
-    radial-gradient(ellipse 78mm 24mm at 82% 16%, rgba(255,255,255,.92), rgba(255,255,255,0) 74%),
-    radial-gradient(ellipse 36mm 14mm at 64% 34%, rgba(255,255,255,.7), rgba(255,255,255,0) 70%),
-    linear-gradient(180deg, #b7def2 0%, #e7f4fb 40%, #fbf6ee 76%, #f4e7d0 100%);
+  padding: 11mm 12mm 10mm;
+  background: #fff;
+  color: #000;
+}
+.cover-head {
+  flex: 0 0 auto;
+  width: 100%;
+  text-align: center;
+  padding-bottom: 2mm;
+  border-bottom: 0.8mm solid #000;
 }
 .cover h1 {
   margin: 0;
   font-family: "Noto Serif Display", "Noto Serif", "Liberation Serif", serif;
   font-weight: 700;
-  font-size: 34pt;
-  line-height: 1.05;
-  letter-spacing: 0.005em;
-  color: #2a2118;
+  font-size: 36pt;
+  line-height: 1.02;
+  letter-spacing: 0.01em;
+  color: #000;
   text-align: center;
 }
 .cover .subtitle {
-  margin: 3mm 0 0;
-  font-family: "Noto Serif", "Liberation Serif", serif;
-  font-size: 14pt;
-  line-height: 1.3;
-  color: #4a382a;
+  margin: 2.2mm 0 0;
+  font-family: "Noto Sans", "Liberation Sans", sans-serif;
+  font-weight: 700;
+  font-size: 13pt;
+  line-height: 1.25;
+  letter-spacing: 0.02em;
+  color: #000;
   text-align: center;
 }
 .balloon-wrap {
@@ -524,7 +533,7 @@ body {
   min-height: 0;
   width: 100%;
   display: flex;
-  align-items: flex-end;
+  align-items: center;
   justify-content: center;
   margin-top: 2mm;
   z-index: 1;
@@ -532,32 +541,58 @@ body {
 .balloon-wrap img {
   height: 100%;
   width: auto;
-  max-width: 92%;
+  max-width: 78%;
   object-fit: contain;
-  object-position: center bottom;
+  object-position: center center;
+  filter:
+    drop-shadow(0.55mm 0 0 #000)
+    drop-shadow(-0.55mm 0 0 #000)
+    drop-shadow(0 0.55mm 0 #000)
+    drop-shadow(0 -0.55mm 0 #000);
 }
 .cover .keycap {
   position: absolute;
   z-index: 2;
-  border-radius: 3.2mm;
-  background: linear-gradient(#fff6d2, #e2b340);
-  border: 1mm solid #8a6418;
-  box-shadow: inset 0 -1.8mm 0 rgba(120, 80, 10, 0.28), 0 1.6mm 0 rgba(70, 48, 12, 0.18);
+  border-radius: 2.4mm;
+  background: linear-gradient(#fffef8, #f0c84a);
+  border: 1.15mm solid #000;
+  box-shadow: inset 0 -1.7mm 0 #1a1a1a, inset 0 0.7mm 0 #fff;
 }
 .cover .keycap::after {
   content: "";
   position: absolute;
-  left: 10%;
-  right: 10%;
-  top: 10%;
-  height: 26%;
-  border-radius: 1.6mm;
-  background: rgba(255, 255, 255, 0.45);
+  left: 12%;
+  right: 12%;
+  top: 12%;
+  height: 22%;
+  border-radius: 1.2mm;
+  background: #fff;
 }
-.k1 { left: 16mm; bottom: 42mm; width: 22mm; height: 20mm; transform: rotate(-8deg); }
-.k2 { left: 30mm; bottom: 18mm; width: 15mm; height: 14mm; transform: rotate(8deg); }
-.k3 { right: 18mm; bottom: 36mm; width: 20mm; height: 18mm; transform: rotate(10deg); }
-.k4 { right: 24mm; top: 58mm; width: 13mm; height: 12mm; transform: rotate(-14deg); }
+.k1 { left: 14mm; bottom: 58mm; width: 24mm; height: 22mm; transform: rotate(-8deg); }
+.k2 { left: 22mm; bottom: 32mm; width: 16mm; height: 15mm; transform: rotate(7deg); }
+.k3 { right: 14mm; bottom: 48mm; width: 22mm; height: 20mm; transform: rotate(9deg); }
+.k4 { right: 28mm; top: 52mm; width: 15mm; height: 14mm; transform: rotate(-12deg); }
+.name-line {
+  flex: 0 0 auto;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  gap: 3mm;
+  width: 168mm;
+  margin: 3mm 0 0;
+  padding-top: 1mm;
+  font-family: "Noto Sans", "Liberation Sans", sans-serif;
+  font-weight: 700;
+  font-size: 16pt;
+  line-height: 1;
+  letter-spacing: 0.04em;
+  color: #000;
+}
+.name-rule {
+  flex: 1;
+  border-bottom: 0.7mm solid #000;
+  height: 0.85em;
+}
 .contents {
   display: flex;
   flex-direction: column;
