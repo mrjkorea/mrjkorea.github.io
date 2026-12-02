@@ -40,6 +40,7 @@ assert.equal(fresh.open("Mrj43"), false);
 assert.equal(fresh.open("MRJ 43"), false);
 assert.equal(fresh.open(""), false);
 assert.equal(fresh.open(), false);
+assert.equal(fresh.open(undefined), false);
 assert.equal(fresh.open(null), false);
 assert.equal(fresh.isOn(), false);
 assert.equal(fresh.canOpen("L02"), false);

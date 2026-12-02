@@ -227,6 +227,7 @@ export function createTeacher(options) {
   let passOpen = false;
   let panelOpen = false;
   let noteKey = "";
+  let hostRedraw = false;
   let focusPass = false;
   let uiLesson = "";
   let uiPart = "";
@@ -475,9 +476,19 @@ export function createTeacher(options) {
     render();
   }
 
+  function redrawHost() {
+    if (!doc || hostRedraw || typeof doc.getElementById !== "function") return;
+    const button = doc.getElementById("teacher-open");
+    if (!button || typeof button.click !== "function") return;
+    hostRedraw = true;
+    try { button.click(); }
+    catch (err) {}
+    finally { hostRedraw = false; }
+  }
+
   function open(password) {
-    if (arguments.length === 0) {
-      reveal();
+    if (password == null || hostRedraw) {
+      if (!hostRedraw) reveal();
       return isOn();
     }
     if (!passwordOk(password)) {
@@ -501,6 +512,7 @@ export function createTeacher(options) {
     if (doc && doc.body) mount(doc.body);
     render();
     emit({ action: "on" });
+    redrawHost();
     return true;
   }
 
@@ -533,7 +545,10 @@ export function createTeacher(options) {
     if (was) restoreStudentCursor();
     save();
     render();
-    if (was) emit({ action: "off", id: currentId(), part: current().part });
+    if (was) {
+      emit({ action: "off", id: currentId(), part: current().part });
+      redrawHost();
+    }
   }
 
   function markFinished(id) {
@@ -561,6 +576,7 @@ export function createTeacher(options) {
     save();
     render();
     emit({ action: "check", id: canon, nextId: next, finished: true });
+    redrawHost();
     return true;
   }
 
@@ -578,6 +594,7 @@ export function createTeacher(options) {
     save();
     render();
     emit({ action: "again", id: canon, part: partsOf(canon)[0] || "", nextId: nextId(canon) });
+    redrawHost();
     return true;
   }
 
