@@ -31,16 +31,12 @@ test("item ids are lesson-01, review-01, and ending", () => {
   assert.equal(SW.progressKey(" Ada "), "operation-override-progress-v1:Ada");
 });
 
-test("the shared progress record is ignored and a new completion is noted once", () => {
+test("the shared progress record is ignored", () => {
   const store = memory();
   const legacy = JSON.stringify({ finished: { L01: true }, doneIds: ["L01"] });
   store.setItem(SW.LEGACY_PROGRESS, legacy);
   store.setItem("oo-game-try-story-v1", "keep-me");
-  const notes = [];
-  SW.installStorage(store, {
-    studentId: () => "ada",
-    onNote: (item) => notes.push(item)
-  });
+  SW.installStorage(store, { studentId: () => "ada" });
 
   assert.equal(store.getItem(SW.LEGACY_PROGRESS), null);
   assert.equal(store.map.get(SW.LEGACY_PROGRESS), legacy);
@@ -52,31 +48,10 @@ test("the shared progress record is ignored and a new completion is noted once",
     finished: { L02: true, opening: true },
     doneIds: ["opening", "L02"]
   }));
-  assert.deepEqual(notes, ["lesson-02"]);
   assert.equal(store.map.get(SW.LEGACY_PROGRESS), legacy);
   const saved = JSON.parse(store.map.get(SW.progressKey("ada")));
   assert.equal(saved.finished.L02, true);
   assert.equal(typeof saved.updatedAt, "number");
-
-  store.setItem(SW.LEGACY_PROGRESS, JSON.stringify({
-    finished: { L02: true, opening: true },
-    doneIds: ["opening", "L02"]
-  }));
-  assert.deepEqual(notes, ["lesson-02"]);
-});
-
-test("a review completion is scored, and doing it again can score once more", () => {
-  const store = memory();
-  const notes = [];
-  SW.installStorage(store, {
-    studentId: () => "ada",
-    onNote: (item) => notes.push(item)
-  });
-  store.setItem(SW.LEGACY_PROGRESS, JSON.stringify({ finished: { R01: true }, doneIds: ["R01"] }));
-  assert.deepEqual(notes, ["review-01"]);
-  store.setItem(SW.LEGACY_PROGRESS, JSON.stringify({ finished: {}, doneIds: [] }));
-  store.setItem(SW.LEGACY_PROGRESS, JSON.stringify({ finished: { R01: true }, doneIds: ["R01"] }));
-  assert.deepEqual(notes, ["review-01", "review-01"]);
 });
 
 test("one student record is not copied onto another student", () => {
@@ -90,24 +65,77 @@ test("one student record is not copied onto another student", () => {
   assert.equal(JSON.parse(ada.map.get(SW.progressKey("ada"))).finished.L03, true);
 });
 
-test("a score that cannot be sent does not stick, so the next writer can send it", () => {
-  const store = memory();
-  const notes = [];
-  const bridge = SW.installStorage(store, {
-    studentId: () => "ada",
-    onNote: (item) => {
-      notes.push(item);
-      return false;
+test("one noteScore call per lesson, with words typed cleanly, and one for the ending", () => {
+  const engine = {};
+  vm.runInNewContext(readFileSync(new URL("./lessons/engine.js", import.meta.url), "utf8"), engine);
+  const calls = [];
+  context.window = {
+    MRJ_AUTH: {
+      student() { return "ada"; },
+      noteScore(body) { calls.push(body); return { ok: true }; }
     }
+  };
+  const session = memory();
+  const raw = {
+    id: "L03",
+    kind: "lesson",
+    father: { text: "Use the keys.", url: "father.mp3" },
+    words: { cat: {}, fan: {} },
+    stages: [{
+      id: "practice",
+      name: "Practice",
+      kind: "type",
+      lines: [["cat", " ", "fan"]]
+    }]
+  };
+  const api = engine.OO.createLesson(engine.OO.compileLesson(raw));
+  const score = SW.startWordScore(api.STAGES);
+  let state = api.newState(0, { fatherHeard: true });
+  function press(key) {
+    const prev = state;
+    const out = api.applyKey(state, key);
+    score.observe(prev, out.state);
+    state = out.state;
+    return out;
+  }
+  for (const key of ["c", "a", "t", " ", "x", "f", "a", "n"]) press(key);
+  assert.equal(calls.length, 0);
+  assert.equal(score.total, 2);
+  assert.equal(score.cleanCount(), 1);
+
+  const today = SW.localDate(new Date());
+  assert.match(today, /^\d{4}-\d{2}-\d{2}$/);
+  assert.equal(SW.noteCompletion("lesson-03", score.cleanCount(), score.total, session), true);
+  assert.equal(SW.noteCompletion("lesson-03", 2, 2, session), false);
+  assert.equal(calls.length, 1);
+  assert.deepEqual(JSON.parse(JSON.stringify(calls[0])), {
+    program: "operation-override",
+    itemId: "lesson-03",
+    scoreValue: 1,
+    scoreMax: 2,
+    localDate: today
   });
-  store.setItem(SW.LEGACY_PROGRESS, JSON.stringify({ finished: { L05: true }, doneIds: ["L05"] }));
-  assert.deepEqual(notes, ["lesson-05"]);
-  const noted = JSON.parse(store.map.get("operation-override-noted-v1:ada") || "{}");
-  assert.equal(noted["lesson-05"], undefined);
-  assert.equal(bridge.claim("ending"), true);
-  assert.equal(bridge.claim("ending"), false);
-  bridge.release("ending");
-  assert.equal(bridge.claim("ending"), true);
+
+  assert.equal(SW.noteCompletion("lesson-04", 5, 5, session), true);
+  assert.equal(SW.noteCompletion("ending", 1, 1, session), true);
+  assert.equal(SW.noteCompletion("ending", 1, 1, session), false);
+  assert.equal(SW.noteCompletion("review-01", 1, 1, session), false);
+  assert.equal(calls.length, 3);
+  assert.equal(calls[1].itemId, "lesson-04");
+  assert.equal(calls[1].scoreValue, 5);
+  assert.equal(calls[1].scoreMax, 5);
+  assert.deepEqual(JSON.parse(JSON.stringify(calls[2])), {
+    program: "operation-override",
+    itemId: "ending",
+    scoreValue: 1,
+    scoreMax: 1,
+    localDate: today
+  });
+
+  context.window.MRJ_AUTH = { student() { return ""; }, noteScore(body) { calls.push(body); } };
+  const quiet = memory();
+  assert.equal(SW.noteCompletion("lesson-05", 1, 1, quiet), false);
+  assert.equal(calls.length, 3);
 });
 
 test("a newer server record replaces an empty browser, and an older one does not", () => {

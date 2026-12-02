@@ -460,6 +460,9 @@
       }
       const meta = OOCatalog.get(lesson.id) || { still: "", loop: "", music: { notes: [220, 247, 262, 294], stepMs: 420, bass: 110 }, place: "", friend: "" };
       const api = OO.createLesson(lesson);
+      const wordScore = window.OOStudyWorld && lesson.kind === "lesson" && /^L\d{2}$/.test(lesson.id)
+        ? window.OOStudyWorld.startWordScore(api.STAGES)
+        : null;
       const speech = OO.createSpeechChain();
       let state = api.startLesson();
       let pose = { boy: "talk", drone: "talk", dad: "explain" };
@@ -982,7 +985,9 @@
         playVoice(assetUrl("sfx/click.mp3"));
         stopLine();
         speech.stopKey();
+        const prevState = state;
         const out = api.applyKey(state, key);
+        if (wordScore) wordScore.observe(prevState, out.state);
         state = out.state;
         if (state.phase === "all-clear") pose = { boy: "win", drone: "hurt", dad: "idle" };
         const stage = api.stageOf(state);
@@ -1010,6 +1015,7 @@
 
       function goFather() {
         if (!state.fatherHeard || lesson.kind === "review") return;
+        if (wordScore) wordScore.reset();
         wakeStage();
         advanceToken += 1;
         advanceKey = "";
@@ -1077,6 +1083,7 @@
 
       function repeatThisLesson() {
         if (!teacherOn()) return;
+        if (wordScore) wordScore.reset();
         callTeacher("doAgain", lesson.id);
         progress = restoreTeacher(Gate.repeatLesson(asTeacher(progress), lesson.id));
         saveProgress();
@@ -1113,6 +1120,9 @@
         let next = progress;
         if (state.phase === "play") next = Gate.noteReached(next, lesson.id, state.stageIndex);
         if (state.phase === "all-clear") next = Gate.markFinished(next, lesson.id);
+        if (wordScore && state.phase === "all-clear" && window.OOStudyWorld) {
+          window.OOStudyWorld.noteCompletion("lesson-" + lesson.id.slice(1), wordScore.cleanCount(), wordScore.total);
+        }
         if (JSON.stringify(next) === JSON.stringify(progress)) return;
         progress = next;
         saveProgress();
