@@ -133,6 +133,17 @@
     voiceMap = map && typeof map === "object" ? map : {};
   }
 
+  function publishedMediaUrl(url) {
+    const text = String(url || "");
+    const marks = ["../../operation-override-media/", "../operation-override-media/"];
+    for (let i = 0; i < marks.length; i += 1) {
+      if (text.indexOf(marks[i]) === 0) {
+        return "https://mrjkorea.github.io/operation-override-media/" + text.slice(marks[i].length);
+      }
+    }
+    return text;
+  }
+
   function resolveVoiceUrl(url) {
     const text = String(url || "");
     const tease = text.match(/(?:^|\/)tease-(\d+)\.mp3$/);
@@ -148,7 +159,7 @@
         mapped = entry.url || "";
         voice = entry.voice || "";
       }
-      if (mapped && voice !== "harper" && mapped.indexOf("harper") === -1) return mapped;
+      if (mapped && voice !== "harper" && mapped.indexOf("harper") === -1) return publishedMediaUrl(mapped);
     }
     return assetUrl(text);
   }

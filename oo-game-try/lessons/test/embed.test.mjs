@@ -82,6 +82,17 @@ assert.equal(asset.resolveVoiceUrl("voice/drone/upset-01.mp3").includes("upset-0
 assert.equal(asset.resolveVoiceUrl("voice/drone/tease-02.mp3").includes("harper"), false);
 assert.equal(asset.resolveVoiceUrl("../../oslo-try/voice/drone/tease-03.mp3").endsWith("tease-03.mp3"), true);
 
+asset.setVoiceMap({
+  "lesson.upset.04": {
+    url: "../operation-override-media/game-try/voice/hal3/lesson/upset-04.mp3",
+    voice: "hal3",
+  },
+});
+assert.equal(
+  asset.resolveVoiceUrl("voice/drone/upset-04.mp3"),
+  "https://mrjkorea.github.io/operation-override-media/game-try/voice/hal3/lesson/upset-04.mp3",
+);
+
 const play = fs.readFileSync(path.join(root, "play.html"), "utf8");
 assert.equal(play.includes("boot.mjs"), true);
 assert.equal(play.includes("gate.js"), true);
