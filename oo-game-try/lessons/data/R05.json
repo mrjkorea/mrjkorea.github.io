@@ -1,0 +1,572 @@
+{
+  "id": "R05",
+  "kind": "review",
+  "title": "Review 5 · inside the drone · i-e, sh, ch, o",
+  "done": "Review 5 is done. The drone put itself back together.",
+  "gateHint": "One tap starts the music. The drone zaps the boy and takes him inside. The review plays there. No new key.",
+  "answerKey": "sh",
+  "isolated": "o",
+  "allowedLetters": "acdefhijknorst",
+  "letterNameAlone": [
+    "d",
+    "j"
+  ],
+  "harperBase": "../oslo-try/harper/",
+  "convertedFrom": "PR26 d274077 data/R05.json (local converter, not reviewed by Jay)",
+  "father": null,
+  "stages": [
+    {
+      "id": "meet",
+      "name": "Meet the key",
+      "kind": "type",
+      "pushback": true,
+      "lines": [
+        [
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "sh",
+            "digraphs": [
+              "sh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "o"
+        ],
+        [
+          "o",
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "sh",
+            "digraphs": [
+              "sh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "sh",
+            "digraphs": [
+              "sh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "o",
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          }
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          "o",
+          " ",
+          {
+            "t": "word",
+            "w": "sh",
+            "digraphs": [
+              "sh"
+            ],
+            "loneDigraph": true
+          }
+        ],
+        [
+          "o",
+          " ",
+          {
+            "t": "word",
+            "w": "sh",
+            "digraphs": [
+              "sh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          {
+            "t": "sound",
+            "key": "i",
+            "phon": "long-i"
+          },
+          " ",
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "o"
+        ]
+      ]
+    },
+    {
+      "id": "practice",
+      "name": "Practice",
+      "kind": "type",
+      "pushback": false,
+      "lines": [
+        [
+          "o",
+          " ",
+          "hot",
+          " ",
+          "shot",
+          " ",
+          "not",
+          ".",
+          " ",
+          "the",
+          " ",
+          "fish",
+          " ",
+          "hid"
+        ],
+        [
+          "ride",
+          " ",
+          "the",
+          " ",
+          "kite",
+          ".",
+          " ",
+          "nine",
+          " ",
+          "fine",
+          " ",
+          "dice"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "ch",
+            "digraphs": [
+              "ch"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "the",
+          " ",
+          "chick",
+          " ",
+          "ate",
+          " ",
+          "cheese",
+          ".",
+          " ",
+          "chat",
+          " ",
+          "chin"
+        ],
+        [
+          {
+            "t": "word",
+            "w": "sh",
+            "digraphs": [
+              "sh"
+            ],
+            "loneDigraph": true
+          },
+          " ",
+          "fresh",
+          " ",
+          "dish",
+          " ",
+          "and",
+          " ",
+          "crash",
+          ".",
+          " ",
+          "shed",
+          " ",
+          "shin"
+        ],
+        [
+          "jot",
+          " ",
+          "dot",
+          " ",
+          "rot",
+          " ",
+          "nod",
+          ".",
+          " ",
+          "odd",
+          " ",
+          "off",
+          " ",
+          "on",
+          " ",
+          "o"
+        ]
+      ]
+    },
+    {
+      "id": "begin",
+      "name": "Pictures begin",
+      "kind": "picture",
+      "ask": "begin",
+      "target": "sh",
+      "pictures": [
+        {
+          "word": "ship",
+          "answer": "sh",
+          "file": "../operation-override/assets/objects/L18-ship.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fan",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-fan.webp",
+          "placeholder": false
+        },
+        {
+          "word": "shell",
+          "answer": "sh",
+          "file": "../operation-override/assets/objects/L18-shell.webp",
+          "placeholder": false
+        },
+        {
+          "word": "moon",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-moon.webp",
+          "placeholder": false
+        },
+        {
+          "word": "shoe",
+          "answer": "sh",
+          "file": "../operation-override/assets/objects/L18-shoe.webp",
+          "placeholder": false
+        },
+        {
+          "word": "tree",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L01-tree.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sheep",
+          "answer": "sh",
+          "file": "../operation-override/assets/objects/L15-sheep.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "middle",
+      "name": "Pictures middle",
+      "kind": "picture",
+      "ask": "middle",
+      "target": "o",
+      "pictures": [
+        {
+          "word": "rock",
+          "answer": "o",
+          "file": "../operation-override/assets/objects/L20-rock.webp",
+          "placeholder": false
+        },
+        {
+          "word": "fish",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L03-fish.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sock",
+          "answer": "o",
+          "file": "../operation-override/assets/objects/L08-sock.webp",
+          "placeholder": false
+        },
+        {
+          "word": "sun",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-sun.webp",
+          "placeholder": false
+        },
+        {
+          "word": "pot",
+          "answer": "o",
+          "file": "../operation-override/assets/objects/L20-pot.webp",
+          "placeholder": false
+        },
+        {
+          "word": "hat",
+          "answer": "Enter",
+          "file": "../operation-override/assets/objects/L02-hat.webp",
+          "placeholder": false
+        },
+        {
+          "word": "dog",
+          "answer": "o",
+          "file": "pictures/dog.webp",
+          "placeholder": false,
+          "painted": "new"
+        },
+        {
+          "word": "cat",
+          "answer": "Enter",
+          "file": "pictures/cat.webp",
+          "placeholder": false,
+          "painted": "new"
+        }
+      ]
+    },
+    {
+      "id": "challenge",
+      "name": "Challenge",
+      "kind": "type",
+      "pushback": false,
+      "hidden": true,
+      "lines": [
+        [
+          "o",
+          " ",
+          "hot",
+          " ",
+          "not"
+        ],
+        [
+          "ride",
+          " ",
+          "the",
+          " ",
+          "kite"
+        ],
+        [
+          "the",
+          " ",
+          "fish",
+          " ",
+          "hid"
+        ]
+      ]
+    }
+  ],
+  "phonetic": {
+    "a": {
+      "url": "../oslo-try/sounds/02-short-a.mp3",
+      "text": "[a]"
+    },
+    "c": {
+      "url": "../oslo-try/sounds/04-c.mp3",
+      "text": "[c]"
+    },
+    "e": {
+      "url": "../oslo-try/sounds/14-short-e.mp3",
+      "text": "[e]"
+    },
+    "f": {
+      "url": "../oslo-try/sounds/01-f.mp3",
+      "text": "f"
+    },
+    "h": {
+      "url": "../oslo-try/sounds/06-h.mp3",
+      "text": "h"
+    },
+    "i": {
+      "url": "../oslo-try/sounds/07-short-i.mp3",
+      "text": "[i]"
+    },
+    "k": {
+      "url": "../oslo-try/sounds/09-k.mp3",
+      "text": "[k]"
+    },
+    "n": {
+      "url": "../oslo-try/sounds/12-n.mp3",
+      "text": "n"
+    },
+    "o": {
+      "url": "../oslo-try/sounds/20-short-o.mp3",
+      "text": "[short o]"
+    },
+    "r": {
+      "url": "../oslo-try/sounds/13-r.mp3",
+      "text": "r"
+    },
+    "s": {
+      "url": "../oslo-try/sounds/08-s.mp3",
+      "text": "s"
+    },
+    "t": {
+      "url": "../oslo-try/sounds/03-t.mp3",
+      "text": "t"
+    },
+    "th": {
+      "url": "../oslo-try/sounds/10-th.mp3",
+      "text": "[th]"
+    },
+    "sh": {
+      "url": "../oslo-try/sounds/18-sh.mp3",
+      "text": "[sh]"
+    },
+    "ch": {
+      "url": "../oslo-try/sounds/19-ch.mp3",
+      "text": "[ch]"
+    },
+    "ee": {
+      "url": "../oslo-try/sounds/15-ee.mp3",
+      "text": "[ee]"
+    },
+    "long-i": {
+      "url": "../oslo-try/sounds/17-long-i.mp3",
+      "text": "[long i]"
+    }
+  },
+  "letters": {
+    ".": {
+      "id": "period",
+      "text": "period"
+    }
+  },
+  "words": {
+    "hot": {},
+    "shot": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "not": {},
+    "the": {
+      "digraphs": [
+        "th"
+      ]
+    },
+    "fish": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "hid": {},
+    "ride": {},
+    "kite": {},
+    "nine": {},
+    "fine": {},
+    "dice": {},
+    "chick": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "ate": {},
+    "cheese": {
+      "digraphs": [
+        "ch",
+        "ee"
+      ]
+    },
+    "chat": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "chin": {
+      "digraphs": [
+        "ch"
+      ]
+    },
+    "fresh": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "dish": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "and": {},
+    "crash": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "shed": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "shin": {
+      "digraphs": [
+        "sh"
+      ]
+    },
+    "jot": {},
+    "dot": {},
+    "rot": {},
+    "nod": {},
+    "odd": {},
+    "off": {},
+    "on": {}
+  },
+  "pictureAsk": {
+    "begin": "Hear the word. Do not type the word. If it begins with the sh sound, press s, then h. If it does not, press Enter.",
+    "middle": "Hear the word. Do not type the word. If it has in the middle the o sound, press o. If it does not, press Enter."
+  }
+}
