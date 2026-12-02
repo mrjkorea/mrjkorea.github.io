@@ -36,6 +36,19 @@ assert.equal(leave.id, "L01");
 assert.equal(messages[1].msg.type, "oo-lesson-leave");
 assert.equal(messages[1].msg.id, "L01");
 
+const frame = {
+  parent: {
+    OOTeacher: {
+      isOn() { return false; },
+      canOpen(id) { return id === "L03"; },
+    },
+  },
+};
+assert.equal(embed.shellTeacher(frame).canOpen("L03"), true);
+assert.equal(embed.shellTeacher({}), null);
+const own = { OOTeacher: { isOn() { return true; }, canOpen() { return true; } } };
+assert.equal(embed.shellTeacher(own).isOn(), true);
+
 const same = { postMessage() { throw new Error("a page must not post to itself"); } };
 same.parent = same;
 const self = embed.postToParent(same, "done", "R10");

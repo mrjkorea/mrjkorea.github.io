@@ -164,6 +164,20 @@
     return assetUrl(text);
   }
 
+  function shellTeacher(win) {
+    const here = win || window;
+    const hosts = [here];
+    try {
+      if (here.parent && here.parent !== here) hosts.push(here.parent);
+    } catch (err) { /* a cross-origin parent has no teacher */ }
+    for (let i = 0; i < hosts.length; i += 1) {
+      let tool = null;
+      try { tool = hosts[i] && hosts[i].OOTeacher; } catch (err) { tool = null; }
+      if (tool && typeof tool.isOn === "function" && typeof tool.canOpen === "function") return tool;
+    }
+    return null;
+  }
+
   function chromeFor(opts) {
     const embed = !!(opts && (opts.embed === true || opts.embed === "1" || opts.embed === 1));
     const lang = opts && opts.lang ? String(opts.lang) : "en";
@@ -252,19 +266,20 @@
     }
 
     function externalTeacher() {
-      const tool = window.OOTeacher;
-      return !!(tool && typeof tool.isOn === "function" && typeof tool.canOpen === "function");
+      return !!shellTeacher(window);
     }
 
     function teacherOn() {
-      if (externalTeacher() && window.OOTeacher.isOn()) return true;
+      const tool = shellTeacher(window);
+      if (tool && tool.isOn()) return true;
       return Gate.isTeacher(progress);
     }
 
     function lessonIsOpen(id) {
-      if (externalTeacher()) {
+      const tool = shellTeacher(window);
+      if (tool) {
         try {
-          const allowed = window.OOTeacher.canOpen(id);
+          const allowed = tool.canOpen(id);
           if (typeof allowed === "boolean") return allowed;
         } catch (err) { /* fall through to the local gate */ }
       }
@@ -283,8 +298,8 @@
     }
 
     function callTeacher(name, id) {
-      const tool = window.OOTeacher;
-      if (!externalTeacher() || !tool || typeof tool[name] !== "function") return;
+      const tool = shellTeacher(window);
+      if (!tool || typeof tool[name] !== "function") return;
       try { tool[name](id); } catch (err) { /* the shell still moves the lesson */ }
     }
 
@@ -1647,7 +1662,7 @@
       showUi: showUi,
       filterUi: filterUi
     };
-    window.OOEmbed = { postToParent: postToParent, chromeFor: chromeFor };
+    window.OOEmbed = { postToParent: postToParent, chromeFor: chromeFor, shellTeacher: shellTeacher };
     window.OOLessonsBoot = boot;
   }
 })();

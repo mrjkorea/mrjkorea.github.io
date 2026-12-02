@@ -344,4 +344,16 @@ locked.off();
 assert.equal(locked.canOpen("L02"), true);
 assert.equal(locked.canOpen("L03"), false);
 
+const aheadStore = memory();
+const ahead = createTeacher({ localStorage: aheadStore, sessionStorage: memory(), fetch: null });
+assert.equal(ahead.markFinished("opening"), true);
+assert.equal(ahead.markFinished("L01"), true);
+const aheadDisk = JSON.parse(aheadStore.getItem(ahead.STORAGE_KEY));
+aheadDisk.finished.L02 = true;
+if (aheadDisk.doneIds.indexOf("L02") < 0) aheadDisk.doneIds.push("L02");
+aheadStore.setItem(ahead.STORAGE_KEY, JSON.stringify(aheadDisk));
+assert.equal(ahead.canOpen("L03"), true);
+assert.equal(ahead.markFinished("L02"), true);
+assert.equal(ahead.isFinished("L02"), true);
+
 console.log("teacher tests passed");
