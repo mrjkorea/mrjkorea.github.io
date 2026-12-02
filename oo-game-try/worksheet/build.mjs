@@ -1,6 +1,7 @@
 /* Rebuild the Operation Override booklet.
-   node build.mjs          writes index.html
-   node build.mjs --pdf    also writes operation-override-booklet.pdf */
+   node build.mjs          writes index.html (the color booklet)
+   node build.mjs --pdf    also writes the color PDF, the grayscale PDF,
+                           and keeps operation-override-booklet.pdf as the color file */
 
 import fs from "node:fs";
 import os from "node:os";
@@ -8,12 +9,13 @@ import path from "node:path";
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
-import { checkBook, loadBook, renderHtml } from "./render.mjs";
+import { BOOKLET_PAGES, checkBook, loadBook, renderHtml } from "./render.mjs";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const htmlPath = path.join(here, "index.html");
-const pdfPath = path.join(here, "operation-override-booklet.pdf");
-const EXPECTED_PAGES = 42;
+const colorPath = path.join(here, "operation-override-booklet-color.pdf");
+const grayPath = path.join(here, "operation-override-booklet-grayscale.pdf");
+const aliasPath = path.join(here, "operation-override-booklet.pdf");
 const MAX_BYTES = 25 * 1024 * 1024;
 
 function pdfPageCount(buf) {
@@ -29,11 +31,11 @@ function chromeBin() {
   return "google-chrome";
 }
 
-function writePdf() {
-  const url = "file://" + htmlPath;
+function printPdf(htmlFile, dest) {
+  const url = "file://" + htmlFile;
   const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), "oo-booklet-print-"));
   const result = spawnSync("timeout", [
-    "-k", "5", "90",
+    "-k", "5", "150",
     chromeBin(),
     "--headless",
     "--disable-gpu",
@@ -42,11 +44,11 @@ function writePdf() {
     "--disable-dev-shm-usage",
     "--user-data-dir=" + dataDir,
     "--no-pdf-header-footer",
-    "--print-to-pdf=" + pdfPath,
+    "--print-to-pdf=" + dest,
     url
   ], { encoding: "utf8" });
   fs.rmSync(dataDir, { recursive: true, force: true });
-  if (!fs.existsSync(pdfPath) || fs.statSync(pdfPath).size < 1000) {
+  if (!fs.existsSync(dest) || fs.statSync(dest).size < 1000) {
     console.error(result.stderr || result.stdout || "Chrome print failed");
     return false;
   }
@@ -54,18 +56,18 @@ function writePdf() {
     console.error(result.stderr || result.stdout || "Chrome print failed");
     return false;
   }
-  const buf = fs.readFileSync(pdfPath);
+  const buf = fs.readFileSync(dest);
   const pages = pdfPageCount(buf);
   const mb = buf.length / (1024 * 1024);
   const md5 = createHash("md5").update(buf).digest("hex");
-  console.log("pdf bytes", buf.length, "pages", pages, "md5", md5);
+  console.log(path.basename(dest), "bytes", buf.length, "pages", pages, "md5", md5);
   if (buf.length >= MAX_BYTES) {
-    fs.unlinkSync(pdfPath);
+    fs.unlinkSync(dest);
     console.error("PDF was " + mb.toFixed(2) + " MB. Not kept. Limit is 25 MB.");
     return false;
   }
-  if (pages !== EXPECTED_PAGES) {
-    console.error("PDF page count is " + pages + ", expected " + EXPECTED_PAGES + ".");
+  if (pages !== BOOKLET_PAGES) {
+    console.error("PDF page count is " + pages + ", expected " + BOOKLET_PAGES + ".");
     return false;
   }
   return true;
@@ -93,8 +95,14 @@ function main() {
     console.log(lesson.id, lesson.country, lesson.realCount, shown);
   }
   if (process.argv.includes("--pdf")) {
-    const ok = writePdf();
-    if (!ok) process.exit(1);
+    const grayHtml = path.join(here, "index-gray.html");
+    fs.writeFileSync(grayHtml, renderHtml(book, { gray: true }));
+    const colorOk = printPdf(htmlPath, colorPath);
+    const grayOk = printPdf(grayHtml, grayPath);
+    fs.rmSync(grayHtml, { force: true });
+    if (!colorOk || !grayOk) process.exit(1);
+    fs.copyFileSync(colorPath, aliasPath);
+    console.log("copied color booklet to", path.basename(aliasPath));
   }
 }
 

@@ -1,5 +1,6 @@
 /* Operation Override booklet.
-   Cover, contents, then one A4 page for each of the 40 countries.
+   Cover, contents, one A4 page for each of the 40 countries,
+   and a review page after every four lessons.
    History lines are the spoken .hist lines in ../content/script/en.csv.
    Words come from the lesson word list and picture words.
    Friend pictures are the friend.webp stills the game shows. */
@@ -30,6 +31,17 @@ const UPPER = {
 const STOP = new Set("the a an is of and to for or with in".split(" "));
 
 export const SUBTITLE = "A typing adventure around the world";
+export const WRITE_SQUARES = 10;
+export const BOOKLET_PAGES = 52;
+const KEYCAP_LETTERS = ["F", "A", "T", "C"];
+
+export function lessonPdfPage(n) {
+  return n + 2 + Math.floor((n - 1) / 4);
+}
+
+export function reviewPdfPage(n) {
+  return lessonPdfPage(n * 4) + 1;
+}
 
 export function lessonId(n) {
   return "L" + String(n).padStart(2, "0");
@@ -253,6 +265,8 @@ export function loadBook() {
   const rows = parseCsv(fs.readFileSync(script, "utf8"));
   const balloon = path.join(here, "art", "balloon-map.webp");
   if (!fs.existsSync(balloon)) throw new Error("NOT FOUND balloon art");
+  const drone = path.join(here, "art", "drone.webp");
+  if (!fs.existsSync(drone)) throw new Error("NOT FOUND drone art");
   const lessons = [];
   const dropped = [];
   for (let n = 1; n <= 40; n += 1) {
@@ -307,14 +321,18 @@ export function loadBook() {
       file
     });
   }
-  return {
+  const book = {
     lessons,
     reviews: loadReviews(),
     dropped,
     balloonSrc: "art/balloon-map.webp",
+    droneSrc: "art/drone.webp",
     script,
     assets: root
   };
+  for (const lesson of book.lessons) lesson.pdfPage = lessonPdfPage(lesson.n);
+  for (const review of book.reviews) review.pdfPage = reviewPdfPage(review.n);
+  return book;
 }
 
 export function checkBook(book) {
@@ -363,11 +381,12 @@ export function checkBook(book) {
       }
     }
     if (!lesson.historySrc) errors.push(lesson.id + " missing history picture");
-    if (lesson.pdfPage !== lesson.n + 2 && lesson.pdfPage != null) errors.push(lesson.id + " page number");
+    if (lesson.pdfPage !== lessonPdfPage(lesson.n)) errors.push(lesson.id + " page number");
   });
   book.reviews.forEach((review, index) => {
     if (review.after !== (index + 1) * 4) errors.push(review.id + " is not after its four lessons");
     if (!review.letters) errors.push(review.id + " letters NOT FOUND");
+    if (review.pdfPage !== reviewPdfPage(review.n)) errors.push(review.id + " page number");
   });
   return errors;
 }
@@ -381,32 +400,32 @@ function esc(text) {
 }
 
 function traceSvg(letters) {
-  const size = letters.length > 1 ? 64 : 86;
-  return '<svg class="glyph" viewBox="0 0 220 140" aria-hidden="true">'
-    + '<text x="110" y="104" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="'
-    + size + '" fill="none" stroke="#111" stroke-width="1.8" stroke-dasharray="1.15 2.5" stroke-linecap="round">'
+  const size = letters.length > 1 ? 62 : 92;
+  const y = letters.length > 1 ? 84 : 96;
+  return '<svg class="glyph" viewBox="0 0 120 120" aria-hidden="true">'
+    + '<text x="60" y="' + y + '" text-anchor="middle" font-family="Liberation Serif, Noto Serif, serif" font-weight="700" font-size="'
+    + size + '" fill="none" stroke="#111" stroke-width="2.6" stroke-dasharray="2.4 3.6" stroke-linecap="round">'
     + esc(letters) + "</text></svg>";
 }
 
+function squareRow(letters) {
+  let html = "";
+  for (let i = 0; i < WRITE_SQUARES; i += 1) {
+    const model = i === 0;
+    html += '<div class="sq' + (model ? " model" : "") + '" data-trace="' + esc(letters) + '" data-model="' + (model ? "dotted" : "blank") + '">'
+      + (model ? traceSvg(letters) : "")
+      + "</div>";
+  }
+  return '<div class="sqrow">' + html + "</div>";
+}
+
 function writeRow(form) {
-  const cells = (letters, dotted) => {
-    let html = "";
-    for (let i = 0; i < 3; i += 1) {
-      const trace = i === 0;
-      html += '<div class="cell' + (trace ? " trace" : " blank") + '" data-trace="' + esc(letters) + '" data-model="' + (trace ? "dotted" : "blank") + '">'
-        + (trace ? traceSvg(dotted) : "")
-        + "</div>";
-    }
-    return html;
-  };
   return ""
-    + '<div class="pair">'
+    + '<div class="pair" data-form="' + esc(form.lower) + '">'
     + '<p class="case">Capital</p>'
-    + '<div class="cells">' + cells(form.capital, form.capital) + "</div>"
-    + "</div>"
-    + '<div class="pair">'
+    + squareRow(form.capital)
     + '<p class="case">Small</p>'
-    + '<div class="cells">' + cells(form.lower, form.lower) + "</div>"
+    + squareRow(form.lower)
     + "</div>";
 }
 
@@ -420,12 +439,14 @@ function soundLine(lesson) {
   return '<p class="sound">' + esc(lesson.soundLabel) + "</p>";
 }
 
-function countryHtml(lesson) {
-  const facts = lesson.facts.map((fact) => '<p class="fact">' + esc(fact) + "</p>").join("");
-  const words = lesson.words.map((word) => {
+function wordsHtml(lesson) {
+  return lesson.words.map((word) => {
     return '<li data-word="' + esc(word.text) + '" data-source="' + word.source + '">' + esc(word.text) + "</li>";
   }).join("");
-  const groups = lesson.soundGroups.map((group) => {
+}
+
+function soundGroupsHtml(lesson) {
+  return lesson.soundGroups.map((group) => {
     const pics = group.words.map((word) => {
       return '<figure class="pic" data-sound-word="' + esc(word) + '" data-place="' + group.place + '">'
         + iconSvg(word)
@@ -435,8 +456,14 @@ function countryHtml(lesson) {
       + "<h2>" + esc(placeLabel(group.place, lesson.soundName)) + "</h2>"
       + '<div class="pics">' + pics + "</div></div>";
   }).join("");
-  const page = lesson.n + 2;
-  lesson.pdfPage = page;
+}
+
+function countryHtml(lesson) {
+  const facts = lesson.facts.map((fact) => {
+    return '<div class="fact-block"><p class="fact">' + esc(fact) + "</p>"
+      + '<div class="translate" aria-label="Write this in your language"></div></div>';
+  }).join("");
+  const page = lesson.pdfPage;
   return ""
     + '<article class="sheet country" id="' + lesson.id + '" data-id="' + lesson.id + '" data-country="' + esc(lesson.country) + '" data-friend="' + esc(lesson.friend) + '" data-forms="' + lesson.forms.length + '" data-page="' + page + '" data-folder="' + esc(lesson.folder) + '">'
     + '<header class="top">'
@@ -456,8 +483,32 @@ function countryHtml(lesson) {
     + '<div class="facts">' + facts + "</div>"
     + "</div>"
     + '<section class="hand" aria-label="Write the letter">' + lesson.forms.map(writeRow).join("") + "</section>"
-    + '<section class="sounds" aria-label="The sound">' + groups + "</section>"
-    + '<ul class="words">' + words + "</ul>"
+    + '<section class="sounds" aria-label="The sound">' + soundGroupsHtml(lesson) + "</section>"
+    + '<ul class="words">' + wordsHtml(lesson) + "</ul>"
+    + '<footer class="foot"><p>Operation Override</p><p>' + page + "</p></footer>"
+    + "</article>";
+}
+
+function reviewHtml(review, book) {
+  const lessons = book.lessons.filter((lesson) => lesson.n > review.after - 4 && lesson.n <= review.after);
+  const blocks = lessons.map((lesson) => {
+    return '<section class="rev-letter" data-lesson="' + lesson.id + '">'
+      + '<h2 class="rev-letter-name">' + letterChips(lesson.forms) + "</h2>"
+      + '<div class="hand">' + lesson.forms.map(writeRow).join("") + "</div>"
+      + '<div class="sounds">' + soundGroupsHtml(lesson) + "</div>"
+      + '<ul class="words">' + wordsHtml(lesson) + "</ul>"
+      + "</section>";
+  }).join("");
+  const page = review.pdfPage;
+  return ""
+    + '<article class="sheet review" id="' + review.id + '" data-review="' + review.id + '" data-page="' + page + '" data-letters="' + esc(review.letters) + '">'
+    + '<header class="top">'
+    + '<div class="titles">'
+    + '<p class="kicker">Review ' + review.n + "</p>"
+    + "<h1>" + esc(review.letters) + "</h1>"
+    + "</div>"
+    + "</header>"
+    + '<div class="rev-letters">' + blocks + "</div>"
     + '<footer class="foot"><p>Operation Override</p><p>' + page + "</p></footer>"
     + "</article>";
 }
@@ -465,10 +516,9 @@ function countryHtml(lesson) {
 function contentsHtml(book) {
   const rows = [];
   for (const lesson of book.lessons) {
-    const page = lesson.n + 2;
     rows.push(
       '<div class="toc-row" data-lesson="' + lesson.id + '">'
-      + '<span class="pg">' + page + "</span>"
+      + '<span class="pg">' + lesson.pdfPage + "</span>"
       + '<span class="toc-place">' + esc(lesson.country) + " · " + esc(lesson.friend) + "</span>"
       + '<span class="toc-letters">' + letterChips(lesson.forms) + "</span>"
       + "</div>"
@@ -477,7 +527,7 @@ function contentsHtml(book) {
     if (review) {
       rows.push(
         '<div class="toc-review" data-review="' + review.id + '">'
-        + '<span class="pg"> </span>'
+        + '<span class="pg">' + review.pdfPage + "</span>"
         + "<span>Review " + review.n + " · " + esc(review.letters) + "</span>"
         + "</div>"
       );
@@ -490,7 +540,7 @@ function contentsHtml(book) {
     + '<header class="toc-head">'
     + '<p class="kicker">Operation Override</p>'
     + "<h1>Contents</h1>"
-    + '<p class="toc-note">Forty countries. A review in the game follows every four lessons.</p>'
+    + '<p class="toc-note">Forty countries. A review page follows every four lessons.</p>'
     + "</header>"
     + '<div class="toc">' + column(rows.slice(0, mid)) + column(rows.slice(mid)) + "</div>"
     + '<footer class="foot"><p>Operation Override</p><p>2</p></footer>'
@@ -498,7 +548,9 @@ function contentsHtml(book) {
 }
 
 function coverHtml(book) {
-  const caps = [1, 2, 3, 4].map((n) => '<i class="keycap k' + n + '" aria-hidden="true"></i>').join("");
+  const caps = KEYCAP_LETTERS.map((letter, index) => {
+    return '<i class="keycap k' + (index + 1) + '" data-letter="' + letter + '">' + letter + "</i>";
+  }).join("");
   return ""
     + '<article class="sheet cover" id="cover" data-page="1">'
     + '<header class="cover-head">'
@@ -506,6 +558,7 @@ function coverHtml(book) {
     + '<p class="subtitle">' + esc(SUBTITLE) + "</p>"
     + "</header>"
     + '<div class="balloon-wrap"><img src="' + esc(book.balloonSrc) + '" alt=""></div>'
+    + '<img class="drone" src="' + esc(book.droneSrc) + '" alt="">'
     + caps
     + '<p class="name-line">Name:<span class="name-rule"></span></p>'
     + "</article>";
@@ -602,25 +655,35 @@ body {
 .cover .keycap {
   position: absolute;
   z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   border-radius: 2.4mm;
   background: linear-gradient(#fffef8, #f0c84a);
   border: 1.15mm solid #000;
   box-shadow: inset 0 -1.7mm 0 #1a1a1a, inset 0 0.7mm 0 #fff;
+  font-family: "Liberation Serif", "Noto Serif", serif;
+  font-weight: 700;
+  color: #1a1208;
+  line-height: 1;
 }
-.cover .keycap::after {
-  content: "";
+.drone {
   position: absolute;
-  left: 12%;
-  right: 12%;
-  top: 12%;
-  height: 22%;
-  border-radius: 1.2mm;
-  background: #fff;
+  z-index: 3;
+  width: 48mm;
+  height: auto;
+  right: 8mm;
+  top: 72mm;
+  filter:
+    drop-shadow(0.5mm 0 0 #000)
+    drop-shadow(-0.5mm 0 0 #000)
+    drop-shadow(0 0.5mm 0 #000)
+    drop-shadow(0 -0.5mm 0 #000);
 }
-.k1 { left: 14mm; bottom: 58mm; width: 24mm; height: 22mm; transform: rotate(-8deg); }
-.k2 { left: 22mm; bottom: 32mm; width: 16mm; height: 15mm; transform: rotate(7deg); }
-.k3 { right: 14mm; bottom: 48mm; width: 22mm; height: 20mm; transform: rotate(9deg); }
-.k4 { right: 28mm; top: 52mm; width: 15mm; height: 14mm; transform: rotate(-12deg); }
+.k1 { left: 12mm; bottom: 62mm; width: 24mm; height: 22mm; transform: rotate(-8deg); font-size: 20pt; }
+.k2 { left: 18mm; bottom: 34mm; width: 17mm; height: 16mm; transform: rotate(7deg); font-size: 14pt; }
+.k3 { right: 12mm; bottom: 42mm; width: 22mm; height: 20mm; transform: rotate(9deg); font-size: 18pt; }
+.k4 { left: 16mm; top: 48mm; width: 16mm; height: 15mm; transform: rotate(-12deg); font-size: 13pt; }
 .name-line {
   flex: 0 0 auto;
   z-index: 3;
@@ -689,13 +752,13 @@ body {
 }
 .toc-row, .toc-review {
   display: grid;
-  grid-template-columns: 8mm 1fr auto;
-  column-gap: 1.6mm;
+  grid-template-columns: 9mm 1fr auto;
+  column-gap: 1.4mm;
   align-items: baseline;
-  padding: 0.4mm 0;
+  padding: 0.15mm 0;
   border-bottom: 0.2mm solid #eadcc4;
-  font-size: 10.5pt;
-  line-height: 1.25;
+  font-size: 9.4pt;
+  line-height: 1.2;
   color: #241c14;
 }
 .toc-review {
@@ -713,13 +776,14 @@ body {
   letter-spacing: 0.02em;
   color: #3a2a18;
 }
-.country {
+.country, .review {
   display: flex;
   flex-direction: column;
-  padding: 7mm 9mm 5mm;
+  justify-content: space-between;
+  padding: 8mm 9mm 6mm;
   background:
-    linear-gradient(#111, #111) 0 0 / 100% 2.6mm no-repeat,
-    #fff;
+    linear-gradient(#b4532a, #b4532a) 0 0 / 100% 3mm no-repeat,
+    #fffaf3;
   color: #111;
 }
 .top {
@@ -732,10 +796,10 @@ body {
 }
 .country .kicker { color: #111; }
 .titles { min-width: 0; }
-.country h1 {
+.country h1, .review h1 {
   margin: 0;
   font-family: "Noto Serif Display", "Noto Serif", "Liberation Serif", serif;
-  font-size: 20pt;
+  font-size: 22pt;
   line-height: 1.02;
   font-weight: 700;
   color: #111;
@@ -757,26 +821,27 @@ body {
   color: #111;
 }
 .story {
-  flex: 0 0 auto;
+  flex: 1 1 auto;
   display: grid;
-  grid-template-columns: 1fr 68mm;
-  grid-template-rows: auto auto;
-  column-gap: 4mm;
-  row-gap: 1.2mm;
-  margin-top: 2.2mm;
-  align-items: start;
+  grid-template-columns: 1fr 84mm;
+  grid-template-rows: auto 1fr;
+  column-gap: 5mm;
+  row-gap: 2.4mm;
+  margin-top: 2mm;
+  min-height: 0;
+  align-items: stretch;
 }
 .who {
   grid-column: 1;
   grid-row: 1;
   display: flex;
   align-items: center;
-  gap: 3mm;
+  gap: 4mm;
   min-width: 0;
 }
 .who .friend {
-  width: 22mm;
-  height: 22mm;
+  width: 36mm;
+  height: 36mm;
   object-fit: contain;
   object-position: center bottom;
   flex: 0 0 auto;
@@ -793,8 +858,9 @@ body {
   grid-column: 2;
   grid-row: 1 / span 2;
   margin: 0;
-  height: 46mm;
-  border: 0.7mm solid #111;
+  height: auto;
+  min-height: 78mm;
+  border: 0.8mm solid #111;
   overflow: hidden;
   background: #fff;
 }
@@ -810,33 +876,40 @@ body {
   min-width: 0;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  gap: 1.5mm;
+  justify-content: space-between;
+  gap: 1.6mm;
 }
+.fact-block { min-width: 0; }
 .fact {
   margin: 0;
   font-family: "Noto Serif", "Liberation Serif", serif;
-  font-size: 10.5pt;
-  line-height: 1.25;
+  font-size: 11.5pt;
+  line-height: 1.28;
   color: #111;
 }
-.sheet[data-forms="2"] .history { height: 36mm; }
-.sheet[data-forms="2"] .fact { font-size: 9.5pt; }
+.translate {
+  height: 7.2mm;
+  margin: 0.7mm 0 0;
+  border-bottom: 0.45mm solid #111;
+}
+.sheet[data-forms="2"] .who .friend { width: 28mm; height: 28mm; }
+.sheet[data-forms="2"] .history { min-height: 62mm; }
+.sheet[data-forms="2"] .fact { font-size: 10pt; }
+.sheet[data-forms="2"] .translate { height: 5.6mm; }
 .hand {
   flex: 0 0 auto;
   display: flex;
   flex-direction: column;
-  gap: 1.4mm;
-  margin-top: 2.2mm;
+  gap: 2.2mm;
+  margin-top: 2mm;
 }
 .pair {
-  height: 28mm;
   display: grid;
-  grid-template-columns: 18mm 1fr;
+  grid-template-columns: 20mm 1fr;
   column-gap: 2mm;
-  align-items: stretch;
+  row-gap: 1.5mm;
+  align-items: center;
 }
-.sheet[data-forms="2"] .pair { height: 16mm; }
 .case {
   margin: 0;
   align-self: center;
@@ -846,36 +919,30 @@ body {
   font-weight: 700;
   color: #111;
 }
-.cells {
-  height: 100%;
+.sqrow {
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  gap: 2.2mm;
-  min-height: 0;
+  grid-template-columns: repeat(10, 15.4mm);
+  gap: 1.15mm;
+  justify-content: start;
 }
-.cell {
+.sq {
   position: relative;
-  min-height: 0;
-  border-radius: 1.6mm;
-  background-color: #fffdf8;
-  background-image:
-    linear-gradient(#2c241c, #2c241c),
-    repeating-linear-gradient(90deg, #c4534a 0 1.2mm, transparent 1.2mm 2.3mm),
-    linear-gradient(#2c241c, #2c241c),
-    linear-gradient(#8d7458, #8d7458);
-  background-size: 100% 0.32mm, 100% 0.32mm, 100% 0.48mm, 100% 0.32mm;
-  background-position: 0 10%, 0 42%, 0 74%, 0 94%;
-  background-repeat: no-repeat;
-  box-shadow: inset 0 0 0 0.28mm #e6d5b6;
+  width: 15.4mm;
+  height: 15.4mm;
+  border: 0.45mm solid #111;
+  border-radius: 0.7mm;
+  background: #fff;
   overflow: hidden;
 }
+.sheet[data-forms="2"] .sqrow { grid-template-columns: repeat(10, 12.2mm); gap: 0.85mm; }
+.sheet[data-forms="2"] .sq { width: 12.2mm; height: 12.2mm; }
+.sheet[data-forms="2"] .pair { row-gap: 1mm; }
 .glyph {
   position: absolute;
-  left: 50%;
-  bottom: 4%;
-  height: 92%;
-  width: auto;
-  transform: translateX(-50%);
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
 }
 .sounds {
   flex: 0 0 auto;
@@ -903,16 +970,17 @@ body {
   text-align: center;
 }
 .pic .ico {
-  width: 18mm;
-  height: 16mm;
+  width: 34mm;
+  height: 32mm;
   display: block;
   margin: 0 auto;
 }
-.sound-group[data-place="middle"]:only-child .pic .ico { width: 20mm; height: 18mm; }
+.sound-group[data-place="middle"]:only-child .pic .ico { width: 36mm; height: 34mm; }
+.sheet[data-forms="2"] .pic .ico { width: 26mm; height: 24mm; }
 .pic figcaption {
-  margin-top: 0.4mm;
+  margin-top: 0.8mm;
   font-family: "Noto Sans", "Liberation Sans", sans-serif;
-  font-size: 8.5pt;
+  font-size: 10pt;
   font-weight: 700;
   line-height: 1.1;
   color: #111;
@@ -930,7 +998,7 @@ body {
 }
 .words li {
   font-family: "Noto Serif", "Liberation Serif", serif;
-  font-size: 13pt;
+  font-size: 15pt;
   font-weight: 700;
   line-height: 1.15;
   color: #111;
@@ -949,11 +1017,102 @@ body {
   flex: 0 0 auto;
   display: flex;
   justify-content: space-between;
-  margin-top: auto;
+  margin-top: 1.5mm;
   padding-top: 1.2mm;
   border-top: 0.35mm solid #111;
   font-size: 8.5pt;
   color: #111;
+}
+.review { padding: 6.5mm 7mm 5mm; }
+.review h1 { font-size: 16pt; }
+.review .top { padding: 1.2mm 0 1mm; }
+.rev-letters {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 2mm;
+  margin-top: 1.2mm;
+}
+.rev-letter {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1.3mm;
+  border-top: 0.4mm solid #111;
+  padding-top: 1.1mm;
+}
+.review .hand,
+.review .sounds,
+.review .words,
+.rev-letter-name { flex: 0 0 auto; }
+.rev-letter-name {
+  margin: 0;
+  font-family: "Liberation Serif", "Noto Serif", serif;
+  font-size: 12pt;
+  font-weight: 700;
+  line-height: 1;
+  color: #111;
+}
+.review .hand { gap: 0.7mm; margin-top: 0; }
+.review .pair { grid-template-columns: 16mm 1fr; row-gap: 0.55mm; column-gap: 1.2mm; }
+.review .case { font-size: 6.5pt; }
+.review .sqrow { grid-template-columns: repeat(10, 8.6mm); gap: 0.6mm; }
+.review .sq { width: 8.6mm; height: 8.6mm; border-width: 0.35mm; }
+.review .sounds { gap: 3mm; margin-top: 0.6mm; }
+.review .sound-group h2 { font-size: 7.5pt; margin-bottom: 0.5mm; }
+.review .pic .ico,
+.review .sound-group[data-place="middle"]:only-child .pic .ico { width: 16mm; height: 14.5mm; }
+.review .pic figcaption { margin-top: 0.4mm; font-size: 7.4pt; }
+.review .words {
+  margin: 1.2mm 0 0;
+  padding: 0.8mm 0 0;
+  gap: 0.3mm 4mm;
+  border-top-width: 0.35mm;
+}
+.review .words li { font-size: 11pt; }
+.review .words li::before { width: 1.2mm; height: 1.2mm; margin-right: 1.1mm; }
+body.gray { background: #fff; color: #000; }
+body.gray .sheet,
+body.gray .cover,
+body.gray .contents,
+body.gray .country,
+body.gray .review {
+  background: #fff;
+  color: #000;
+}
+body.gray .country,
+body.gray .review {
+  background:
+    linear-gradient(#000, #000) 0 0 / 100% 3mm no-repeat,
+    #fff;
+}
+body.gray .kicker,
+body.gray .pg,
+body.gray .toc-review,
+body.gray .toc-note,
+body.gray .toc-head h1,
+body.gray .toc-letters { color: #000; }
+body.gray .toc-row,
+body.gray .toc-review { border-bottom-color: #000; }
+body.gray .cover .keycap {
+  background: #fff;
+  color: #000;
+  box-shadow: inset 0 -1.5mm 0 #000;
+}
+body.gray img {
+  filter: grayscale(1) contrast(1.2);
+}
+body.gray .balloon-wrap img,
+body.gray .drone {
+  filter:
+    grayscale(1) contrast(1.25)
+    drop-shadow(0.55mm 0 0 #000)
+    drop-shadow(-0.55mm 0 0 #000)
+    drop-shadow(0 0.55mm 0 #000)
+    drop-shadow(0 -0.55mm 0 #000);
 }
 .foot p { margin: 0; }
 @media screen {
@@ -963,31 +1122,41 @@ body {
   body { background: #fff; }
   .noprint { display: none !important; }
   .sheet { margin: 0; box-shadow: none; }
-  .cover, .country, .contents, .cell, .cover .keycap, .history {
+  .cover, .country, .review, .contents, .sq, .cover .keycap, .history {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
   }
 }
 `;
 
-export function renderHtml(book) {
-  for (const lesson of book.lessons) lesson.pdfPage = lesson.n + 2;
+export function renderHtml(book, options) {
+  const gray = Boolean(options && options.gray);
   const jumps = book.lessons.map((lesson) => '<a href="#' + lesson.id + '">' + lesson.id + "</a>").join(" ");
+  const reviewJumps = book.reviews.map((review) => '<a href="#' + review.id + '">' + review.id + "</a>").join(" ");
+  const sheets = [];
+  for (const lesson of book.lessons) {
+    sheets.push(countryHtml(lesson));
+    const review = book.reviews.find((item) => item.after === lesson.n);
+    if (review) sheets.push(reviewHtml(review, book));
+  }
   return "<!DOCTYPE html>\n"
     + '<html lang="en">\n<head>\n'
     + '<meta charset="utf-8">\n'
     + '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
     + "<title>Operation Override</title>\n"
-    + "<style>\n" + CSS + "</style>\n</head>\n<body>\n"
+    + "<style>\n" + CSS + "</style>\n</head>\n"
+    + "<body" + (gray ? ' class="gray"' : "") + ">\n"
     + '<div class="noprint">\n'
     + "<p><strong>Operation Override.</strong> "
     + esc(SUBTITLE) + ". "
-    + 'Print these pages, or open <a href="operation-override-booklet.pdf">operation-override-booklet.pdf</a>.</p>\n'
+    + 'Print these pages, or open <a href="operation-override-booklet.pdf">operation-override-booklet.pdf</a> '
+    + "(the color booklet). The black and white booklet is "
+    + '<a href="operation-override-booklet-grayscale.pdf">operation-override-booklet-grayscale.pdf</a>.</p>\n'
     + '<p><button type="button" onclick="window.print()">Print</button></p>\n'
-    + '<p class="jumps">' + jumps + "</p>\n"
+    + '<p class="jumps">' + jumps + " " + reviewJumps + "</p>\n"
     + "</div>\n"
     + coverHtml(book) + "\n"
     + contentsHtml(book) + "\n"
-    + book.lessons.map(countryHtml).join("\n") + "\n"
+    + sheets.join("\n") + "\n"
     + "</body>\n</html>\n";
 }
