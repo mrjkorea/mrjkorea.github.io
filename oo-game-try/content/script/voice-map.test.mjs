@@ -105,12 +105,7 @@ const extras = Object.keys(voiceMap).filter((id) => !idSet.has(id) && !lessonIds
 check("no extra voice-map ids", extras.length === 0);
 
 const pending = Object.entries(voiceMap).filter(([, entry]) => entry.pending_push);
-check("2 pending-push paths", pending.length === 2);
-check("pending lines are the ending lines left for the story branch", pending.map(([id]) => id).sort().join(",") === "ending.film.06,ending.film.08");
-for (const [id, entry] of pending) {
-  check(`pending path ${id}`, entry.pending_push === `game-try/voice/openbot-98/${entry.pending_push.split("/").slice(-2).join("/")}`);
-  check(`pending file name ${id}`, entry.pending_push.endsWith(`/${id}.mp3`));
-}
+check("no pending-push paths", pending.length === 0);
 
 const ai = script.filter((row) => row.speaker === "ai");
 check("149 ai lines", ai.length === 149);
@@ -155,7 +150,12 @@ check("HARPER-NEEDED count line", neededBlock.includes("Count: 0") && neededRows
 check("sixteen picture words use the new Harper word files", ["basket", "canoe", "drake", "drone", "jump-rope", "macaw", "maracas", "music-notes", "piano", "rain", "reed", "volcano", "whistle", "worm", "yo-yo", "zucchini"].every((word) => voiceMap[`words.${word}`].url.endsWith(`/voice/harper/words/${word}.mp3`)));
 check("Harper dictation is the whole word", ["04-canada.dict.03", "07-india.dict.03", "10-athens.dict.03"].every((id) => voiceMap[id].voice === "harper"));
 check("no Harper url on a hal3 line", Object.values(voiceMap).every((entry) => entry.voice !== "hal3" || !entry.url.includes("harper")));
-check("ending film lines were not retargeted", ["ending.film.06", "ending.film.08"].every((id) => voiceMap[id].source === "old" && voiceMap[id].needs_hal3 === true && voiceMap[id].url.includes("/assets/audio/ending/")));
+check("ending film lines use ending-v2", script.filter((row) => row.line_id.startsWith("ending.film.")).every((row) => {
+  const entry = voiceMap[row.line_id];
+  return entry.url === `../operation-override-media/game-try/ending-v2/voice/${row.line_id}.mp3`
+    && entry.source === "fish-21"
+    && entry.needs_hal3 !== true;
+}));
 check("no ending line uses Harper or the new HAL 3 folder", script.filter((row) => row.line_id.startsWith("ending.film.")).every((row) => {
   const url = voiceMap[row.line_id].url;
   return !url.includes("/voice/harper/") && !url.includes("/voice/hal3/") && !url.includes("/voice/balloon/");
