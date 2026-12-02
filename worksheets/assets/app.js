@@ -207,7 +207,7 @@
   /* ---------- session ---------- */
   function stageBar(current) {
     var bar = el("div", "stages");
-    ["Words", "Match", "Three questions"].forEach(function (label, i) {
+    ["Match", "Memory", "Three questions"].forEach(function (label, i) {
       var s = el("div", "stage" + (i + 1 === current ? " active" : (i + 1 < current ? " done" : "")), label);
       bar.appendChild(s);
     });
@@ -219,7 +219,7 @@
     panel.dataset.started = "";
     panel.appendChild(el("h2", null, "Word practice"));
     panel.appendChild(el("p", "note",
-      "Ten words from this worksheet. Learn them first, then answer three questions. All three must be right before you start the paper."));
+      "Match the words, then the memory game, then three questions. All three must be right before you start the paper."));
 
     if (st.gate) {
       panel.appendChild(el("div", "unlock",
@@ -237,11 +237,56 @@
     start.type = "button";
     start.addEventListener("click", function () { startSession(); });
     panel.appendChild(start);
-    panel.appendChild(el("p", "small", "Ten words, then three questions. About three minutes."));
+    panel.appendChild(el("p", "small", "Match, memory, three questions. About three minutes."));
 
     panel._start = start;
   }
 
+  /* ---------- audio ---------- */
+  var muted = false;
+  try { muted = localStorage.getItem("mrj-ws-muted") === "1"; } catch (e) {}
+  var speaker = null;
+  function play(game, file) {
+    if (muted) return;
+    try {
+      if (speaker) { speaker.pause(); speaker = null; }
+      speaker = new Audio("audio/" + game + "/" + file);
+      speaker.volume = 1;
+      var pr = speaker.play();
+      if (pr && pr.catch) pr.catch(function () {});
+    } catch (e) {}
+  }
+  function setMuted(v) {
+    muted = v;
+    try { localStorage.setItem("mrj-ws-muted", v ? "1" : "0"); } catch (e) {}
+    if (v && speaker) { speaker.pause(); speaker = null; }
+  }
+  function soundToggle(onChange) {
+    var b = el("button", "btn ghost small-btn", muted ? "🔇 Sound off" : "🔊 Sound on");
+    b.type = "button";
+    b.addEventListener("click", function () {
+      setMuted(!muted);
+      b.textContent = muted ? "🔇 Sound off" : "🔊 Sound on";
+      if (onChange) onChange();
+    });
+    return b;
+  }
+  function head(panel, title, note) {
+    clear(panel);
+    var row = el("div", "panel-head");
+    var left = el("div");
+    left.appendChild(el("h2", null, title));
+    if (note) left.appendChild(el("p", "note", note));
+    row.appendChild(left);
+    row.appendChild(soundToggle());
+    panel.appendChild(row);
+  }
+  function wordAudioFile(sheet, word) {
+    var i = sheet.words.findIndex(function (w) { return w.en === word.en; });
+    return "ws" + pad2(sheet.n) + "-" + (i < 0 ? 0 : i) + ".mp3";
+  }
+
+  /* ---------- session: match -> memory -> quiz ---------- */
   function startSession() {
     var panel = document.getElementById("panel");
     var m = location.hash.match(/#\/ws\/(\d+)/);
@@ -249,95 +294,43 @@
     var sheet = DATA.sheets.filter(function (s) { return s.n === n; })[0];
     if (!sheet) return;
     panel.dataset.started = "1";
-    renderMemory(panel, sheet);
-  }
-
-  function renderMemory(panel, sheet) {
-    clear(panel);
-    panel.appendChild(el("h2", null, "Step 1 — Memory"));
-    panel.appendChild(el("p", "note", "Turn two cards. Match each English word with its Korean meaning."));
-    panel.appendChild(stageBar(1));
-
-    var bar = el("div", "status", "");
-    var rand = mulberry32(sheet.n * 7919 + Date.now() % 100000);
-    var cards = [];
-    sheet.words.forEach(function (w, i) {
-      cards.push({ key: i, label: w.en });
-      cards.push({ key: i, label: w.ko });
-    });
-    cards = shuffle(cards, rand);
-
-    var grid = el("div", "mem-grid");
-    var open = [];
-    var matched = 0;
-    var moves = 0;
-    var locked = false;
-
-    cards.forEach(function (c) {
-      var card = el("div", "mcard");
-      card.appendChild(el("span", "back", "?"));
-      card.appendChild(el("span", "face", c.label));
-      card.dataset.key = String(c.key);
-      card.addEventListener("click", function () {
-        if (locked || card.classList.contains("matched") || card.classList.contains("open")) return;
-        card.classList.add("open");
-        open.push(card);
-        if (open.length < 2) return;
-        moves++;
-        var a = open[0], b = open[1];
-        if (a.dataset.key === b.dataset.key) {
-          a.classList.add("matched"); b.classList.add("matched");
-          a.classList.remove("open"); b.classList.remove("open");
-          open = [];
-          matched++;
-          bar.textContent = "Pairs " + matched + " / 10";
-          if (matched === 10) {
-            bar.className = "status ok";
-            bar.textContent = "All ten pairs matched in " + moves + " tries.";
-            stepRow(sheet, "memory", 10, 10, { moves: moves });
-            setTimeout(function () { renderMatch(panel, sheet); }, 800);
-          }
-        } else {
-          locked = true;
-          setTimeout(function () {
-            a.classList.remove("open"); b.classList.remove("open");
-            open = []; locked = false;
-          }, 700);
-        }
-        bar.textContent = "Pairs " + matched + " / 10";
-      });
-      grid.appendChild(card);
-    });
-
-    panel.appendChild(grid);
-    panel.appendChild(bar);
+    renderMatch(panel, sheet);
   }
 
   function renderMatch(panel, sheet) {
-    clear(panel);
-    panel.appendChild(el("h2", null, "Step 2 — Match"));
-    panel.appendChild(el("p", "note", "Click an English word, then its Korean meaning."));
-    panel.appendChild(stageBar(2));
+    head(panel, "Step 1 — Match", "Click an English word, then its Korean meaning.");
+    panel.appendChild(stageBar(1));
+    play("match", "ph1.mp3");
 
     var rand = mulberry32(sheet.n * 104729 + Date.now() % 100000);
-    var lefts = shuffle(sheet.words.map(function (w) { return w.en; }), rand);
-    var rights = shuffle(sheet.words.map(function (w) { return w.ko; }), rand);
-    var pairs = {};
-    sheet.words.forEach(function (w) { pairs[w.en] = w.ko; });
+    var lefts = shuffle(sheet.words.slice(), rand);
+    var rights = shuffle(sheet.words.slice(), rand);
+    var sel = null, done = 0, wrong = 0;
+
+    var prog = el("div", "progress");
+    var fill = el("div", "progress-fill");
+    prog.appendChild(fill);
+    panel.appendChild(prog);
+    var status = el("div", "status", "0 of 10 pairs");
+    panel.appendChild(status);
 
     var cols = el("div", "match-cols");
     var colL = el("div", "mcol");
     var colR = el("div", "mcol");
-    var sel = null;
-    var done = 0;
-    var wrong = 0;
+    colL.appendChild(el("div", "mcol-title", "English"));
+    colR.appendChild(el("div", "mcol-title", "한국어"));
+
+    function refresh() {
+      fill.style.width = (done / 10) * 100 + "%";
+      if (done < 10) status.textContent = done + " of 10 pairs";
+    }
 
     function finish() {
-      var bar = panel.querySelector(".status");
-      bar.className = "status ok";
-      bar.textContent = "All ten matched. " + (wrong ? wrong + " wrong tries." : "No mistakes.");
+      status.className = "status ok";
+      status.textContent = "All ten matched." + (wrong ? " " + wrong + " wrong tries." : " No mistakes.");
+      play("match", "ph3.mp3");
       stepRow(sheet, "match", 10, 10, { wrong: wrong });
-      setTimeout(function () { renderGate(panel, sheet); }, 800);
+      setTimeout(function () { renderMemory(panel, sheet); }, 1200);
     }
 
     function pickLeft(btn, word) {
@@ -345,44 +338,121 @@
       if (sel) sel.classList.remove("sel");
       sel = btn;
       btn.classList.add("sel");
-      sel.dataset.word = word;
+      sel.dataset.idx = String(word.en);
+      play("match", wordAudioFile(sheet, word));
     }
-    function pickRight(btn, ko) {
+    function pickRight(btn, word) {
       if (btn.disabled || !sel) return;
-      var word = sel.dataset.word;
-      if (pairs[word] === ko) {
+      if (sel.dataset.idx === String(word.en)) {
         sel.classList.remove("sel");
-        sel.classList.add("ok"); sel.disabled = true;
-        btn.classList.add("ok"); btn.disabled = true;
+        sel.classList.add("ok");
+        sel.disabled = true;
+        btn.classList.add("ok");
+        btn.disabled = true;
         sel = null;
         done++;
+        refresh();
         if (done === 10) finish();
       } else {
         wrong++;
         btn.classList.add("bad");
-        var wasSel = sel;
-        wasSel.classList.remove("sel");
-        setTimeout(function () { btn.classList.remove("bad"); }, 600);
+        var was = sel;
+        was.classList.remove("sel");
+        was.classList.add("bad");
+        setTimeout(function () {
+          btn.classList.remove("bad");
+          was.classList.remove("bad");
+        }, 620);
         sel = null;
       }
     }
 
     lefts.forEach(function (w) {
-      var b = el("button", "mbtn", w);
+      var b = el("button", "mbtn mbtn-en", w.en);
       b.type = "button";
       b.addEventListener("click", function () { pickLeft(b, w); });
       colL.appendChild(b);
     });
-    rights.forEach(function (k) {
-      var b = el("button", "mbtn", k);
+    rights.forEach(function (w) {
+      var b = el("button", "mbtn mbtn-ko", w.ko);
       b.type = "button";
-      b.addEventListener("click", function () { pickRight(b, k); });
+      b.addEventListener("click", function () { pickRight(b, w); });
       colR.appendChild(b);
     });
     cols.appendChild(colL);
     cols.appendChild(colR);
     panel.appendChild(cols);
-    panel.appendChild(el("div", "status", ""));
+    refresh();
+  }
+
+  function renderMemory(panel, sheet) {
+    head(panel, "Step 2 — Memory", "Turn two cards. Match each English word with its Korean meaning.");
+    panel.appendChild(stageBar(2));
+    play("memory", "ph1.mp3");
+
+    var rand = mulberry32(sheet.n * 7919 + Date.now() % 100000);
+    var cards = [];
+    sheet.words.forEach(function (w, i) {
+      cards.push({ key: i, label: w.en, word: w, side: "en" });
+      cards.push({ key: i, label: w.ko, word: w, side: "ko" });
+    });
+    cards = shuffle(cards, rand);
+
+    var grid = el("div", "mem-grid");
+    var open = [], matched = 0, moves = 0, locked = false;
+    var status = el("div", "status", "0 of 10 pairs");
+    var prog = el("div", "progress");
+    var fill = el("div", "progress-fill");
+    prog.appendChild(fill);
+
+    cards.forEach(function (c) {
+      var card = el("div", "mcard");
+      var inner = el("div", "mcard-inner");
+      var back = el("div", "mcard-face mcard-back");
+      back.appendChild(el("span", "mcard-mark", "?"));
+      var front = el("div", "mcard-face mcard-front " + (c.side === "ko" ? "is-ko" : "is-en"), c.label);
+      inner.appendChild(back);
+      inner.appendChild(front);
+      card.appendChild(inner);
+      card.dataset.key = String(c.key);
+      card.addEventListener("click", function () {
+        if (locked || card.classList.contains("matched") || card.classList.contains("open")) return;
+        card.classList.add("open");
+        play("memory", wordAudioFile(sheet, c.word));
+        open.push({ card: card, key: c.key });
+        if (open.length < 2) return;
+        moves++;
+        var a = open[0], b = open[1];
+        if (a.key === b.key) {
+          a.card.classList.add("matched");
+          b.card.classList.add("matched");
+          open = [];
+          matched++;
+          status.textContent = matched + " of 10 pairs";
+          fill.style.width = (matched / 10) * 100 + "%";
+          if (matched === 10) {
+            status.className = "status ok";
+            status.textContent = "All ten pairs in " + moves + " tries.";
+            play("memory", "ph3.mp3");
+            stepRow(sheet, "memory", 10, 10, { moves: moves });
+            setTimeout(function () { renderGate(panel, sheet); }, 1400);
+          }
+        } else {
+          locked = true;
+          setTimeout(function () {
+            a.card.classList.remove("open");
+            b.card.classList.remove("open");
+            open = [];
+            locked = false;
+          }, 750);
+        }
+      });
+      grid.appendChild(card);
+    });
+
+    panel.appendChild(status);
+    panel.appendChild(prog);
+    panel.appendChild(grid);
   }
 
   function norm(s) {
@@ -414,11 +484,10 @@
   }
 
   function renderGate(panel, sheet) {
-    clear(panel);
-    panel.appendChild(el("h2", null, "Step 3 — Three questions"));
-    panel.appendChild(el("p", "note",
-      "Read the Korean. Type the English. Three correct answers in a row let you start the paper. A wrong answer starts the three again."));
+    head(panel, "Step 3 — Three questions",
+      "Read the Korean. Type the English. Three correct answers in a row let you start the paper. A wrong answer starts the three again.");
     panel.appendChild(stageBar(3));
+    play("quiz", "ph1.mp3");
 
     var qs = pickThree(sheet);
     var streak = 0;
@@ -447,6 +516,7 @@
       box.appendChild(row);
       host.appendChild(box);
       inp.focus();
+      play("quiz", wordAudioFile(sheet, q));
 
       function check() {
         if (go.disabled) return;
@@ -455,6 +525,7 @@
           go.disabled = true;
           inp.disabled = true;
           streak++;
+          play("quiz", "ph2.mp3");
           bar.className = "status ok";
           bar.textContent = streak + " of 3 correct.";
           if (streak === 3) { finishPass(attempts); return; }
@@ -462,6 +533,7 @@
         } else {
           go.disabled = true;
           inp.disabled = true;
+          play("quiz", "ph3.mp3");
           bar.className = "status bad";
           bar.textContent = "‘" + q.ko + "’ is “" + q.en + "”. The three start again.";
           streak = 0;
@@ -475,11 +547,11 @@
     }
 
     function finishPass(tries) {
-      clear(panel);
-      panel.appendChild(el("h2", null, "Word practice complete"));
+      head(panel, "Word practice complete");
       panel.appendChild(stageBar(4));
       panel.appendChild(el("div", "unlock",
         "You may start Worksheet " + pad2(sheet.n) + " on paper. Print it and work by hand."));
+      play("quiz", "ph4.mp3");
       var when = new Date().toISOString().slice(0, 10);
       setSheetState(sheet.n, { gate: when, attempts: tries });
       gateRow(sheet, true, tries);
