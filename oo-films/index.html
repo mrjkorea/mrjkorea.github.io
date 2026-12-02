@@ -27,7 +27,7 @@ p.top{margin:10px;font-size:14px;line-height:1.4}
 </head>
 <body>
 <nav id="nav"></nav>
-<p class="top">Every film in the game with the game's voices, played with the game's own timing. When a voice is longer than its picture, the picture holds still until the voice ends, just like in the game. Tap <b>Play with sound</b>. <span id="when"></span></p>
+<p class="top">Every film in the game with the game's voices, played with the game's own timing. When a voice is longer than its picture, the picture holds still until the voice ends, just like in the game. The ending's second part starts right after the 41.458 s split, the same as the game. Tap <b>Play with sound</b>. <span id="when"></span></p>
 <div id="m"></div>
 <script>
 const SOURCES = ["../operation-override/content/timeline.json", "../oo-game-try/content/timeline.json"];
@@ -51,29 +51,58 @@ function play(m, card, offsetMs) {
   cur = st;
   const off = offsetMs || 0;
   const at = (ms, fn) => st.timers.push(setTimeout(() => { if (cur === st) fn(); }, Math.max(0, ms)));
-  if (v) {
-    v.muted = true;
-    v.loop = !!m.loop;
-    v.currentTime = off / 1000;
-    v.play().catch(() => {});
-    for (const h of m.holds || []) {
-      if (h.reason !== "voice") continue;
-      at(h.startMs - off, () => v.pause());
-      at(h.startMs + h.ms - off, () => v.play().catch(() => {}));
+  const startClocks = () => {
+    if (cur !== st) return;
+    if (v) {
+      v.muted = true;
+      v.loop = !!m.loop;
+      v.play().catch(() => {});
+      for (const h of m.holds || []) {
+        if (h.reason !== "voice") continue;
+        at(h.startMs - off, () => { if (v) v.pause(); });
+        at(h.startMs + h.ms - off, () => { if (v) v.play().catch(() => {}); });
+      }
     }
-  }
-  for (const c of m.cues) {
-    const a = new Audio(c.url);
-    a.preload = "auto";
-    st.audios.push(a);
-    at(c.startMs - off, () => { cap.textContent = c.text; a.play().catch(() => {}); });
-    at(c.endMs - off, () => { if (cap.textContent === c.text) cap.textContent = ""; });
-  }
-  if (m.endingPauseMs) {
-    at(m.endingPauseMs - off, () => {
-      if (v) { v.pause(); v.currentTime = m.endingPauseMs / 1000 - 1 / 24; }
-      if (type) type.style.display = "flex";
-    });
+    for (const c of m.cues) {
+      const a = new Audio(c.url);
+      a.preload = "auto";
+      st.audios.push(a);
+      at(c.startMs - off, () => { cap.textContent = c.text; a.play().catch(() => {}); });
+      at(c.endMs - off, () => { if (cap.textContent === c.text) cap.textContent = ""; });
+    }
+    if (m.endingPauseMs) {
+      at(m.endingPauseMs - off, () => {
+        if (v) { v.pause(); v.currentTime = m.endingPauseMs / 1000 - 1 / 24; }
+        if (type) type.style.display = "flex";
+      });
+    }
+  };
+  const seekThenStart = () => {
+    if (cur !== st) return;
+    if (!v || off <= 0) { startClocks(); return; }
+    const onSeeked = () => {
+      v.removeEventListener("seeked", onSeeked);
+      startClocks();
+    };
+    v.addEventListener("seeked", onSeeked);
+    v.currentTime = off / 1000;
+    // If the browser is already on that frame, seeked may not fire.
+    st.timers.push(setTimeout(() => {
+      if (cur !== st) return;
+      if (Math.abs(v.currentTime * 1000 - off) <= 80) {
+        v.removeEventListener("seeked", onSeeked);
+        startClocks();
+      }
+    }, 400));
+  };
+  if (v && off > 0) {
+    v.muted = true;
+    v.preload = "auto";
+    if (v.readyState >= 1) seekThenStart();
+    else v.addEventListener("loadedmetadata", seekThenStart, { once: true });
+    v.load();
+  } else {
+    startClocks();
   }
 }
 function card(m) {
@@ -112,8 +141,10 @@ function card(m) {
   const n = document.createElement("div");
   n.className = "n";
   const held = (m.holds || []).filter((h) => h.reason === "voice").length;
-  n.textContent = `${m.cues.length} voice line${m.cues.length === 1 ? "" : "s"} · plays for ${(m.totalMs / 1000).toFixed(1)} s` +
-    (m.filmMs ? ` · film ${(m.filmMs / 1000).toFixed(1)} s${m.loop ? ", repeats" : ""}` : "") + (held ? ` · picture holds ${held}×` : "");
+  const playMs = Math.max(0, m.totalMs - (m.endingResumeMs || 0));
+  const filmLeft = m.filmMs ? Math.max(0, m.filmMs - (m.endingResumeMs || 0)) : 0;
+  n.textContent = `${m.cues.length} voice line${m.cues.length === 1 ? "" : "s"} · plays for ${(playMs / 1000).toFixed(1)} s` +
+    (m.filmMs ? ` · film ${(filmLeft / 1000).toFixed(1)} s${m.loop ? ", repeats" : ""}${m.endingResumeMs ? " from " + (m.endingResumeMs / 1000).toFixed(3) + " s" : ""}` : "") + (held ? ` · picture holds ${held}×` : "");
   if (!m.ok) n.classList.add("bad");
   c.append(title, w, btn, n);
   return c;
