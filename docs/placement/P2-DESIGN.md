@@ -209,3 +209,29 @@ Implemented in `placement/v2/report.mjs` and `placement/v2/styles.css` (`@page {
 3. **Week 2 (Bank Expansion):** Add +84 original Reading passages (to reach 20/band) and curate Day 5 Listening + ZAP Grammar + OO Typing packs into `placement/v2/data/`.
 4. **Week 3 (Cutover):** Update `#placement` route in `app.js` / `placement/placement.js` to launch v2 by default, keeping a `"Classic 6-Part Placement (v1)"` fallback link for 30 days.
 5. **Rollback:** Because v1 files remain intact during trial, rolling back is a single hash-link revert with zero data migration needed.
+
+---
+
+## Live state — 2026-12-02 (implemented by Placement Test)
+
+The prototype is now the real Placement test at `/placement/v2/index.html`, reached from
+Study World → Placement.
+
+| Item | Prototype | Live |
+|---|---|---|
+| Item supply | 5 v1 banks (299 items) in the browser | one built bank `placement/data/bank-v2.json`: 1,200 items (v1 299 + 895 MRJ ZAP grammar + 6 speaking), rebuilt by `placement/v2/build-bank.mjs` |
+| Two-choice items | served | never served (a coin toss is not a test item) |
+| Typing | a scored domain | out of scoring; typing.com practice link only |
+| Per-question record | band only | every score row carries `metadata.items` = `itemId=1;itemId=0` |
+| Report | levels | levels + item counts + an explicit "does not measure speaking, writing, listening" line |
+| Sign-in | none on the page | shared Study World sign-in (`mrj-signin`), results post to the score book |
+
+Measured (N=3,000 simulated students, real bank, `placement/v2/test/benchmark.mjs`):
+
+| Engine | Exact band | Within one band | MAE | Items | Same band on retake |
+|---|---|---|---|---|---|
+| v1 staircase | 41.9% | 83.8% | 0.77 | 14.2 | 42.2% |
+| v2 engine | 64.7% | 99.9% | 0.35 | 61.2 | 69.1% |
+
+Still thin and known: reading (36 items, 6 per band), phonics (50), conversation (59).
+Reading needs new original passages before a third retake repeats questions.
