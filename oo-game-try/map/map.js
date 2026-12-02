@@ -34,11 +34,9 @@ export const ASSETS = {
   still: new URL("../../operation-override/assets/map/world-map.webp", moduleDir).href,
   drone: new URL("../../operation-override/assets/sprites/drone-stage-hover.webp", moduleDir).href,
   balloon: [
-    new URL("../../operation-override-media/game-try/sprites/balloon-map.webp", moduleDir).href,
     "https://mrjkorea.github.io/operation-override-media/game-try/sprites/balloon-map.webp",
   ],
   loop: [
-    new URL("../../operation-override-media/game-try/map/world-map-loop.mp4", moduleDir).href,
     "https://mrjkorea.github.io/operation-override-media/game-try/map/world-map-loop.mp4",
   ],
 };

@@ -8,28 +8,38 @@ const PASSWORD = "MRJ43";
 
 export type TeacherApi = NonNullable<Window["OOTeacher"]>;
 
-type Disk = {
-  version: 1;
-  finished?: Record<string, boolean>;
-  checked?: Record<string, boolean>;
-};
-
-function readDisk(): Disk {
+function readRaw(): Record<string, unknown> {
   try {
     const raw = localStorage.getItem(TEACHER_PROGRESS_KEY);
-    if (!raw) return { version: 1, finished: {}, checked: {} };
-    const parsed = JSON.parse(raw) as Disk;
-    return { version: 1, finished: { ...parsed.finished }, checked: { ...parsed.checked } };
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    return parsed && typeof parsed === "object" ? (parsed as Record<string, unknown>) : {};
   } catch {
-    return { version: 1, finished: {}, checked: {} };
+    return {};
   }
 }
 
-function writeDisk(disk: Disk): void {
-  const previous = readDisk();
+function flags(value: unknown): Record<string, boolean> {
+  const out: Record<string, boolean> = {};
+  if (!value || typeof value !== "object") return out;
+  for (const [key, flag] of Object.entries(value as Record<string, unknown>)) {
+    if (flag) out[key] = true;
+  }
+  return out;
+}
+
+function writeFinished(id: string, checked: boolean): void {
+  const previous = readRaw();
+  const finished = { ...flags(previous.finished), [id]: true };
+  const nextChecked = { ...flags(previous.checked) };
+  if (checked) nextChecked[id] = true;
+  const doneIds = Array.isArray(previous.doneIds)
+    ? previous.doneIds.filter((item): item is string => typeof item === "string")
+    : [];
+  if (!doneIds.includes(id)) doneIds.push(id);
   localStorage.setItem(
     TEACHER_PROGRESS_KEY,
-    JSON.stringify({ ...previous, version: 1, finished: disk.finished ?? {}, checked: disk.checked ?? {} }),
+    JSON.stringify({ ...previous, version: 1, finished, checked: nextChecked, doneIds }),
   );
 }
 
@@ -56,18 +66,16 @@ export function installTeacherStub(progress: StoryProgress): TeacherApi {
       }
     },
     canOpen: (id: string) => canOpenInOrder(progress.doneIds, id),
+    markFinished: (id: string) => {
+      writeFinished(id, false);
+      markDone(progress, id);
+      return true;
+    },
     markChecked: (id: string) => {
-      const disk = readDisk();
-      disk.finished = { ...disk.finished, [id]: true };
-      disk.checked = { ...disk.checked, [id]: true };
-      writeDisk(disk);
+      writeFinished(id, true);
       markDone(progress, id);
     },
     doAgain: (id: string) => {
-      const disk = readDisk();
-      if (disk.finished) delete disk.finished[id];
-      if (disk.checked) delete disk.checked[id];
-      writeDisk(disk);
       undoDone(progress, id);
     },
     skip: (id: string) => {

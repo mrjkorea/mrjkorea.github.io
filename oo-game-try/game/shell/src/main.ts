@@ -34,6 +34,7 @@ let uiText: Record<string, string> = {};
 let jump: string | null = null;
 let unblock: (() => void) | null = null;
 let directEnding = false;
+let playing = false;
 
 function messages(): Record<string, string> {
   return buildMessages(progress.language ?? "en", script, lineText, uiText);
@@ -190,11 +191,12 @@ function showTitle(): void {
   const teacher = document.createElement("button");
   teacher.className = "choice";
   teacher.type = "button";
+  teacher.dataset.action = "teacher";
   teacher.textContent = t(messages(), "ui.teacher.button");
   play.addEventListener("click", () => {
     sound.unlock();
     sound.menu();
-    void runFrom(directEnding ? "ending" : nextStudentStep());
+    beginStory(directEnding ? "ending" : nextStudentStep());
   });
   language.addEventListener("click", () => void showLanguages());
   teacher.addEventListener("click", () => {
@@ -269,10 +271,8 @@ function openTeacher(): void {
     go.type = "button";
     go.textContent = t(messages(), "ui.teacher.jump");
     go.addEventListener("click", () => {
-      jump = select.value;
       sheet.remove();
-      if (unblock) unblock();
-      else void runFrom(select.value);
+      beginStory(select.value);
     });
     const skip = document.createElement("button");
     skip.className = "choice";
@@ -291,7 +291,7 @@ function openTeacher(): void {
       api?.doAgain(select.value);
       undoDone(progress, select.value);
       sheet.remove();
-      void runFrom(select.value);
+      beginStory(select.value);
     });
     const exit = document.createElement("button");
     exit.className = "choice";
@@ -351,9 +351,22 @@ function showWait(id: string): Promise<"again" | "leave"> {
   });
 }
 
+function beginStory(id: string): void {
+  jump = id;
+  if (unblock) {
+    unblock();
+    return;
+  }
+  if (playing) return;
+  playing = true;
+  void runFrom(id).finally(() => {
+    playing = false;
+  });
+}
+
 async function ensureOpen(id: string): Promise<"ok" | "leave"> {
   const api = window.OOTeacher;
-  if (id === "ending" && (directEnding || progress.doneIds.includes("R10"))) return "ok";
+  if (id === "ending" && directEnding) return "ok";
   while (api && !api.canOpen(id)) {
     const choice = await showWait(id);
     if (choice === "leave") return "leave";
@@ -500,7 +513,9 @@ async function runFrom(start: string): Promise<void> {
       return;
     }
     markDone(progress, cursor);
-    if (window.OOTeacher?.source === "shell-stub") window.OOTeacher.markChecked(cursor);
+    const teacherApi = window.OOTeacher;
+    if (typeof teacherApi?.markFinished === "function") teacherApi.markFinished(cursor);
+    else teacherApi?.markChecked(cursor);
     const next = nextStoryId(cursor);
     if (!next) break;
     cursor = next;
@@ -523,6 +538,10 @@ async function main(): Promise<void> {
   await loadContent();
   const loaded = await loadTeacherModule();
   if (!loaded || !window.OOTeacher) installTeacherStub(progress);
+  window.OOTeacher?.on?.((detail) => {
+    if (detail?.action !== "goto" || !detail.id) return;
+    beginStory(detail.id);
+  });
   if (progress.soundOn === false && !sound.musicMuted) sound.toggleMuted();
   mountSound();
   void sound.warmClips(SFX);
