@@ -258,7 +258,7 @@ main { min-height: 0; display: grid; }
     bodyEl.appendChild(box);
     home.style.display = 'none';
     panel.classList.add('open');
-    history.pushState({ panel: id }, '', '#' + id);
+    history.pushState({ panel: id }, '', '#panel-' + id);
   }
 
   function close() {
@@ -286,8 +286,18 @@ main { min-height: 0; display: grid; }
     menuBtn.setAttribute('aria-expanded', 'false');
   });
 
-  if (location.hash) {
-    var id = location.hash.slice(1);
+  // A hash that belongs to the study app itself (#levels, #path/Basic A, #news,
+  // #scores, #placement, #conversation, #home) is an old bookmark or a video's
+  // "come back" link: pass it to the app file instead of showing a panel.
+  var APP_ROUTES = ['levels', 'path', 'news', 'scores', 'placement', 'conversation', 'home', 'teacher'];
+  var hash = location.hash.slice(1);
+  var route = decodeURIComponent(hash.split('/')[0]);
+  if (hash && APP_ROUTES.indexOf(route) >= 0) {
+    location.replace('study.html#' + hash);
+    return;
+  }
+  if (hash.indexOf('panel-') === 0) {
+    var id = hash.slice(6);
     if (panels[id]) open(id);
   }
 })();
