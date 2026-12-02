@@ -126,7 +126,6 @@ export const GOAL_CONFIGS = Object.freeze({
       { id: 'grammar', minItems: 7, maxItems: 14, targetSE: 0.42 },
       { id: 'reading', minItems: 6, maxItems: 11, targetSE: 0.48 },
       { id: 'phonics', minItems: 5, maxItems: 10, targetSE: 0.48 },
-      { id: 'typing', minItems: 4, maxItems: 8, targetSE: 0.52 },
     ],
   },
   elementary: {
@@ -139,7 +138,6 @@ export const GOAL_CONFIGS = Object.freeze({
       { id: 'conversation', minItems: 6, maxItems: 12, targetSE: 0.45 },
       { id: 'reading', minItems: 5, maxItems: 10, targetSE: 0.5 },
       { id: 'grammar', minItems: 5, maxItems: 10, targetSE: 0.5 },
-      { id: 'typing', minItems: 4, maxItems: 8, targetSE: 0.52 },
     ],
   },
   middle_school: {
@@ -151,7 +149,6 @@ export const GOAL_CONFIGS = Object.freeze({
       { id: 'reading', minItems: 7, maxItems: 12, targetSE: 0.46 },
       { id: 'vocabulary', minItems: 7, maxItems: 14, targetSE: 0.42 },
       { id: 'conversation', minItems: 5, maxItems: 10, targetSE: 0.5 },
-      { id: 'typing', minItems: 4, maxItems: 8, targetSE: 0.55 },
     ],
   },
   toeic_bridge: {

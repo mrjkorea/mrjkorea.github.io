@@ -66,6 +66,14 @@ export async function postPlacementV2Results(summary, opts = {}) {
     Math.round(((summary.finishedAt || Date.now()) - (summary.startedAt || Date.now())) / 1000)
   );
 
+  // Per-question log, so each question's real difficulty can be learned from real attempts later.
+  // Format: itemId=1|0 joined by ';' — the question id is the stable bank id, not a band.
+  const itemLogByDomain = {};
+  for (const ev of opts.events || []) {
+    if (!ev || !ev.itemId || !ev.domain) continue;
+    (itemLogByDomain[ev.domain] ||= []).push(`${ev.itemId}=${ev.correct ? 1 : 0}`);
+  }
+
   const payloads = [];
 
   // 1. Combined overall placement row
@@ -105,6 +113,8 @@ export async function postPlacementV2Results(summary, opts = {}) {
       earlyExit: summary.earlyExitTriggered,
       sessionId,
       recommendedBook: profile.overall.conversationBook,
+      itemLog: Object.values(itemLogByDomain).flat().slice(0, 160).join(';'),
+      itemLogFormat: 'itemId=1;itemId=0 (1 = correct)',
     },
   });
 
@@ -144,6 +154,8 @@ export async function postPlacementV2Results(summary, opts = {}) {
         goal: summary.goal,
         sessionId,
         recommendation: d.recommendation.en,
+        itemLog: (itemLogByDomain[domain] || []).slice(0, 120).join(';'),
+        itemLogFormat: 'itemId=1;itemId=0 (1 = correct)',
       },
     });
   }

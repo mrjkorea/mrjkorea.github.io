@@ -5,13 +5,29 @@
  *  1. placement/data/{conversation,wordmaster,grammar,phonics,reading}.json
  *  2. middle-school/practice/*.json — STRICTLY MRJ ZAP Grammar Books (zap-green-*, zap-blue-*, zap-red-*).
  *     Commercial workbooks (e.g. chunilmun-grammar-*) are explicitly excluded.
- *  3. oo-lessons-try/data/L*.json — Operation Override phonics/typing lessons.
- *  4. Clearly labeled MRJ-original starter items for typing (bands 5-6) and speaking read-aloud.
+ *  3. Clearly labeled MRJ-original starter items for the optional read-aloud speaking check.
+ * Typing stays out of placement: the hub links to typing.com and scores nothing.
  *
  * Zero dependencies, works in both browser and Node.
  */
 
 import { normalizeItem } from './schema.mjs';
+
+/**
+ * A placement item must be able to separate students.
+ * A two-choice question is a coin toss (25% / 50% guessing), so it is never served.
+ * Typing is practice, not a placement domain, so its items never enter the bank.
+ */
+export const MIN_CHOICES = 3;
+
+export function isUsableItem(item) {
+  if (!item) return false;
+  if (item.domain === 'typing') return false;
+  if (item.type === 'mc' || item.type === 'passage_mc') {
+    return Array.isArray(item.choices) && item.choices.length >= MIN_CHOICES;
+  }
+  return true;
+}
 
 const V1_DOMAIN_MAP = {
   conversation: 'conversation',
@@ -213,57 +229,12 @@ export function adaptOperationOverrideLesson(rawLesson, fileName = '') {
 
 /**
  * Original MRJ starter items for domains/bands that have 0 items in placement/data/ today:
- *  - Typing bands 1..6 (so the browser prototype works completely offline even without fetching 40 OO files)
  *  - Speaking read-aloud bands 1..6 (intelligibility & task completion rubric — never accent-scored)
+ * Typing is deliberately not a placement domain: the test links to typing.com and scores nothing.
  *
  * Explicitly tagged source.origin = 'mrj-original-v2-starter'.
  */
 export function getOriginalStarterItems() {
-  const typingStarters = [
-    { band: 1, word: 'cat', ko: '고양이' },
-    { band: 1, word: 'dog', ko: '개' },
-    { band: 1, word: 'sun', ko: '해' },
-    { band: 1, word: 'hat', ko: '모자' },
-    { band: 2, word: 'fish', ko: '물고기' },
-    { band: 2, word: 'book', ko: '책' },
-    { band: 2, word: 'milk', ko: '우유' },
-    { band: 2, word: 'desk', ko: '책상' },
-    { band: 3, word: 'apple', ko: '사과' },
-    { band: 3, word: 'happy', ko: '행복한' },
-    { band: 3, word: 'school', ko: '학교' },
-    { band: 3, word: 'friend', ko: '친구' },
-    { band: 4, word: 'morning', ko: '아침' },
-    { band: 4, word: 'weather', ko: '날씨' },
-    { band: 4, word: 'library', ko: '도서관' },
-    { band: 4, word: 'science', ko: '과학' },
-    { band: 5, word: 'schedule', ko: '일정' },
-    { band: 5, word: 'favorite', ko: '가장 좋아하는' },
-    { band: 5, word: 'practice', ko: '연습하다' },
-    { band: 5, word: 'language', ko: '언어' },
-    { band: 6, word: 'environment', ko: '환경' },
-    { band: 6, word: 'comfortable', ko: '편안한' },
-    { band: 6, word: 'responsible', ko: '책임감 있는' },
-    { band: 6, word: 'opportunity', ko: '기회' },
-  ].map((entry, idx) =>
-    normalizeItem({
-      id: `orig:typing:b${entry.band}:${String(idx + 1).padStart(2, '0')}`,
-      domain: 'typing',
-      subskill: 'word-typing',
-      type: 'typing',
-      band: entry.band,
-      prompt: `Type this word accurately: "${entry.word}"`,
-      promptKo: `다음 단어를 정확하게 타이핑하세요: "${entry.word}" (${entry.ko})`,
-      audio: { ttsText: entry.word, lang: 'en-US' },
-      accept: [entry.word],
-      source: {
-        origin: 'mrj-original-v2-starter',
-        file: 'placement/v2/adapters.mjs',
-        book: 'MRJ Placement v2 Starter Typing',
-        original: true,
-      },
-    })
-  );
-
   const speakingStarters = [
     { band: 1, text: 'I see a red cat.' },
     { band: 2, text: 'My friend has a blue school bag.' },
@@ -298,5 +269,5 @@ export function getOriginalStarterItems() {
     })
   );
 
-  return [...typingStarters, ...speakingStarters];
+  return speakingStarters;
 }

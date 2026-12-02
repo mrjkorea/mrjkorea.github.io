@@ -42,7 +42,7 @@ export function renderParentReportHtml(summary, opts = {}) {
           <td>
             <strong>Band ${d.band} / 6</strong>
             <div class="rpt-bar"><span style="width:${pct}%"></span></div>
-            <span class="rpt-meta">&theta; ${d.theta.toFixed(2)} (&plusmn;${d.se.toFixed(2)}) · ${conf}</span>
+            <span class="rpt-meta">${d.itemsAnswered} items · ${d.correctCount} correct · &theta; ${d.theta.toFixed(2)} (&plusmn;${d.se.toFixed(2)}) · ${conf}</span>
           </td>
           <td>
             <div>${esc(d.recommendation.en)}</div>
@@ -115,7 +115,7 @@ export function renderParentReportHtml(summary, opts = {}) {
       <div><strong>Grammar / 문법:</strong> ${esc(ov.grammarLane)}</div>
       <div><strong>Phonics / 파닉스:</strong> ${esc(ov.decodableBand)}</div>
       <div><strong>Reading / 읽기:</strong> ${esc(ov.readingLevel)}</div>
-      <div><strong>Typing / 타이핑:</strong> ${esc(ov.typingStage)}</div>
+      <div><strong>Typing / 타이핑:</strong> Practice only — typing.com / 연습 링크 (점수 없음)</div>
     </div>
   </div>
 
@@ -134,6 +134,12 @@ export function renderParentReportHtml(summary, opts = {}) {
       ${domainRows}
     </tbody>
   </table>
+
+  <p class="rpt-note"><strong>What this test covers / 이 검사가 재는 것:</strong>
+    multiple-choice and short-answer questions in conversation, vocabulary, grammar, reading and phonics.
+    It does <strong>not</strong> measure free speaking, writing or listening.
+    <span class="rpt-ko">회화·어휘·문법·읽기·파닉스의 선택형·단답형 문항만 측정합니다. 자유 발화(말하기), 쓰기, 듣기는 이 검사에서 측정하지 않습니다.</span>
+  </p>
 
   <div class="rpt-two-col">
     <div class="rpt-box">

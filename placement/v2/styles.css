@@ -340,6 +340,17 @@ h1, h2, h3 {
   border-radius: 999px;
 }
 
+.bank-stats-note {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.bank-stats-note a {
+  color: var(--primary);
+  font-weight: 600;
+}
+
 .score-status {
   font-size: 13px;
   color: var(--muted);

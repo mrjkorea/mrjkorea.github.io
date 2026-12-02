@@ -7,7 +7,7 @@
  * and renders a printable bilingual (EN/KO) A4 parent report.
  */
 
-import { adaptV1Bank, getOriginalStarterItems } from './adapters.mjs';
+import { adaptV1Bank, getOriginalStarterItems, isUsableItem } from './adapters.mjs';
 import { createSession } from './engine.mjs';
 import { DOMAIN_LABELS } from './curriculum.mjs';
 import { renderParentReportHtml } from './report.mjs';
@@ -15,6 +15,9 @@ import { postPlacementV2Results } from './scores.mjs';
 
 const appEl = document.getElementById('app');
 
+/* One combined bank, built from every pool we own by placement/v2/build-bank.mjs. */
+const BANK_PATH = '../data/bank-v2.json';
+/* Fallback: the five v1 part banks, if the combined bank has not been built yet. */
 const BANK_SOURCES = [
   { domain: 'conversation', path: '../data/conversation.json' },
   { domain: 'wordmaster', path: '../data/wordmaster.json' },
@@ -24,10 +27,10 @@ const BANK_SOURCES = [
 ];
 
 const GOALS = [
-  { id: 'general', title: 'All-Round (General)', ko: '종합 평가 (기본)', desc: 'Conversation, Vocab, Grammar, Reading, Phonics, Typing' },
+  { id: 'general', title: 'All-Round (General)', ko: '종합 평가 (기본)', desc: 'Conversation, Vocabulary, Grammar, Reading, Phonics' },
   { id: 'elementary', title: 'Elementary / Phonics', ko: '초등·파닉스 중심', desc: 'Extra focus on Phonics, Vocabulary & Basic Conversation' },
   { id: 'middle_school', title: 'Middle School Prep', ko: '중등 내신·문법 중심', desc: 'Deeper Grammar, Reading & Vocabulary precision' },
-  { id: 'toeic_bridge', title: 'TOEIC Bridge Track', ko: 'TOEIC Bridge 준비', desc: 'Reading, Vocabulary, Grammar & Listening/Conversation' },
+  { id: 'toeic_bridge', title: 'TOEIC Bridge Track', ko: 'TOEIC Bridge 준비', desc: 'Reading, Vocabulary, Grammar & Conversation' },
 ];
 
 let allItems = [];
@@ -61,18 +64,29 @@ function speakText(text, lang = 'en-US') {
 }
 
 async function loadBanks() {
-  const loaded = [];
-  for (const src of BANK_SOURCES) {
-    try {
-      const res = await fetch(src.path);
-      if (!res.ok) continue;
-      const raw = await res.json();
-      loaded.push(...adaptV1Bank(raw, src.domain, `placement/data/${src.domain}.json`));
-    } catch {
-      // continue if one file is unavailable
+  let loaded = [];
+  try {
+    const res = await fetch(BANK_PATH);
+    if (res.ok) {
+      const bank = await res.json();
+      loaded = (bank.items || []).filter(isUsableItem);
     }
+  } catch {
+    // fall through to the v1 banks below
   }
-  loaded.push(...getOriginalStarterItems());
+  if (!loaded.length) {
+    for (const src of BANK_SOURCES) {
+      try {
+        const res = await fetch(src.path);
+        if (!res.ok) continue;
+        const raw = await res.json();
+        loaded.push(...adaptV1Bank(raw, src.domain, `placement/data/${src.domain}.json`).filter(isUsableItem));
+      } catch {
+        // continue if one file is unavailable
+      }
+    }
+    loaded.push(...getOriginalStarterItems());
+  }
   allItems = loaded;
 
   const auth = window.MRJ_AUTH || window.MRJSignin;
@@ -133,6 +147,10 @@ function renderStart() {
       <div class="btn-row">
         <button type="button" class="btn primary" id="btn-start">Begin Placement Test / 평가 시작</button>
       </div>
+      <p id="sign-in-note" class="ko" hidden></p>
+      <p class="bank-stats-note">Typing is not scored here — go to the Typing practice on typing.com.
+        <a href="../../#placement/typing">Open Typing practice / 타이핑 연습</a> ·
+        <a href="../../#scores">My scores / 내 점수</a></p>
 
       <div class="bank-stats" aria-label="Loaded item counts">
         ${pills}
@@ -154,6 +172,16 @@ function renderStart() {
   appEl.querySelector('#btn-start').onclick = () => {
     const inputVal = appEl.querySelector('#student-name').value.trim();
     studentName = inputVal || studentName || 'Student';
+    const auth = window.MRJ_AUTH || window.MRJSignin;
+    const signedIn = !!(auth && typeof auth.student === 'function' && auth.student());
+    const previewOn = !!(auth && (auth.preview || auth.previewStub));
+    if (!signedIn && !previewOn) {
+      const box = appEl.querySelector('#sign-in-note');
+      box.hidden = false;
+      box.textContent =
+        'Sign in on Study World first, so this result is saved to your score book. / 결과 저장을 위해 Study World에서 먼저 로그인하세요.';
+      return;
+    }
     startSession();
   };
 }
@@ -166,9 +194,9 @@ function startSession() {
   };
   if (includeSpeaking) {
     const base = {
-      general: ['conversation', 'vocabulary', 'grammar', 'reading', 'phonics', 'typing', 'speaking'],
-      elementary: ['phonics', 'vocabulary', 'conversation', 'reading', 'grammar', 'typing', 'speaking'],
-      middle_school: ['grammar', 'reading', 'vocabulary', 'conversation', 'typing', 'speaking'],
+      general: ['conversation', 'vocabulary', 'grammar', 'reading', 'phonics', 'speaking'],
+      elementary: ['phonics', 'vocabulary', 'conversation', 'reading', 'grammar', 'speaking'],
+      middle_school: ['grammar', 'reading', 'vocabulary', 'conversation', 'speaking'],
       toeic_bridge: ['reading', 'vocabulary', 'grammar', 'conversation', 'speaking'],
     }[selectedGoal];
     opts.domains = base.map((id) =>
@@ -301,6 +329,7 @@ async function renderResults() {
         <button type="button" class="btn primary" id="btn-print">Print Parent Report (A4) / 학부모 결과표 인쇄</button>
         <button type="button" class="btn accent" id="btn-replay-dl">Download Replay JSON</button>
         <button type="button" class="btn ghost" id="btn-restart">New Session / 다시 평가</button>
+        <a class="btn ghost" href="../../#scores">My scores / 내 점수</a>
       </div>
       <div id="score-status" class="score-status">Saving score status…</div>
     </section>
@@ -320,7 +349,7 @@ async function renderResults() {
   };
 
   const statusEl = appEl.querySelector('#score-status');
-  const posted = await postPlacementV2Results(summary, { window });
+  const posted = await postPlacementV2Results(summary, { window, events: replayLog.events });
   if (posted.length > 0) {
     statusEl.textContent = `Saved ${posted.length} row(s) to MRJ Classroom Metrics (itemType: placement_v2).`;
   } else {

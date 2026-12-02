@@ -4,8 +4,16 @@
   <meta charset="utf-8">
   <meta name="robots" content="noindex, nofollow">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MRJ English · Adaptive Placement v2 (Prototype)</title>
+  <title>MRJ English · Placement Test</title>
   <link rel="stylesheet" href="styles.css">
+  <script>
+  // Same shared sign-in as Study World: real on GitHub Pages, local stub in preview.
+  if (/github\.io$/.test(location.hostname)) {
+    document.write('<link rel="stylesheet" href="https://mrjkorea.github.io/mrj-signin/mrj-auth.css">' +
+      '<script src="https://mrjkorea.github.io/mrj-signin/mrj-auth.js"><\/script>' +
+      '<script src="https://mrjkorea.github.io/mrj-signin/mrj-auth-boot.js" data-mrj-app="study-site" data-mrj-chip="off"><\/script>');
+  } else document.write('<script src="../../preview-stub.js"><\/script>');
+  </script>
   <script src="../mrj-scores.js"></script>
 </head>
 <body>
@@ -14,12 +22,12 @@
       <div class="brand">
         <span class="brand-badge">MRJ</span>
         <div>
-          <div class="brand-title">MRJ Adaptive Placement <span class="pill">v2 Prototype</span></div>
-          <div class="brand-sub">맞춤형 영어 배치 평가 (시범 운영)</div>
+          <div class="brand-title">MRJ Placement Test <span class="pill">Adaptive</span></div>
+          <div class="brand-sub">맞춤형 영어 배치 평가 · Placement</div>
         </div>
       </div>
       <div class="header-links">
-        <a class="btn ghost" href="../../#placement">Classic Placement (v1)</a>
+        <a class="btn ghost" href="../../#placement">Study World</a>
       </div>
     </div>
   </header>

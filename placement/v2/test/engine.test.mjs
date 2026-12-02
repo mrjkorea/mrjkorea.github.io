@@ -29,6 +29,7 @@ import {
   adaptZapPracticeFile,
   adaptOperationOverrideLesson,
   getOriginalStarterItems,
+  isUsableItem,
 } from '../adapters.mjs';
 import { renderParentReportHtml } from '../report.mjs';
 import { postPlacementV2Results } from '../scores.mjs';
@@ -183,7 +184,19 @@ await test('Operation Override adapter loads typing items from oo-lessons-try/da
 // ---------------------------------------------------------------------------
 // 3. Staged Continuous Adaptive Engine Behavior
 // ---------------------------------------------------------------------------
-const fullBank = [...v1Items, ...getOriginalStarterItems().filter((i) => i.domain === 'typing')];
+// Typing is practice, not a scored domain: it must never be active in the general goal.
+const fullBank = [...v1Items, ...getOriginalStarterItems()].filter(isUsableItem);
+
+await test('Typing is not a placement domain and two-choice items are never served', () => {
+  const general = createSession(fullBank, { goal: 'general', seed: 7 });
+  assert.equal(general.activeDomains.includes('typing'), false, 'typing must not be scored');
+  assert.equal(fullBank.some((it) => it.domain === 'typing'), false, 'no typing items in the bank');
+  for (const it of fullBank) {
+    if (it.type === 'mc' || it.type === 'passage_mc') {
+      assert.ok((it.choices || []).length >= 3, `two-choice item served: ${it.id}`);
+    }
+  }
+});
 
 await test('Staged routing runs screener first, has zero repeats, and stays in 40-80 item budget', () => {
   const rng = mulberry32(42);
@@ -201,7 +214,7 @@ await test('Staged routing runs screener first, has zero repeats, and stays in 4
   }
 
   const summary = session.getSummary();
-  assert.equal(screenerDomains.size, 6, 'Screener must touch all 6 active domains');
+  assert.equal(screenerDomains.size, 5, 'Screener must touch all 5 scored domains');
   assert.ok(
     summary.totalAnswered >= 36 && summary.totalAnswered <= 80,
     `Expected 36..80 total items, got ${summary.totalAnswered}`
