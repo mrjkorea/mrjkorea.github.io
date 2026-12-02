@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { loadBundledScript } from "./script";
+import { greetingLines, loadBundledScript } from "./script";
 import { droneArc, flyArc } from "./travel";
 import { cueDelayMs } from "./film-time";
 
@@ -31,5 +31,14 @@ describe("balloon travel and the PR2 script", () => {
     expect(won.every((line) => line.sceneNote.includes("Dad's magnet"))).toBe(true);
     expect(byId.get("opening.film.17")?.text).toContain("balloon");
     expect(byId.get("01-france.arrive.01")?.atMs).toBe(3000);
+  });
+
+  it("plays the steal in the greeting film, after the friend's hello", () => {
+    for (const folder of new Set(script.filter((l) => l.lineId.endsWith(".arrive.01")).map((l) => l.section))) {
+      const ids = greetingLines(script, folder).map((l) => l.lineId);
+      expect(ids.slice(0, 4)).toEqual([`${folder}.greet.01`, `${folder}.arrive.01`, `${folder}.arrive.02`, `${folder}.arrive.03`]);
+      expect(byId.get(`${folder}.arrive.01`)?.sceneFile).toBe(`${folder}/greeting`);
+      expect(byId.get(`${folder}.arrive.02`)?.atMs).toBe(5000);
+    }
   });
 });

@@ -166,7 +166,17 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
   if (options.lines.length === 0) {
     paintStill(scene, options.stillFor({ sceneNote: "", text: "" } as ScriptLine, 0));
     copy.textContent = "";
-    window.setTimeout(() => finish("done"), 600);
+    // A film with no lines (the arrival) plays to its end; no film: a short still.
+    const startedAt = Date.now();
+    const poll = () => {
+      if (settled) return;
+      if (!film || film.ended || Date.now() - startedAt > 15000) {
+        finish("done");
+        return;
+      }
+      window.setTimeout(poll, 250);
+    };
+    window.setTimeout(poll, film ? 250 : 600);
   } else {
     show(0);
   }

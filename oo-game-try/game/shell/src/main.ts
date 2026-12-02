@@ -12,6 +12,7 @@ import { loadProgress, markDone, saveProgress, undoDone } from "./progress";
 import { regionForLesson } from "./engine/music";
 import {
   linesIn,
+  greetingLines,
   loadBundledScript,
   parseScript,
   reviewCinema,
@@ -422,9 +423,9 @@ async function playPlace(id: string): Promise<"done" | "leave"> {
       const captionText = `${t(messages(), "ui.card.place", { n })} · ${t(messages(), `ui.place.${String(n).padStart(2, "0")}`)}`;
       result = await flyTo(host(), fromId, id, progress.doneIds, captionText, sound, labels());
     } else if (part === "arrival") {
-      result = await playLines(linesIn(script, folder, "arrive"), "arrival", folder, "arrival", "arrival", label);
+      result = await playLines([], "arrival", folder, "arrival", "arrival", label);
     } else if (part === "greet") {
-      result = await playLines(linesIn(script, folder, "greet"), "greeting", folder, "greet", "plain");
+      result = await playLines(greetingLines(script, folder), "greeting", folder, "greet", "plain");
     } else if (part === "key") {
       result = await playLines(linesIn(script, folder, "key"), "friend-loop", folder, "key", "plain", label);
     } else if (part === "history") {

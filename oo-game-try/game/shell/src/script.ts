@@ -47,6 +47,15 @@ export function linesIn(lines: ScriptLine[], section: string, kind?: string): Sc
     .filter((line) => line.flags !== "PHONE-ONLY");
 }
 
+/**
+ * The greeting film carries the steal (2026-12-02): the friend arrives with the key (greet.01),
+ * the drone snatches it (arrive.01 at 3 s, arrive.02 at 5 s, arrive.03 after), then greet.02.
+ * The arrival film is only Dad and the boy landing the balloon, so it plays with no lines.
+ */
+export function greetingLines(lines: ScriptLine[], section: string): ScriptLine[] {
+  return [...linesIn(lines, section, "greet"), ...linesIn(lines, section, "arrive")].sort((a, b) => a.playOrder - b.playOrder);
+}
+
 export function stillFromNote(note: string): string | null {
   const match = note.match(/([0-9]{2}-[a-z0-9-]+\/history-\d)/i);
   return match ? match[1] : null;
