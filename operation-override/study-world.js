@@ -169,12 +169,6 @@
         var text = stamp(value);
         setItem(real, text);
         onWrite(text);
-        var items = newItemIds(prev, text);
-        for (var i = 0; i < items.length; i += 1) {
-        if (!claim(items[i])) continue;
-        watchNote(onNote(items[i]), items[i], releaseClaim);
-        }
-        rememberLoss(text);
         return;
       }
       return setItem(key, value);
@@ -196,6 +190,143 @@
     return { claim: claim, release: releaseClaim, getItem: getItem, setItem: setItem };
   }
 
+  var SCORE_SESSION = "operation-override-score-session";
+
+  function localDate(now) {
+    var date = now instanceof Date ? now : new Date();
+    var month = date.getMonth() + 1;
+    var day = date.getDate();
+    return date.getFullYear() + "-" + (month < 10 ? "0" : "") + month + "-" + (day < 10 ? "0" : "") + day;
+  }
+
+  function startWordScore(stages) {
+    var list = stages || [];
+    var slots = [];
+    list.forEach(function (stage, stageIndex) {
+      if (!stage || stage.kind === "picture") return;
+      (stage.lines || []).forEach(function (line, itemIndex) {
+        var cursor = 0;
+        (line || []).forEach(function (tok, tokenIndex) {
+          var keys = 1;
+          if (tok && tok.t === "os") keys = tok.n;
+          else if (tok && tok.t === "word") keys = String(tok.w || "").length;
+          if (tok && tok.t === "word" && keys > 0) {
+            slots.push({ stageIndex: stageIndex, itemIndex: itemIndex, tokenIndex: tokenIndex, start: cursor, end: cursor + keys });
+          }
+          cursor += keys;
+        });
+      });
+    });
+    var clean = {};
+    var dirty = {};
+    function slotId(slot) {
+      return slot.stageIndex + ":" + slot.itemIndex + ":" + slot.tokenIndex;
+    }
+    function spanAt(stageIndex, itemIndex, keyIndex) {
+      for (var i = 0; i < slots.length; i += 1) {
+        var slot = slots[i];
+        if (slot.stageIndex === stageIndex && slot.itemIndex === itemIndex && keyIndex >= slot.start && keyIndex < slot.end) return slot;
+      }
+      return null;
+    }
+    function wipe(match) {
+      Object.keys(clean).forEach(function (key) { if (match(key)) delete clean[key]; });
+      Object.keys(dirty).forEach(function (key) { if (match(key)) delete dirty[key]; });
+    }
+    return {
+      total: slots.length,
+      reset: function () {
+        clean = {};
+        dirty = {};
+      },
+      cleanCount: function () {
+        var count = 0;
+        for (var i = 0; i < slots.length; i += 1) if (clean[slotId(slots[i])]) count += 1;
+        return count;
+      },
+      observe: function (prev, next) {
+        if (!prev || !next || prev.phase !== "play") return;
+        var stage = list[prev.stageIndex];
+        if (!stage || stage.kind === "picture") return;
+        if (next.messageKind === "bad") {
+          if (stage.pushback && next.itemIndex === 0 && next.keyIndex === 0) {
+            wipe(function (key) { return key.indexOf(prev.stageIndex + ":") === 0; });
+            return;
+          }
+          if (stage.hidden && next.keyIndex === 0 && next.itemIndex === prev.itemIndex) {
+            wipe(function (key) { return key.indexOf(prev.stageIndex + ":" + prev.itemIndex + ":") === 0; });
+            return;
+          }
+          var missed = spanAt(prev.stageIndex, prev.itemIndex, prev.keyIndex);
+          if (missed) dirty[slotId(missed)] = true;
+          return;
+        }
+        var was = spanAt(prev.stageIndex, prev.itemIndex, prev.keyIndex);
+        if (!was) return;
+        var moved = next.stageIndex !== prev.stageIndex || next.itemIndex !== prev.itemIndex || next.keyIndex !== prev.keyIndex || next.phase !== "play";
+        if (!moved || next.keyIndex < was.end && next.itemIndex === prev.itemIndex && next.stageIndex === prev.stageIndex && next.phase === "play") return;
+        var id = slotId(was);
+        if (!dirty[id]) clean[id] = true;
+        delete dirty[id];
+      }
+    };
+  }
+
+  function readScoreSession(store) {
+    if (!store) return {};
+    try {
+      var parsed = JSON.parse(store.getItem(SCORE_SESSION) || "{}");
+      return parsed && typeof parsed === "object" ? parsed : {};
+    } catch (err) {
+      return {};
+    }
+  }
+
+  function noteCompletion(itemId, scoreValue, scoreMax, sessionStore) {
+    itemId = String(itemId || "");
+    if (!/^lesson-\d{2}$/.test(itemId) && itemId !== "ending") return false;
+    var store = sessionStore || (typeof sessionStorage !== "undefined" ? sessionStorage : null);
+    var seen = readScoreSession(store);
+    if (seen[itemId]) return false;
+    var auth = typeof window !== "undefined" ? window.MRJ_AUTH : null;
+    var student = "";
+    try {
+      if (auth && typeof auth.student === "function") student = auth.student();
+    } catch (err) {
+      student = "";
+    }
+    if (student && typeof student === "object") student = student.id;
+    student = String(student || "").trim();
+    if (!student || !auth || typeof auth.noteScore !== "function") {
+      try {
+        if (typeof window !== "undefined" && window.parent && window.parent !== window) {
+          window.parent.postMessage({
+            type: "oo-score",
+            itemId: itemId,
+            scoreValue: scoreValue,
+            scoreMax: scoreMax
+          }, window.location.origin);
+        }
+      } catch (err) {}
+      return false;
+    }
+    var max = Math.max(0, Number(scoreMax) || 0);
+    var value = Math.max(0, Number(scoreValue) || 0);
+    if (value > max) value = max;
+    seen[itemId] = true;
+    if (store) {
+      try { store.setItem(SCORE_SESSION, JSON.stringify(seen)); } catch (err) {}
+    }
+    window.MRJ_AUTH.noteScore({
+      program: PROGRAM,
+      itemId: itemId,
+      scoreValue: value,
+      scoreMax: max,
+      localDate: localDate()
+    });
+    return true;
+  }
+
   var api = {
     PROGRAM: PROGRAM,
     LEGACY_PROGRESS: LEGACY_PROGRESS,
@@ -204,7 +335,10 @@
     storyIdFor: storyIdFor,
     preferRemote: preferRemote,
     newItemIds: newItemIds,
-    installStorage: installStorage
+    installStorage: installStorage,
+    startWordScore: startWordScore,
+    noteCompletion: noteCompletion,
+    localDate: localDate
   };
   global.OOStudyWorld = api;
 
@@ -270,16 +404,6 @@
     });
   }
 
-  function scoreAuth() {
-    return eachAuth(function (auth) {
-      var id = "";
-      try { id = typeof auth.student === "function" ? asId(auth.student()) : ""; }
-      catch (err) { id = ""; }
-      if (!id || typeof auth.noteScore !== "function") return null;
-      return auth;
-    });
-  }
-
   function applyClassTeacher() {
     if (!classTeacher()) return;
     try {
@@ -305,43 +429,6 @@
       map["review-" + rr] = "Review " + rr;
     }
     global.MRJ_ITEM_LABELS = map;
-  }
-
-  function watchNote(result, itemId, release) {
-    function missed(ok) {
-      if (ok === false) release(itemId);
-    }
-    if (result === false) {
-      missed(false);
-      return;
-    }
-    if (result && typeof result.then === "function") {
-      result.then(missed, function () { missed(false); });
-    }
-  }
-
-  function noteScore(itemId) {
-    var auth = scoreAuth();
-    if (!auth) return false;
-    try {
-      var result = auth.noteScore({
-        program: PROGRAM,
-        itemId: itemId,
-        scoreValue: 1,
-        scoreMax: 1,
-        scorePct: 100
-      });
-      if (result && typeof result.then === "function") {
-        return result.then(function (data) {
-          if (data && (data.ok || data.queued)) return true;
-          return false;
-        }, function () { return false; });
-      }
-      if (result && typeof result === "object") return !!(result.ok || result.queued);
-      return result !== false;
-    } catch (err) {
-      return false;
-    }
   }
 
   var saveTimer = 0;
@@ -389,19 +476,10 @@
     labels();
     var bridge = installStorage(global.localStorage, {
       studentId: function () { return id; },
-      onNote: noteScore,
       onWrite: scheduleSave
     });
     var originalSet = bridge.setItem;
     applyClassTeacher();
-    global.addEventListener("storage", function (event) {
-      if (!event || event.key !== progressKey(id)) return;
-      var items = newItemIds(event.oldValue, event.newValue);
-      for (var i = 0; i < items.length; i += 1) {
-        if (!bridge.claim(items[i])) continue;
-        watchNote(noteScore(items[i]), items[i], bridge.release);
-      }
-    });
     var auth = global.MRJ_AUTH;
     var local = "";
     try { local = global.localStorage.getItem(progressKey(id)) || ""; } catch (err) { local = ""; }
@@ -456,6 +534,29 @@
 
   global.document.addEventListener("mrj-auth-ready", onReady);
   global.document.addEventListener("mrj-teacher", function () { applyClassTeacher(); });
+  global.addEventListener("message", function (event) {
+    if (!event || event.origin !== global.location.origin) return;
+    var data = event.data;
+    if (!data || data.type !== "oo-score") return;
+    noteCompletion(data.itemId, data.scoreValue, data.scoreMax);
+  });
+  function endingTyped() {
+    var root = global.document;
+    var card = root.querySelector("[data-moment='ending'] [data-master]");
+    var typed = root.querySelector("[data-moment='ending'] [data-typed]");
+    if (!card || !typed) return;
+    var line = card.getAttribute("data-master") || "";
+    if (line && typed.getAttribute("data-typed") === line) noteCompletion("ending", 1, 1);
+  }
+  var appNode = global.document.getElementById("app") || global.document.body;
+  if (appNode && global.MutationObserver) {
+    new global.MutationObserver(endingTyped).observe(appNode, {
+      subtree: true,
+      childList: true,
+      attributes: true,
+      attributeFilter: ["data-typed"]
+    });
+  }
   if (global.document.readyState === "loading") {
     global.document.addEventListener("DOMContentLoaded", arm);
   } else {
