@@ -55,3 +55,53 @@ export function lessonUrls(id: string, lang: string): { preferred: string; fallb
     fallback: `../oo-lessons-try/play.html?${query}`,
   };
 }
+
+export const REVIEW_SHELL_PARTS = ["review", "lesson", "review-pass"] as const;
+
+export function firstResumePart(id: string): string {
+  if (id === "opening" || id === "ending") return id;
+  if (isReviewId(id)) return "review";
+  return "fly";
+}
+
+export function partsFor(id: string): readonly string[] {
+  if (id === "opening") return ["opening"];
+  if (id === "ending") return ["ending"];
+  if (isReviewId(id)) return REVIEW_SHELL_PARTS;
+  return PLACE_PARTS;
+}
+
+/** Map a shell part name to the teacher-panel part name when one exists. */
+export function teacherPartName(part: string): string {
+  const map: Record<string, string> = {
+    fly: "flight",
+    greet: "greeting",
+    key: "friend",
+    won: "key-won",
+    review: "review-film",
+    lesson: "meet",
+  };
+  return map[part] || part;
+}
+
+export function shouldSkipPart(id: string, part: string, resumePart: string | null | undefined): boolean {
+  if (!resumePart) return false;
+  const parts = partsFor(id);
+  const at = parts.indexOf(part);
+  const start = parts.indexOf(resumePart);
+  return at >= 0 && start >= 0 && at < start;
+}
+
+export function resumePoint(progress: { doneIds: readonly string[]; resume?: { id: string; part: string } | null; cursor?: { id: string; part: string } | null }): { id: string; part: string } {
+  const point = progress.resume || progress.cursor;
+  if (point?.id && !progress.doneIds.includes(point.id)) {
+    const parts = partsFor(point.id);
+    const part = parts.includes(point.part) ? point.part : firstResumePart(point.id);
+    return { id: point.id, part };
+  }
+  for (const id of storyOrder()) {
+    if (!progress.doneIds.includes(id)) return { id, part: firstResumePart(id) };
+  }
+  return { id: "ending", part: "ending" };
+}
+

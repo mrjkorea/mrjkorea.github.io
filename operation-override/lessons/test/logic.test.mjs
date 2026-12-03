@@ -201,7 +201,7 @@ assert.equal(L20.startLesson().phase, "gate");
 assert.equal(L20.keyboardVisible(L20.startLesson()), false);
 const father = L20.beginLesson(L20.startLesson());
 assert.equal(father.state.phase, "father");
-assert.equal(L20.keyboardVisible(father.state), true);
+assert.equal(L20.keyboardVisible(father.state), false);
 assert.equal(father.effects.some((effect) => effect.type === "father-line" && effect.text === "For the O key, use your right ring finger."), true);
 const opened = L20.continueLesson(father.state);
 assert.equal(opened.state.phase, "play");

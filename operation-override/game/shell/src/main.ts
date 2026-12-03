@@ -8,7 +8,7 @@ import { asset, SFX } from "./media";
 import { playMoment, primeFilm } from "./moment";
 import { playEndingScene } from "./ending-play";
 import { keycapLabel, lessonId, storyOrder } from "./places";
-import { loadProgress, markDone, saveProgress, undoDone } from "./progress";
+import { loadProgress, markDone, rememberResume, saveProgress, undoDone } from "./progress";
 import { regionForLesson } from "./engine/music";
 import {
   linesIn,
@@ -21,7 +21,7 @@ import {
 import { stealForLesson } from "./steal";
 import { fallbackStill, momentFilm, momentStill, type MomentKind } from "./stills";
 import { installTeacherStub, loadTeacherModule, signInStub, storyIds, teacherPasswordOk } from "./teacher";
-import { isLessonId, isReviewId, nextStoryId } from "./flow";
+import { firstResumePart, isLessonId, isReviewId, nextStoryId, resumePoint, shouldSkipPart, teacherPartName } from "./flow";
 import { parseVoiceMap, voiceUrls, type VoiceMap } from "./voice";
 import { PLACE_PARTS } from "./travel";
 import { segmentFor } from "./timeline";
@@ -195,10 +195,11 @@ function showTitle(): void {
 }
 
 function nextStudentStep(): string {
-  for (const id of storyOrder()) {
-    if (!progress.doneIds.includes(id)) return id;
-  }
-  return "ending";
+  return resumePoint(progress).id;
+}
+
+function remember(id: string, part: string): void {
+  rememberResume(progress, id, part, teacherPartName(part));
 }
 
 function openTeacher(): void {
@@ -401,8 +402,11 @@ async function playPlace(id: string): Promise<"done" | "leave"> {
   const folder = place.folder;
   const fromId = n === 1 ? "home" : lessonId(n - 1);
   const label = keycapLabel(id);
+  const startPart = progress.resume?.id === id ? progress.resume.part : firstResumePart(id);
   for (const part of PLACE_PARTS) {
     if (jump) return "leave";
+    if (shouldSkipPart(id, part, startPart)) continue;
+    remember(id, part);
     let result: "done" | "leave" = "done";
     if (part === "fly") {
       const captionText = `${t(messages(), "ui.card.place", { n })} · ${t(messages(), `ui.place.${String(n).padStart(2, "0")}`)}`;
@@ -431,17 +435,26 @@ async function playPlace(id: string): Promise<"done" | "leave"> {
 }
 
 async function playReview(id: string): Promise<"done" | "leave"> {
+  const startPart = progress.resume?.id === id ? progress.resume.part : firstResumePart(id);
   sound.playArea("lesson");
-  let result = await playLines(reviewCinema(script, id), "greeting", "review", "review", "plain", "", (line) => reviewStill(line));
-  if (result === "leave") return "leave";
-  sound.stopMusic();
-  result = await playLesson(host(), id, progress.language ?? "en", messages());
-  if (result === "leave") return "leave";
+  if (!shouldSkipPart(id, "review", startPart)) {
+    remember(id, "review");
+    const result = await playLines(reviewCinema(script, id), "greeting", "review", "review", "plain", "", (line) => reviewStill(line));
+    if (result === "leave") return "leave";
+  }
+  if (!shouldSkipPart(id, "lesson", startPart)) {
+    remember(id, "lesson");
+    sound.stopMusic();
+    const result = await playLesson(host(), id, progress.language ?? "en", messages());
+    if (result === "leave") return "leave";
+  }
+  remember(id, "review-pass");
   sound.playArea("lesson");
   return playLines(reviewPass(script, id), "greeting", "review", "review-pass", "plain", "", () => asset("opening/opening-film.webp"));
 }
 
 async function playEnding(): Promise<"done" | "leave"> {
+  remember("ending", "ending");
   sound.playArea("ending");
   const listed = listedStills(clips, "ending", "ending");
   const stills = listed.length > 0 ? listed : [0, 1, 2, 3, 4].map((index) => fallbackStill("ending", "ending", undefined, index));
@@ -449,6 +462,7 @@ async function playEnding(): Promise<"done" | "leave"> {
 }
 
 async function playOpening(): Promise<"done" | "leave"> {
+  remember("opening", "opening");
   sound.playArea("title");
   return playLines(linesIn(script, "opening"), "opening", "opening", "opening", "plain");
 }
@@ -507,6 +521,7 @@ async function runFrom(start: string): Promise<void> {
     else teacherApi?.markChecked(cursor);
     const next = nextStoryId(cursor);
     if (!next) break;
+    remember(next, firstResumePart(next));
     cursor = next;
   }
   showDone();
