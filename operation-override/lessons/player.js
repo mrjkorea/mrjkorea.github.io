@@ -43,6 +43,8 @@
   const REVIEW_BEAT_CAP_MS = 15000;
   let voiceMap = {};
   let lineLocale = {};
+  /* Review beats that have a recording in the student's language (review-voice.json). */
+  let reviewHave = [];
   /* These names exist only under oslo-try. Every other Harper word, picture
      painted for the lessons, phonetic, and father line exists under
      oo-lessons-try or in this folder. One URL is requested, so a missing
@@ -464,6 +466,13 @@
           return response.json();
         }).then(function (data) {
           if (data && typeof data === "object") lineLocale = data;
+        }).catch(function () {}));
+      }
+      if (lang !== "en") {
+        jobs.push(fetch("review-voice.json", { cache: "no-store" }).then(function (response) {
+          return response.ok ? response.json() : {};
+        }).then(function (data) {
+          reviewHave = (data && data[lang]) || [];
         }).catch(function () {}));
       }
       return Promise.all(jobs);
@@ -960,6 +969,9 @@
         return BEAT_LABEL[beat] || "";
       }
       function reviewVoiceUrl(beat) {
+        if (lang !== "en" && reviewHave.indexOf(beat) >= 0) {
+          return "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/review/" + encodeURIComponent(lang) + "/review." + beat + ".01.mp3";
+        }
         const entry = voiceMap[REVIEW_VOICE[beat] || ""];
         const url = entry && typeof entry === "object" ? entry.url : typeof entry === "string" ? entry : "";
         return url ? publishedMediaUrl(url) : "";
