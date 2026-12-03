@@ -1047,13 +1047,15 @@
     "duration_ms": 4284
   },
   "04-canada.greet.02": {
-    "url": "../operation-override/assets/audio/04-canada/04-canada.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/04-canada/04-canada.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2978
+    "asr_checked": true,
+    "text": "Forget that drone. Here's some Canada fun!",
+    "duration_ms": 2795,
+    "replaces": "../operation-override/assets/audio/04-canada/04-canada.greet.02.mp3"
   },
   "04-canada.hist.01": {
     "url": "../operation-override/assets/audio/04-canada/04-canada.hist.01.mp3",
@@ -1200,13 +1202,15 @@
     "duration_ms": 4232
   },
   "04-canada.won.04": {
-    "url": "../operation-override/assets/audio/04-canada/04-canada.won.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/04-canada/04-canada.won.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3553
+    "asr_checked": true,
+    "text": "Great job! Paddle safe, and keep those fingers warm.",
+    "duration_ms": 3683,
+    "replaces": "../operation-override/assets/audio/04-canada/04-canada.won.04.mp3"
   },
   "review-01.intro.01": {
     "url": "../operation-override/assets/audio/review-01/review-01.intro.01.mp3",
@@ -1366,13 +1370,15 @@
     "duration_ms": 4232
   },
   "05-japan.hist.02": {
-    "url": "../operation-override/assets/audio/05-japan/05-japan.hist.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/05-japan/05-japan.hist.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4467
+    "asr_checked": true,
+    "text": "This wooden temple is over 1,300 years old!",
+    "duration_ms": 4284,
+    "replaces": "../operation-override/assets/audio/05-japan/05-japan.hist.02.mp3"
   },
   "05-japan.hist.03": {
     "url": "../operation-override/assets/audio/05-japan/05-japan.hist.03.mp3",
@@ -1580,13 +1586,15 @@
     "duration_ms": 3030
   },
   "06-haiti.hist.04": {
-    "url": "../operation-override/assets/audio/06-haiti/06-haiti.hist.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/06-haiti/06-haiti.hist.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2900
+    "asr_checked": true,
+    "text": "Thousands of workers carried stones up the mountain.",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/06-haiti/06-haiti.hist.04.mp3"
   },
   "06-haiti.key.01": {
     "url": "../operation-override/assets/audio/06-haiti/06-haiti.key.01.mp3",
@@ -2682,13 +2690,15 @@
     "duration_ms": 3970
   },
   "11-dubai.hist.04": {
-    "url": "../operation-override/assets/audio/11-dubai/11-dubai.hist.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/11-dubai/11-dubai.hist.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4441
+    "asr_checked": true,
+    "text": "Long ago, divers swam deep to find pearls.",
+    "duration_ms": 4624,
+    "replaces": "../operation-override/assets/audio/11-dubai/11-dubai.hist.04.mp3"
   },
   "11-dubai.key.01": {
     "url": "../operation-override/assets/audio/11-dubai/11-dubai.key.01.mp3",
@@ -3033,13 +3043,15 @@
     "duration_ms": 3396
   },
   "review-03.recall.03": {
-    "url": "../operation-override/assets/audio/review-03/review-03.recall.03.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/review-03/review-03.recall.03.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4232
+    "asr_checked": true,
+    "text": "Picture the little boats crossing the creek. Slow and smooth.",
+    "duration_ms": 5068,
+    "replaces": "../operation-override/assets/audio/review-03/review-03.recall.03.mp3"
   },
   "review-03.recall.04": {
     "url": "../operation-override/assets/audio/review-03/review-03.recall.04.mp3",
@@ -3543,13 +3555,15 @@
     "duration_ms": 3265
   },
   "15-freeport.greet.02": {
-    "url": "../operation-override/assets/audio/15-freeport/15-freeport.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/15-freeport/15-freeport.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2612
+    "asr_checked": true,
+    "text": "Sit on the dock with me. Story time!",
+    "duration_ms": 2064,
+    "replaces": "../operation-override/assets/audio/15-freeport/15-freeport.greet.02.mp3"
   },
   "15-freeport.hist.01": {
     "url": "../operation-override/assets/audio/15-freeport/15-freeport.hist.01.mp3",
@@ -4256,22 +4270,26 @@
     "duration_ms": 1959
   },
   "18-shanghai.hist.01": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.hist.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.hist.01.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2978
+    "asr_checked": true,
+    "text": "Long ago, Shanghai was a little fishing town.",
+    "duration_ms": 2978,
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.hist.01.mp3"
   },
   "18-shanghai.hist.02": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.hist.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.hist.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4232
+    "asr_checked": true,
+    "text": "This is Yu Garden. A man made it for his mom and dad.",
+    "duration_ms": 3683,
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.hist.02.mp3"
   },
   "18-shanghai.hist.03": {
     "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.hist.03.mp3",
@@ -4283,13 +4301,15 @@
     "duration_ms": 3683
   },
   "18-shanghai.hist.04": {
-    "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.hist.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.hist.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4859
+    "asr_checked": true,
+    "text": "The Pearl Tower has big round balls. It is very, very tall!",
+    "duration_ms": 4206,
+    "replaces": "../operation-override/assets/audio/18-shanghai/18-shanghai.hist.04.mp3"
   },
   "18-shanghai.key.01": {
     "url": "../operation-override/assets/audio/18-shanghai/18-shanghai.key.01.mp3",
@@ -4674,13 +4694,15 @@
     "duration_ms": 3082
   },
   "20-oslo.hist.01": {
-    "url": "../operation-override/assets/audio/20-oslo/20-oslo.hist.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/20-oslo/20-oslo.hist.01.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2847
+    "asr_checked": true,
+    "text": "Oslo is about 1,000 years old!",
+    "duration_ms": 2429,
+    "replaces": "../operation-override/assets/audio/20-oslo/20-oslo.hist.01.mp3"
   },
   "20-oslo.hist.02": {
     "url": "../operation-override/assets/audio/20-oslo/20-oslo.hist.02.mp3",
@@ -6070,13 +6092,15 @@
     "duration_ms": 4754
   },
   "26-cuba.greet.02": {
-    "url": "../operation-override/assets/audio/26-cuba/26-cuba.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/26-cuba/26-cuba.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2011
+    "asr_checked": true,
+    "text": "Walk with me down my street.",
+    "duration_ms": 2011,
+    "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.greet.02.mp3"
   },
   "26-cuba.hist.01": {
     "url": "../operation-override/assets/audio/26-cuba/26-cuba.hist.01.mp3",
@@ -6304,13 +6328,15 @@
     "duration_ms": 2717
   },
   "27-mexico.hist.04": {
-    "url": "../operation-override/assets/audio/27-mexico/27-mexico.hist.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/27-mexico/27-mexico.hist.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3448
+    "asr_checked": true,
+    "text": "Many people lived here, making pots and tools.",
+    "duration_ms": 3265,
+    "replaces": "../operation-override/assets/audio/27-mexico/27-mexico.hist.04.mp3"
   },
   "27-mexico.key.01": {
     "url": "../operation-override/assets/audio/27-mexico/27-mexico.key.01.mp3",
@@ -6769,40 +6795,48 @@
     "duration_ms": 4519
   },
   "29-wellington.greet.02": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3370
+    "asr_checked": true,
+    "text": "Hold on tight! Let me tell you about my city.",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.greet.02.mp3"
   },
   "29-wellington.hist.01": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.hist.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.hist.01.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2847
+    "asr_checked": true,
+    "text": "Wellington is the capital city of New Zealand.",
+    "duration_ms": 2978,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.hist.01.mp3"
   },
   "29-wellington.hist.02": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.hist.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.hist.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3500
+    "asr_checked": true,
+    "text": "Wellington is very windy. Hold on to your hat!",
+    "duration_ms": 3605,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.hist.02.mp3"
   },
   "29-wellington.hist.03": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.hist.03.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.hist.03.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2482
+    "asr_checked": true,
+    "text": "A red cable car climbs up the hill.",
+    "duration_ms": 2482,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.hist.03.mp3"
   },
   "29-wellington.hist.04": {
     "url": "../operation-override/assets/audio/29-wellington/29-wellington.hist.04.mp3",
@@ -6814,13 +6848,15 @@
     "duration_ms": 2482
   },
   "29-wellington.key.01": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.key.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.key.01.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4624
+    "asr_checked": true,
+    "text": "The drone took my key! Our sound is w, like in Wellington.",
+    "duration_ms": 5068,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.key.01.mp3"
   },
   "29-wellington.lesson.01": {
     "url": "../operation-override/assets/audio/29-wellington/29-wellington.lesson.01.mp3",
@@ -6922,13 +6958,15 @@
     "duration_ms": 3631
   },
   "29-wellington.won.04": {
-    "url": "../operation-override/assets/audio/29-wellington/29-wellington.won.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/29-wellington/29-wellington.won.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2847
+    "asr_checked": true,
+    "text": "Brilliant! Hold on to your hats out there!",
+    "duration_ms": 2769,
+    "replaces": "../operation-override/assets/audio/29-wellington/29-wellington.won.04.mp3"
   },
   "30-whitby.arrive.01": {
     "url": "../operation-override-media/game-try/voice/rerecord-57/30-whitby/30-whitby.arrive.01.mp3",
@@ -7174,13 +7212,15 @@
     "duration_ms": 4023
   },
   "31-vietnam.greet.02": {
-    "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/31-vietnam/31-vietnam.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1358
+    "asr_checked": true,
+    "text": "Look at the bay with me.",
+    "duration_ms": 1463,
+    "replaces": "../operation-override/assets/audio/31-vietnam/31-vietnam.greet.02.mp3"
   },
   "31-vietnam.hist.01": {
     "url": "../operation-override/assets/audio/31-vietnam/31-vietnam.hist.01.mp3",
@@ -7552,13 +7592,15 @@
     "duration_ms": 3970
   },
   "review-08.recall.01": {
-    "url": "../operation-override/assets/audio/review-08/review-08.recall.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/review-08/review-08.recall.01.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4336
+    "asr_checked": true,
+    "text": "Remember the red cable car? Hold on, and type steady.",
+    "duration_ms": 4284,
+    "replaces": "../operation-override/assets/audio/review-08/review-08.recall.01.mp3"
   },
   "review-08.recall.02": {
     "url": "../operation-override/assets/audio/review-08/review-08.recall.02.mp3",
@@ -7880,49 +7922,59 @@
     "duration_ms": 4284
   },
   "34-zurich.greet.02": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2900
+    "asr_checked": true,
+    "text": "Look at the lake! Let's talk about Zurich.",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.greet.02.mp3"
   },
   "34-zurich.hist.01": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.hist.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.01.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3187
+    "asr_checked": true,
+    "text": "Long ago, Romans built a small town here.",
+    "duration_ms": 3317,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.hist.01.mp3"
   },
   "34-zurich.hist.02": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.hist.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3631
+    "asr_checked": true,
+    "text": "This church with two towers is over 800 years old.",
+    "duration_ms": 4153,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.hist.02.mp3"
   },
   "34-zurich.hist.03": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.hist.03.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.03.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3187
+    "asr_checked": true,
+    "text": "A river flows from the lake through the old town.",
+    "duration_ms": 2900,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.hist.03.mp3"
   },
   "34-zurich.hist.04": {
-    "url": "../operation-override/assets/audio/34-zurich/34-zurich.hist.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2717
+    "asr_checked": true,
+    "text": "Blue and white trams go all around the city.",
+    "duration_ms": 2847,
+    "replaces": "../operation-override/assets/audio/34-zurich/34-zurich.hist.04.mp3"
   },
   "34-zurich.key.01": {
     "url": "../operation-override/assets/audio/34-zurich/34-zurich.key.01.mp3",
@@ -8078,13 +8130,15 @@
     "duration_ms": 5460
   },
   "35-cook-islands.greet.02": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.greet.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.greet.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3082
+    "asr_checked": true,
+    "text": "Sit by the water. Let me tell you a story.",
+    "duration_ms": 2952,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.greet.02.mp3"
   },
   "35-cook-islands.hist.01": {
     "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.01.mp3",
@@ -8096,40 +8150,48 @@
     "duration_ms": 3135
   },
   "35-cook-islands.hist.02": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.hist.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3135
+    "asr_checked": true,
+    "text": "A calm blue lagoon goes around this island.",
+    "duration_ms": 3030,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.02.mp3"
   },
   "35-cook-islands.hist.03": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.03.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.hist.03.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4284
+    "asr_checked": true,
+    "text": "Long ago, sailors found these islands using the stars.",
+    "duration_ms": 4284,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.03.mp3"
   },
   "35-cook-islands.hist.04": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.04.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.hist.04.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 2664
+    "asr_checked": true,
+    "text": "The islands are named after Captain Cook.",
+    "duration_ms": 2664,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.04.mp3"
   },
   "35-cook-islands.key.01": {
-    "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.key.01.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.key.01.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 4624
+    "asr_checked": true,
+    "text": "The Tab key is gone! Our sound is oo, like in book.",
+    "duration_ms": 4650,
+    "replaces": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.key.01.mp3"
   },
   "35-cook-islands.lesson.01": {
     "url": "../operation-override/assets/audio/35-cook-islands/35-cook-islands.lesson.01.mp3",
@@ -8296,13 +8358,15 @@
     "duration_ms": 2142
   },
   "36-waterloo.hist.02": {
-    "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.hist.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/36-waterloo/36-waterloo.hist.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 1933
+    "asr_checked": true,
+    "text": "People made this big hill by hand!",
+    "duration_ms": 2064,
+    "replaces": "../operation-override/assets/audio/36-waterloo/36-waterloo.hist.02.mp3"
   },
   "36-waterloo.hist.03": {
     "url": "../operation-override/assets/audio/36-waterloo/36-waterloo.hist.03.mp3",
@@ -8458,22 +8522,26 @@
     "duration_ms": 4754
   },
   "review-09.recall.02": {
-    "url": "../operation-override/assets/audio/review-09/review-09.recall.02.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/review-09/review-09.recall.02.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3814
+    "asr_checked": true,
+    "text": "Think of the clear blue lake. Keep your mind clear too.",
+    "duration_ms": 3814,
+    "replaces": "../operation-override/assets/audio/review-09/review-09.recall.02.mp3"
   },
   "review-09.recall.03": {
-    "url": "../operation-override/assets/audio/review-09/review-09.recall.03.mp3",
+    "url": "../operation-override-media/game-try/voice/v3/review-09/review-09.recall.03.mp3",
     "voice": "friend",
-    "source": "old",
-    "status": "old",
+    "source": "fish-1203b",
+    "status": "ready",
     "words_match": true,
-    "old": true,
-    "duration_ms": 3814
+    "asr_checked": true,
+    "text": "Picture the canoes sailing by the stars. Find your way.",
+    "duration_ms": 4232,
+    "replaces": "../operation-override/assets/audio/review-09/review-09.recall.03.mp3"
   },
   "review-09.recall.04": {
     "url": "../operation-override/assets/audio/review-09/review-09.recall.04.mp3",
