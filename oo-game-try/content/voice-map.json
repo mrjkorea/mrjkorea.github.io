@@ -6099,7 +6099,7 @@
     "words_match": true,
     "asr_checked": true,
     "text": "Walk with me down my street.",
-    "duration_ms": 2011,
+    "duration_ms": 2299,
     "replaces": "../operation-override/assets/audio/26-cuba/26-cuba.greet.02.mp3"
   },
   "26-cuba.hist.01": {
