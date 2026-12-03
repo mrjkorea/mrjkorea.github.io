@@ -37,6 +37,7 @@
   const REVIEW_CLIP_END = { zap: 3.0, transfer: null, explode: 3.0, pop: null, rebuild: null };
   const REVIEW_BEAT_CAP_MS = 15000;
   let voiceMap = {};
+  let lineLocale = {};
   const FINGER_OF = {
     q: ["left", "pinky"], a: ["left", "pinky"], z: ["left", "pinky"],
     w: ["left", "ring"], s: ["left", "ring"], x: ["left", "ring"],
@@ -477,6 +478,12 @@
           return response.json();
         }).then(function (data) {
           if (data && typeof data === "object") Object.assign(ui, filterUi(data));
+        }).catch(function () {}));
+        jobs.push(fetch("../content/locale/" + encodeURIComponent(lang) + ".json", { cache: "no-store" }).then(function (response) {
+          if (!response.ok) return null;
+          return response.json();
+        }).then(function (data) {
+          if (data && typeof data === "object") lineLocale = data;
         }).catch(function () {}));
       }
       return Promise.all(jobs);
@@ -955,6 +962,13 @@
         });
       }
 
+      function reviewLineText(beat) {
+        const id = REVIEW_VOICE[beat] || "";
+        if (lineLocale[id]) return lineLocale[id];
+        const entry = voiceMap[id];
+        if (entry && typeof entry === "object" && entry.text) return entry.text;
+        return BEAT_LABEL[beat] || "";
+      }
       function reviewVoiceUrl(beat) {
         const entry = voiceMap[REVIEW_VOICE[beat] || ""];
         const url = entry && typeof entry === "object" ? entry.url : typeof entry === "string" ? entry : "";
@@ -1633,7 +1647,7 @@
         const caption = document.getElementById("film-caption");
         if (caption) {
           caption.hidden = !film;
-          caption.textContent = film ? (BEAT_LABEL[state.beat] || "") : "";
+          caption.textContent = film ? reviewLineText(state.beat) : "";
         }
         window.requestAnimationFrame(function () {
           measureReach();

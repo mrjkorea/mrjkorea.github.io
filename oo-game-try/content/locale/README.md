@@ -4,7 +4,7 @@ Story lines, UI strings, and spoken fallbacks for the 15 languages. English is t
 
 | File | What it is |
 |---|---|
-| `<lang>.json` | One string for every `line_id` in the current English script (1,223 keys). |
+| `<lang>.json` | One string for every `line_id` in the current English script (1,309 keys). |
 | `<lang>.ui.json` | UI strings. `en.ui.json` is the full key list. |
 | `<lang>.fallback.json` | Short spoken stand-in for each `*.sound.01` line (40 keys), used when that clip is missing. |
 
@@ -12,7 +12,7 @@ Languages: `en`, `ko`, `zh-Hans`, `ja`, `es`, `hi`, `de`, `vi`, `pt-BR`, `id`, `
 
 ## Where the text came from
 
-Line files started from engine PR2 `content/locale/*.json` at `377e03d`, then the 21 spoken-line updates in `game-try/locale-21` (balloon flight, magnet pull, and that place's steal tool). `oo-game-try/content/script/en.csv` was **NOT FOUND** (the script-voice files were not in this repo yet). The check used engine PR2 `content/script/en.csv` at `377e03d`. `en.json` matches that file's `text` column for all 1,223 ids.
+Line files started from engine PR2 `content/locale/*.json` at `377e03d`, then the 21 spoken-line updates in `game-try/locale-21` (balloon flight, magnet pull, and that place's steal tool). `oo-game-try/content/script/en.csv` was **NOT FOUND** (the script-voice files were not in this repo yet). The check used engine PR2 `content/script/en.csv` at `377e03d`. `en.json` matches that file's `text` column for all 1,309 ids (1,223 original, plus 80 arrival lines and 6 review film lines).
 
 UI and fallback files started from the same engine commit. Fifteen UI keys were added for the new shell and the lesson player.
 
@@ -65,3 +65,7 @@ It is not a translated caption. The shell draws that sentence itself.
 ```bash
 node --test oo-game-try/content/locale/test/locale.test.mjs
 ```
+
+## 3 Dec 2026 lines
+
+Added captions for the 80 new arrival lines (8 boy "where are we?" variants and 40 dad "We're in <country>!" lines), the 6 review film lines (`review.zap.01` through `review.rebuild.01`), the trimmed France greeting (`01-france.greet.02`), and the reworded wrong-key lines. English in `en.json` matches the current script. Country names use the same standard spelling as `ui.place.*`.
