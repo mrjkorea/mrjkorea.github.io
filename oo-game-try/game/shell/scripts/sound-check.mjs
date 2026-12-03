@@ -204,8 +204,29 @@ part1.endingPauseMs = pauseMs;
 part2.endingResumeMs = pauseMs;
 part2.totalMs = Math.max(0, part2.totalMs - pauseMs);
 
+// Friend-voice rule: every friend uses exactly ONE voice id in every scene (content/friend-voices.json).
+const friendProblems = [];
+{
+  const fvPath = join(site, "content/friend-voices.json");
+  if (!existsSync(fvPath)) friendProblems.push("content/friend-voices.json is missing");
+  else {
+    const fv = JSON.parse(readFileSync(fvPath, "utf8"));
+    const vmap = JSON.parse(readFileSync(join(site, "content/voice-map.json"), "utf8"));
+    const seenIds = new Map();
+    for (const [name, f] of Object.entries(fv.friends)) {
+      const ids = new Set(Object.values(f.lines));
+      if (ids.size !== 1 || !ids.has(f.voice_id)) friendProblems.push(`${name} has ${ids.size} voices: ${[...ids].join(", ")}`);
+      if (f.voice_id === "a79698cbbba6435d86ee335fbd999c41") friendProblems.push(`${name} uses the forbidden owner voice`);
+      if (seenIds.has(f.voice_id)) friendProblems.push(`${name} and ${seenIds.get(f.voice_id)} share one voice id`);
+      seenIds.set(f.voice_id, name);
+      for (const lid of Object.keys(f.lines)) if (!vmap[lid]) friendProblems.push(`${name}: ${lid} has no voice-map entry`);
+    }
+    if (Object.keys(fv.friends).length !== 40) friendProblems.push(`expected 40 friends, found ${Object.keys(fv.friends).length}`);
+  }
+}
 const failed = moments.filter((m) => !m.ok);
 const summary = {
+  friendVoices: friendProblems.length ? "FAIL" : "ok (40 friends, one voice id each)",
   checkedAt: new Date().toISOString(), site: site.split("/").slice(-1)[0], moments: moments.length,
   passed: moments.length - failed.length, failed: failed.length, voiceLines: moments.reduce((s, m) => s + m.cues.length, 0),
 };
@@ -225,11 +246,13 @@ const timeline = {
 };
 writeFileSync(join(dest, "timeline.json"), JSON.stringify(timeline) + "\n");
 const fmt = (ms) => (ms / 1000).toFixed(1) + " s";
-let md = `# Sound-timeline check\n\nChecked ${summary.checkedAt} (UTC) on \`${summary.site}\`.\n\n**${summary.passed} of ${summary.moments} moments pass, ${summary.failed} fail.** ${summary.voiceLines} voice lines checked.\n\nRules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.\n\n| Moment | Film | Plays for | Lines | Holds | Result |\n|---|---|---|---|---|---|\n`;
+let md = `# Sound-timeline check\n\nChecked ${summary.checkedAt} (UTC) on \`${summary.site}\`.\n\n**${summary.passed} of ${summary.moments} moments pass, ${summary.failed} fail.** ${summary.voiceLines} voice lines checked. Friend voices: ${summary.friendVoices}.\n\nRules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.\n\n| Moment | Film | Plays for | Lines | Holds | Result |\n|---|---|---|---|---|---|\n`;
 for (const m of moments) {
   md += `| ${m.label} | ${m.filmMs ? fmt(m.filmMs) + (m.loop ? " (repeats)" : "") : "stills"} | ${fmt(m.totalMs)} | ${m.cues.length} | ${m.holds.length ? m.holds.map((h) => fmt(h.ms)).join(", ") : "-"} | ${m.ok ? "pass" : "FAIL: " + m.problems.join("; ")} |\n`;
 }
 writeFileSync(join(dest, "sound-check.md"), md);
 console.log(`${summary.passed}/${summary.moments} moments pass, ${summary.failed} fail, ${summary.voiceLines} voice lines.`);
 for (const m of failed) console.log(`FAIL ${m.id}: ${m.problems.join("; ")}`);
-process.exit(failed.length ? 1 : 0);
+console.log(`friend voices: ${summary.friendVoices}`);
+for (const p of friendProblems) console.log(`FAIL friend voice: ${p}`);
+process.exit(failed.length || friendProblems.length ? 1 : 0);
