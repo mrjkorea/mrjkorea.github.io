@@ -10,6 +10,7 @@
  */
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import { createServer } from "node:net";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import vm from "node:vm";
@@ -18,7 +19,21 @@ import { chromium } from "playwright-core";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.resolve(here, "../../../..");
 const siteDir = process.env.OO_SITE || "oo-game-try";
-const port = 8775 + Math.floor(Math.random() * 100);
+function portFree(n) {
+  return new Promise((resolve) => {
+    const s = createServer();
+    s.once("error", () => resolve(false));
+    s.listen(n, "127.0.0.1", () => s.close(() => resolve(true)));
+  });
+}
+// Skip ports already in use (L22 failed on 8790, the box egress tunnel).
+let port = 0;
+for (let i = 0; i < 40 && !port; i++) {
+  const cand = 8775 + Math.floor(Math.random() * 100);
+  if (cand === 8790 || cand === 8791) continue;
+  if (await portFree(cand)) port = cand;
+}
+if (!port) throw new Error("no free HTTP port in 8775-8874");
 const root = `http://127.0.0.1:${port}`;
 const targets = process.argv.slice(2).length ? process.argv.slice(2) : ["opening", "L01", "R01"];
 const timeline = JSON.parse(readFileSync(path.join(repo, siteDir, "content/timeline.json"), "utf8"));
@@ -155,7 +170,7 @@ try {
     const order = [];
     const started = Date.now();
     let lessonDone = false;
-    const limit = target === "opening" ? 150000 : 420000;
+    const limit = Number(process.env.OO_LIMIT_MS) || (target === "opening" ? 150000 : 420000);
     while (Date.now() - started < limit) {
       const map = page.locator(".oo-map");
       if (await map.count()) {
@@ -211,6 +226,15 @@ try {
       const plan = planned.get(e.src);
       if (!plan || plan.loop || !e.film || plan.holdAt == null) continue;
       if (!e.film.src.includes(".mp4")) continue;
+      // A late "ended" event can fire after the next line has already started
+      // (L24 hist.03 arrived during hist.04). That timestamp is stale, not a cut-off.
+      const start = log.find((x) => x.kind === "audio" && x.ev === "playing" && x.src === e.src);
+      const moment = (e.moment || "").split("|")[0];
+      const nextAlreadyStarted = start && log.some((x) =>
+        x.kind === "audio" && x.ev === "playing" && x.src !== e.src &&
+        x.t > start.t && x.t < e.t && (x.moment || "").split("|")[0] === moment
+      );
+      if (nextAlreadyStarted) continue;
       if (e.film.ct > plan.holdAt + 500 && !e.film.ended && !e.film.paused) {
         past += 1;
         failures.push(`${target}: ${e.src} ended with the film at ${e.film.ct} ms, past its picture at ${plan.holdAt} ms`);
