@@ -3,6 +3,21 @@ const LEGACY_KEY = "oo-game-try-story-v1";
 
 export type StoryCursor = { id: string; part: string };
 
+export type LessonPlay = {
+  stageIndex: number;
+  itemIndex: number;
+  keyIndex: number;
+  phase: string;
+  film: string;
+  beat: string;
+  fatherHeard: boolean;
+  picturePrefix: string;
+  completed: number;
+  teaseIndex: number;
+  happyIndex: number;
+  upsetIndex: number;
+};
+
 export type StoryProgress = {
   version: 1;
   language: string | null;
@@ -12,7 +27,10 @@ export type StoryProgress = {
   checked: Record<string, boolean>;
   partReached: Record<string, number>;
   cursor: StoryCursor | null;
+  resume: StoryCursor | null;
+  lessonPlay: Record<string, LessonPlay>;
   lock: boolean;
+  updatedAt: number;
 };
 
 export function emptyProgress(): StoryProgress {
@@ -25,7 +43,10 @@ export function emptyProgress(): StoryProgress {
     checked: {},
     partReached: {},
     cursor: null,
+    resume: null,
+    lessonPlay: {},
     lock: false,
+    updatedAt: 0,
   };
 }
 
@@ -51,7 +72,34 @@ function cursorOf(value: unknown): StoryCursor | null {
   if (!value || typeof value !== "object") return null;
   const row = value as { id?: unknown; part?: unknown };
   if (typeof row.id !== "string" || typeof row.part !== "string") return null;
+  if (!row.id || !row.part) return null;
   return { id: row.id, part: row.part };
+}
+
+function lessonPlayOf(value: unknown): Record<string, LessonPlay> {
+  const out: Record<string, LessonPlay> = {};
+  if (!value || typeof value !== "object") return out;
+  for (const [id, row] of Object.entries(value as Record<string, unknown>)) {
+    if (!row || typeof row !== "object") continue;
+    const saved = row as Record<string, unknown>;
+    const phase = typeof saved.phase === "string" ? saved.phase : "";
+    if (!phase) continue;
+    out[id] = {
+      stageIndex: Math.max(0, Math.floor(Number(saved.stageIndex) || 0)),
+      itemIndex: Math.max(0, Math.floor(Number(saved.itemIndex) || 0)),
+      keyIndex: Math.max(0, Math.floor(Number(saved.keyIndex) || 0)),
+      phase,
+      film: typeof saved.film === "string" ? saved.film : "",
+      beat: typeof saved.beat === "string" ? saved.beat : "",
+      fatherHeard: !!saved.fatherHeard,
+      picturePrefix: typeof saved.picturePrefix === "string" ? saved.picturePrefix : "",
+      completed: Math.max(0, Math.floor(Number(saved.completed) || 0)),
+      teaseIndex: Math.max(0, Math.floor(Number(saved.teaseIndex) || 0)),
+      happyIndex: Math.max(0, Math.floor(Number(saved.happyIndex) || 0)),
+      upsetIndex: Math.max(0, Math.floor(Number(saved.upsetIndex) || 0)),
+    };
+  }
+  return out;
 }
 
 function parse(raw: string | null): StoryProgress {
@@ -76,7 +124,10 @@ function parse(raw: string | null): StoryProgress {
       checked: flags(parsed.checked),
       partReached: numbers(parsed.partReached),
       cursor: cursorOf(parsed.cursor),
+      resume: cursorOf(parsed.resume) ?? cursorOf(parsed.cursor),
+      lessonPlay: lessonPlayOf(parsed.lessonPlay),
       lock: parsed.lock === true,
+      updatedAt: typeof parsed.updatedAt === "number" && Number.isFinite(parsed.updatedAt) ? parsed.updatedAt : 0,
     };
   } catch {
     return empty;
@@ -104,7 +155,9 @@ export function saveProgress(progress: StoryProgress, drop: readonly string[] = 
     delete checked[id];
   }
   const doneIds = progress.doneIds.filter((id) => finished[id] !== false);
-  const cursor = progress.cursor ?? cursorOf(prior.cursor);
+  const cursor = progress.cursor !== undefined ? progress.cursor : cursorOf(prior.cursor);
+  const resume = progress.resume !== undefined ? progress.resume : (cursorOf(prior.resume) ?? cursor);
+  const lessonPlay = lessonPlayOf(progress.lessonPlay);
   const next: Record<string, unknown> = {
     ...prior,
     version: 1,
@@ -115,7 +168,10 @@ export function saveProgress(progress: StoryProgress, drop: readonly string[] = 
     checked,
     partReached: { ...numbers(prior.partReached), ...progress.partReached },
     cursor,
+    resume,
+    lessonPlay,
     lock: prior.lock === true,
+    updatedAt: Date.now(),
   };
   delete next.teacher;
   localStorage.setItem(PROGRESS_KEY, JSON.stringify(next));
@@ -123,7 +179,10 @@ export function saveProgress(progress: StoryProgress, drop: readonly string[] = 
   progress.checked = checked;
   progress.doneIds = doneIds;
   progress.cursor = cursor;
+  progress.resume = resume;
+  progress.lessonPlay = lessonPlay;
   progress.lock = prior.lock === true;
+  progress.updatedAt = next.updatedAt as number;
 }
 
 export function loadProgress(): StoryProgress {
@@ -158,6 +217,9 @@ function safeGet(key: string): string | null {
 export function markDone(progress: StoryProgress, id: string): void {
   if (!progress.doneIds.includes(id)) progress.doneIds.push(id);
   progress.finished[id] = true;
+  delete progress.lessonPlay[id];
+  if (progress.resume?.id === id) progress.resume = null;
+  if (progress.cursor?.id === id) progress.cursor = null;
   saveProgress(progress);
 }
 
@@ -165,5 +227,18 @@ export function undoDone(progress: StoryProgress, id: string): void {
   progress.doneIds = progress.doneIds.filter((item) => item !== id);
   delete progress.finished[id];
   delete progress.checked[id];
+  delete progress.lessonPlay[id];
   saveProgress(progress, [id]);
+}
+
+export function rememberResume(progress: StoryProgress, id: string, part: string, teacherPart = part): void {
+  progress.resume = { id, part };
+  progress.cursor = { id, part: teacherPart };
+  saveProgress(progress);
+}
+
+export function rememberLessonPlay(progress: StoryProgress, id: string, play: LessonPlay | null): void {
+  if (play) progress.lessonPlay[id] = play;
+  else delete progress.lessonPlay[id];
+  saveProgress(progress);
 }

@@ -10,7 +10,8 @@
     "smoke": "node scripts/smoke.mjs",
     "flow": "node scripts/flow.mjs",
     "sound-check": "node scripts/sound-check.mjs ../..",
-    "timeline-play": "node scripts/timeline-play.mjs opening L01 R01"
+    "timeline-play": "node scripts/timeline-play.mjs opening L01 R01",
+    "ui-rules": "node scripts/ui-rules.mjs"
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
