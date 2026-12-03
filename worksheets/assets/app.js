@@ -7,7 +7,7 @@
   var DATA = null;
   var STORE = "mrj-ws-progress-v1";
   var PROGRAM = "mrj-worksheets";
-  var V = "20261203b";
+  var V = "20261203c";
 
   /* ---------- small helpers ---------- */
   function el(tag, cls, text) {
@@ -139,13 +139,15 @@
       var st = sheetState(s.n);
       var a = el("a", "tile");
       a.href = "#/ws/" + pad2(s.n);
+      var thumb = el("div", "thumb");
       var img = document.createElement("img");
       img.src = s.img;
       img.alt = "Worksheet " + pad2(s.n) + " — " + s.topic;
       img.loading = "lazy";
-      a.appendChild(img);
+      thumb.appendChild(img);
+      thumb.appendChild(el("span", "num-badge", String(s.n)));
+      a.appendChild(thumb);
       var body = el("div", "body");
-      body.appendChild(el("div", "num", "WORKSHEET " + pad2(s.n)));
       body.appendChild(el("div", "topic", s.topic));
       var b = el("span", "badge" + (st.gate ? " done" : ""), st.gate ? "Ready to start" : "Word practice first");
       body.appendChild(b);
