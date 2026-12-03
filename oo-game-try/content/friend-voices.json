@@ -1,0 +1,602 @@
+{
+ "note": "Each friend uses exactly ONE Fish voice id in every scene. sound-check.mjs fails if a friend has more than one.",
+ "model": "s2.1-pro-free",
+ "friends": {
+  "francois": {
+   "voice_id": "525318fedcca4948acb906f2f3a9af0d",
+   "lines": {
+    "01-france.greet.01": "525318fedcca4948acb906f2f3a9af0d",
+    "01-france.greet.02": "525318fedcca4948acb906f2f3a9af0d",
+    "01-france.hist.01": "525318fedcca4948acb906f2f3a9af0d",
+    "01-france.hist.02": "525318fedcca4948acb906f2f3a9af0d",
+    "01-france.hist.03": "525318fedcca4948acb906f2f3a9af0d",
+    "01-france.hist.04": "525318fedcca4948acb906f2f3a9af0d",
+    "01-france.key.01": "525318fedcca4948acb906f2f3a9af0d",
+    "01-france.won.04": "525318fedcca4948acb906f2f3a9af0d",
+    "review-01.recall.01": "525318fedcca4948acb906f2f3a9af0d"
+   }
+  },
+  "alice": {
+   "voice_id": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+   "lines": {
+    "02-amsterdam.greet.01": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "02-amsterdam.greet.02": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "02-amsterdam.hist.01": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "02-amsterdam.hist.02": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "02-amsterdam.hist.03": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "02-amsterdam.hist.04": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "02-amsterdam.key.01": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "02-amsterdam.won.04": "88f25dcf0dd34b738f1d2fe0c8302fa9",
+    "review-01.recall.02": "88f25dcf0dd34b738f1d2fe0c8302fa9"
+   }
+  },
+  "ting": {
+   "voice_id": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+   "lines": {
+    "03-taiwan.greet.01": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "03-taiwan.greet.02": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "03-taiwan.hist.01": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "03-taiwan.hist.02": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "03-taiwan.hist.03": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "03-taiwan.hist.04": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "03-taiwan.key.01": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "03-taiwan.won.04": "ebfc2bf5a84747bab0bfcba1a6c63f79",
+    "review-01.recall.03": "ebfc2bf5a84747bab0bfcba1a6c63f79"
+   }
+  },
+  "carl": {
+   "voice_id": "094e73cb70ee47778ed42e3599b519dc",
+   "lines": {
+    "04-canada.greet.01": "094e73cb70ee47778ed42e3599b519dc",
+    "04-canada.greet.02": "094e73cb70ee47778ed42e3599b519dc",
+    "04-canada.hist.01": "094e73cb70ee47778ed42e3599b519dc",
+    "04-canada.hist.02": "094e73cb70ee47778ed42e3599b519dc",
+    "04-canada.hist.03": "094e73cb70ee47778ed42e3599b519dc",
+    "04-canada.hist.04": "094e73cb70ee47778ed42e3599b519dc",
+    "04-canada.key.01": "094e73cb70ee47778ed42e3599b519dc",
+    "04-canada.won.04": "094e73cb70ee47778ed42e3599b519dc",
+    "review-01.recall.04": "094e73cb70ee47778ed42e3599b519dc"
+   }
+  },
+  "jun": {
+   "voice_id": "7873f381e4c34277a6d64cf861fe809e",
+   "lines": {
+    "05-japan.greet.01": "7873f381e4c34277a6d64cf861fe809e",
+    "05-japan.greet.02": "7873f381e4c34277a6d64cf861fe809e",
+    "05-japan.hist.01": "7873f381e4c34277a6d64cf861fe809e",
+    "05-japan.hist.02": "7873f381e4c34277a6d64cf861fe809e",
+    "05-japan.hist.03": "7873f381e4c34277a6d64cf861fe809e",
+    "05-japan.hist.04": "7873f381e4c34277a6d64cf861fe809e",
+    "05-japan.key.01": "7873f381e4c34277a6d64cf861fe809e",
+    "05-japan.won.04": "7873f381e4c34277a6d64cf861fe809e",
+    "review-02.recall.01": "7873f381e4c34277a6d64cf861fe809e"
+   }
+  },
+  "henri": {
+   "voice_id": "25ecc98982524e21be3f3ab5431a41dd",
+   "lines": {
+    "06-haiti.greet.01": "25ecc98982524e21be3f3ab5431a41dd",
+    "06-haiti.greet.02": "25ecc98982524e21be3f3ab5431a41dd",
+    "06-haiti.hist.01": "25ecc98982524e21be3f3ab5431a41dd",
+    "06-haiti.hist.02": "25ecc98982524e21be3f3ab5431a41dd",
+    "06-haiti.hist.03": "25ecc98982524e21be3f3ab5431a41dd",
+    "06-haiti.hist.04": "25ecc98982524e21be3f3ab5431a41dd",
+    "06-haiti.key.01": "25ecc98982524e21be3f3ab5431a41dd",
+    "06-haiti.won.04": "25ecc98982524e21be3f3ab5431a41dd",
+    "review-02.recall.02": "25ecc98982524e21be3f3ab5431a41dd"
+   }
+  },
+  "indira": {
+   "voice_id": "481dc265822c418cb07b0cacc88e2879",
+   "lines": {
+    "07-india.greet.01": "481dc265822c418cb07b0cacc88e2879",
+    "07-india.greet.02": "481dc265822c418cb07b0cacc88e2879",
+    "07-india.hist.01": "481dc265822c418cb07b0cacc88e2879",
+    "07-india.hist.02": "481dc265822c418cb07b0cacc88e2879",
+    "07-india.hist.03": "481dc265822c418cb07b0cacc88e2879",
+    "07-india.hist.04": "481dc265822c418cb07b0cacc88e2879",
+    "07-india.key.01": "481dc265822c418cb07b0cacc88e2879",
+    "07-india.won.04": "481dc265822c418cb07b0cacc88e2879",
+    "review-02.recall.03": "481dc265822c418cb07b0cacc88e2879"
+   }
+  },
+  "siti": {
+   "voice_id": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+   "lines": {
+    "08-singapore.greet.01": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "08-singapore.greet.02": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "08-singapore.hist.01": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "08-singapore.hist.02": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "08-singapore.hist.03": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "08-singapore.hist.04": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "08-singapore.key.01": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "08-singapore.won.04": "39e17f2af2ba4c8ea89b197fbc59b0f1",
+    "review-02.recall.04": "39e17f2af2ba4c8ea89b197fbc59b0f1"
+   }
+  },
+  "kim": {
+   "voice_id": "14a76e187ac64a46b99f4f6b49f885b9",
+   "lines": {
+    "09-korea.greet.01": "14a76e187ac64a46b99f4f6b49f885b9",
+    "09-korea.greet.02": "14a76e187ac64a46b99f4f6b49f885b9",
+    "09-korea.hist.01": "14a76e187ac64a46b99f4f6b49f885b9",
+    "09-korea.hist.02": "14a76e187ac64a46b99f4f6b49f885b9",
+    "09-korea.hist.03": "14a76e187ac64a46b99f4f6b49f885b9",
+    "09-korea.hist.04": "14a76e187ac64a46b99f4f6b49f885b9",
+    "09-korea.key.01": "14a76e187ac64a46b99f4f6b49f885b9",
+    "09-korea.won.04": "14a76e187ac64a46b99f4f6b49f885b9",
+    "review-03.recall.01": "14a76e187ac64a46b99f4f6b49f885b9"
+   }
+  },
+  "thea": {
+   "voice_id": "7c8afa05d8e943d088c68cb98ab4dae1",
+   "lines": {
+    "10-athens.greet.01": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "10-athens.greet.02": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "10-athens.hist.01": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "10-athens.hist.02": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "10-athens.hist.03": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "10-athens.hist.04": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "10-athens.key.01": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "10-athens.won.04": "7c8afa05d8e943d088c68cb98ab4dae1",
+    "review-03.recall.02": "7c8afa05d8e943d088c68cb98ab4dae1"
+   }
+  },
+  "dana": {
+   "voice_id": "efe85d078d204672b825c62cc2e063ee",
+   "lines": {
+    "11-dubai.greet.01": "efe85d078d204672b825c62cc2e063ee",
+    "11-dubai.greet.02": "efe85d078d204672b825c62cc2e063ee",
+    "11-dubai.hist.01": "efe85d078d204672b825c62cc2e063ee",
+    "11-dubai.hist.02": "efe85d078d204672b825c62cc2e063ee",
+    "11-dubai.hist.03": "efe85d078d204672b825c62cc2e063ee",
+    "11-dubai.hist.04": "efe85d078d204672b825c62cc2e063ee",
+    "11-dubai.key.01": "efe85d078d204672b825c62cc2e063ee",
+    "11-dubai.won.04": "efe85d078d204672b825c62cc2e063ee",
+    "review-03.recall.03": "efe85d078d204672b825c62cc2e063ee"
+   }
+  },
+  "ngozi": {
+   "voice_id": "1258154bb41540c7b9dc0d10cd6704bf",
+   "lines": {
+    "12-nigeria.greet.01": "1258154bb41540c7b9dc0d10cd6704bf",
+    "12-nigeria.greet.02": "1258154bb41540c7b9dc0d10cd6704bf",
+    "12-nigeria.hist.01": "1258154bb41540c7b9dc0d10cd6704bf",
+    "12-nigeria.hist.02": "1258154bb41540c7b9dc0d10cd6704bf",
+    "12-nigeria.hist.03": "1258154bb41540c7b9dc0d10cd6704bf",
+    "12-nigeria.hist.04": "1258154bb41540c7b9dc0d10cd6704bf",
+    "12-nigeria.key.01": "1258154bb41540c7b9dc0d10cd6704bf",
+    "12-nigeria.won.04": "1258154bb41540c7b9dc0d10cd6704bf",
+    "review-03.recall.04": "1258154bb41540c7b9dc0d10cd6704bf"
+   }
+  },
+  "rafael": {
+   "voice_id": "98829894c10249a3bc3918f20d718858",
+   "lines": {
+    "13-rio-de-janeiro.greet.01": "98829894c10249a3bc3918f20d718858",
+    "13-rio-de-janeiro.greet.02": "98829894c10249a3bc3918f20d718858",
+    "13-rio-de-janeiro.hist.01": "98829894c10249a3bc3918f20d718858",
+    "13-rio-de-janeiro.hist.02": "98829894c10249a3bc3918f20d718858",
+    "13-rio-de-janeiro.hist.03": "98829894c10249a3bc3918f20d718858",
+    "13-rio-de-janeiro.hist.04": "98829894c10249a3bc3918f20d718858",
+    "13-rio-de-janeiro.key.01": "98829894c10249a3bc3918f20d718858",
+    "13-rio-de-janeiro.won.04": "98829894c10249a3bc3918f20d718858",
+    "review-04.recall.01": "98829894c10249a3bc3918f20d718858"
+   }
+  },
+  "emma": {
+   "voice_id": "5b9d64f0e3f14dbfa3843112841bb11a",
+   "lines": {
+    "14-denmark.greet.01": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "14-denmark.greet.02": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "14-denmark.hist.01": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "14-denmark.hist.02": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "14-denmark.hist.03": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "14-denmark.hist.04": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "14-denmark.key.01": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "14-denmark.won.04": "5b9d64f0e3f14dbfa3843112841bb11a",
+    "review-04.recall.02": "5b9d64f0e3f14dbfa3843112841bb11a"
+   }
+  },
+  "lee": {
+   "voice_id": "ab291d48757045189c1f5f1abcb11638",
+   "lines": {
+    "15-freeport.greet.01": "ab291d48757045189c1f5f1abcb11638",
+    "15-freeport.greet.02": "ab291d48757045189c1f5f1abcb11638",
+    "15-freeport.hist.01": "ab291d48757045189c1f5f1abcb11638",
+    "15-freeport.hist.02": "ab291d48757045189c1f5f1abcb11638",
+    "15-freeport.hist.03": "ab291d48757045189c1f5f1abcb11638",
+    "15-freeport.hist.04": "ab291d48757045189c1f5f1abcb11638",
+    "15-freeport.key.01": "ab291d48757045189c1f5f1abcb11638",
+    "15-freeport.won.04": "ab291d48757045189c1f5f1abcb11638",
+    "review-04.recall.03": "ab291d48757045189c1f5f1abcb11638"
+   }
+  },
+  "abel": {
+   "voice_id": "79392ce175c84838bbc7fc18c41113a9",
+   "lines": {
+    "16-lake-titicaca.greet.01": "79392ce175c84838bbc7fc18c41113a9",
+    "16-lake-titicaca.greet.02": "79392ce175c84838bbc7fc18c41113a9",
+    "16-lake-titicaca.hist.01": "79392ce175c84838bbc7fc18c41113a9",
+    "16-lake-titicaca.hist.02": "79392ce175c84838bbc7fc18c41113a9",
+    "16-lake-titicaca.hist.03": "79392ce175c84838bbc7fc18c41113a9",
+    "16-lake-titicaca.hist.04": "79392ce175c84838bbc7fc18c41113a9",
+    "16-lake-titicaca.key.01": "79392ce175c84838bbc7fc18c41113a9",
+    "16-lake-titicaca.won.04": "79392ce175c84838bbc7fc18c41113a9",
+    "review-04.recall.04": "79392ce175c84838bbc7fc18c41113a9"
+   }
+  },
+  "ida": {
+   "voice_id": "79f9a2bc327c4cd496b1b4ec41be16f9",
+   "lines": {
+    "17-iceland.greet.01": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "17-iceland.greet.02": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "17-iceland.hist.01": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "17-iceland.hist.02": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "17-iceland.hist.03": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "17-iceland.hist.04": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "17-iceland.key.01": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "17-iceland.won.04": "79f9a2bc327c4cd496b1b4ec41be16f9",
+    "review-05.recall.01": "79f9a2bc327c4cd496b1b4ec41be16f9"
+   }
+  },
+  "shan": {
+   "voice_id": "1d0e8a01a7494d3e829fda3eaf7986c6",
+   "lines": {
+    "18-shanghai.greet.01": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "18-shanghai.greet.02": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "18-shanghai.hist.01": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "18-shanghai.hist.02": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "18-shanghai.hist.03": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "18-shanghai.hist.04": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "18-shanghai.key.01": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "18-shanghai.won.04": "1d0e8a01a7494d3e829fda3eaf7986c6",
+    "review-05.recall.02": "1d0e8a01a7494d3e829fda3eaf7986c6"
+   }
+  },
+  "nacho": {
+   "voice_id": "1c6b981d50c743ed8050ce0aeee84fb0",
+   "lines": {
+    "19-chile.greet.01": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "19-chile.greet.02": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "19-chile.hist.01": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "19-chile.hist.02": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "19-chile.hist.03": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "19-chile.hist.04": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "19-chile.key.01": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "19-chile.won.04": "1c6b981d50c743ed8050ce0aeee84fb0",
+    "review-05.recall.03": "1c6b981d50c743ed8050ce0aeee84fb0"
+   }
+  },
+  "otto": {
+   "voice_id": "286498fc3cd643fb8c3022bcb6f768da",
+   "lines": {
+    "20-oslo.greet.01": "286498fc3cd643fb8c3022bcb6f768da",
+    "20-oslo.greet.02": "286498fc3cd643fb8c3022bcb6f768da",
+    "20-oslo.hist.01": "286498fc3cd643fb8c3022bcb6f768da",
+    "20-oslo.hist.02": "286498fc3cd643fb8c3022bcb6f768da",
+    "20-oslo.hist.03": "286498fc3cd643fb8c3022bcb6f768da",
+    "20-oslo.hist.04": "286498fc3cd643fb8c3022bcb6f768da",
+    "20-oslo.key.01": "286498fc3cd643fb8c3022bcb6f768da",
+    "20-oslo.won.04": "286498fc3cd643fb8c3022bcb6f768da",
+    "review-05.recall.04": "286498fc3cd643fb8c3022bcb6f768da"
+   }
+  },
+  "rosa": {
+   "voice_id": "28a7077ac7714bea90d7b27eb2a0484b",
+   "lines": {
+    "21-rome.greet.01": "28a7077ac7714bea90d7b27eb2a0484b",
+    "21-rome.greet.02": "28a7077ac7714bea90d7b27eb2a0484b",
+    "21-rome.hist.01": "28a7077ac7714bea90d7b27eb2a0484b",
+    "21-rome.hist.02": "28a7077ac7714bea90d7b27eb2a0484b",
+    "21-rome.hist.03": "28a7077ac7714bea90d7b27eb2a0484b",
+    "21-rome.hist.04": "28a7077ac7714bea90d7b27eb2a0484b",
+    "21-rome.key.01": "28a7077ac7714bea90d7b27eb2a0484b",
+    "21-rome.won.04": "28a7077ac7714bea90d7b27eb2a0484b",
+    "review-06.recall.01": "28a7077ac7714bea90d7b27eb2a0484b"
+   }
+  },
+  "lia": {
+   "voice_id": "5f2350f72d864ba0915668843dd1a584",
+   "lines": {
+    "22-lisbon.greet.01": "5f2350f72d864ba0915668843dd1a584",
+    "22-lisbon.greet.02": "5f2350f72d864ba0915668843dd1a584",
+    "22-lisbon.hist.01": "5f2350f72d864ba0915668843dd1a584",
+    "22-lisbon.hist.02": "5f2350f72d864ba0915668843dd1a584",
+    "22-lisbon.hist.03": "5f2350f72d864ba0915668843dd1a584",
+    "22-lisbon.hist.04": "5f2350f72d864ba0915668843dd1a584",
+    "22-lisbon.key.01": "5f2350f72d864ba0915668843dd1a584",
+    "22-lisbon.won.04": "5f2350f72d864ba0915668843dd1a584",
+    "review-06.recall.02": "5f2350f72d864ba0915668843dd1a584"
+   }
+  },
+  "petra": {
+   "voice_id": "3b59c64e66974697933bd9a6690974f4",
+   "lines": {
+    "23-prague.greet.01": "3b59c64e66974697933bd9a6690974f4",
+    "23-prague.greet.02": "3b59c64e66974697933bd9a6690974f4",
+    "23-prague.hist.01": "3b59c64e66974697933bd9a6690974f4",
+    "23-prague.hist.02": "3b59c64e66974697933bd9a6690974f4",
+    "23-prague.hist.03": "3b59c64e66974697933bd9a6690974f4",
+    "23-prague.hist.04": "3b59c64e66974697933bd9a6690974f4",
+    "23-prague.key.01": "3b59c64e66974697933bd9a6690974f4",
+    "23-prague.won.04": "3b59c64e66974697933bd9a6690974f4",
+    "review-06.recall.03": "3b59c64e66974697933bd9a6690974f4"
+   }
+  },
+  "hunor": {
+   "voice_id": "f0057003de004ab396021cfed25a14fe",
+   "lines": {
+    "24-hungary.greet.01": "f0057003de004ab396021cfed25a14fe",
+    "24-hungary.greet.02": "f0057003de004ab396021cfed25a14fe",
+    "24-hungary.hist.01": "f0057003de004ab396021cfed25a14fe",
+    "24-hungary.hist.02": "f0057003de004ab396021cfed25a14fe",
+    "24-hungary.hist.03": "f0057003de004ab396021cfed25a14fe",
+    "24-hungary.hist.04": "f0057003de004ab396021cfed25a14fe",
+    "24-hungary.key.01": "f0057003de004ab396021cfed25a14fe",
+    "24-hungary.won.04": "f0057003de004ab396021cfed25a14fe",
+    "review-06.recall.04": "f0057003de004ab396021cfed25a14fe"
+   }
+  },
+  "gifty": {
+   "voice_id": "daacc358f0cb4c1e9cc0e1f05608afcd",
+   "lines": {
+    "25-ghana.greet.01": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "25-ghana.greet.02": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "25-ghana.hist.01": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "25-ghana.hist.02": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "25-ghana.hist.03": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "25-ghana.hist.04": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "25-ghana.key.01": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "25-ghana.won.04": "daacc358f0cb4c1e9cc0e1f05608afcd",
+    "review-07.recall.01": "daacc358f0cb4c1e9cc0e1f05608afcd"
+   }
+  },
+  "hugo": {
+   "voice_id": "9b14e8604589483a9e055e55bcffb46d",
+   "lines": {
+    "26-cuba.greet.01": "9b14e8604589483a9e055e55bcffb46d",
+    "26-cuba.greet.02": "9b14e8604589483a9e055e55bcffb46d",
+    "26-cuba.hist.01": "9b14e8604589483a9e055e55bcffb46d",
+    "26-cuba.hist.02": "9b14e8604589483a9e055e55bcffb46d",
+    "26-cuba.hist.03": "9b14e8604589483a9e055e55bcffb46d",
+    "26-cuba.hist.04": "9b14e8604589483a9e055e55bcffb46d",
+    "26-cuba.key.01": "9b14e8604589483a9e055e55bcffb46d",
+    "26-cuba.won.04": "9b14e8604589483a9e055e55bcffb46d",
+    "review-07.recall.02": "9b14e8604589483a9e055e55bcffb46d"
+   }
+  },
+  "miguel": {
+   "voice_id": "166c41bfbb184eb2b5534f4c1e8355d8",
+   "lines": {
+    "27-mexico.greet.01": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "27-mexico.greet.02": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "27-mexico.hist.01": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "27-mexico.hist.02": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "27-mexico.hist.03": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "27-mexico.hist.04": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "27-mexico.key.01": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "27-mexico.won.04": "166c41bfbb184eb2b5534f4c1e8355d8",
+    "review-07.recall.03": "166c41bfbb184eb2b5534f4c1e8355d8"
+   }
+  },
+  "bruno": {
+   "voice_id": "164f91694aef42509dc9ba1b7f8e2c7e",
+   "lines": {
+    "28-berlin.greet.01": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "28-berlin.greet.02": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "28-berlin.hist.01": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "28-berlin.hist.02": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "28-berlin.hist.03": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "28-berlin.hist.04": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "28-berlin.key.01": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "28-berlin.won.04": "164f91694aef42509dc9ba1b7f8e2c7e",
+    "review-07.recall.04": "164f91694aef42509dc9ba1b7f8e2c7e"
+   }
+  },
+  "wendy": {
+   "voice_id": "333bdc0a320a4cb3aa90d6ed9320e36e",
+   "lines": {
+    "29-wellington.greet.01": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "29-wellington.greet.02": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "29-wellington.hist.01": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "29-wellington.hist.02": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "29-wellington.hist.03": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "29-wellington.hist.04": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "29-wellington.key.01": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "29-wellington.won.04": "333bdc0a320a4cb3aa90d6ed9320e36e",
+    "review-08.recall.01": "333bdc0a320a4cb3aa90d6ed9320e36e"
+   }
+  },
+  "whitney": {
+   "voice_id": "9025aa206cb8440492b5f2dfec13b2e4",
+   "lines": {
+    "30-whitby.greet.01": "9025aa206cb8440492b5f2dfec13b2e4",
+    "30-whitby.greet.02": "9025aa206cb8440492b5f2dfec13b2e4",
+    "30-whitby.hist.01": "9025aa206cb8440492b5f2dfec13b2e4",
+    "30-whitby.hist.02": "9025aa206cb8440492b5f2dfec13b2e4",
+    "30-whitby.hist.03": "9025aa206cb8440492b5f2dfec13b2e4",
+    "30-whitby.hist.04": "9025aa206cb8440492b5f2dfec13b2e4",
+    "30-whitby.key.01": "9025aa206cb8440492b5f2dfec13b2e4",
+    "30-whitby.won.04": "9025aa206cb8440492b5f2dfec13b2e4",
+    "review-08.recall.02": "9025aa206cb8440492b5f2dfec13b2e4"
+   }
+  },
+  "vinh": {
+   "voice_id": "0578df4f2db1467b8e343c5e27bafebe",
+   "lines": {
+    "31-vietnam.greet.01": "0578df4f2db1467b8e343c5e27bafebe",
+    "31-vietnam.greet.02": "0578df4f2db1467b8e343c5e27bafebe",
+    "31-vietnam.hist.01": "0578df4f2db1467b8e343c5e27bafebe",
+    "31-vietnam.hist.02": "0578df4f2db1467b8e343c5e27bafebe",
+    "31-vietnam.hist.03": "0578df4f2db1467b8e343c5e27bafebe",
+    "31-vietnam.hist.04": "0578df4f2db1467b8e343c5e27bafebe",
+    "31-vietnam.key.01": "0578df4f2db1467b8e343c5e27bafebe",
+    "31-vietnam.won.04": "0578df4f2db1467b8e343c5e27bafebe",
+    "review-08.recall.03": "0578df4f2db1467b8e343c5e27bafebe"
+   }
+  },
+  "quinn": {
+   "voice_id": "b121b91872f54f04ba9f6da08b8b6253",
+   "lines": {
+    "32-queensland.greet.01": "b121b91872f54f04ba9f6da08b8b6253",
+    "32-queensland.greet.02": "b121b91872f54f04ba9f6da08b8b6253",
+    "32-queensland.hist.01": "b121b91872f54f04ba9f6da08b8b6253",
+    "32-queensland.hist.02": "b121b91872f54f04ba9f6da08b8b6253",
+    "32-queensland.hist.03": "b121b91872f54f04ba9f6da08b8b6253",
+    "32-queensland.hist.04": "b121b91872f54f04ba9f6da08b8b6253",
+    "32-queensland.key.01": "b121b91872f54f04ba9f6da08b8b6253",
+    "32-queensland.won.04": "b121b91872f54f04ba9f6da08b8b6253",
+    "review-08.recall.04": "b121b91872f54f04ba9f6da08b8b6253"
+   }
+  },
+  "yusuf": {
+   "voice_id": "8493cf86bf0a47c981b8a2deb4d41c52",
+   "lines": {
+    "33-yemen.greet.01": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "33-yemen.greet.02": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "33-yemen.hist.01": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "33-yemen.hist.02": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "33-yemen.hist.03": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "33-yemen.hist.04": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "33-yemen.key.01": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "33-yemen.won.04": "8493cf86bf0a47c981b8a2deb4d41c52",
+    "review-09.recall.01": "8493cf86bf0a47c981b8a2deb4d41c52"
+   }
+  },
+  "zoe": {
+   "voice_id": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+   "lines": {
+    "34-zurich.greet.01": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "34-zurich.greet.02": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "34-zurich.hist.01": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "34-zurich.hist.02": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "34-zurich.hist.03": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "34-zurich.hist.04": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "34-zurich.key.01": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "34-zurich.won.04": "eb51cc0a98eb4db4bf14b1b8191fbbf2",
+    "review-09.recall.02": "eb51cc0a98eb4db4bf14b1b8191fbbf2"
+   }
+  },
+  "brook": {
+   "voice_id": "2f71bc4fbf694d4aad37678e100b9be7",
+   "lines": {
+    "35-cook-islands.greet.01": "2f71bc4fbf694d4aad37678e100b9be7",
+    "35-cook-islands.greet.02": "2f71bc4fbf694d4aad37678e100b9be7",
+    "35-cook-islands.hist.01": "2f71bc4fbf694d4aad37678e100b9be7",
+    "35-cook-islands.hist.02": "2f71bc4fbf694d4aad37678e100b9be7",
+    "35-cook-islands.hist.03": "2f71bc4fbf694d4aad37678e100b9be7",
+    "35-cook-islands.hist.04": "2f71bc4fbf694d4aad37678e100b9be7",
+    "35-cook-islands.key.01": "2f71bc4fbf694d4aad37678e100b9be7",
+    "35-cook-islands.won.04": "2f71bc4fbf694d4aad37678e100b9be7",
+    "review-09.recall.03": "2f71bc4fbf694d4aad37678e100b9be7"
+   }
+  },
+  "joost": {
+   "voice_id": "a607de24d1db4d59ae60c590480e9e8c",
+   "lines": {
+    "36-waterloo.greet.01": "a607de24d1db4d59ae60c590480e9e8c",
+    "36-waterloo.greet.02": "a607de24d1db4d59ae60c590480e9e8c",
+    "36-waterloo.hist.01": "a607de24d1db4d59ae60c590480e9e8c",
+    "36-waterloo.hist.02": "a607de24d1db4d59ae60c590480e9e8c",
+    "36-waterloo.hist.03": "a607de24d1db4d59ae60c590480e9e8c",
+    "36-waterloo.hist.04": "a607de24d1db4d59ae60c590480e9e8c",
+    "36-waterloo.key.01": "a607de24d1db4d59ae60c590480e9e8c",
+    "36-waterloo.won.04": "a607de24d1db4d59ae60c590480e9e8c",
+    "review-09.recall.04": "a607de24d1db4d59ae60c590480e9e8c"
+   }
+  },
+  "zaw": {
+   "voice_id": "8c6558251ab74a6c9b31b83b3192fb58",
+   "lines": {
+    "37-mawlamyine.greet.01": "8c6558251ab74a6c9b31b83b3192fb58",
+    "37-mawlamyine.greet.02": "8c6558251ab74a6c9b31b83b3192fb58",
+    "37-mawlamyine.hist.01": "8c6558251ab74a6c9b31b83b3192fb58",
+    "37-mawlamyine.hist.02": "8c6558251ab74a6c9b31b83b3192fb58",
+    "37-mawlamyine.hist.03": "8c6558251ab74a6c9b31b83b3192fb58",
+    "37-mawlamyine.hist.04": "8c6558251ab74a6c9b31b83b3192fb58",
+    "37-mawlamyine.key.01": "8c6558251ab74a6c9b31b83b3192fb58",
+    "37-mawlamyine.won.04": "8c6558251ab74a6c9b31b83b3192fb58",
+    "review-10.recall.01": "8c6558251ab74a6c9b31b83b3192fb58"
+   }
+  },
+  "louw": {
+   "voice_id": "3e659d26080b4636aa9b1e514e400a60",
+   "lines": {
+    "38-south-africa.greet.01": "3e659d26080b4636aa9b1e514e400a60",
+    "38-south-africa.greet.02": "3e659d26080b4636aa9b1e514e400a60",
+    "38-south-africa.hist.01": "3e659d26080b4636aa9b1e514e400a60",
+    "38-south-africa.hist.02": "3e659d26080b4636aa9b1e514e400a60",
+    "38-south-africa.hist.03": "3e659d26080b4636aa9b1e514e400a60",
+    "38-south-africa.hist.04": "3e659d26080b4636aa9b1e514e400a60",
+    "38-south-africa.key.01": "3e659d26080b4636aa9b1e514e400a60",
+    "38-south-africa.won.04": "3e659d26080b4636aa9b1e514e400a60",
+    "review-10.recall.02": "3e659d26080b4636aa9b1e514e400a60"
+   }
+  },
+  "pong": {
+   "voice_id": "cc0eb037ae5044209c8683370bf6bd81",
+   "lines": {
+    "39-bangkok.greet.01": "cc0eb037ae5044209c8683370bf6bd81",
+    "39-bangkok.greet.02": "cc0eb037ae5044209c8683370bf6bd81",
+    "39-bangkok.hist.01": "cc0eb037ae5044209c8683370bf6bd81",
+    "39-bangkok.hist.02": "cc0eb037ae5044209c8683370bf6bd81",
+    "39-bangkok.hist.03": "cc0eb037ae5044209c8683370bf6bd81",
+    "39-bangkok.hist.04": "cc0eb037ae5044209c8683370bf6bd81",
+    "39-bangkok.key.01": "cc0eb037ae5044209c8683370bf6bd81",
+    "39-bangkok.won.04": "cc0eb037ae5044209c8683370bf6bd81",
+    "review-10.recall.03": "cc0eb037ae5044209c8683370bf6bd81"
+   }
+  },
+  "max": {
+   "voice_id": "274434b3256f4e4cb35f8fc9fd54c1b8",
+   "lines": {
+    "40-phoenix.greet.01": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "40-phoenix.greet.02": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "40-phoenix.hist.01": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "40-phoenix.hist.02": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "40-phoenix.hist.03": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "40-phoenix.hist.04": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "40-phoenix.key.01": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "40-phoenix.won.04": "274434b3256f4e4cb35f8fc9fd54c1b8",
+    "review-10.recall.04": "274434b3256f4e4cb35f8fc9fd54c1b8"
+   }
+  }
+ },
+ "rerecorded_1203b": [
+  "04-canada.greet.02",
+  "04-canada.won.04",
+  "05-japan.hist.02",
+  "06-haiti.hist.04",
+  "11-dubai.hist.04",
+  "15-freeport.greet.02",
+  "18-shanghai.hist.01",
+  "18-shanghai.hist.02",
+  "18-shanghai.hist.04",
+  "20-oslo.hist.01",
+  "26-cuba.greet.02",
+  "27-mexico.hist.04",
+  "29-wellington.greet.02",
+  "29-wellington.hist.01",
+  "29-wellington.hist.02",
+  "29-wellington.hist.03",
+  "29-wellington.key.01",
+  "29-wellington.won.04",
+  "31-vietnam.greet.02",
+  "34-zurich.greet.02",
+  "34-zurich.hist.01",
+  "34-zurich.hist.02",
+  "34-zurich.hist.03",
+  "34-zurich.hist.04",
+  "35-cook-islands.greet.02",
+  "35-cook-islands.hist.02",
+  "35-cook-islands.hist.03",
+  "35-cook-islands.hist.04",
+  "35-cook-islands.key.01",
+  "36-waterloo.hist.02",
+  "review-03.recall.03",
+  "review-08.recall.01",
+  "review-09.recall.02",
+  "review-09.recall.03"
+ ]
+}
