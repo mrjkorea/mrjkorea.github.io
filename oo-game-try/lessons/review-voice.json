@@ -95,7 +95,14 @@
   "pop",
   "rebuild"
  ],
- "vi": [],
+ "vi": [
+  "zap",
+  "transfer",
+  "inside",
+  "explode",
+  "pop",
+  "rebuild"
+ ],
  "zh-Hans": [
   "zap",
   "transfer",
