@@ -100,6 +100,28 @@ export function teacherPasswordOk(text: string): boolean {
   return text.trim() === PASSWORD;
 }
 
+/** True when a teacher is signed in: OO teacher tools, the teacher session, or the shared sign-in teacher role. */
+export function teacherSignedIn(): boolean {
+  try {
+    if (typeof window !== "undefined" && window.OOTeacher?.isOn?.()) return true;
+  } catch {
+    /* ignore */
+  }
+  try {
+    const auth = (window as Window & { MRJ_AUTH?: { isTeacher?: () => boolean } }).MRJ_AUTH;
+    if (auth && typeof auth.isTeacher === "function" && auth.isTeacher()) return true;
+  } catch {
+    /* ignore */
+  }
+  try {
+    if (sessionStorage.getItem("oo-game-try-teacher-v1") === "yes") return true;
+    if (sessionStorage.getItem(SESSION) === "yes") return true;
+  } catch {
+    /* ignore */
+  }
+  return false;
+}
+
 export function storyIds(): string[] {
   return storyOrder();
 }

@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { PROGRESS_KEY, loadProgress, markDone, undoDone } from "./progress";
+import { PROGRESS_KEY, loadProgress, markDone, rememberLessonPlay, rememberResume, undoDone } from "./progress";
 
 const LEGACY = "oo-game-try-story-v1";
 
@@ -76,5 +76,45 @@ describe("progress", () => {
     const after = JSON.parse(box.get(PROGRESS_KEY) || "{}") as { doneIds: string[]; finished: Record<string, boolean> };
     expect(after.doneIds).not.toContain("opening");
     expect(after.finished.opening).toBeUndefined();
+  });
+
+  it("stores the resume point and the lesson word in the shared record", () => {
+    const progress = loadProgress();
+    progress.language = "en";
+    rememberResume(progress, "L01", "history", "history");
+    rememberLessonPlay(progress, "L01", {
+      stageIndex: 0,
+      itemIndex: 1,
+      keyIndex: 2,
+      phase: "play",
+      film: "",
+      beat: "",
+      fatherHeard: true,
+      picturePrefix: "",
+      completed: 1,
+      teaseIndex: 0,
+      happyIndex: 0,
+      upsetIndex: 0,
+    });
+    const disk = JSON.parse(box.get(PROGRESS_KEY) || "{}") as {
+      resume: { id: string; part: string };
+      cursor: { id: string; part: string };
+      lessonPlay: { L01: { itemIndex: number; keyIndex: number; phase: string } };
+      updatedAt: number;
+    };
+    expect(disk.resume).toEqual({ id: "L01", part: "history" });
+    expect(disk.cursor).toEqual({ id: "L01", part: "history" });
+    expect(disk.lessonPlay.L01.itemIndex).toBe(1);
+    expect(disk.lessonPlay.L01.keyIndex).toBe(2);
+    expect(disk.lessonPlay.L01.phase).toBe("play");
+    expect(disk.updatedAt).toBeGreaterThan(0);
+    const again = loadProgress();
+    expect(again.resume).toEqual({ id: "L01", part: "history" });
+    expect(again.lessonPlay.L01.itemIndex).toBe(1);
+    markDone(again, "L01");
+    const after = loadProgress();
+    expect(after.resume).toBeNull();
+    expect(after.lessonPlay.L01).toBeUndefined();
+    expect(after.doneIds).toContain("L01");
   });
 });

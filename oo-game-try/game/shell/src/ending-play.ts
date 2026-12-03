@@ -13,6 +13,7 @@ import {
   type EndingCue,
 } from "./ending";
 import { t } from "./i18n";
+import { teacherSignedIn } from "./teacher";
 
 export type EndingEnd = "done" | "leave";
 
@@ -102,11 +103,15 @@ export function playEndingScene(
   back.type = "button";
   back.dataset.back = "1";
   back.textContent = t(messages, "ui.back");
-  const skip = document.createElement("button");
-  skip.type = "button";
-  skip.dataset.skip = "1";
-  skip.textContent = t(messages, "ui.skip");
-  bar.append(back, skip);
+  bar.append(back);
+  let skip: HTMLButtonElement | null = null;
+  if (teacherSignedIn()) {
+    skip = document.createElement("button");
+    skip.type = "button";
+    skip.dataset.skip = "1";
+    skip.textContent = t(messages, "ui.skip");
+    bar.append(skip);
+  }
   stage.append(scene, band, bar);
   host.append(stage);
 
@@ -279,7 +284,7 @@ export function playEndingScene(
   });
   window.addEventListener("keydown", onKey);
   back.addEventListener("click", () => finish("leave"));
-  skip.addEventListener("click", () => finish("done"));
+  skip?.addEventListener("click", () => finish("done"));
 
   const started = video.play();
   if (started && typeof started.catch === "function") {

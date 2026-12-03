@@ -1,6 +1,6 @@
 # Sound-timeline check
 
-Checked 2026-12-02T20:28:12.390Z (UTC) on `oo-game-try`.
+Checked 2026-12-03T07:48:45.328Z (UTC) on `oo-game-try`.
 
 **303 of 303 moments pass, 0 fail.** 782 voice lines checked.
 

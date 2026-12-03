@@ -38,34 +38,6 @@
   const REVIEW_BEAT_CAP_MS = 15000;
   let voiceMap = {};
   let lineLocale = {};
-  const FINGER_OF = {
-    q: ["left", "pinky"], a: ["left", "pinky"], z: ["left", "pinky"],
-    w: ["left", "ring"], s: ["left", "ring"], x: ["left", "ring"],
-    e: ["left", "middle"], d: ["left", "middle"], c: ["left", "middle"],
-    r: ["left", "index"], t: ["left", "index"], f: ["left", "index"],
-    g: ["left", "index"], v: ["left", "index"], b: ["left", "index"],
-    y: ["right", "index"], h: ["right", "index"], n: ["right", "index"],
-    u: ["right", "index"], j: ["right", "index"], m: ["right", "index"],
-    i: ["right", "middle"], k: ["right", "middle"],
-    o: ["right", "ring"], l: ["right", "ring"],
-    p: ["right", "pinky"],
-    ";": ["right", "pinky"], "'": ["right", "pinky"], "/": ["right", "pinky"],
-    "[": ["right", "pinky"], "]": ["right", "pinky"], "\\": ["right", "pinky"],
-    ".": ["right", "ring"], ",": ["right", "middle"], "?": ["right", "pinky"],
-    enter: ["right", "pinky"], shift: ["left", "pinky"]
-  };
-
-  function fingerForKey(raw) {
-    const text = String(raw || "");
-    if (text === " " || text.toLowerCase() === "space") return { side: "right", finger: "thumb" };
-    const key = text.toLowerCase();
-    const known = FINGER_OF[key];
-    if (known) return { side: known[0], finger: known[1] };
-    const first = FINGER_OF[key.charAt(0)];
-    if (first) return { side: first[0], finger: first[1] };
-    return { side: "right", finger: "index" };
-  }
-
   /* These names exist only under oslo-try. Every other Harper word, picture
      painted for the lessons, phonetic, and father line exists under
      oo-lessons-try or in this folder. One URL is requested, so a missing
@@ -1118,7 +1090,7 @@
         window.clearTimeout(filmTimer);
         stopLine();
         speech.stopKey();
-        state = Object.assign(api.startLesson(), { phase: "father", showKeyboard: true, fatherHeard: true });
+        state = Object.assign(api.startLesson(), { phase: "father", showKeyboard: false, fatherHeard: true });
         pose = { boy: "talk", drone: "talk", dad: "explain" };
         render();
         playFatherShow();
@@ -1307,148 +1279,6 @@
         });
       }
 
-      function keyBox(el) {
-        const rect = el.getBoundingClientRect();
-        return {
-          x: rect.left + rect.width / 2,
-          y: rect.top + rect.height / 2,
-          w: rect.width,
-          h: rect.height,
-          left: rect.left
-        };
-      }
-
-      function keyByName(name) {
-        const nodes = document.querySelectorAll(".keyboard .key");
-        for (let i = 0; i < nodes.length; i += 1) {
-          if ((nodes[i].getAttribute("data-key") || "") === name) return nodes[i];
-        }
-        return null;
-      }
-
-      function homeKeys(side, target, finger) {
-        const box = keyBox(target);
-        if (side === "left") {
-          const a = keyByName("a");
-          const s = keyByName("s");
-          const d = keyByName("d");
-          const f = keyByName("f");
-          if (a && s && d && f) return { pinky: keyBox(a), ring: keyBox(s), middle: keyBox(d), index: keyBox(f) };
-        } else {
-          const j = keyByName("j");
-          const k = keyByName("k");
-          const l = keyByName("l");
-          if (j && k && l) {
-            const J = keyBox(j);
-            const K = keyBox(k);
-            const L = keyBox(l);
-            const step = (L.x - K.x) || (J.w + 4);
-            return { index: J, middle: K, ring: L, pinky: { x: L.x + step, y: L.y, w: L.w, h: L.h, left: L.left + step } };
-          }
-        }
-        const order = side === "left" ? ["pinky", "ring", "middle", "index"] : ["index", "middle", "ring", "pinky"];
-        const at = Math.max(0, order.indexOf(finger));
-        const gap = Math.max(4, box.w * 0.08);
-        const homes = {};
-        order.forEach(function (name, index) {
-          homes[name] = { x: box.x + (index - at) * (box.w + gap), y: box.y, w: box.w, h: box.h, left: box.left };
-        });
-        return homes;
-      }
-
-      function fingerStroke(knuckle, tip, width, bend, bright) {
-        const dx = tip.x - knuckle.x;
-        const dy = tip.y - knuckle.y;
-        const len = Math.hypot(dx, dy) || 1;
-        const reach = Math.min(width * 0.42, len * 0.45);
-        const endX = tip.x - (dx / len) * reach;
-        const endY = tip.y - (dy / len) * reach;
-        const cx = (knuckle.x + endX) / 2 + (-dy / len) * bend;
-        const cy = (knuckle.y + endY) / 2 + (dx / len) * bend * 0.2;
-        const stroke = bright ? "rgba(244,255,255,0.96)" : "rgba(198,246,255,0.9)";
-        const fill = bright ? "rgba(236,255,255,0.92)" : "rgba(198,246,255,0.78)";
-        return '<path d="M ' + knuckle.x.toFixed(1) + " " + knuckle.y.toFixed(1) + " Q " + cx.toFixed(1) + " " + cy.toFixed(1) + " " + endX.toFixed(1) + " " + endY.toFixed(1) + '" fill="none" stroke="' + stroke + '" stroke-width="' + width.toFixed(1) + '" stroke-linecap="round"/>'
-          + '<ellipse cx="' + tip.x.toFixed(1) + '" cy="' + tip.y.toFixed(1) + '" rx="' + (width * 0.48).toFixed(1) + '" ry="' + (width * 0.4).toFixed(1) + '" fill="' + fill + '" stroke="#f7feff" stroke-width="2"/>';
-      }
-
-      function paintHoloHand(hand, target) {
-        const which = fingerForKey(target.getAttribute("data-key") || "");
-        const side = which.side;
-        const finger = which.finger;
-        const homes = homeKeys(side, target, finger);
-        const targetBox = keyBox(target);
-        const tips = { pinky: homes.pinky, ring: homes.ring, middle: homes.middle, index: homes.index };
-        if (finger !== "thumb") tips[finger] = targetBox;
-        const sample = homes.index;
-        const sign = side === "left" ? 1 : -1;
-        const inward = { pinky: 0.2, ring: 0.08, middle: 0, index: -0.1 };
-        const knuckles = {};
-        ["pinky", "ring", "middle", "index"].forEach(function (name) {
-          const home = homes[name];
-          knuckles[name] = { x: home.x + inward[name] * home.w * sign, y: home.y + home.h * 2.45 };
-        });
-        const order = side === "left" ? ["pinky", "ring", "middle", "index"] : ["index", "middle", "ring", "pinky"];
-        const width = Math.max(24, sample.w * 0.44);
-        const span = Math.abs(knuckles.index.x - knuckles.pinky.x);
-        const top = Math.min(knuckles.pinky.y, knuckles.ring.y, knuckles.middle.y, knuckles.index.y);
-        const midX = (knuckles.index.x + knuckles.pinky.x) / 2;
-        const palm = '<ellipse cx="' + midX.toFixed(1) + '" cy="' + (top + sample.h * 0.85).toFixed(1) + '" rx="' + (span * 0.62).toFixed(1) + '" ry="' + (sample.h * 1.25).toFixed(1) + '" fill="rgba(186,244,255,0.28)" stroke="#f4feff" stroke-width="3"/>';
-        const space = keyByName(" ");
-        const bar = space ? keyBox(space) : null;
-        const thumbReach = sample.w * 1.7;
-        const thumbInward = side === "left" ? thumbReach : -thumbReach;
-        let thumbTip = {
-          x: knuckles.index.x + thumbInward,
-          y: bar ? bar.y : knuckles.index.y + sample.h * 0.15
-        };
-        if (finger === "thumb" && !bar) thumbTip = { x: targetBox.x, y: targetBox.y };
-        if (bar) {
-          thumbTip.x = Math.max(bar.left + sample.w * 0.4, Math.min(bar.left + bar.w - sample.w * 0.4, thumbTip.x));
-          thumbTip.y = bar.y;
-        }
-        const thumbBase = {
-          x: knuckles.index.x + (side === "left" ? sample.w * 0.2 : -sample.w * 0.2),
-          y: top + sample.h * 0.05
-        };
-        let marks = palm;
-        const bend = (side === "left" ? 1 : -1) * Math.min(8, sample.w * 0.08);
-        order.forEach(function (name) {
-          if (name === finger) return;
-          marks += fingerStroke(knuckles[name], tips[name], width, bend, false);
-        });
-        marks += fingerStroke(thumbBase, thumbTip, width * 1.35, (side === "left" ? 1 : -1) * 18, finger === "thumb");
-        if (finger !== "thumb") marks += fingerStroke(knuckles[finger], tips[finger], width * 1.02, bend, true);
-        const touch = finger === "thumb" ? thumbTip : tips[finger];
-        marks += '<circle class="finger-tip" data-finger="' + finger + '" cx="' + touch.x.toFixed(1) + '" cy="' + touch.y.toFixed(1) + '" r="' + Math.max(8, width * 0.28).toFixed(1) + '" fill="none" stroke="rgba(255,255,255,0.85)" stroke-width="2"/>';
-        const w = window.innerWidth;
-        const h = window.innerHeight;
-        hand.setAttribute("viewBox", "0 0 " + w + " " + h);
-        hand.setAttribute("data-side", side);
-        hand.setAttribute("data-finger", finger);
-        hand.setAttribute("data-key", target.getAttribute("data-key") || "");
-        hand.hidden = false;
-        hand.style.width = w + "px";
-        hand.style.height = h + "px";
-        const parsed = new DOMParser().parseFromString('<svg xmlns="http://www.w3.org/2000/svg">' + marks + "</svg>", "image/svg+xml");
-        while (hand.firstChild) hand.removeChild(hand.firstChild);
-        const drawn = [];
-        for (let i = 0; i < parsed.documentElement.childNodes.length; i += 1) drawn.push(parsed.documentElement.childNodes[i]);
-        drawn.forEach(function (node) { hand.appendChild(document.importNode(node, true)); });
-      }
-
-      function placeHand() {
-        const hand = document.getElementById("hand");
-        if (!hand) return;
-        const target = document.querySelector(".keyboard .key.next") || document.querySelector(".choice.next");
-        if (!target) {
-          hand.hidden = true;
-          hand.removeAttribute("data-side");
-          hand.removeAttribute("data-finger");
-          return;
-        }
-        paintHoloHand(hand, target);
-      }
-
       function measureReach() {
         const boy = document.getElementById("boy");
         const cast = document.getElementById("cast");
@@ -1517,15 +1347,12 @@
           ["a", "s", "d", "f", "g", "h", "j", "k", "l"],
           ["z", "x", "c", "v", "b", "n", "m"]
         ];
-        const finger = lesson.father ? String(lesson.father.finger || "").replace(" finger", "") : "";
-        const demo = lesson.father ? lesson.father.demoKey : "";
         let html = '<div class="keyboard">';
         rows.forEach(function (row) {
           html += '<div class="row">';
           row.forEach(function (key) {
             const on = showNext && key === nextKey;
-            const label = finger && key === demo && (state.phase === "father" || (api.stageOf(state) && api.stageOf(state).id === "meet")) ? "<small>" + esc(finger) + "</small>" : "";
-            html += '<button type="button" class="key' + (on ? " next" : "") + '" data-key="' + key + '">' + key + label + "</button>";
+            html += '<button type="button" class="key' + (on ? " next" : "") + '" data-key="' + key + '">' + key + "</button>";
           });
           html += "</div>";
         });
@@ -1557,15 +1384,6 @@
           + '<p class="film-caption" id="film-caption" hidden></p>'
           + '<div class="overlay"><header class="top" id="top"></header><div class="arena" id="arena"></div><div class="hud" id="hud"></div></div>'
           + "</div>";
-        if (!document.getElementById("hand")) {
-          const hand = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-          hand.id = "hand";
-          hand.setAttribute("class", "hand over-key");
-          hand.setAttribute("aria-hidden", "true");
-          hand.setAttribute("hidden", "");
-          document.body.appendChild(hand);
-          window.addEventListener("resize", placeHand);
-        }
         built = true;
         ["boy", "drone"].forEach(function (id) {
           const el = document.getElementById(id);
@@ -1575,6 +1393,7 @@
 
       function render() {
         if (!built) buildShell();
+        persistLessonPlay();
         syncProgress();
         const stage = api.stageOf(state) || api.STAGES[0];
         const father = state.phase === "father";
@@ -1651,7 +1470,6 @@
         }
         window.requestAnimationFrame(function () {
           measureReach();
-          placeHand();
         });
 
         const heard = !!state.fatherHeard;
@@ -1690,8 +1508,7 @@
           if (filmOnly) body += '<p class="hint">This plays the review cinematic: zap, inside, explode, pop-out, and the drone back together.</p>';
         } else if (father) {
           body += '<div class="linebox father-box"><p class="father">' + esc(lesson.father.text) + "</p>";
-          body += "<p class=\"hint\">The holographic hand types that key. The keyboard goes away when he finishes.</p></div>";
-          body += renderKeyboard(lesson.father.demoKey || "", true);
+          body += "<p class=\"hint\">Listen to Dad. Then you will type the words.</p></div>";
         } else if (film) {
           body += '<p class="hint">' + esc(t("ui.watch", "Watch the drone.")) + "</p>";
         } else if (state.phase === "all-clear") {
@@ -1854,6 +1671,99 @@
         press(key);
       });
 
+      function readProgressDisk() {
+        try {
+          const raw = window.localStorage.getItem(Gate.STORAGE_KEY);
+          if (!raw) return {};
+          const disk = JSON.parse(raw);
+          return disk && typeof disk === "object" && !Array.isArray(disk) ? disk : {};
+        } catch (err) {
+          return {};
+        }
+      }
+
+      function persistLessonPlay() {
+        try {
+          const disk = readProgressDisk();
+          const map = Object.assign({}, disk.lessonPlay || {});
+          if (!state || state.phase === "gate" || state.phase === "all-clear") delete map[lesson.id];
+          else {
+            map[lesson.id] = {
+              stageIndex: state.stageIndex || 0,
+              itemIndex: state.itemIndex || 0,
+              keyIndex: state.keyIndex || 0,
+              phase: state.phase,
+              film: state.film || "",
+              beat: state.beat || "",
+              fatherHeard: !!state.fatherHeard,
+              picturePrefix: state.picturePrefix || "",
+              completed: state.completed || 0,
+              teaseIndex: state.teaseIndex || 0,
+              happyIndex: state.happyIndex || 0,
+              upsetIndex: state.upsetIndex || 0
+            };
+          }
+          disk.lessonPlay = map;
+          disk.updatedAt = Date.now();
+          window.localStorage.setItem(Gate.STORAGE_KEY, JSON.stringify(disk));
+        } catch (err) { /* progress is also kept in memory for this visit */ }
+      }
+
+      function restoreLessonPlay() {
+        try {
+          const saved = (readProgressDisk().lessonPlay || {})[lesson.id];
+          if (!saved || typeof saved !== "object") return;
+          const phase = String(saved.phase || "");
+          if (!phase || phase === "gate" || phase === "all-clear") return;
+          const next = Object.assign({}, state, {
+            phase: phase,
+            stageIndex: Number(saved.stageIndex) || 0,
+            itemIndex: Number(saved.itemIndex) || 0,
+            keyIndex: Number(saved.keyIndex) || 0,
+            completed: Number(saved.completed) || 0,
+            film: String(saved.film || ""),
+            beat: String(saved.beat || ""),
+            fatherHeard: !!saved.fatherHeard,
+            picturePrefix: String(saved.picturePrefix || ""),
+            teaseIndex: Number(saved.teaseIndex) || 0,
+            happyIndex: Number(saved.happyIndex) || 0,
+            upsetIndex: Number(saved.upsetIndex) || 0,
+            showKeyboard: false,
+            message: "",
+            messageKind: ""
+          });
+          if (phase === "father") {
+            state = next;
+            pose = { boy: "talk", drone: "talk", dad: "explain" };
+            return;
+          }
+          if (phase === "film") {
+            const beats = ["zap", "transfer", "inside", "explode", "pop", "rebuild"];
+            if (lesson.kind === "review" && beats.indexOf(next.beat) >= 0) {
+              state = next;
+              pose = { boy: "idle", drone: "hover", dad: "idle" };
+            }
+            return;
+          }
+          if (next.stageIndex < 0 || next.stageIndex >= api.STAGES.length) return;
+          const stage = api.STAGES[next.stageIndex];
+          if (!stage) return;
+          const total = stage.kind === "picture" ? stage.pictures.length : stage.lines.length;
+          if (next.itemIndex < 0 || next.itemIndex >= total) return;
+          if (stage.kind === "type") {
+            const steps = api.flatten(stage.lines[next.itemIndex]);
+            if (next.keyIndex < 0 || next.keyIndex > steps.length) return;
+          }
+          if (phase !== "play" && phase !== "stage-clear") return;
+          state = next;
+          pose = { boy: "idle", drone: "hover", dad: "idle" };
+          progress = Gate.noteReached(progress, lesson.id, state.stageIndex);
+        } catch (err) { /* a bad saved word is ignored and the lesson starts normally */ }
+      }
+
+      restoreLessonPlay();
+      if (state.phase === "father") playFatherShow();
+      else if (state.phase === "film") handleEffects([{ type: "film-beat", beat: state.beat }]);
       buildShell();
       render();
       fetch(OSLO + "harper/manifest.json", { cache: "no-store" }).then(function (response) {

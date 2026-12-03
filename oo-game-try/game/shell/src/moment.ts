@@ -3,6 +3,7 @@ import { runTimeline } from "./timeline";
 import { DRONE_HOLD_URL, MAGNET_URL } from "./media";
 import type { ScriptLine } from "./script";
 import { t } from "./i18n";
+import { teacherSignedIn } from "./teacher";
 
 export type MomentEnd = "done" | "leave";
 
@@ -141,11 +142,15 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
   back.type = "button";
   back.dataset.back = "1";
   back.textContent = t(options.messages, "ui.back");
-  const skip = document.createElement("button");
-  skip.type = "button";
-  skip.dataset.skip = "1";
-  skip.textContent = t(options.messages, "ui.skip");
-  bar.append(back, skip);
+  bar.append(back);
+  let skip: HTMLButtonElement | null = null;
+  if (teacherSignedIn()) {
+    skip = document.createElement("button");
+    skip.type = "button";
+    skip.dataset.skip = "1";
+    skip.textContent = t(options.messages, "ui.skip");
+    bar.append(skip);
+  }
   stage.append(scene, band, bar);
   host.append(stage);
 
@@ -188,7 +193,7 @@ export function playMoment(host: HTMLElement, options: MomentOptions): Promise<M
     resolveRef(reason);
   };
   back.addEventListener("click", () => finish("leave"));
-  skip.addEventListener("click", () => finish("done"));
+  skip?.addEventListener("click", () => finish("done"));
 
   if (options.lines.length === 0) {
     paintStill(scene, options.stillFor({ sceneNote: "", text: "" } as ScriptLine, 0));
