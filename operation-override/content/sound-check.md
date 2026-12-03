@@ -1,10 +1,10 @@
 # Sound-timeline check
 
-Checked 2026-12-02T20:03:47.246Z (UTC) on `operation-override`.
+Checked 2026-12-02T20:29:45.064Z (UTC) on `operation-override`.
 
 **303 of 303 moments pass, 0 fail.** 782 voice lines checked.
 
-Rules: a voice may not run more than 0.5 s past its picture unless the picture holds; no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.
+Rules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.
 
 | Moment | Film | Plays for | Lines | Holds | Result |
 |---|---|---|---|---|---|
@@ -310,4 +310,4 @@ Rules: a voice may not run more than 0.5 s past its picture unless the picture h
 | Review 10 · the drone rebuilds itself | 6.0 s | 6.3 s | 1 | - | pass |
 | Review 10 · test passed (stills) | stills | 10.0 s | 2 | - | pass |
 | Ending part 1 (stops for the master key at 41.458 s) | 70.9 s | 71.2 s | 7 | - | pass |
-| Ending part 2 (plays only after the master key is typed) | 70.9 s | 71.2 s | 6 | - | pass |
+| Ending part 2 (plays only after the master key is typed) | 70.9 s | 29.8 s | 6 | - | pass |
