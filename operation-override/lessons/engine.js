@@ -354,7 +354,7 @@
         };
       }
       return {
-        state: Object.assign({}, state, { phase: "father", showKeyboard: true }),
+        state: Object.assign({}, state, { phase: "father", showKeyboard: false }),
         effects: [{ type: "father-line", url: lesson.father.url, text: lesson.father.text }]
       };
     }
@@ -365,7 +365,6 @@
 
     function keyboardVisible(state) {
       if (!state) return false;
-      if (state.phase === "father") return true;
       if (!state.showKeyboard || state.phase !== "play") return false;
       const stage = stageOf(state);
       return !!(stage && stage.kind === "type");

@@ -3,6 +3,7 @@ import { BALLOON_URL } from "./media";
 import { asset } from "./media";
 import { spotFor, mapSpots, type Spot } from "./places";
 import { droneArc, flyArc } from "./travel";
+import { teacherSignedIn } from "./teacher";
 
 export type TravelEnd = "done" | "leave";
 
@@ -90,18 +91,21 @@ export function runBalloon(host: HTMLElement, fromId: string, toId: string, done
     sound.stopWind();
     resolveRef(reason);
   };
-  const skip = document.createElement("button");
-  skip.type = "button";
-  skip.dataset.skip = "1";
-  skip.textContent = labels.skip;
-  skip.addEventListener("click", () => finish("done"));
   const back = document.createElement("button");
   back.type = "button";
   back.dataset.back = "1";
   back.textContent = labels.back;
   back.addEventListener("click", () => finish("leave"));
   const bar = el("bar");
-  bar.append(back, skip);
+  bar.append(back);
+  if (teacherSignedIn()) {
+    const skip = document.createElement("button");
+    skip.type = "button";
+    skip.dataset.skip = "1";
+    skip.textContent = labels.skip;
+    skip.addEventListener("click", () => finish("done"));
+    bar.append(skip);
+  }
   stage.append(bar);
   const started = performance.now();
   const duration = 4200;

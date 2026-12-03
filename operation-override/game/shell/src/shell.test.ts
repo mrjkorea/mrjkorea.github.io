@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
 import { filmUrl, listedStills, parseClips, resolveListedUrl } from "./clips";
-import { countdownSeconds, finalLineUsesTimer, lessonUrls, placeParts } from "./flow";
+import { countdownSeconds, finalLineUsesTimer, firstResumePart, lessonUrls, placeParts, resumePoint, shouldSkipPart } from "./flow";
 import { KEYCAP_LABELS, keycapLabel, storyOrder } from "./places";
 import { ENDING_CUES, ENDING_FILM_URL, MASTER_LINE } from "./ending";
 import { endingParts, loadBundledScript } from "./script";
@@ -124,6 +124,19 @@ describe("contract files", () => {
     expect(teacherPasswordOk(" MRJ43 ")).toBe(true);
     expect(teacherPasswordOk("nope")).toBe(false);
   });
+
+  it("shows Skip on films and the balloon only when a teacher is signed in", () => {
+    const teacher = readFileSync(new URL("./teacher.ts", import.meta.url), "utf8");
+    const moment = readFileSync(new URL("./moment.ts", import.meta.url), "utf8");
+    const ending = readFileSync(new URL("./ending-play.ts", import.meta.url), "utf8");
+    const flight = readFileSync(new URL("./map-fly.ts", import.meta.url), "utf8");
+    expect(teacher).toContain("export function teacherSignedIn");
+    expect(teacher).toContain("MRJ_AUTH");
+    expect(teacher).toContain("isTeacher");
+    expect(moment).toContain("teacherSignedIn()");
+    expect(ending).toContain("teacherSignedIn()");
+    expect(flight).toContain("teacherSignedIn()");
+  });
 });
 
 describe("one progress record", () => {
@@ -148,3 +161,23 @@ describe("build script", () => {
     expect(source).not.toContain("deploy-pages");
   });
 });
+
+describe("student resume", () => {
+  it("continues at the saved place and skips earlier parts", () => {
+    expect(firstResumePart("L01")).toBe("fly");
+    expect(firstResumePart("R01")).toBe("review");
+    const point = resumePoint({
+      doneIds: ["opening"],
+      resume: { id: "L01", part: "history" },
+    });
+    expect(point).toEqual({ id: "L01", part: "history" });
+    expect(shouldSkipPart("L01", "fly", "history")).toBe(true);
+    expect(shouldSkipPart("L01", "arrival", "history")).toBe(true);
+    expect(shouldSkipPart("L01", "history", "history")).toBe(false);
+    expect(shouldSkipPart("L01", "lesson", "history")).toBe(false);
+    const nextPlace = resumePoint({ doneIds: ["opening", "L01"], resume: { id: "L01", part: "bye" } });
+    expect(nextPlace.id).toBe("L02");
+    expect(nextPlace.part).toBe("fly");
+  });
+});
+
