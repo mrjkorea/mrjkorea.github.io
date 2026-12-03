@@ -1,8 +1,8 @@
 # Sound-timeline check
 
-Checked 2026-12-03T08:05:33.024Z (UTC) on `operation-override`.
+Checked 2026-12-03T08:52:46.491Z (UTC) on `operation-override`.
 
-**303 of 303 moments pass, 0 fail.** 782 voice lines checked.
+**303 of 303 moments pass, 0 fail.** 782 voice lines checked. Friend voices: ok (40 friends, one voice id each).
 
 Rules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.
 
@@ -32,7 +32,7 @@ Rules: a voice may not run more than 0.5 s past its picture unless the picture h
 | 04-canada · Greeting (the drone steals the key) | 6.0 s | 18.4 s | 4 | 3.2 s, 3.1 s, 5.8 s | pass |
 | 04-canada · Friend talks (film repeats) | 5.0 s (repeats) | 5.1 s | 1 | - | pass |
 | 04-canada · Key won | 6.0 s | 13.4 s | 3 | 3.4 s, 1.4 s, 2.2 s | pass |
-| 04-canada · Friend says goodbye (film repeats) | 5.0 s (repeats) | 4.1 s | 1 | - | pass |
+| 04-canada · Friend says goodbye (film repeats) | 5.0 s (repeats) | 4.2 s | 1 | - | pass |
 | Review 1 · before the test (stills) | stills | 32.4 s | 7 | - | pass |
 | Review 1 · the boy zaps into the drone | 6.0 s | 6.3 s | 2 | - | pass |
 | Review 1 · inside the drone (still) | stills | 3.2 s | 1 | - | pass |
@@ -93,7 +93,7 @@ Rules: a voice may not run more than 0.5 s past its picture unless the picture h
 | 12-nigeria · Friend talks (film repeats) | 5.0 s (repeats) | 4.8 s | 1 | - | pass |
 | 12-nigeria · Key won | 6.0 s | 10.7 s | 3 | 1.5 s, 0.8 s, 2.1 s | pass |
 | 12-nigeria · Friend says goodbye (film repeats) | 5.0 s (repeats) | 3.0 s | 1 | - | pass |
-| Review 3 · before the test (stills) | stills | 29.6 s | 7 | - | pass |
+| Review 3 · before the test (stills) | stills | 30.5 s | 7 | - | pass |
 | Review 3 · the boy zaps into the drone | 6.0 s | 6.3 s | 2 | - | pass |
 | Review 3 · inside the drone (still) | stills | 3.2 s | 1 | - | pass |
 | Review 3 · the boy wins and the drone explodes | 6.0 s | 6.8 s | 2 | 0.5 s | pass |
@@ -222,7 +222,7 @@ Rules: a voice may not run more than 0.5 s past its picture unless the picture h
 | 29-wellington · Arrival | 6.0 s | 6.3 s | 2 | - | pass |
 | 29-wellington · History | 23.7 s | 24.0 s | 4 | - | pass |
 | 29-wellington · Greeting (the drone steals the key) | 6.0 s | 16.2 s | 4 | 3.5 s, 3.8 s, 2.6 s | pass |
-| 29-wellington · Friend talks (film repeats) | 5.0 s (repeats) | 5.1 s | 1 | - | pass |
+| 29-wellington · Friend talks (film repeats) | 5.0 s (repeats) | 5.6 s | 1 | - | pass |
 | 29-wellington · Key won | 6.0 s | 14.0 s | 3 | 2.9 s, 3.1 s, 1.6 s | pass |
 | 29-wellington · Friend says goodbye (film repeats) | 5.0 s (repeats) | 3.3 s | 1 | - | pass |
 | 30-whitby · Arrival | 6.0 s | 6.3 s | 2 | - | pass |
@@ -243,7 +243,7 @@ Rules: a voice may not run more than 0.5 s past its picture unless the picture h
 | 32-queensland · Friend talks (film repeats) | 5.0 s (repeats) | 4.3 s | 1 | - | pass |
 | 32-queensland · Key won | 8.0 s | 13.3 s | 3 | 1.6 s, 3.4 s | pass |
 | 32-queensland · Friend says goodbye (film repeats) | 5.0 s (repeats) | 3.5 s | 1 | - | pass |
-| Review 8 · before the test (stills) | stills | 29.2 s | 7 | - | pass |
+| Review 8 · before the test (stills) | stills | 29.1 s | 7 | - | pass |
 | Review 8 · the boy zaps into the drone | 6.0 s | 6.3 s | 2 | - | pass |
 | Review 8 · inside the drone (still) | stills | 3.2 s | 1 | - | pass |
 | Review 8 · the boy wins and the drone explodes | 6.0 s | 6.8 s | 2 | 0.5 s | pass |
@@ -264,7 +264,7 @@ Rules: a voice may not run more than 0.5 s past its picture unless the picture h
 | 35-cook-islands · Arrival | 6.0 s | 6.3 s | 2 | - | pass |
 | 35-cook-islands · History | 23.6 s | 23.9 s | 4 | - | pass |
 | 35-cook-islands · Greeting (the drone steals the key) | 6.0 s | 17.0 s | 4 | 4.4 s, 2.5 s, 3.8 s | pass |
-| 35-cook-islands · Friend talks (film repeats) | 5.0 s (repeats) | 5.1 s | 1 | - | pass |
+| 35-cook-islands · Friend talks (film repeats) | 5.0 s (repeats) | 5.2 s | 1 | - | pass |
 | 35-cook-islands · Key won | 8.0 s | 14.6 s | 3 | 2.1 s, 2.9 s, 1.3 s | pass |
 | 35-cook-islands · Friend says goodbye (film repeats) | 5.0 s (repeats) | 4.8 s | 1 | - | pass |
 | 36-waterloo · Arrival | 6.0 s | 7.0 s | 2 | 0.7 s | pass |
@@ -273,7 +273,7 @@ Rules: a voice may not run more than 0.5 s past its picture unless the picture h
 | 36-waterloo · Friend talks (film repeats) | 5.0 s (repeats) | 4.5 s | 1 | - | pass |
 | 36-waterloo · Key won | 8.0 s | 12.9 s | 3 | 2.2 s, 2.4 s | pass |
 | 36-waterloo · Friend says goodbye (film repeats) | 5.0 s (repeats) | 2.9 s | 1 | - | pass |
-| Review 9 · before the test (stills) | stills | 27.8 s | 7 | - | pass |
+| Review 9 · before the test (stills) | stills | 28.2 s | 7 | - | pass |
 | Review 9 · the boy zaps into the drone | 6.0 s | 6.3 s | 2 | - | pass |
 | Review 9 · inside the drone (still) | stills | 3.2 s | 1 | - | pass |
 | Review 9 · the boy wins and the drone explodes | 6.0 s | 6.8 s | 2 | 0.5 s | pass |

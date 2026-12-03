@@ -1,6 +1,7 @@
 {
  "summary": {
-  "checkedAt": "2026-12-03T08:05:33.024Z",
+  "friendVoices": "ok (40 friends, one voice id each)",
+  "checkedAt": "2026-12-03T08:52:46.491Z",
   "site": "operation-override",
   "moments": 303,
   "passed": 303,
@@ -1495,19 +1496,19 @@
    "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/04-canada/friend-loop.mp4",
    "filmMs": 5042,
    "loop": true,
-   "totalMs": 4053,
+   "totalMs": 4183,
    "cues": [
     {
      "id": "04-canada.won.04",
      "atMs": null,
-     "durMs": 3553,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/04-canada/04-canada.won.04.mp3",
+     "durMs": 3683,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/04-canada/04-canada.won.04.mp3",
      "text": "Great job! Paddle safe, and keep those fingers warm.",
      "speaker": "carl",
-     "meanDb": -23.2,
+     "meanDb": -22.7,
      "filmAtMs": 0,
      "startMs": 0,
-     "endMs": 3553
+     "endMs": 3683
     }
    ],
    "holds": [],
@@ -1847,14 +1848,14 @@
     {
      "id": "05-japan.hist.02",
      "atMs": 7000,
-     "durMs": 4467,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/05-japan/05-japan.hist.02.mp3",
+     "durMs": 4284,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/05-japan/05-japan.hist.02.mp3",
      "text": "This wooden temple is over 1,300 years old!",
      "speaker": "jun",
      "meanDb": -20.5,
      "filmAtMs": 7000,
      "startMs": 7000,
-     "endMs": 11467
+     "endMs": 11284
     },
     {
      "id": "05-japan.hist.03",
@@ -2173,14 +2174,14 @@
     {
      "id": "06-haiti.hist.04",
      "atMs": 18200,
-     "durMs": 2900,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/06-haiti/06-haiti.hist.04.mp3",
+     "durMs": 3317,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/06-haiti/06-haiti.hist.04.mp3",
      "text": "Thousands of workers carried stones up the mountain.",
      "speaker": "henri",
-     "meanDb": -23.9,
+     "meanDb": -22.6,
      "filmAtMs": 18200,
      "startMs": 18200,
-     "endMs": 21100
+     "endMs": 21517
     }
    ],
    "holds": [],
@@ -3968,14 +3969,14 @@
     {
      "id": "11-dubai.hist.04",
      "atMs": 18200,
-     "durMs": 4441,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/11-dubai/11-dubai.hist.04.mp3",
+     "durMs": 4624,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/11-dubai/11-dubai.hist.04.mp3",
      "text": "Long ago, divers swam deep to find pearls.",
      "speaker": "dana",
-     "meanDb": -21.7,
+     "meanDb": -24.1,
      "filmAtMs": 18200,
      "startMs": 18200,
-     "endMs": 22641
+     "endMs": 22824
     }
    ],
    "holds": [],
@@ -4500,7 +4501,7 @@
    "filmUrl": null,
    "filmMs": null,
    "loop": false,
-   "totalMs": 29637,
+   "totalMs": 30473,
    "cues": [
     {
      "id": "review-03.intro.01",
@@ -4541,14 +4542,14 @@
     {
      "id": "review-03.recall.03",
      "atMs": null,
-     "durMs": 4232,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/review-03/review-03.recall.03.mp3",
+     "durMs": 5068,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/review-03/review-03.recall.03.mp3",
      "text": "Picture the little boats crossing the creek. Slow and smooth.",
      "speaker": "dana",
-     "meanDb": -21.8,
+     "meanDb": -24.2,
      "filmAtMs": 0,
      "startMs": 13667,
-     "endMs": 17899
+     "endMs": 18735
     },
     {
      "id": "review-03.recall.04",
@@ -4559,8 +4560,8 @@
      "speaker": "ngozi",
      "meanDb": -23.9,
      "filmAtMs": 0,
-     "startMs": 18249,
-     "endMs": 22533
+     "startMs": 19085,
+     "endMs": 23369
     },
     {
      "id": "review-03.taunt.01",
@@ -4571,8 +4572,8 @@
      "speaker": "ai",
      "meanDb": -24.5,
      "filmAtMs": 0,
-     "startMs": 22883,
-     "endMs": 26436
+     "startMs": 23719,
+     "endMs": 27272
     },
     {
      "id": "review-03.boy.01",
@@ -4583,8 +4584,8 @@
      "speaker": "boy",
      "meanDb": -24.8,
      "filmAtMs": 0,
-     "startMs": 26786,
-     "endMs": 29137
+     "startMs": 27622,
+     "endMs": 29973
     }
    ],
    "holds": [],
@@ -6597,10 +6598,10 @@
      "id": "18-shanghai.hist.01",
      "atMs": 1000,
      "durMs": 2978,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/18-shanghai/18-shanghai.hist.01.mp3",
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.hist.01.mp3",
      "text": "Long ago, Shanghai was a little fishing town.",
      "speaker": "shan",
-     "meanDb": -22.7,
+     "meanDb": -22.5,
      "filmAtMs": 1000,
      "startMs": 1000,
      "endMs": 3978
@@ -6608,14 +6609,14 @@
     {
      "id": "18-shanghai.hist.02",
      "atMs": 7000,
-     "durMs": 4232,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/18-shanghai/18-shanghai.hist.02.mp3",
+     "durMs": 3683,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.hist.02.mp3",
      "text": "This is Yu Garden. A man made it for his mom and dad.",
      "speaker": "shan",
-     "meanDb": -22.2,
+     "meanDb": -21.3,
      "filmAtMs": 7000,
      "startMs": 7000,
-     "endMs": 11232
+     "endMs": 10683
     },
     {
      "id": "18-shanghai.hist.03",
@@ -6632,14 +6633,14 @@
     {
      "id": "18-shanghai.hist.04",
      "atMs": 18200,
-     "durMs": 4859,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/18-shanghai/18-shanghai.hist.04.mp3",
+     "durMs": 4206,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/18-shanghai/18-shanghai.hist.04.mp3",
      "text": "The Pearl Tower has big round balls. It is very, very tall!",
      "speaker": "shan",
-     "meanDb": -20.9,
+     "meanDb": -21.3,
      "filmAtMs": 18200,
      "startMs": 18200,
-     "endMs": 23059
+     "endMs": 22406
     }
    ],
    "holds": [],
@@ -7201,14 +7202,14 @@
     {
      "id": "20-oslo.hist.01",
      "atMs": 1000,
-     "durMs": 2847,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/20-oslo/20-oslo.hist.01.mp3",
+     "durMs": 2429,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/20-oslo/20-oslo.hist.01.mp3",
      "text": "Oslo is about 1,000 years old!",
      "speaker": "otto",
-     "meanDb": -21.3,
+     "meanDb": -22.5,
      "filmAtMs": 1000,
      "startMs": 1000,
-     "endMs": 3847
+     "endMs": 3429
     },
     {
      "id": "20-oslo.hist.02",
@@ -9902,14 +9903,14 @@
     {
      "id": "27-mexico.hist.04",
      "atMs": 18200,
-     "durMs": 3448,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/27-mexico/27-mexico.hist.04.mp3",
+     "durMs": 3265,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/27-mexico/27-mexico.hist.04.mp3",
      "text": "Many people lived here, making pots and tools.",
      "speaker": "miguel",
-     "meanDb": -14,
+     "meanDb": -23.1,
      "filmAtMs": 18200,
      "startMs": 18200,
-     "endMs": 21648
+     "endMs": 21465
     }
    ],
    "holds": [],
@@ -10742,35 +10743,35 @@
     {
      "id": "29-wellington.hist.01",
      "atMs": 1000,
-     "durMs": 2847,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/29-wellington/29-wellington.hist.01.mp3",
+     "durMs": 2978,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/29-wellington/29-wellington.hist.01.mp3",
      "text": "Wellington is the capital city of New Zealand.",
      "speaker": "wendy",
-     "meanDb": -16.1,
+     "meanDb": -23.1,
      "filmAtMs": 1000,
      "startMs": 1000,
-     "endMs": 3847
+     "endMs": 3978
     },
     {
      "id": "29-wellington.hist.02",
      "atMs": 7000,
-     "durMs": 3500,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/29-wellington/29-wellington.hist.02.mp3",
+     "durMs": 3605,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/29-wellington/29-wellington.hist.02.mp3",
      "text": "Wellington is very windy. Hold on to your hat!",
      "speaker": "wendy",
-     "meanDb": -15.2,
+     "meanDb": -22.1,
      "filmAtMs": 7000,
      "startMs": 7000,
-     "endMs": 10500
+     "endMs": 10605
     },
     {
      "id": "29-wellington.hist.03",
      "atMs": 12600,
      "durMs": 2482,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/29-wellington/29-wellington.hist.03.mp3",
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/29-wellington/29-wellington.hist.03.mp3",
      "text": "A red cable car climbs up the hill.",
      "speaker": "wendy",
-     "meanDb": -17,
+     "meanDb": -23.4,
      "filmAtMs": 12600,
      "startMs": 12600,
      "endMs": 15082
@@ -10880,19 +10881,19 @@
    "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/29-wellington/friend-loop.mp4",
    "filmMs": 5042,
    "loop": true,
-   "totalMs": 5124,
+   "totalMs": 5568,
    "cues": [
     {
      "id": "29-wellington.key.01",
      "atMs": null,
-     "durMs": 4624,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/29-wellington/29-wellington.key.01.mp3",
+     "durMs": 5068,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/29-wellington/29-wellington.key.01.mp3",
      "text": "The drone took my key! Our sound is w, like in Wellington.",
      "speaker": "wendy",
-     "meanDb": -16.6,
+     "meanDb": -22.1,
      "filmAtMs": 0,
      "startMs": 0,
-     "endMs": 4624
+     "endMs": 5068
     }
    ],
    "holds": [],
@@ -10975,19 +10976,19 @@
    "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/29-wellington/friend-loop.mp4",
    "filmMs": 5042,
    "loop": true,
-   "totalMs": 3347,
+   "totalMs": 3269,
    "cues": [
     {
      "id": "29-wellington.won.04",
      "atMs": null,
-     "durMs": 2847,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/29-wellington/29-wellington.won.04.mp3",
+     "durMs": 2769,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/29-wellington/29-wellington.won.04.mp3",
      "text": "Brilliant! Hold on to your hats out there!",
      "speaker": "wendy",
-     "meanDb": -15.3,
+     "meanDb": -23.7,
      "filmAtMs": 0,
      "startMs": 0,
-     "endMs": 2847
+     "endMs": 2769
     }
    ],
    "holds": [],
@@ -11902,7 +11903,7 @@
    "filmUrl": null,
    "filmMs": null,
    "loop": false,
-   "totalMs": 29192,
+   "totalMs": 29140,
    "cues": [
     {
      "id": "review-08.intro.01",
@@ -11919,14 +11920,14 @@
     {
      "id": "review-08.recall.01",
      "atMs": null,
-     "durMs": 4336,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/review-08/review-08.recall.01.mp3",
+     "durMs": 4284,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/review-08/review-08.recall.01.mp3",
      "text": "Remember the red cable car? Hold on, and type steady.",
      "speaker": "wendy",
-     "meanDb": -17.5,
+     "meanDb": -23,
      "filmAtMs": 0,
      "startMs": 4321,
-     "endMs": 8657
+     "endMs": 8605
     },
     {
      "id": "review-08.recall.02",
@@ -11937,8 +11938,8 @@
      "speaker": "whitney",
      "meanDb": -31.2,
      "filmAtMs": 0,
-     "startMs": 9007,
-     "endMs": 14127
+     "startMs": 8955,
+     "endMs": 14075
     },
     {
      "id": "review-08.recall.03",
@@ -11949,8 +11950,8 @@
      "speaker": "vinh",
      "meanDb": -16.5,
      "filmAtMs": 0,
-     "startMs": 14477,
-     "endMs": 18030
+     "startMs": 14425,
+     "endMs": 17978
     },
     {
      "id": "review-08.recall.04",
@@ -11961,8 +11962,8 @@
      "speaker": "quinn",
      "meanDb": -16.1,
      "filmAtMs": 0,
-     "startMs": 18380,
-     "endMs": 21880
+     "startMs": 18328,
+     "endMs": 21828
     },
     {
      "id": "review-08.taunt.01",
@@ -11973,8 +11974,8 @@
      "speaker": "ai",
      "meanDb": -24.7,
      "filmAtMs": 0,
-     "startMs": 22230,
-     "endMs": 25678
+     "startMs": 22178,
+     "endMs": 25626
     },
     {
      "id": "review-08.boy.01",
@@ -11985,8 +11986,8 @@
      "speaker": "boy",
      "meanDb": -31.1,
      "filmAtMs": 0,
-     "startMs": 26028,
-     "endMs": 28692
+     "startMs": 25976,
+     "endMs": 28640
     }
    ],
    "holds": [],
@@ -12512,50 +12513,50 @@
     {
      "id": "34-zurich.hist.01",
      "atMs": 1000,
-     "durMs": 3187,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/34-zurich/34-zurich.hist.01.mp3",
+     "durMs": 3317,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.01.mp3",
      "text": "Long ago, Romans built a small town here.",
      "speaker": "zoe",
-     "meanDb": -24.2,
+     "meanDb": -23.9,
      "filmAtMs": 1000,
      "startMs": 1000,
-     "endMs": 4187
+     "endMs": 4317
     },
     {
      "id": "34-zurich.hist.02",
      "atMs": 7000,
-     "durMs": 3631,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/34-zurich/34-zurich.hist.02.mp3",
+     "durMs": 4153,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.02.mp3",
      "text": "This church with two towers is over 800 years old.",
      "speaker": "zoe",
-     "meanDb": -28.1,
+     "meanDb": -23.4,
      "filmAtMs": 7000,
      "startMs": 7000,
-     "endMs": 10631
+     "endMs": 11153
     },
     {
      "id": "34-zurich.hist.03",
      "atMs": 12600,
-     "durMs": 3187,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/34-zurich/34-zurich.hist.03.mp3",
+     "durMs": 2900,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.03.mp3",
      "text": "A river flows from the lake through the old town.",
      "speaker": "zoe",
-     "meanDb": -25.2,
+     "meanDb": -23.7,
      "filmAtMs": 12600,
      "startMs": 12600,
-     "endMs": 15787
+     "endMs": 15500
     },
     {
      "id": "34-zurich.hist.04",
      "atMs": 18200,
-     "durMs": 2717,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/34-zurich/34-zurich.hist.04.mp3",
+     "durMs": 2847,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/34-zurich/34-zurich.hist.04.mp3",
      "text": "Blue and white trams go all around the city.",
      "speaker": "zoe",
-     "meanDb": -26.6,
+     "meanDb": -23.7,
      "filmAtMs": 18200,
      "startMs": 18200,
-     "endMs": 20917
+     "endMs": 21047
     }
    ],
    "holds": [],
@@ -12826,23 +12827,23 @@
     {
      "id": "35-cook-islands.hist.02",
      "atMs": 7000,
-     "durMs": 3135,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.02.mp3",
+     "durMs": 3030,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.hist.02.mp3",
      "text": "A calm blue lagoon goes around this island.",
      "speaker": "brook",
-     "meanDb": -36.8,
+     "meanDb": -21.8,
      "filmAtMs": 7000,
      "startMs": 7000,
-     "endMs": 10135
+     "endMs": 10030
     },
     {
      "id": "35-cook-islands.hist.03",
      "atMs": 12600,
      "durMs": 4284,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.03.mp3",
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.hist.03.mp3",
      "text": "Long ago, sailors found these islands using the stars.",
      "speaker": "brook",
-     "meanDb": -35.2,
+     "meanDb": -23.7,
      "filmAtMs": 12600,
      "startMs": 12600,
      "endMs": 16884
@@ -12851,10 +12852,10 @@
      "id": "35-cook-islands.hist.04",
      "atMs": 18200,
      "durMs": 2664,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/35-cook-islands/35-cook-islands.hist.04.mp3",
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.hist.04.mp3",
      "text": "The islands are named after Captain Cook.",
      "speaker": "brook",
-     "meanDb": -34.1,
+     "meanDb": -26.5,
      "filmAtMs": 18200,
      "startMs": 18200,
      "endMs": 20864
@@ -12952,19 +12953,19 @@
    "filmUrl": "https://mrjkorea.github.io/operation-override-media/game-try/films/35-cook-islands/friend-loop.mp4",
    "filmMs": 5042,
    "loop": true,
-   "totalMs": 5124,
+   "totalMs": 5150,
    "cues": [
     {
      "id": "35-cook-islands.key.01",
      "atMs": null,
-     "durMs": 4624,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/35-cook-islands/35-cook-islands.key.01.mp3",
+     "durMs": 4650,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/35-cook-islands/35-cook-islands.key.01.mp3",
      "text": "The Tab key is gone! Our sound is oo, like in book.",
      "speaker": "brook",
-     "meanDb": -36.3,
+     "meanDb": -25.1,
      "filmAtMs": 0,
      "startMs": 0,
-     "endMs": 4624
+     "endMs": 4650
     }
    ],
    "holds": [],
@@ -13135,14 +13136,14 @@
     {
      "id": "36-waterloo.hist.02",
      "atMs": 7000,
-     "durMs": 1933,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/36-waterloo/36-waterloo.hist.02.mp3",
+     "durMs": 2064,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/36-waterloo/36-waterloo.hist.02.mp3",
      "text": "People made this big hill by hand!",
      "speaker": "joost",
-     "meanDb": -11.8,
+     "meanDb": -21.4,
      "filmAtMs": 7000,
      "startMs": 7000,
-     "endMs": 8933
+     "endMs": 9064
     },
     {
      "id": "36-waterloo.hist.03",
@@ -13376,7 +13377,7 @@
    "filmUrl": null,
    "filmMs": null,
    "loop": false,
-   "totalMs": 27808,
+   "totalMs": 28226,
    "cues": [
     {
      "id": "review-09.intro.01",
@@ -13406,10 +13407,10 @@
      "id": "review-09.recall.02",
      "atMs": null,
      "durMs": 3814,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/review-09/review-09.recall.02.mp3",
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/review-09/review-09.recall.02.mp3",
      "text": "Think of the clear blue lake. Keep your mind clear too.",
      "speaker": "zoe",
-     "meanDb": -25.4,
+     "meanDb": -24.3,
      "filmAtMs": 0,
      "startMs": 10156,
      "endMs": 13970
@@ -13417,14 +13418,14 @@
     {
      "id": "review-09.recall.03",
      "atMs": null,
-     "durMs": 3814,
-     "url": "https://mrjkorea.github.io/operation-override/assets/audio/review-09/review-09.recall.03.mp3",
+     "durMs": 4232,
+     "url": "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/review-09/review-09.recall.03.mp3",
      "text": "Picture the canoes sailing by the stars. Find your way.",
      "speaker": "brook",
-     "meanDb": -35,
+     "meanDb": -23.3,
      "filmAtMs": 0,
      "startMs": 14320,
-     "endMs": 18134
+     "endMs": 18552
     },
     {
      "id": "review-09.recall.04",
@@ -13435,8 +13436,8 @@
      "speaker": "joost",
      "meanDb": -11.7,
      "filmAtMs": 0,
-     "startMs": 18484,
-     "endMs": 21932
+     "startMs": 18902,
+     "endMs": 22350
     },
     {
      "id": "review-09.taunt.01",
@@ -13447,8 +13448,8 @@
      "speaker": "ai",
      "meanDb": -24.8,
      "filmAtMs": 0,
-     "startMs": 22282,
-     "endMs": 25730
+     "startMs": 22700,
+     "endMs": 26148
     },
     {
      "id": "review-09.boy.01",
@@ -13459,8 +13460,8 @@
      "speaker": "boy",
      "meanDb": -31,
      "filmAtMs": 0,
-     "startMs": 26080,
-     "endMs": 27308
+     "startMs": 26498,
+     "endMs": 27726
     }
    ],
    "holds": [],

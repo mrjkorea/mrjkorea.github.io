@@ -16,8 +16,9 @@
     rebuild: "Back together"
   };
   const REVIEW_CLIP = {
-    zap: "review/zap-transfer.mp4",
-    transfer: "review/zap-transfer.mp4",
+    zap: "review/zap-v3.mp4",
+    transfer: "review/shrink-v3.mp4",
+    inside: "review/zap-transfer.mp4",
     explode: "review/explode-pop.mp4",
     pop: "review/explode-pop.mp4",
     rebuild: "review/rebuild.mp4"
@@ -34,7 +35,11 @@
     rebuild: "review.rebuild.01"
   };
   /* Where a beat's part of a shared clip ends (seconds). null = the end of the clip. */
-  const REVIEW_CLIP_END = { zap: 3.0, transfer: null, explode: 3.0, pop: null, rebuild: null };
+  const REVIEW_CLIP_END = { zap: null, transfer: null, inside: 4.2, explode: 3.0, pop: null, rebuild: null };
+  /* 3 Dec 2026: the zap films play first. The boy is zapped (zap-v3), shrinks and is thrown into the
+     drone (shrink-v3), and then arrives inside (the first 4.2 s of zap-transfer). Each line starts at
+     the moment it fits the picture (ms into the beat's clip). */
+  const REVIEW_VOICE_AT = { zap: 2200, transfer: 1400, inside: 1800 };
   const REVIEW_BEAT_CAP_MS = 15000;
   let voiceMap = {};
   let lineLocale = {};
@@ -270,6 +275,9 @@
     function t(key, fallback) {
       return showUi(key, ui, fallback);
     }
+    /* How-to-play words in the student's language (howto.js). English is unchanged. */
+    const how = OOHow.create(ui);
+    function say(text) { return how.say(text); }
 
     function externalTeacher() {
       return !!shellTeacher(window);
@@ -364,7 +372,7 @@
     function showWait(id, note) {
       const front = Gate.frontId(progress, OOCatalog.sequence);
       let html = '<main class="not-ready"><p class="kicker">Test only</p><h1>' + esc(OOCatalog.label(id)) + "</h1>";
-      html += '<p class="wait-note">' + esc(Gate.waitCopy(progress, id, OOCatalog.sequence)) + "</p>";
+      html += '<p class="wait-note">' + esc(say(Gate.waitCopy(progress, id, OOCatalog.sequence))) + "</p>";
       html += "<p>" + homeLink("All lessons");
       if (!embed) html += '<a class="stage-btn" href="play.html?id=' + front + '">Play the open one</a>';
       html += "</p>";
@@ -926,7 +934,17 @@
           maybeLeaveFather();
         }, 3400);
         const fatherUrl = lesson.father && lesson.father.url ? lesson.father.url : "";
-        playVoice(fatherUrl).then(function (result) {
+        /* Dad says the how-to-type line in the student's language when that recording exists (Fish, father voice). */
+        const nativeUrl = lang !== "en" && lesson.kind === "lesson" && fatherUrl
+          ? "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/father/" + encodeURIComponent(lang) + "/" + encodeURIComponent(lesson.id) + ".mp3"
+          : "";
+        const fatherSpeech = nativeUrl
+          ? fetch("father-voice.json").then(function (r) { return r.json(); }).catch(function () { return {}; }).then(function (have) {
+            /* No English speech over a translated line: if there is no recording in this language, the translated text on screen is the instruction. */
+            return (have[lang] || []).indexOf(lesson.id) >= 0 ? playVoice(nativeUrl) : "none";
+          })
+          : playVoice(fatherUrl);
+        fatherSpeech.then(function (result) {
           const stageNode = document.getElementById("stage");
           if (stageNode) stageNode.dataset.fatherAudio = result;
           fatherAudioDone = true;
@@ -958,7 +976,10 @@
         if (stageNode) stageNode.dataset.reviewBeat = beat;
         let voiceDone = false;
         const voiceUrl = reviewVoiceUrl(beat);
-        const voice = voiceUrl ? playVoice(voiceUrl) : Promise.resolve("missing");
+        const voiceAt = reduce ? 0 : (REVIEW_VOICE_AT[beat] || 0);
+        const voice = voiceUrl
+          ? (voiceAt > 0 ? new Promise(function (resolve) { window.setTimeout(resolve, voiceAt); }).then(function () { return state.beat === beat ? playVoice(voiceUrl) : "skip"; }) : playVoice(voiceUrl))
+          : Promise.resolve("missing");
         voice.then(function (result) {
           voiceDone = true;
           if (stageNode) stageNode.dataset.reviewVoice = beat + ":" + result;
@@ -1301,7 +1322,7 @@
       }
 
       function renderLine(line, keyIndex, hidden) {
-        if (hidden) return '<p class="prompt hidden-line">Listen, then type. One item at a time. The line stays hidden until a mistake.</p>';
+        if (hidden) return '<p class="prompt hidden-line">' + esc(how.t("ui.how.hidden")) + "</p>";
         const steps = api.flatten(line);
         const at = keyIndex < steps.length ? api.itemAtKey(line, keyIndex) : null;
         let html = '<p class="prompt" data-spec="' + esc(api.lineSpec(line)) + '">';
@@ -1474,14 +1495,14 @@
 
         const heard = !!state.fatherHeard;
         const replayIntro = heard;
-        let topHtml = '<div class="titlebar"><p class="kicker">' + esc(lesson.title) + "</p></div>";
+        let topHtml = '<div class="titlebar"><p class="kicker">' + esc(say(lesson.title)) + "</p></div>";
         topHtml += '<nav class="stages" aria-label="Replay a part">';
-        if (lesson.kind === "review") topHtml += '<button type="button" class="stage-btn' + (film && state.film === "open" ? " on" : "") + '" data-zap="1"' + (replayIntro ? "" : " disabled") + ">Zap</button>";
-        else topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1"' + (replayIntro ? "" : " disabled") + ">Father</button>";
+        if (lesson.kind === "review") topHtml += '<button type="button" class="stage-btn' + (film && state.film === "open" ? " on" : "") + '" data-zap="1"' + (replayIntro ? "" : " disabled") + ">" + esc(how.t("ui.how.btn_zap")) + "</button>";
+        else topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1"' + (replayIntro ? "" : " disabled") + ">" + esc(how.t("ui.how.btn_father")) + "</button>";
         api.STAGES.forEach(function (item, index) {
           const on = !father && !gate && !film && index === state.stageIndex && state.phase !== "all-clear";
           const open = Gate.stageOpen(asTeacher(progress), lesson.id, index, heard);
-          topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (open ? "" : ' disabled title="Not yet"') + ">" + esc(item.name) + "</button>";
+          topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (open ? "" : ' disabled title="Not yet"') + ">" + esc(how.stageName(item.name)) + "</button>";
         });
         if (chrome.showIndex) topHtml += '<a class="stage-btn menu-link" href="index.html">' + esc(t("ui.index", "Index")) + "</a>";
         else topHtml += '<button type="button" class="stage-btn" id="leave-lesson">' + esc(t("ui.leave", "Leave")) + "</button>";
@@ -1500,20 +1521,20 @@
         }
         arena.innerHTML = arenaHtml;
 
-        const where = '<p class="where">' + esc(stage.name) + " · " + Math.min(state.completed + (state.phase === "play" ? 1 : 0), total) + " of " + total + "</p>";
+        const where = '<p class="where">' + esc(how.stageName(stage.name)) + " · " + esc(how.progress(Math.min(state.completed + (state.phase === "play" ? 1 : 0), total), total)) + "</p>";
         let body = "";
         if (gate) {
           body += '<button type="button" class="start" id="start">' + (lesson.kind === "review" ? t("ui.startReview", "Start the review") : t("ui.startLesson", "Start the lesson")) + "</button>";
-          body += '<p class="hint">' + esc(lesson.gateHint || "One tap starts the music.") + "</p>";
+          body += '<p class="hint">' + esc(say(lesson.gateHint || "One tap starts the music.")) + "</p>";
           if (filmOnly) body += '<p class="hint">This plays the review cinematic: zap, inside, explode, pop-out, and the drone back together.</p>';
         } else if (father) {
-          body += '<div class="linebox father-box"><p class="father">' + esc(lesson.father.text) + "</p>";
-          body += "<p class=\"hint\">Listen to Dad. Then you will type the words.</p></div>";
+          body += '<div class="linebox father-box"><p class="father">' + esc(say(lesson.father.text)) + "</p>";
+          body += '<p class="hint">' + esc(how.t("ui.how.father_hint")) + "</p></div>";
         } else if (film) {
           body += '<p class="hint">' + esc(t("ui.watch", "Watch the drone.")) + "</p>";
         } else if (state.phase === "all-clear") {
           if (embed) tellParentDone();
-          body += '<p class="done">' + esc(lesson.done) + "</p>";
+          body += '<p class="done">' + esc(say(lesson.done)) + "</p>";
           const next = OOCatalog.nextId(lesson.id);
           const nextOpen = !!(next && lessonIsOpen(next));
           if (!embed && chainPlay && nextOpen) body += '<p class="hint"><a class="stage-btn" href="play.html?id=' + next + '&chain=1">Next</a></p>';
@@ -1526,28 +1547,28 @@
           body += '<div class="linebox">' + where;
           body += renderLine(line, state.phase === "stage-clear" ? steps.length : state.keyIndex, hidden);
           if (stage.hidden && state.challenge.revealed && state.phase === "play") {
-            body += '<p class="hint">The exact line is on screen. A wrong key waits.</p>';
+            body += '<p class="hint">' + esc(how.t("ui.how.revealed")) + "</p>";
           }
           if (state.phase !== "stage-clear") {
             const part = api.currentSpeech(state);
             const url = part ? urlForSound(part) : "";
-            if (url && !knownMissing(url)) body += '<button type="button" class="hear" id="hear">Hear it again</button>';
-            else body += '<p class="hint">That recording is not in the folder yet. The line is on screen so you can still type it.</p>';
+            if (url && !knownMissing(url)) body += '<button type="button" class="hear" id="hear">' + esc(how.t("ui.how.hear_again")) + "</button>";
+            else body += '<p class="hint">' + esc(how.t("ui.how.no_recording")) + "</p>";
           }
           body += "</div>";
           if (state.phase === "stage-clear") {
             const nextName = state.stageIndex < api.STAGES.length - 1 ? api.STAGES[state.stageIndex + 1].name : (lesson.kind === "review" ? "the way out" : "the end");
-            body += '<p class="hint">On to ' + esc(nextName) + ".</p>";
+            body += '<p class="hint">' + esc(say("On to " + nextName + ".")) + "</p>";
           } else if (keysOn) body += renderKeyboard(nextKey, true);
         } else if (state.phase === "stage-clear") {
           const nextName = state.stageIndex < api.STAGES.length - 1 ? api.STAGES[state.stageIndex + 1].name : (lesson.kind === "review" ? "the way out" : "the end");
-          body += '<p class="hint">On to ' + esc(nextName) + ".</p>";
+          body += '<p class="hint">' + esc(say("On to " + nextName + ".")) + "</p>";
         } else {
           body += where;
           const picture = stage.pictures[state.itemIndex];
-          body += '<p class="ask">' + esc((lesson.pictureAsk && lesson.pictureAsk[stage.ask]) || "Hear the word. Do not type the word.") + "</p>";
+          body += '<p class="ask">' + esc(say((lesson.pictureAsk && lesson.pictureAsk[stage.ask]) || "Hear the word. Do not type the word.")) + "</p>";
           const wordUrl = harperUrl(picture.word);
-          if (!knownMissing(wordUrl)) body += '<button type="button" class="hear" id="hear">Hear the word</button>';
+          if (!knownMissing(wordUrl)) body += '<button type="button" class="hear" id="hear">' + esc(how.t("ui.how.hear_word")) + "</button>";
           body += '<div class="choices">';
           const answer = String(picture.answer || "");
           const lit = state.messageKind === "bad";
@@ -1557,7 +1578,7 @@
           });
           body += '<button type="button" class="choice enter' + (lit && answer === "Enter" ? " next" : "") + '" data-key="Enter">Enter</button></div>';
         }
-        if (state.message && state.message !== lesson.done) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(state.message) + "</p>";
+        if (state.message && state.message !== lesson.done) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(say(state.message)) + "</p>";
         hud.innerHTML = body;
         shake = false;
         armAdvance();

@@ -7,7 +7,7 @@ import { flyTo } from "./map-fly";
 import { asset, SFX } from "./media";
 import { playMoment, primeFilm } from "./moment";
 import { playEndingScene } from "./ending-play";
-import { keycapLabel, lessonId, storyOrder } from "./places";
+import { keycapLabel, lessonId } from "./places";
 import { loadProgress, markDone, rememberResume, saveProgress, undoDone } from "./progress";
 import { regionForLesson } from "./engine/music";
 import {
