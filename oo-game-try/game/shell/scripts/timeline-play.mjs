@@ -7,6 +7,7 @@
  * (map, arrival, history, greeting, friend loop, lesson, key won, goodbye).
  * Files missing from a sparse checkout are fetched from mrjkorea.github.io.
  * Set OO_SITE=operation-override to test the live folder (sign-in pages are not used there).
+ * Set OO_LANG=ko (or another locale) to play with that written language. Spoken audio stays English.
  */
 import { spawn } from "node:child_process";
 import { existsSync, readFileSync, writeFileSync } from "node:fs";
@@ -19,6 +20,7 @@ import { chromium } from "playwright-core";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.resolve(here, "../../../..");
 const siteDir = process.env.OO_SITE || "oo-game-try";
+const lang = process.env.OO_LANG || "en";
 function portFree(n) {
   return new Promise((resolve) => {
     const s = createServer();
@@ -68,7 +70,7 @@ function lessonKeys(id) {
   return keys;
 }
 
-async function playLesson(frame, id) {
+async function playLesson(frame, id, textSink) {
   const keys = lessonKeys(id);
   const started = Date.now();
   let index = 0;
@@ -79,6 +81,17 @@ async function playLesson(frame, id) {
       phase = await frame.evaluate(() => document.getElementById("stage")?.dataset.phase || "");
     } catch {
       if (frame.isDetached()) return;
+    }
+    if (textSink) {
+      const bits = await frame.evaluate(() => {
+        const acc = [];
+        for (const sel of [".father", "#film-caption", ".film-caption"]) {
+          const t = document.querySelector(sel)?.textContent?.trim();
+          if (t) acc.push(t);
+        }
+        return acc;
+      }).catch(() => []);
+      for (const t of bits) if (!textSink.includes(t)) textSink.push(t);
     }
     if (phase === "all-clear") return;
     if (phase === "gate") {
@@ -159,7 +172,7 @@ try {
         return route.continue();
       }
     });
-    await page.goto(`${root}/${siteDir}/?lang=en`, { waitUntil: "domcontentloaded" });
+    await page.goto(`${root}/${siteDir}/?lang=${lang}`, { waitUntil: "domcontentloaded" });
     await page.waitForSelector("[data-screen=title]", { timeout: 30000 });
     await page.locator("[data-action=teacher]").click();
     await page.locator("#oo-teacher-pass").fill("MRJ43");
@@ -168,6 +181,7 @@ try {
     await page.locator("#oo-teacher-lesson").selectOption(target);
     await page.locator("#oo-teacher-goto").click();
     const order = [];
+    const nativeText = [];
     const started = Date.now();
     let lessonDone = false;
     const limit = Number(process.env.OO_LIMIT_MS) || (target === "opening" ? 150000 : 420000);
@@ -185,7 +199,7 @@ try {
       if (frame && !lessonDone) {
         if (order[order.length - 1] !== "lesson") order.push("lesson");
         await frame.waitForSelector("#stage", { timeout: 20000 }).catch(() => {});
-        await playLesson(frame, target);
+        await playLesson(frame, target, nativeText);
         lessonDone = true;
         await page.waitForTimeout(200);
         continue;
@@ -197,6 +211,7 @@ try {
       await page.waitForTimeout(150);
     }
     const log = await page.evaluate(() => window.__ooLog || []);
+    const pageText = await page.evaluate(() => document.body ? document.body.innerText : "").catch(() => "");
     await page.close();
     // voices: each must end, not pause early
     const voices = new Map();
@@ -204,6 +219,17 @@ try {
       const key = e.src;
       if (!voices.has(key)) voices.set(key, []);
       voices.get(key).push(e);
+    }
+    const nonEnglishVoice = /voice\/v3\/father\/|voice\/v3\/review\/(?!review\.)/;
+    for (const src of voices.keys()) {
+      if (nonEnglishVoice.test(src)) failures.push(`${target}: non-English voice played: ${src}`);
+    }
+    if (lang !== "en") {
+      const shown = nativeText.concat(pageText ? [pageText] : []);
+      const hasNativeScript = lang === "ko"
+        ? shown.some((t) => /[\uAC00-\uD7A3]/.test(t))
+        : shown.some((t) => t && t.trim());
+      if (!hasNativeScript) failures.push(`${target}: expected written ${lang} text on screen, got: ${nativeText.join(" | ") || "(none)"}`);
     }
     let cut = 0;
     for (const [src, events] of voices) {
@@ -247,8 +273,8 @@ try {
     const okOrder = JSON.stringify(got.slice(0, want.length)) === JSON.stringify(want);
     if (!okOrder) failures.push(`${target}: order ${order.join(" > ")} (want ${want.join(" > ")})`);
     const voiceEnds = ends.length;
-    report.push({ target, order, voicesPlayed: voices.size, voiceEnds, cut, past, seconds: Math.round((Date.now() - started) / 1000) });
-    console.log(`${target}: order ${order.join(" > ")} | voices ended ${voiceEnds} | cut ${cut} | past picture ${past} | ${Math.round((Date.now() - started) / 1000)} s`);
+    report.push({ target, order, voicesPlayed: voices.size, voiceEnds, cut, past, lang, nativeText, seconds: Math.round((Date.now() - started) / 1000) });
+    console.log(`${target}: order ${order.join(" > ")} | voices ended ${voiceEnds} | cut ${cut} | past picture ${past} | lang ${lang} | text ${nativeText.slice(0, 4).join(" / ") || "-"} | ${Math.round((Date.now() - started) / 1000)} s`);
     writeFileSync(`/tmp/oo-timeline-play-${siteDir}-${target}.json`, JSON.stringify(log, null, 1));
   }
 } finally {

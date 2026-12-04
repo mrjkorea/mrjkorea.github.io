@@ -43,8 +43,6 @@
   const REVIEW_BEAT_CAP_MS = 15000;
   let voiceMap = {};
   let lineLocale = {};
-  /* Review beats that have a recording in the student's language (review-voice.json). */
-  let reviewHave = [];
   /* These names exist only under oslo-try. Every other Harper word, picture
      painted for the lessons, phonetic, and father line exists under
      oo-lessons-try or in this folder. One URL is requested, so a missing
@@ -466,13 +464,6 @@
           return response.json();
         }).then(function (data) {
           if (data && typeof data === "object") lineLocale = data;
-        }).catch(function () {}));
-      }
-      if (lang !== "en") {
-        jobs.push(fetch("review-voice.json", { cache: "no-store" }).then(function (response) {
-          return response.ok ? response.json() : {};
-        }).then(function (data) {
-          reviewHave = (data && data[lang]) || [];
         }).catch(function () {}));
       }
       return Promise.all(jobs);
@@ -942,17 +933,9 @@
           fatherHandDone = true;
           maybeLeaveFather();
         }, 3400);
+        /* Spoken audio is English only. The how-to-type line on screen is already translated. */
         const fatherUrl = lesson.father && lesson.father.url ? lesson.father.url : "";
-        /* Dad says the how-to-type line in the student's language when that recording exists (Fish, father voice). */
-        const nativeUrl = lang !== "en" && lesson.kind === "lesson" && fatherUrl
-          ? "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/father/" + encodeURIComponent(lang) + "/" + encodeURIComponent(lesson.id) + ".mp3"
-          : "";
-        const fatherSpeech = nativeUrl
-          ? fetch("father-voice.json").then(function (r) { return r.json(); }).catch(function () { return {}; }).then(function (have) {
-            /* No English speech over a translated line: if there is no recording in this language, the translated text on screen is the instruction. */
-            return (have[lang] || []).indexOf(lesson.id) >= 0 ? playVoice(nativeUrl) : "none";
-          })
-          : playVoice(fatherUrl);
+        const fatherSpeech = playVoice(fatherUrl);
         fatherSpeech.then(function (result) {
           const stageNode = document.getElementById("stage");
           if (stageNode) stageNode.dataset.fatherAudio = result;
@@ -969,9 +952,6 @@
         return BEAT_LABEL[beat] || "";
       }
       function reviewVoiceUrl(beat) {
-        if (lang !== "en" && reviewHave.indexOf(beat) >= 0) {
-          return "https://mrjkorea.github.io/operation-override-media/game-try/voice/v3/review/" + encodeURIComponent(lang) + "/review." + beat + ".01.mp3";
-        }
         const entry = voiceMap[REVIEW_VOICE[beat] || ""];
         const url = entry && typeof entry === "object" ? entry.url : typeof entry === "string" ? entry : "";
         return url ? publishedMediaUrl(url) : "";

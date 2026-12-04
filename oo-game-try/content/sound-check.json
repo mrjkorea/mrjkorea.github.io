@@ -1,7 +1,8 @@
 {
  "summary": {
   "friendVoices": "ok (40 friends, one voice id each)",
-  "checkedAt": "2026-12-03T09:48:28.872Z",
+  "englishAudio": "ok (English voices only)",
+  "checkedAt": "2026-12-04T11:13:22.114Z",
   "site": "oo-game-try",
   "moments": 303,
   "passed": 303,
