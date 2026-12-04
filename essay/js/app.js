@@ -44,7 +44,11 @@
       words: "10 new words",
       total: "Word count",
       practice: "Practice reading",
-      practiceNote: "The essay is copied. Open Pronounce, paste it into the box, and read it until you get a score. Then come back for the word quiz.",
+      practiceNote: "Listen a few times first. Then the essay is copied: open Pronounce, paste it into the box, and read it until you get a score. Then come back for the word quiz.",
+      listenTitle: "Listen to your essay",
+      listenNote: "Press Play, or tap any word to hear it again. Tap a sentence to hear the whole sentence. Nothing to download: the voice is already on this device, and it works with no internet.",
+      listenOff: "This device has no reading voice. Open this page in Chrome or Safari.",
+      play: "Play", pause: "Pause", restart: "Start again", speed: "Speed", voice: "Voice",
       quiz: "10-word quiz",
       check: "Check",
       score: "You got {n} out of 10.",
@@ -105,7 +109,11 @@
       words: "새 단어 10개",
       total: "단어 수",
       practice: "읽기 연습",
-      practiceNote: "글이 복사됐어. Pronounce를 열고 칸에 붙여 넣은 다음, 점수가 나올 때까지 읽어. 그리고 돌아와서 단어 퀴즈를 풀어.",
+      practiceNote: "먼저 몇 번 들어. 그리고 글이 복사되니까 Pronounce를 열어 칸에 붙여 넣고, 점수가 나올 때까지 읽어. 그리고 돌아와서 단어 퀴즈를 풀어.",
+      listenTitle: "내 글 듣기",
+      listenNote: "재생을 누르거나, 단어를 누르면 그 단어를 다시 들려줘. 문장을 누르면 문장 전체를 들려줘. 받을 파일이 없어. 목소리는 이 기기에 이미 있고, 인터넷 없이도 들려.",
+      listenOff: "이 기기에는 읽어 주는 목소리가 없어. Chrome이나 Safari로 열어 봐.",
+      play: "재생", pause: "멈춤", restart: "처음부터", speed: "속도", voice: "목소리",
       quiz: "단어 10개 퀴즈",
       check: "확인",
       score: "10개 중 {n}개 맞았어.",
@@ -298,8 +306,7 @@
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "X-Essay-Token": window.ESSAY_CONFIG.token,
-        "ngrok-skip-browser-warning": "1"
+        "X-Essay-Token": window.ESSAY_CONFIG.token
       },
       body: JSON.stringify(body)
     }).then(function (r) { return r.json(); });
@@ -661,11 +668,18 @@
     var words = e.newWords || [];
     var q = Math.min(view.q || 0, Math.max(words.length - 1, 0));
     app.innerHTML = header() + '<section class="card"><h2>' + esc(t("day3")) + '</h2>' +
-      '<div class="essay">' + esc(e.rewrite) + '</div>' +
+      '<div id="listen"></div>' +
       '<p class="note">' + esc(t("practiceNote")) + '</p>' +
       '<p><button class="teal" id="speak">' + esc(t("practice")) + '</button></p>' +
       quizHtml(e, words, q) + '</section>';
     bindBase();
+    if (window.EssayListen) {
+      window.EssayListen.mount(document.getElementById("listen"), e.rewrite, {
+        listenTitle: t("listenTitle"), listenNote: t("listenNote"), listenOff: t("listenOff"),
+        play: t("play"), pause: t("pause"), restart: t("restart"),
+        speed: t("speed"), voice: t("voice")
+      });
+    }
     document.getElementById("speak").onclick = function () {
       var text = e.rewrite;
       localStorage.setItem("mrj-essay-speak", text);
@@ -720,6 +734,7 @@
   }
 
   function render() {
+    if (window.__essayListenStop) { window.__essayListenStop(); window.__essayListenStop = null; }
     if (view.name === "topics") return renderTopics();
     if (view.name === "write") return renderWrite();
     if (view.name === "paper") return renderPaper();
