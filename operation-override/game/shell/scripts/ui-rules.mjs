@@ -1,5 +1,6 @@
 /**
- * Headless checks for the 3 Dec 2026 hand-removal and student-skip rules.
+ * Headless checks for the 3 Dec 2026 hand-removal and student-skip rules,
+ * and the 4 Dec 2026 minimal typing layout (no dark panel, letters bottom middle).
  *   node scripts/ui-rules.mjs
  * - No holographic / virtual hand element.
  * - The on-screen keyboard stays hidden until a wrong key, then shows with
@@ -107,6 +108,33 @@ const browser = await chromium.launch({
   headless: true,
   args: ["--autoplay-policy=no-user-gesture-required", "--mute-audio"],
 });
+
+// The live folder holds the game until a student signs in. For the headless run only,
+// stub the sign-in so the game starts as a student (same stub the live timeline-play uses).
+if (siteDir === "operation-override") {
+  const rawNewPage = browser.newPage.bind(browser);
+  browser.newPage = async (...args) => {
+    const page = await rawNewPage(...args);
+    await page.route("**/mrj-signin/**", (route) => route.abort());
+    await page.addInitScript(() => {
+      window.MRJ_AUTH = {
+        student() { return { id: "ui-rules-live-test" }; },
+        isTeacher() { return false; },
+        packReady() { return true; },
+        loadPack() { return Promise.resolve({ ok: false }); },
+        savePack() { return Promise.resolve({ ok: true }); },
+        noteScore() {},
+      };
+      // The live game keeps progress under the student's own key. Mirror the test seed there.
+      const rawSet = Storage.prototype.setItem;
+      Storage.prototype.setItem = function (key, value) {
+        if (key === "oo-game-try-progress-v1") rawSet.call(this, "operation-override-progress-v1:ui-rules-live-test", value);
+        return rawSet.call(this, key, value);
+      };
+    });
+    return page;
+  };
+}
 
 try {
   // 1) Student / not signed in: no Skip on the opening film.
@@ -327,7 +355,7 @@ try {
     await page.waitForFunction(() => document.getElementById("stage")?.dataset.phase === "play", null, { timeout: 20000 });
     const info = await page.evaluate(() => {
       const stage = document.getElementById("stage");
-      const where = document.querySelector(".where")?.textContent || "";
+      const where = document.getElementById("stage")?.dataset.where || "";
       const now = document.querySelector(".ch.now, .chip.now")?.getAttribute("data-key") || "";
       const start = document.getElementById("start");
       return {
@@ -357,10 +385,166 @@ try {
     await attachRoutes(page2);
     await page2.goto(`${root}/${siteDir}/lessons/play.html?id=L01&lang=en`, { waitUntil: "domcontentloaded" });
     await page2.waitForFunction(() => document.getElementById("stage")?.dataset.phase === "play", null, { timeout: 20000 });
-    const again = await page2.evaluate(() => document.querySelector(".where")?.textContent || "");
+    const again = await page2.evaluate(() => document.getElementById("stage")?.dataset.where || "");
     if (!/2 of 5/.test(again)) fail("second load did not keep word 2 of 5: " + again);
     else report.push("second load still at word 2 of 5");
     await page2.close();
+  }
+
+  // 7) Minimal typing layout (4 Dec 2026): no big dark panel, no notes, letters at the
+  //    bottom middle, picture almost fully visible, keyboard never over the letters.
+  {
+    const LAYOUT_JS = () => {
+      const W = window.innerWidth, H = window.innerHeight;
+      const stage = document.getElementById("stage");
+      const overlay = document.querySelector(".overlay");
+      const dark = [];
+      const visibleText = [];
+      const rgba = (c) => {
+        const m = String(c).match(/rgba?\(([^)]+)\)/);
+        if (!m) return null;
+        const [r, g, b, a = "1"] = m[1].split(",").map((x) => parseFloat(x));
+        return { r, g, b, a: Number.isNaN(a) ? 1 : a };
+      };
+      const clip = (r) => {
+        const w = Math.max(0, Math.min(r.right, W) - Math.max(r.left, 0));
+        const h = Math.max(0, Math.min(r.bottom, H) - Math.max(r.top, 0));
+        return w * h;
+      };
+      const skip = (el) => !!el.closest(".stage-art, .cast, .film-layer, .keyboard, .key, .choice, .start, .pic, .stage-btn");
+      for (const el of stage.querySelectorAll("*")) {
+        if (skip(el)) continue;
+        const cs = getComputedStyle(el);
+        if (cs.display === "none" || cs.visibility === "hidden") continue;
+        const r = el.getBoundingClientRect();
+        if (r.width < 2 || r.height < 2) continue;
+        const bg = rgba(cs.backgroundColor);
+        const blur = (cs.backdropFilter && cs.backdropFilter !== "none") || (cs.webkitBackdropFilter && cs.webkitBackdropFilter !== "none");
+        if (blur) dark.push({ tag: el.tagName, cls: String(el.className), area: clip(r) / (W * H), why: "backdrop blur" });
+        if (bg && bg.a > 0.2 && (bg.r + bg.g + bg.b) / 3 < 110) {
+          dark.push({ tag: el.tagName, cls: String(el.className), area: clip(r) / (W * H), why: "dark fill" });
+        }
+        const own = [...el.childNodes].filter((n) => n.nodeType === 3 && n.textContent.trim()).map((n) => n.textContent.trim()).join(" ");
+        if (own && !el.closest(".prompt")) visibleText.push({ cls: String(el.className), text: own.slice(0, 60) });
+      }
+      const prompt = document.querySelector(".prompt");
+      const pr = prompt ? prompt.getBoundingClientRect() : null;
+      const choices = document.querySelector(".choices");
+      const cr = choices ? choices.getBoundingClientRect() : null;
+      const kb = document.querySelector(".keyboard");
+      const kr = kb ? kb.getBoundingClientRect() : null;
+      const focus = pr || cr;
+      const ui = [...(overlay ? overlay.querySelectorAll(".hud > *:not(.keyboard), .arena > *") : [])]
+        .map((n) => n.getBoundingClientRect()).filter((r) => r.width > 2 && r.height > 2);
+      return {
+        W, H,
+        dark,
+        darkTotal: dark.reduce((a, d) => a + d.area, 0),
+        darkMax: dark.reduce((a, d) => Math.max(a, d.area), 0),
+        banner: !!document.querySelector(".banner") && getComputedStyle(document.querySelector(".banner")).display !== "none",
+        kicker: !!document.querySelector(".kicker"),
+        stagesNav: !!document.querySelector(".stages"),
+        whereDrawn: !!document.querySelector(".where"),
+        textBlocks: visibleText,
+        focus: focus ? { cx: (focus.left + focus.right) / 2 / W, cy: (focus.top + focus.bottom) / 2 / H, bottom: focus.bottom / H, width: focus.width / W } : null,
+        keyboardTop: kr ? kr.top : null,
+        keyboardShare: kr ? kr.height / H : 0,
+        promptBottom: pr ? pr.bottom : null,
+        uiArea: ui.reduce((a, r) => a + clip(r), 0) / (W * H),
+        phase: stage?.dataset.phase || "",
+      };
+    };
+    const SIZES = { desktop: { width: 1280, height: 720 }, phone: { width: 390, height: 844 }, "phone-land": { width: 844, height: 390 } };
+    const PLACES = [
+      ["L01 meet", "L01", 0, 2, false],
+      ["L12 practice", "L12", 1, 1, false],
+      ["L20 pictures", "L20", 2, 1, false],
+      ["L40 challenge", "L40", 4, 0, false],
+      ["R01 review", "R01", 0, 1, false],
+      ["L01 wrong key", "L01", 0, 2, true],
+    ];
+    for (const [name, lesson, stageIndex, itemIndex, wrongKey] of PLACES) {
+      for (const [sizeName, viewport] of Object.entries(SIZES)) {
+        const record = {
+          version: 1, language: "en", soundOn: true, doneIds: ["opening"], finished: { opening: true }, checked: {},
+          partReached: {}, cursor: { id: lesson, part: "lesson" }, resume: { id: lesson, part: "lesson" },
+          lessonPlay: { [lesson]: { stageIndex, itemIndex, keyIndex: 0, phase: "play", film: "", beat: "", fatherHeard: true, picturePrefix: "", completed: itemIndex, teaseIndex: 0, happyIndex: 0, upsetIndex: 0 } },
+          lock: false, updatedAt: Date.now(),
+        };
+        const page = await browser.newPage({ viewport });
+        await page.addInitScript((r) => {
+          try { sessionStorage.clear(); localStorage.clear(); localStorage.setItem("oo-game-try-progress-v1", JSON.stringify(r)); } catch {}
+        }, record);
+        await attachRoutes(page);
+        await page.goto(`${root}/${siteDir}/lessons/play.html?id=${lesson}&embed=1&lang=en`, { waitUntil: "domcontentloaded" });
+        await page.waitForFunction(() => document.getElementById("stage")?.dataset.phase === "play", null, { timeout: 25000 }).catch(() => {});
+        await page.waitForTimeout(600);
+        if (wrongKey) {
+          const key = await page.evaluate(() => document.querySelector(".ch.now, .chip.now")?.getAttribute("data-key") || "");
+          await page.keyboard.press(key === "x" ? "z" : "x");
+          await page.waitForSelector(".keyboard", { timeout: 5000 }).catch(() => {});
+          await page.waitForTimeout(300);
+        }
+        const info = await page.evaluate(LAYOUT_JS);
+        const tag = `${name} @${sizeName}`;
+        const bad = [];
+        if (info.phase !== "play") bad.push(`not in play (${info.phase})`);
+        if (info.darkMax > 0.04) bad.push(`dark overlay covers ${(info.darkMax * 100).toFixed(1)}% of the screen: ${JSON.stringify(info.dark.slice(0, 3))}`);
+        if (info.darkTotal > 0.08) bad.push(`dark overlays total ${(info.darkTotal * 100).toFixed(1)}%`);
+        if (info.banner) bad.push("test/notes banner is showing");
+        if (info.kicker || info.stagesNav) bad.push("lesson title or stage tabs show to a student");
+        if (info.whereDrawn) bad.push("place-in-lesson label is drawn");
+        if (info.textBlocks.length > 4) bad.push(`too many text blocks (${info.textBlocks.length}): ${JSON.stringify(info.textBlocks)}`);
+        if (info.uiArea > 0.28) bad.push(`on-screen UI covers ${(info.uiArea * 100).toFixed(0)}% of the picture`);
+        if (!info.focus) bad.push("no typed letters or choices found");
+        else {
+          if (Math.abs(info.focus.cx - 0.5) > 0.06) bad.push(`letters not centred (x ${info.focus.cx.toFixed(2)})`);
+          const wantY = wrongKey ? 0.45 : 0.62;
+          if (info.focus.cy < wantY) bad.push(`letters too high (y ${info.focus.cy.toFixed(2)} of screen height, want >= ${wantY})`);
+          if (info.focus.bottom > 1.001) bad.push("letters run off the bottom");
+        }
+        if (wrongKey) {
+          if (info.keyboardTop == null) bad.push("keyboard missing after a wrong key");
+          else if (info.promptBottom != null && info.promptBottom > info.keyboardTop + 1) bad.push("keyboard covers the letters");
+          if (info.keyboardShare > 0.45) bad.push(`keyboard takes ${(info.keyboardShare * 100).toFixed(0)}% of the screen height`);
+        }
+        if (bad.length) fail(`layout ${tag}: ${bad.join("; ")}`);
+        else report.push(`layout ${tag}: no dark panel (max ${(info.darkMax * 100).toFixed(1)}%), letters centred at y ${(info.focus.cy * 100).toFixed(0)}%, UI ${(info.uiArea * 100).toFixed(0)}% of screen`);
+        console.log(`layout ${tag}: ${bad.length ? "FAIL" : "ok"} cy=${info.focus ? info.focus.cy.toFixed(2) : "?"} dark=${(info.darkMax * 100).toFixed(1)}% ui=${(info.uiArea * 100).toFixed(0)}%`);
+        await page.close();
+      }
+    }
+    // The real game wraps the lesson in a frame: it must fill the screen, with no dark bar.
+    for (const [sizeName, viewport] of Object.entries({ desktop: { width: 1280, height: 720 }, phone: { width: 390, height: 844 } })) {
+      const record = {
+        version: 1, language: "en", soundOn: true, doneIds: ["opening"], finished: { opening: true }, checked: {},
+        partReached: {}, cursor: { id: "L01", part: "lesson" }, resume: { id: "L01", part: "lesson" },
+        lessonPlay: { L01: { stageIndex: 0, itemIndex: 2, keyIndex: 0, phase: "play", film: "", beat: "", fatherHeard: true, picturePrefix: "", completed: 2, teaseIndex: 0, happyIndex: 0, upsetIndex: 0 } },
+        lock: false, updatedAt: Date.now(),
+      };
+      const page = await browser.newPage({ viewport });
+      await page.addInitScript((r) => {
+        try { sessionStorage.clear(); localStorage.clear(); localStorage.setItem("oo-game-try-progress-v1", JSON.stringify(r)); } catch {}
+      }, record);
+      await attachRoutes(page);
+      await page.goto(`${root}/${siteDir}/?lang=en`, { waitUntil: "domcontentloaded" });
+      await page.waitForSelector("[data-screen=title]", { timeout: 30000 });
+      await page.locator("[data-action=start]").click();
+      const frameEl = await page.waitForSelector("iframe.lesson-frame", { timeout: 30000 });
+      const frame = await frameEl.contentFrame();
+      await frame.waitForFunction(() => document.getElementById("stage")?.dataset.phase === "play", null, { timeout: 30000 });
+      await page.waitForTimeout(800);
+      const box = await frameEl.boundingBox();
+      const note = await page.evaluate(() => !!document.querySelector(".stage.lesson > p"));
+      const barBg = await page.evaluate(() => { const b = document.querySelector(".stage.lesson .bar"); return b ? getComputedStyle(b).backgroundColor : "none"; });
+      await page.screenshot({ path: path.join(shotDir, `${siteDir}-game-lesson-${sizeName}.png`) });
+      const full = box && box.width >= viewport.width - 2 && box.height >= viewport.height - 2;
+      if (!full) fail(`game lesson frame does not fill the screen @${sizeName}: ${JSON.stringify(box)}`);
+      else if (note) fail(`game lesson still shows the opening note @${sizeName}`);
+      else if (!/rgba\(0, 0, 0, 0\)|transparent|none/.test(barBg)) fail(`game lesson top bar has a fill @${sizeName}: ${barBg}`);
+      else report.push(`game lesson frame fills the screen @${sizeName}, no bar or note`);
+      await page.close();
+    }
   }
 } catch (err) {
   fail(String(err && err.message ? err.message : err));
