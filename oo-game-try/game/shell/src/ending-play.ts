@@ -167,6 +167,7 @@ export function playEndingScene(
     sound.stopVoice();
     mouth.dataset.talking = "no";
     card.hidden = false;
+    band.hidden = true;
     renderTyped();
     if (!resolveTyping) {
       void new Promise<void>((resolve) => {
@@ -179,6 +180,7 @@ export function playEndingScene(
     typedDone = true;
     typing = false;
     card.hidden = true;
+    band.hidden = false;
     const done = resolveTyping;
     resolveTyping = null;
     done?.();

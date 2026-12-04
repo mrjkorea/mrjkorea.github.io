@@ -38,6 +38,7 @@ export async function playLesson(host: HTMLElement, id: string, lang: string, me
   const urls = lessonUrls(id, lang);
   const useEmbedded = await playerExists();
   frame.src = new URL(useEmbedded ? urls.preferred : urls.fallback, document.baseURI).href;
+  frame.addEventListener("load", () => note.remove());
   stage.append(bar, note, frame);
   host.append(stage);
   return new Promise((resolve) => {

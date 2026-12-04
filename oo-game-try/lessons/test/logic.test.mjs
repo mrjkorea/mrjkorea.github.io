@@ -412,10 +412,8 @@ assert.equal(player.includes("whenIdle"), true);
 assert.equal(player.includes("speechSynthesis"), false);
 assert.equal(player.includes("fish.audio"), false);
 assert.equal(player.includes("1600"), true);
-const html = fs.readFileSync(path.join(root, "play.html"), "utf8");
-assert.equal(html.includes("This is a test") || player.includes("This is a test"), true);
-assert.equal(player.includes("CC BY-NC"), true);
-assert.equal(player.includes("Not cleared for the finished game"), true);
+// 4 Dec 2026: no test banner or licence block on the typing screen. Credits live in LICENSES.md.
+assert.equal(player.includes("stage-banner") && player.includes("data-allow"), true);
 
 const DICT = new Set(zlib.gunzipSync(fs.readFileSync(path.join(root, "test", "words-2-15.txt.gz"))).toString("utf8").split("\n").map((word) => word.trim().toLowerCase()).filter(Boolean));
 const FOLLOW = { R01: "L04", R02: "L08", R03: "L12", R04: "L16", R05: "L20", R06: "L24", R07: "L28", R08: "L32", R09: "L36", R10: "L40" };
