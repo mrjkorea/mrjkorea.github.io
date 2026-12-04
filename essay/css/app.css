@@ -168,3 +168,14 @@ mark.word:hover .tip, mark.word:focus .tip, mark.word.show .tip { display: block
 .listenText .w { border-radius: 6px; padding: 1px 2px; cursor: pointer; transition: background .1s ease, color .1s ease; }
 .listenText .w:hover { background: #d9f4ff; }
 .listenText .w.on { background: var(--coral); color: #fff; }
+
+/* Day 3 voice picker: our own voice (Kokoro, Bella and Puck) */
+.voicePick { display: inline-flex; gap: 4px; background: #fff; border: 2px solid var(--line); border-radius: 999px; padding: 3px; }
+.vbtn { border: 0; background: transparent; border-radius: 999px; padding: 8px 12px; font-weight: 700; cursor: pointer; font-size: .88rem; color: var(--ink); font-family: inherit; }
+.vbtn.on { background: var(--ink); color: #fff; }
+.voiceState { margin: 2px 0 6px; font-size: .9rem; font-weight: 700; }
+.voiceState.loading { color: #8a6a00; }
+.voiceState.ready { color: #0e7a52; }
+.voiceState.warnline { color: #9d2b16; }
+.readScore { background: #e8fbef; border-radius: 14px; padding: 10px 12px; font-size: .95rem; }
+.readScore.waiting { background: #f4f1ea; color: #5b5b5b; }

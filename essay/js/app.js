@@ -44,11 +44,17 @@
       words: "10 new words",
       total: "Word count",
       practice: "Practice reading",
-      practiceNote: "Listen a few times first. Then the essay is copied: open Pronounce, paste it into the box, and read it until you get a score. Then come back for the word quiz.",
+      practiceNote: "Listen a few times first. Then the essay is copied: open Pronounce, paste it into the box, and read it until you get a score. Your reading score comes back here. Then take the word quiz.",
       listenTitle: "Listen to your essay",
-      listenNote: "Press Play, or tap any word to hear it again. Tap a sentence to hear the whole sentence. Nothing to download: the voice is already on this device, and it works with no internet.",
-      listenOff: "This device has no reading voice. Open this page in Chrome or Safari.",
+      listenNote: "Press Play, or tap any word to hear it again. Tap a sentence to hear the whole sentence. This is our own voice, saved in this browser one time, and it works with no internet after that.",
+      listenOff: "This browser cannot play the voice. Open this page in Chrome or Safari.",
+      voiceLoading: "Getting the voice ready: {n}%. This download happens once on this device.",
+      voiceReady: "Voice ready. It works offline from now on.",
+      voiceFailed: "The voice did not load. Check the internet, then press Play again.",
       play: "Play", pause: "Pause", restart: "Start again", speed: "Speed", voice: "Voice",
+      readingScore: "Your reading score",
+      readingNone: "Read the essay in Pronounce and come back. Your reading score will appear here.",
+      readingLines: "{n} lines checked today",
       quiz: "10-word quiz",
       check: "Check",
       score: "You got {n} out of 10.",
@@ -109,11 +115,17 @@
       words: "새 단어 10개",
       total: "단어 수",
       practice: "읽기 연습",
-      practiceNote: "먼저 몇 번 들어. 그리고 글이 복사되니까 Pronounce를 열어 칸에 붙여 넣고, 점수가 나올 때까지 읽어. 그리고 돌아와서 단어 퀴즈를 풀어.",
+      practiceNote: "먼저 몇 번 들어. 그리고 글이 복사되니까 Pronounce를 열어 칸에 붙여 넣고, 점수가 나올 때까지 읽어. 읽기 점수는 여기로 돌아와. 그리고 단어 퀴즈를 풀어.",
       listenTitle: "내 글 듣기",
-      listenNote: "재생을 누르거나, 단어를 누르면 그 단어를 다시 들려줘. 문장을 누르면 문장 전체를 들려줘. 받을 파일이 없어. 목소리는 이 기기에 이미 있고, 인터넷 없이도 들려.",
-      listenOff: "이 기기에는 읽어 주는 목소리가 없어. Chrome이나 Safari로 열어 봐.",
+      listenNote: "재생을 누르거나, 단어를 누르면 그 단어를 다시 들려줘. 문장을 누르면 문장 전체를 들려줘. 우리 목소리야. 이 브라우저에 한 번만 받으면, 그다음부터는 인터넷 없이도 들려.",
+      listenOff: "이 브라우저에서는 목소리가 나오지 않아. Chrome이나 Safari로 열어 봐.",
+      voiceLoading: "목소리 준비 중: {n}%. 이 기기에서는 한 번만 받아.",
+      voiceReady: "목소리 준비 끝. 이제 인터넷 없이도 들려.",
+      voiceFailed: "목소리를 받지 못했어. 인터넷을 확인하고 재생을 다시 눌러.",
       play: "재생", pause: "멈춤", restart: "처음부터", speed: "속도", voice: "목소리",
+      readingScore: "내 읽기 점수",
+      readingNone: "Pronounce에서 글을 읽고 돌아와. 그러면 읽기 점수가 여기에 나와.",
+      readingLines: "오늘 확인한 문장 {n}개",
       quiz: "단어 10개 퀴즈",
       check: "확인",
       score: "10개 중 {n}개 맞았어.",
@@ -295,7 +307,12 @@
     var opts = {
       courseName: "Essay",
       itemId: "essay:" + essay.topicId + ":day" + step,
-      metadata: { title: essay.title, step: step, level: essay.level || "", words: essay.words || "", school: essay.school || "" }
+      metadata: {
+        title: essay.title, step: step, level: essay.level || "", words: essay.words || "",
+        school: essay.school || "", essayWords: essay.wordCount || "",
+        listening: essay.listenPlays || 0, pronPct: essay.pronPct != null ? essay.pronPct : "",
+        pronLines: essay.pronLines || "", quizScore: essay.quizScore != null ? essay.quizScore : ""
+      }
     };
     if (scoreMax) { opts.scoreValue = scoreValue; opts.scoreMax = scoreMax; }
     MRJ_SCORES.post(opts);
@@ -667,19 +684,23 @@
     if (!e || !e.rewrite) { view.name = "rewrite"; render(); return; }
     var words = e.newWords || [];
     var q = Math.min(view.q || 0, Math.max(words.length - 1, 0));
+    var pron = readingScore(e);
     app.innerHTML = header() + '<section class="card"><h2>' + esc(t("day3")) + '</h2>' +
       '<div id="listen"></div>' +
       '<p class="note">' + esc(t("practiceNote")) + '</p>' +
       '<p><button class="teal" id="speak">' + esc(t("practice")) + '</button></p>' +
+      readingHtml(pron) +
       quizHtml(e, words, q) + '</section>';
     bindBase();
     if (window.EssayListen) {
       window.EssayListen.mount(document.getElementById("listen"), e.rewrite, {
         listenTitle: t("listenTitle"), listenNote: t("listenNote"), listenOff: t("listenOff"),
         play: t("play"), pause: t("pause"), restart: t("restart"),
-        speed: t("speed"), voice: t("voice")
+        speed: t("speed"), voice: t("voice"),
+        voiceLoading: t("voiceLoading"), voiceReady: t("voiceReady"), voiceFailed: t("voiceFailed")
       });
     }
+    recordReading(e, pron);
     document.getElementById("speak").onclick = function () {
       var text = e.rewrite;
       localStorage.setItem("mrj-essay-speak", text);
@@ -688,6 +709,65 @@
     };
     var check = document.getElementById("check");
     if (check) check.onclick = function () { grade(words, q); };
+  }
+
+  /* The student reads the essay in Pronounce, which is on this same site, so the
+     reading score is already on this device under its own key. Read it back and
+     file it with the essay: one row per new reading, in the same book as every
+     other program (MRJ_SCORES -> ClassroomMetrics). */
+  function flat(s) {
+    return String(s || "").toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"')
+      .replace(/\s+/g, " ").trim();
+  }
+
+  function readingScore(e) {
+    var hist;
+    try { hist = JSON.parse(localStorage.getItem("pronounce-practice-history-v1") || "[]"); }
+    catch (err) { return null; }
+    if (!Array.isArray(hist) || !hist.length) return null;
+    var essay = flat(e.rewrite);
+    if (!essay) return null;
+    var today = new Date().toDateString();
+    var hit = hist.filter(function (r) {
+      var text = flat(r && r.text);
+      return text.length > 8 && essay.indexOf(text) > -1 && new Date(r.at).toDateString() === today;
+    });
+    if (!hit.length) return null;
+    var sum = 0, latest = 0;
+    hit.forEach(function (r) { sum += Number(r.scorePct) || 0; latest = Math.max(latest, r.at || 0); });
+    return { pct: Math.round(sum / hit.length), lines: hit.length, at: latest };
+  }
+
+  function readingHtml(pron) {
+    if (!pron) return '<p class="readScore waiting"><b>' + esc(t("readingScore")) + ':</b> ' + esc(t("readingNone")) + '</p>';
+    return '<p class="readScore"><b>' + esc(t("readingScore")) + ': ' + esc(pron.pct) + '%</b> \u00b7 ' +
+      esc(t("readingLines").replace("{n}", pron.lines)) + '</p>';
+  }
+
+  function recordReading(e, pron) {
+    if (!pron || e.pronAt === pron.at) return;
+    var fresh = data();
+    var row = fresh.essays[e.topicId];
+    if (!row) return;
+    row.pronPct = pron.pct;
+    row.pronLines = pron.lines;
+    row.pronAt = pron.at;
+    row.updated = Date.now();
+    save(fresh);
+    if (!window.MRJ_SCORES || !student()) return;
+    MRJ_SCORES.post({
+      courseName: "Essay",
+      itemId: "essay:" + row.topicId + ":day3-read",
+      itemType: "pronunciation",
+      scoreValue: pron.pct,
+      scoreMax: 100,
+      correctness: pron.pct >= 60 ? "correct" : "incorrect",
+      metadata: {
+        title: row.title, step: 3, lines: pron.lines,
+        level: row.level || "", school: row.school || "", words: row.words || "",
+        essayWords: row.wordCount || "", source: "pronounce-practice"
+      }
+    });
   }
 
   function quizHtml(e, words, q) {
