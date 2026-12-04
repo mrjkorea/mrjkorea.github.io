@@ -20,6 +20,9 @@
       pick: "Choose a topic",
       search: "Search topics",
       hover: "Rest on a topic to see it in your language.",
+      catHelp: "Pick a group. The topics are inside.",
+      topics: "topics",
+      backAll: "All groups",
       more: "Show more",
       back: "Back",
       easy: "Easy", medium: "Medium", hard: "Hard",
@@ -91,6 +94,9 @@
       pick: "주제 고르기",
       search: "주제 찾기",
       hover: "주제에 마우스를 올리면 네 언어로 뜻이 나와.",
+      catHelp: "모둠을 골라. 주제는 그 안에 있어.",
+      topics: "주제",
+      backAll: "모든 모둠",
       more: "더 보기",
       back: "뒤로",
       easy: "쉬움", medium: "보통", hard: "어려움",
@@ -236,7 +242,7 @@
   var SCHOOLS = ["kindergarten", "elementary", "middle school", "high school", "university"];
   var COUNTS = [100, 150, 200, 250, 300, 350, 400];
   var app = document.getElementById("app");
-  var view = { name: "home", shown: 48, help: null, busy: false, q: 0 };
+  var view = { name: "home", shown: 48, help: null, busy: false, q: 0, cat: null, query: "" };
 
   function student() {
     try {
@@ -418,6 +424,90 @@
     });
   }
 
+  var ICONS = {
+    school: '<svg viewBox="0 0 64 64"><path d="M22 20v-4a10 10 0 0 1 20 0v4"/><rect x="14" y="20" width="36" height="32" rx="10"/><path d="M14 34h36"/><path d="M28 42h8"/></svg>',
+    food: '<svg viewBox="0 0 64 64"><path d="M10 30h44c0 12-9 20-22 20S10 42 10 30z"/><path d="M22 20c0-6 6-6 6-12"/><path d="M33 18c0-6 6-6 6-12"/><path d="M44 20c0-6 6-6 6-12"/></svg>',
+    sport: '<svg viewBox="0 0 64 64"><path d="M10 24v16"/><path d="M18 19v26"/><path d="M46 19v26"/><path d="M54 24v16"/><path d="M18 32h28"/></svg>',
+    nature: '<svg viewBox="0 0 64 64"><path d="M32 52V34"/><path d="M32 34c-10 0-18-7-18-16 9-2 16 2 18 10"/><path d="M32 34c10 0 18-7 18-16-9-2-16 2-18 10"/><path d="M22 52h20"/></svg>',
+    places: '<svg viewBox="0 0 64 64"><path d="M32 54s16-14 16-26a16 16 0 1 0-32 0c0 12 16 26 16 26z"/><circle cx="32" cy="27" r="6"/></svg>',
+    tech: '<svg viewBox="0 0 64 64"><rect x="16" y="14" width="22" height="38" rx="6"/><path d="M24 45h6"/><path d="M44 22a12 12 0 0 1 8 8"/><path d="M46 12a22 22 0 0 1 8 8"/></svg>',
+    writing: '<svg viewBox="0 0 64 64"><path d="M40 10l14 14L26 52H12V38z"/><path d="M34 16l14 14"/><path d="M12 58h40"/></svg>',
+    family: '<svg viewBox="0 0 64 64"><path d="M8 32L32 12l24 20"/><path d="M15 30v24h34V30"/><path d="M32 47c-5-4-7-7-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 3-2 6-7 10z"/></svg>',
+    friends: '<svg viewBox="0 0 64 64"><circle cx="24" cy="23" r="8"/><circle cx="44" cy="27" r="6"/><path d="M9 51c2-10 8-15 15-15s13 5 15 15"/><path d="M42 36c7 1 11 6 13 15"/></svg>',
+    korea: '<svg viewBox="0 0 64 64"><circle cx="45" cy="18" r="7"/><path d="M6 50l15-22 9 12 8-13 20 23z"/><path d="M6 56h52"/></svg>',
+    arts: '<svg viewBox="0 0 64 64"><path d="M38 12v28"/><circle cx="30" cy="42" r="8"/><path d="M38 12l16 6"/><path d="M13 16l2 4 4 2-4 2-2 4-2-4-4-2 4-2z"/></svg>',
+    society: '<svg viewBox="0 0 64 64"><path d="M32 13v37"/><path d="M14 23h36"/><path d="M22 52h20"/><path d="M14 23l-7 13h14z"/><path d="M50 23l-7 13h14z"/></svg>',
+    pets: '<svg viewBox="0 0 64 64"><ellipse cx="22" cy="21" rx="5.5" ry="7"/><ellipse cx="42" cy="21" rx="5.5" ry="7"/><ellipse cx="12" cy="35" rx="5" ry="6"/><ellipse cx="52" cy="35" rx="5" ry="6"/><path d="M32 33c9 0 15 6 15 12 0 5-5 7-9 5l-6-3-6 3c-4 2-9 0-9-5 0-6 6-12 15-12z"/></svg>',
+    future: '<svg viewBox="0 0 64 64"><path d="M32 6c9 7 13 16 13 26l-6 10H25l-6-10c0-10 4-19 13-26z"/><circle cx="32" cy="26" r="5"/><path d="M25 42l-7 14 12-5"/><path d="M39 42l7 14-12-5"/></svg>'
+  };
+
+  function catOf(id) {
+    var list = window.ESSAY_CATEGORIES || [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
+
+  function catName(c, d) {
+    if (!c) return "";
+    var lang = d.lang;
+    if (lang === "en") return c.name;
+    return d.gloss[lang + ":cat:" + c.id] || c.name;
+  }
+
+  function catGrid(d) {
+    var list = window.ESSAY_CATEGORIES || [];
+    return '<div class="cats">' + list.map(function (c, i) {
+      var done = 0;
+      for (var j = 0; j < c.ids.length; j++) {
+        var e = d.essays[c.ids[j]];
+        if (e && e.day1) done++;
+      }
+      var bg = c.c1 === "rainbow"
+        ? "linear-gradient(135deg,#ff4d6d,#ffb703,#4cc9f0)"
+        : "linear-gradient(135deg," + c.c1 + "," + c.c2 + ")";
+      return '<button class="cat" data-cat="' + esc(c.id) + '" style="background:' + esc(bg) + ';animation-delay:' + (i * 45) + 'ms">' +
+        '<span class="catIcon" aria-hidden="true">' + (ICONS[c.id] || "") + '</span>' +
+        '<span class="catText"><b>' + esc(c.name) + '</b>' +
+        '<small class="catTr" data-cat="' + esc(c.id) + '"></small>' +
+        '<span class="catN">' + c.ids.length + ' ' + esc(t("topics")) + (done ? ' · ✓ ' + done : '') + '</span></span>' +
+        '<span class="catGo" aria-hidden="true">→</span></button>';
+    }).join("") + '</div>';
+  }
+
+  function paintCatNames(d) {
+    var els = document.querySelectorAll(".catTr");
+    if (!els.length) return;
+    var lang = d.lang;
+    if (lang === "en") {
+      Array.prototype.forEach.call(els, function (el) { el.hidden = true; });
+      return;
+    }
+    var want = [], seen = {};
+    Array.prototype.forEach.call(els, function (el) {
+      var c = catOf(el.getAttribute("data-cat"));
+      if (!c) return;
+      var hit = d.gloss[lang + ":cat:" + c.id];
+      if (hit) { el.textContent = hit; return; }
+      if (!seen[c.id]) { seen[c.id] = 1; want.push(c); }
+    });
+    if (!want.length) return;
+    api({ kind: "translate", lang: lang, texts: want.map(function (c) { return c.name; }) }).then(function (res) {
+      var texts = (res && res.texts) || [];
+      var fresh = data();
+      want.forEach(function (c, i) {
+        if (texts[i]) fresh.gloss[lang + ":cat:" + c.id] = texts[i];
+      });
+      save(fresh);
+      Array.prototype.forEach.call(document.querySelectorAll(".catTr"), function (el) {
+        var c = catOf(el.getAttribute("data-cat"));
+        var hit = c && fresh.gloss[lang + ":cat:" + c.id];
+        if (hit) el.textContent = hit;
+      });
+      var title = document.getElementById("catTitle");
+      if (title && view.cat) title.textContent = catName(catOf(view.cat), fresh);
+    }).catch(function () {});
+  }
+
   function openLatest(day) {
     var list = essayList(data()).filter(function (e) { return e.day1; });
     if (!list.length) { view.name = "topics"; render(); return; }
@@ -429,24 +519,43 @@
   function renderTopics() {
     var d = data();
     var q = (view.query || "").toLowerCase();
+    var cat = catOf(view.cat);
     var all = (window.ESSAY_TOPICS || []).filter(function (topic) {
-      return !q || topic.title.toLowerCase().indexOf(q) >= 0;
+      if (q) return topic.title.toLowerCase().indexOf(q) >= 0;
+      return !cat || cat.ids.indexOf(topic.id) >= 0;
     });
     var slice = all.slice(0, view.shown || 48);
-    app.innerHTML = header() + '<section class="card"><h2>' + esc(t("pick")) + '</h2>' +
-      '<p>' + esc(t("hover")) + '</p>' +
+    var head = q || cat
+      ? '<h2 id="catTitle">' + esc(q ? '\u201c' + view.query + '\u201d' : catName(cat, d)) + '</h2>' +
+        '<p class="catbar"><button class="ghost" id="backcats">' + esc(t("backAll")) + '</button> ' +
+        '<span class="catcount">' + all.length + ' ' + esc(t("topics")) + '</span></p>'
+      : '<h2>' + esc(t("pick")) + '</h2><p>' + esc(t("catHelp")) + '</p>';
+    app.innerHTML = header() + '<section class="card">' + head +
       '<input id="q" type="search" placeholder="' + esc(t("search")) + '" value="' + esc(view.query || "") + '">' +
-      '<div class="topics">' + slice.map(function (topic) {
+      (q || cat ? '<p class="note small">' + esc(t("hover")) + '</p>' : '') +
+      (q || cat ? '<div class="topics">' + slice.map(function (topic) {
         var done = d.essays[topic.id] && d.essays[topic.id].day1;
         return '<button class="topic' + (done ? " done" : "") + '" data-id="' + esc(topic.id) + '">' +
           (done ? '<span class="check">✓</span>' : "") +
           '<b>' + esc(topic.title) + '</b><span class="bubble" hidden></span></button>';
       }).join("") + '</div>' +
-      (slice.length < all.length ? '<p><button class="gold" id="more">' + esc(t("more")) + ' (' + all.length + ')</button></p>' : '<p>' + all.length + '</p>') +
+      (slice.length < all.length ? '<p><button class="gold" id="more">' + esc(t("more")) + ' (' + all.length + ')</button></p>' : '<p>' + all.length + '</p>') : catGrid(d)) +
       '</section>';
     bindBase();
     var box = document.getElementById("q");
     box.oninput = function () { view.query = box.value; view.shown = 48; render(); box.focus(); };
+    var back = document.getElementById("backcats");
+    if (back) back.onclick = function () { view.cat = null; view.query = ""; view.shown = 48; render(); };
+    Array.prototype.forEach.call(document.querySelectorAll(".cat"), function (btn) {
+      btn.onclick = function () {
+        view.cat = btn.getAttribute("data-cat");
+        view.query = "";
+        view.shown = 60;
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      };
+    });
+    paintCatNames(d);
     var more = document.getElementById("more");
     if (more) more.onclick = function () { view.shown = (view.shown || 48) + 48; render(); };
     Array.prototype.forEach.call(document.querySelectorAll(".topic"), function (btn) {
