@@ -29,3 +29,8 @@ node --test test/worksheet.test.mjs
 Headless Chrome writes both PDFs. Each is kept only when it is 52 pages and under 25 MB. The same PDFs are copied to `operation-override/worksheet/`.
 
 A missing lesson, history line, or friend picture stops the build with `NOT FOUND`. No history line is invented. Words that were in a lesson list and were not real dictionary words are printed as `dropped`.
+
+## Note added 4 Dec 2026
+
+The five words at the bottom of each lesson page must contain that lesson's letter. See `../../README.md` (how to edit and rebuild),
+`../../WORD-CHANGES-2026-12-04.md`, and run `node audit.mjs`. Fonts are bundled in `fonts/`. If Chrome hangs printing, use `node build.mjs --pdf --playwright`.

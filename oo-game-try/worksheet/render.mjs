@@ -564,7 +564,25 @@ function coverHtml(book) {
     + "</article>";
 }
 
-const CSS = `
+/* Fonts are bundled in fonts/ so the booklet looks the same on any computer. */
+const FONT_FACES = `
+@font-face { font-family: "Noto Sans"; font-style: normal; font-weight: 100 900; font-stretch: 62.5% 100%; src: url("fonts/NotoSans-VariableFont-wdth-wght.ttf"); }
+@font-face { font-family: "Noto Sans"; font-style: italic; font-weight: 100 900; font-stretch: 62.5% 100%; src: url("fonts/NotoSans-Italic-VariableFont-wdth-wght.ttf"); }
+@font-face { font-family: "Noto Serif"; font-style: normal; font-weight: 100 900; font-stretch: 62.5% 100%; src: url("fonts/NotoSerif-VariableFont-wdth-wght.ttf"); }
+@font-face { font-family: "Noto Serif"; font-style: italic; font-weight: 100 900; font-stretch: 62.5% 100%; src: url("fonts/NotoSerif-Italic-VariableFont-wdth-wght.ttf"); }
+@font-face { font-family: "Noto Serif Display"; font-style: normal; font-weight: 100 900; font-stretch: 62.5% 100%; src: url("fonts/NotoSerifDisplay-VariableFont-wdth-wght.ttf"); }
+@font-face { font-family: "Noto Serif Display"; font-style: italic; font-weight: 100 900; font-stretch: 62.5% 100%; src: url("fonts/NotoSerifDisplay-Italic-VariableFont-wdth-wght.ttf"); }
+@font-face { font-family: "Liberation Serif"; font-style: normal; font-weight: 400; src: url("fonts/LiberationSerif-Regular.ttf"); }
+@font-face { font-family: "Liberation Serif"; font-style: normal; font-weight: 700; src: url("fonts/LiberationSerif-Bold.ttf"); }
+@font-face { font-family: "Liberation Serif"; font-style: italic; font-weight: 400; src: url("fonts/LiberationSerif-Italic.ttf"); }
+@font-face { font-family: "Liberation Serif"; font-style: italic; font-weight: 700; src: url("fonts/LiberationSerif-BoldItalic.ttf"); }
+@font-face { font-family: "Liberation Sans"; font-style: normal; font-weight: 400; src: url("fonts/LiberationSans-Regular.ttf"); }
+@font-face { font-family: "Liberation Sans"; font-style: normal; font-weight: 700; src: url("fonts/LiberationSans-Bold.ttf"); }
+@font-face { font-family: "Liberation Sans"; font-style: italic; font-weight: 400; src: url("fonts/LiberationSans-Italic.ttf"); }
+@font-face { font-family: "Liberation Sans"; font-style: italic; font-weight: 700; src: url("fonts/LiberationSans-BoldItalic.ttf"); }
+`;
+
+const CSS = FONT_FACES + `
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 body {

@@ -133,7 +133,7 @@ for (const lesson of book.lessons) {
   if (lesson.n === 17) assert.deepEqual(lesson.soundGroups[0].words, ["ice", "iron", "icicle"]);
   if (lesson.n === 24) assert.deepEqual(lesson.soundGroups[0].words, ["umbrella", "umpire", "underwear"]);
   if (lesson.n === 25) assert.deepEqual(lesson.words.map((word) => word.text), ["got", "log", "gas", "tag", "fig"]);
-  if (lesson.n === 26) assert.deepEqual(lesson.words.map((word) => word.text), ["use", "cue", "cute", "fuse", "duke"]);
+  if (lesson.n === 26) assert.deepEqual(lesson.words.map((word) => word.text), ["use", "cue", "cute", "fuse", "tune"]);
   if (lesson.n === 29) assert.deepEqual(lesson.soundGroups[1].words, ["sidewalk", "seaweed", "kiwi"]);
   if (lesson.n === 33) assert.deepEqual(lesson.soundGroups[1].words, ["crayon", "kayak", "canyon"]);
   assert.equal(sheet.includes(lesson.historySrc), true, lesson.id + " history");

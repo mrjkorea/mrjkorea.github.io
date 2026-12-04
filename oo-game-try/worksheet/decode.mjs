@@ -30,6 +30,16 @@ ext sox tex pix prix
 june rule gun
 `.split(/\s+/).filter(Boolean));
 
+/* Real words that are rare, old-fashioned, or not for young children.
+   They are never chosen for the five words at the bottom of a page. */
+export const NOT_FOR_KIDS = new Set(`
+tact hash duke yen wit cod mid lit ill vat fax tax hood ass gang jim dave tom tim sam ben kim dan don ron jon max
+`.split(/\s+/).filter(Boolean));
+
+/* Common child-friendly real words with plain short-vowel spelling that the
+   pattern maker would otherwise miss (they are not in the frequency list rank). */
+const EXTRA_REAL = "yak yap yum yelp".split(" ");
+
 const SHORT_OO = new Set("book cook foot good hook look wood wool hood took stood brook crook".split(" "));
 const LONG_OO = new Set("moon food room spoon cool boot zoo broom pool tool roof tooth noon soon hoop loop mood boom coop doom loom toot zoom".split(" "));
 
@@ -178,6 +188,7 @@ export function patternsFor(lesson) {
   addMagic(out, lesson, "o", 21);
   addMagic(out, lesson, "u", 26);
   addListed(out, lesson, ["cue"], 26, letterReady);
+  addListed(out, lesson, EXTRA_REAL, 1, letterReady);
   addListed(out, lesson, SHORT_OO, 35, letterReady);
   addListed(out, lesson, LONG_OO, 36, letterReady);
   addTeam(out, lesson, "aw", 37, true);
@@ -266,7 +277,7 @@ export function loadCommon(file) {
   });
   /* Common words the frequency file skips. A later rank means
      "use this once the more familiar words are already taken." */
-  for (const [word, index] of [["tact", 4500], ["whip", 3100], ["yell", 2800], ["yam", 4200], ["fuse", 4000], ["cue", 200]]) {
+  for (const [word, index] of [["yak", 4300], ["yap", 4400], ["yum", 4400], ["yelp", 4400], ["whip", 3100], ["yell", 2800], ["yam", 4200], ["fuse", 4000], ["cue", 200]]) {
     if (!freq.has(word)) freq.set(word, index);
   }
   return freq;
@@ -292,16 +303,23 @@ export function pickDecodable(lesson, dict, freq, avoid) {
       realCount: words.filter((word) => word.source === "real").length
     };
   }
+  /* Every page word must contain the lesson's own letter or sound (TARGET),
+     as well as use only letters taught so far. Words that miss the sound are
+     never used, even to fill the line. Real words go first. If fewer than five
+     real words contain the sound, made-up drill words that do contain it fill
+     the line, like Lessons 1 to 3. */
+  const hit = TARGET[lesson] || (() => false);
   const made = patternsFor(lesson);
   const real = [];
   const fake = [];
   for (const word of made) {
+    if (!hit(word) || NOT_FOR_KIDS.has(word)) continue;
     if (dict.has(word) && freq.has(word) && (word.length > 2 || TWO_OK.has(word))) real.push(word);
     else if (!dict.has(word)) fake.push(word);
   }
-  if (real.length < 5) {
+  if (real.filter((word) => !skip.has(word)).length < 5) {
     for (const word of extraFake(lesson, dict)) {
-      if (!fake.includes(word) && !skip.has(word)) fake.push(word);
+      if (hit(word) && !fake.includes(word) && !skip.has(word)) fake.push(word);
     }
   }
   const realSorted = rank(real, lesson, freq);
@@ -314,7 +332,12 @@ export function pickDecodable(lesson, dict, freq, avoid) {
     }
   } else {
     for (const text of usable) words.push({ text, source: "real" });
-    for (const text of rank(fake, lesson, freq)) {
+    const fakeSorted = rank(fake, lesson, freq).sort((a, b) => {
+      const av = lesson >= 4 && /^[aeiou]/.test(a) ? 1 : 0;
+      const bv = lesson >= 4 && /^[aeiou]/.test(b) ? 1 : 0;
+      return av - bv;
+    });
+    for (const text of fakeSorted) {
       if (skip.has(text) || words.some((word) => word.text === text)) continue;
       if (words.length >= 5) break;
       words.push({ text, source: "nonsense" });
@@ -322,7 +345,7 @@ export function pickDecodable(lesson, dict, freq, avoid) {
   }
   return {
     words,
-    realCount: realSorted.length
+    realCount: usable.length
   };
 }
 

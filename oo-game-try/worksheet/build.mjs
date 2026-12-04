@@ -33,9 +33,15 @@ function chromeBin() {
 
 function printPdf(htmlFile, dest) {
   const url = "file://" + htmlFile;
+  if (process.argv.includes("--playwright")) {
+    /* Use this when plain headless Chrome hangs (it did on the Grok Bot box on 4 Dec 2026). */
+    const run = spawnSync("python3", [path.join(here, "print_with_playwright.py"), htmlFile, dest], { encoding: "utf8" });
+    if (run.status !== 0) { console.error(run.stderr || run.stdout); return false; }
+    return checkPdf(dest);
+  }
   const dataDir = fs.mkdtempSync(path.join(os.tmpdir(), "oo-booklet-print-"));
   const result = spawnSync("timeout", [
-    "-k", "5", "150",
+    "-k", "5", process.env.PRINT_TIMEOUT || "150",
     chromeBin(),
     "--headless",
     "--disable-gpu",
@@ -56,6 +62,10 @@ function printPdf(htmlFile, dest) {
     console.error(result.stderr || result.stdout || "Chrome print failed");
     return false;
   }
+  return checkPdf(dest);
+}
+
+function checkPdf(dest) {
   const buf = fs.readFileSync(dest);
   const pages = pdfPageCount(buf);
   const mb = buf.length / (1024 * 1024);
