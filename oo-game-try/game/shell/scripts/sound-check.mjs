@@ -224,9 +224,27 @@ const friendProblems = [];
     if (Object.keys(fv.friends).length !== 40) friendProblems.push(`expected 40 friends, found ${Object.keys(fv.friends).length}`);
   }
 }
+// Spoken audio is English only. A chosen native language is written text, never a voice.
+const englishAudioProblems = [];
+{
+  const vmap = JSON.parse(readFileSync(join(site, "content/voice-map.json"), "utf8"));
+  const langish = /voice\/v3\/father\/|voice\/v3\/review\/(?!review\.)/;
+  for (const [id, e] of Object.entries(vmap)) {
+    const url = (e && e.url) || "";
+    if (langish.test(url)) englishAudioProblems.push(`${id} voice-map url is not English: ${url}`);
+  }
+  for (const name of ["father-voice.json", "review-voice.json"]) {
+    if (existsSync(join(site, "lessons", name))) englishAudioProblems.push(`lessons/${name} must be removed (non-English voices)`);
+  }
+  const player = readFileSync(join(site, "lessons/player.js"), "utf8");
+  if (player.includes("v3/father/") || player.includes("father-voice.json") || player.includes("review-voice.json") || /v3\/review\/" \+/.test(player)) {
+    englishAudioProblems.push("lessons/player.js still picks a non-English voice");
+  }
+}
 const failed = moments.filter((m) => !m.ok);
 const summary = {
   friendVoices: friendProblems.length ? "FAIL" : "ok (40 friends, one voice id each)",
+  englishAudio: englishAudioProblems.length ? "FAIL" : "ok (English voices only)",
   checkedAt: new Date().toISOString(), site: site.split("/").slice(-1)[0], moments: moments.length,
   passed: moments.length - failed.length, failed: failed.length, voiceLines: moments.reduce((s, m) => s + m.cues.length, 0),
 };
@@ -246,7 +264,7 @@ const timeline = {
 };
 writeFileSync(join(dest, "timeline.json"), JSON.stringify(timeline) + "\n");
 const fmt = (ms) => (ms / 1000).toFixed(1) + " s";
-let md = `# Sound-timeline check\n\nChecked ${summary.checkedAt} (UTC) on \`${summary.site}\`.\n\n**${summary.passed} of ${summary.moments} moments pass, ${summary.failed} fail.** ${summary.voiceLines} voice lines checked. Friend voices: ${summary.friendVoices}.\n\nRules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.\n\n| Moment | Film | Plays for | Lines | Holds | Result |\n|---|---|---|---|---|---|\n`;
+let md = `# Sound-timeline check\n\nChecked ${summary.checkedAt} (UTC) on \`${summary.site}\`.\n\n**${summary.passed} of ${summary.moments} moments pass, ${summary.failed} fail.** ${summary.voiceLines} voice lines checked. Friend voices: ${summary.friendVoices}. English audio: ${summary.englishAudio}.\n\nRules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.\n\n| Moment | Film | Plays for | Lines | Holds | Result |\n|---|---|---|---|---|---|\n`;
 for (const m of moments) {
   md += `| ${m.label} | ${m.filmMs ? fmt(m.filmMs) + (m.loop ? " (repeats)" : "") : "stills"} | ${fmt(m.totalMs)} | ${m.cues.length} | ${m.holds.length ? m.holds.map((h) => fmt(h.ms)).join(", ") : "-"} | ${m.ok ? "pass" : "FAIL: " + m.problems.join("; ")} |\n`;
 }
@@ -255,4 +273,6 @@ console.log(`${summary.passed}/${summary.moments} moments pass, ${summary.failed
 for (const m of failed) console.log(`FAIL ${m.id}: ${m.problems.join("; ")}`);
 console.log(`friend voices: ${summary.friendVoices}`);
 for (const p of friendProblems) console.log(`FAIL friend voice: ${p}`);
-process.exit(failed.length || friendProblems.length ? 1 : 0);
+console.log(`english audio: ${summary.englishAudio}`);
+for (const p of englishAudioProblems) console.log(`FAIL english audio: ${p}`);
+process.exit(failed.length || friendProblems.length || englishAudioProblems.length ? 1 : 0);

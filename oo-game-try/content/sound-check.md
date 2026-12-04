@@ -1,8 +1,8 @@
 # Sound-timeline check
 
-Checked 2026-12-03T09:48:28.872Z (UTC) on `oo-game-try`.
+Checked 2026-12-04T11:13:22.114Z (UTC) on `oo-game-try`.
 
-**303 of 303 moments pass, 0 fail.** 782 voice lines checked. Friend voices: ok (40 friends, one voice id each).
+**303 of 303 moments pass, 0 fail.** 782 voice lines checked. Friend voices: ok (40 friends, one voice id each). English audio: ok (English voices only).
 
 Rules: a voice may not run more than 0.5 s past its picture unless the picture holds (the picture ends at the next line's hold point, with no extra lead time); no line may be cut; every required moment has a voice; every mp3 is louder than -50 dB; no start time falls past the end of its film.
 
