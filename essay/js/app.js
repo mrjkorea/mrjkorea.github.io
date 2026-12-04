@@ -502,7 +502,14 @@
       }).join("") : '<p>' + esc(t("none")) + '</p>') +
       '</section>';
     bindBase();
-    document.getElementById("go1").onclick = function () { view.name = "topics"; view.shown = 48; render(); };
+    document.getElementById("go1").onclick = function () {
+      /* Day 1 always opens on the group cards, never back inside a group */
+      view.name = "topics";
+      view.cat = null;
+      view.query = "";
+      view.shown = 48;
+      render();
+    };
     document.getElementById("go2").onclick = function () { openLatest(2); };
     document.getElementById("go3").onclick = function () { openLatest(3); };
     Array.prototype.forEach.call(document.querySelectorAll(".open-essay"), function (btn) {
@@ -602,7 +609,7 @@
 
   function openLatest(day) {
     var list = essayList(data()).filter(function (e) { return e.day1; });
-    if (!list.length) { view.name = "topics"; render(); return; }
+    if (!list.length) { view.name = "topics"; view.cat = null; view.query = ""; render(); return; }
     view.id = list[0].topicId;
     view.name = day === 3 && list[0].rewrite ? "speak" : "rewrite";
     render();
