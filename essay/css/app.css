@@ -223,3 +223,26 @@ mark.word:hover .tip, mark.word:focus .tip, mark.word.show .tip { display: block
   .catIcon svg { width: 32px; height: 32px; }
   .catText b { font-size: 1rem; }
 }
+
+/* Example sheet for one box */
+.exWhat { background: #fff1d2; border-radius: 14px; padding: 10px 12px; margin: 6px 0 10px; font-weight: 700; }
+.exNote { color: #6b5344; margin: 0 0 10px; }
+.exList { list-style: none; margin: 0 0 14px; padding: 0; counter-reset: ex; }
+.exList li {
+  background: #fff; border-radius: 16px; padding: 10px 12px 10px 44px; margin: 8px 0;
+  border-left: 5px solid var(--gold); position: relative;
+}
+.exList li::before {
+  counter-increment: ex; content: counter(ex);
+  position: absolute; left: 12px; top: 10px; width: 22px; height: 22px; border-radius: 999px;
+  background: var(--gold); color: var(--ink); font-size: 0.78rem; font-weight: 700;
+  display: grid; place-items: center;
+}
+.exEn { display: block; font-size: 1.03rem; line-height: 1.4; }
+.exTr { display: block; font-size: 0.94rem; color: #6b5344; line-height: 1.4; margin-top: 3px; }
+.exTr:empty { display: none; }
+/* finished and started marks in the topic lists */
+.topic.started { background: #fff7ec; }
+.topic .check.half { background: var(--coral); font-size: 15px; }
+.mine.doneRow { background: #e9fff3; border-radius: 14px; padding: 8px 10px; }
+.miniTick { color: var(--leaf); font-weight: 700; }
