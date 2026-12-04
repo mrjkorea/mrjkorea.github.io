@@ -33,17 +33,7 @@ h1 { font-size: 30px; margin: 8px 0 6px; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(255px, 1fr)); gap: 18px; }
 .tile { background: var(--card); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; text-decoration: none; color: inherit; display: block; transition: transform .12s ease, box-shadow .12s ease; }
 .tile:hover { transform: translateY(-2px); box-shadow: 0 8px 22px rgba(0,0,0,.08); }
-.tile .thumb { position: relative; display: block; }
-.tile .thumb img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top center; background: #fff; border-bottom: 1px solid var(--line); }
-.tile .num-badge {
-  position: absolute; top: 10px; left: 10px;
-  min-width: 46px; height: 46px; padding: 0 8px;
-  display: flex; align-items: center; justify-content: center;
-  font-size: 26px; font-weight: 800; line-height: 1;
-  color: #fff; background: rgba(192,57,43,.94);
-  border: 2px solid rgba(255,255,255,.9); border-radius: 12px;
-  box-shadow: 0 3px 10px rgba(0,0,0,.25);
-}
+.tile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; object-position: top center; background: #fff; border-bottom: 1px solid var(--line); }
 .tile .body { padding: 10px 12px 12px; }
 .tile .num { font-size: 12px; font-weight: 700; letter-spacing: .04em; color: var(--accent); }
 .tile .topic { font-size: 14px; font-weight: 600; margin-top: 2px; }
@@ -143,3 +133,16 @@ h1 { font-size: 30px; margin: 8px 0 6px; }
 
 @keyframes shake { 0%,100%{transform:translateX(0)} 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)} }
 @keyframes pop { 0%{transform:scale(1)} 50%{transform:scale(.96)} 100%{transform:scale(1)} }
+
+/* ---------- sort (worksheets 01, 02, 05) ---------- */
+.sortcard {
+  margin: 16px 0 14px; padding: 26px 18px; border-radius: 16px;
+  background: linear-gradient(180deg,#fff,#fbfaf7); border: 1px solid var(--line);
+  box-shadow: 0 6px 18px rgba(0,0,0,.06); text-align: center;
+}
+.sortword { font-size: 44px; font-weight: 800; letter-spacing: -.01em; line-height: 1.1; }
+.sortcard.bad { animation: shake .3s ease; border-color: #e0a3a3; background: #fdf1f1; }
+.sortopts { display: flex; flex-wrap: wrap; gap: 10px; }
+.sortbtn { min-width: 112px; padding: 12px 18px; font-size: 16px; }
+.sortbtn.ok { background: #e8f8ee; border-color: #9fd8b4; color: #17693b; }
+.sortbtn.bad { border-color: #e0a3a3; background: #fdf1f1; color: #a12b2b; }

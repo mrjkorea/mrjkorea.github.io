@@ -1,4 +1,4 @@
-/* MRJ Grammar Worksheets — 34 sheets, each with a 10-word gate (Jay, 2026-12-01) */
+/* MRJ Grammar Worksheets — 34 sheets, grammar-first items, forced audio (Jay, 2026-12-04) */
 (function () {
   "use strict";
 
@@ -7,7 +7,7 @@
   var DATA = null;
   var STORE = "mrj-ws-progress-v1";
   var PROGRAM = "mrj-worksheets";
-  var V = "20261203c";
+  var V = "20261204a";
 
   /* ---------- small helpers ---------- */
   function el(tag, cls, text) {
@@ -207,9 +207,14 @@
   }
 
   /* ---------- session ---------- */
-  function stageBar(current) {
+  function stageLabels(sheet) {
+    return sheet.kind === "sort"
+      ? ["Sort", "Sort again", "Three questions"]
+      : ["Match", "Memory", "Three questions"];
+  }
+  function stageBar(sheet, current) {
     var bar = el("div", "stages");
-    ["Match", "Memory", "Three questions"].forEach(function (label, i) {
+    stageLabels(sheet).forEach(function (label, i) {
       var s = el("div", "stage" + (i + 1 === current ? " active" : (i + 1 < current ? " done" : "")), label);
       bar.appendChild(s);
     });
@@ -220,8 +225,9 @@
     clear(panel);
     panel.dataset.started = "";
     panel.appendChild(el("h2", null, "Word practice"));
-    panel.appendChild(el("p", "note",
-      "Match the words, then the memory game, then three questions. All three must be right before you start the paper."));
+    panel.appendChild(el("p", "note", sheet.kind === "sort"
+      ? "Sort the words, then sort them again, then three questions. All of it must be right before you start the paper."
+      : "Match the words, then the memory game, then three questions. All three must be right before you start the paper."));
 
     if (st.gate) {
       panel.appendChild(el("div", "unlock",
@@ -239,39 +245,21 @@
     start.type = "button";
     start.addEventListener("click", function () { startSession(); });
     panel.appendChild(start);
-    panel.appendChild(el("p", "small", "Match, memory, three questions. About three minutes."));
+    panel.appendChild(el("p", "small", "About three minutes. Sound plays on every tap."));
 
     panel._start = start;
   }
 
-  /* ---------- audio ---------- */
-  var muted = false;
-  try { muted = localStorage.getItem("mrj-ws-muted") === "1"; } catch (e) {}
+  /* ---------- audio: always on, no switch ---------- */
   var speaker = null;
-  function play(game, file) {
-    if (muted) return;
+  function play(stage, file) {
     try {
       if (speaker) { speaker.pause(); speaker = null; }
-      speaker = new Audio("audio/" + game + "/" + file);
+      speaker = new Audio("audio/" + stage + "/" + file);
       speaker.volume = 1;
       var pr = speaker.play();
       if (pr && pr.catch) pr.catch(function () {});
     } catch (e) {}
-  }
-  function setMuted(v) {
-    muted = v;
-    try { localStorage.setItem("mrj-ws-muted", v ? "1" : "0"); } catch (e) {}
-    if (v && speaker) { speaker.pause(); speaker = null; }
-  }
-  function soundToggle(onChange) {
-    var b = el("button", "btn ghost small-btn", muted ? "🔇 Sound off" : "🔊 Sound on");
-    b.type = "button";
-    b.addEventListener("click", function () {
-      setMuted(!muted);
-      b.textContent = muted ? "🔇 Sound off" : "🔊 Sound on";
-      if (onChange) onChange();
-    });
-    return b;
   }
   function head(panel, title, note) {
     clear(panel);
@@ -280,15 +268,13 @@
     left.appendChild(el("h2", null, title));
     if (note) left.appendChild(el("p", "note", note));
     row.appendChild(left);
-    row.appendChild(soundToggle());
     panel.appendChild(row);
   }
-  function wordAudioFile(sheet, word) {
-    var i = sheet.words.findIndex(function (w) { return w.en === word.en; });
-    return "ws" + pad2(sheet.n) + "-" + (i < 0 ? 0 : i) + ".mp3";
+  function itemAudio(stage, it, lang) {
+    return it.id + "-" + lang + ".mp3";
   }
 
-  /* ---------- session: match -> memory -> quiz ---------- */
+  /* ---------- session entry ---------- */
   function startSession() {
     var panel = document.getElementById("panel");
     var m = location.hash.match(/#\/ws\/(\d+)/);
@@ -296,24 +282,28 @@
     var sheet = DATA.sheets.filter(function (s) { return s.n === n; })[0];
     if (!sheet) return;
     panel.dataset.started = "1";
-    renderMatch(panel, sheet);
+    if (sheet.kind === "sort") renderSort(panel, sheet, 0, 0);
+    else renderMatch(panel, sheet);
   }
 
+  /* ---------- pair: match ---------- */
   function renderMatch(panel, sheet) {
-    head(panel, "Step 1 — Match", "Click an English word, then its Korean meaning.");
-    panel.appendChild(stageBar(1));
+    var items = sheet.items;
+    var total = items.length;
+    head(panel, "Step 1 — Match", "Tap an English word, then its Korean meaning. Every tap plays the sound.");
+    panel.appendChild(stageBar(sheet, 1));
     play("match", "ph1.mp3");
 
     var rand = mulberry32(sheet.n * 104729 + Date.now() % 100000);
-    var lefts = shuffle(sheet.words.slice(), rand);
-    var rights = shuffle(sheet.words.slice(), rand);
+    var lefts = shuffle(items, rand);
+    var rights = shuffle(items, rand);
     var sel = null, done = 0, wrong = 0;
 
     var prog = el("div", "progress");
     var fill = el("div", "progress-fill");
     prog.appendChild(fill);
     panel.appendChild(prog);
-    var status = el("div", "status", "0 of 10 pairs");
+    var status = el("div", "status", "0 of " + total + " pairs");
     panel.appendChild(status);
 
     var cols = el("div", "match-cols");
@@ -323,62 +313,58 @@
     colR.appendChild(el("div", "mcol-title", "한국어"));
 
     function refresh() {
-      fill.style.width = (done / 10) * 100 + "%";
-      if (done < 10) status.textContent = done + " of 10 pairs";
+      fill.style.width = (done / total) * 100 + "%";
+      if (done < total) status.textContent = done + " of " + total + " pairs";
     }
-
     function finish() {
       status.className = "status ok";
-      status.textContent = "All ten matched." + (wrong ? " " + wrong + " wrong tries." : " No mistakes.");
+      status.textContent = "All matched." + (wrong ? " " + wrong + " wrong tries." : " No mistakes.");
       play("match", "ph3.mp3");
-      stepRow(sheet, "match", 10, 10, { wrong: wrong });
-      setTimeout(function () { renderMemory(panel, sheet); }, 1200);
+      stepRow(sheet, "match", total, total, { wrong: wrong });
+      setTimeout(function () { renderMemory(panel, sheet); }, 1400);
     }
 
-    function pickLeft(btn, word) {
+    function tap(btn, it, side) {
       if (btn.disabled) return;
-      if (sel) sel.classList.remove("sel");
-      sel = btn;
-      btn.classList.add("sel");
-      sel.dataset.idx = String(word.en);
-      play("match", wordAudioFile(sheet, word));
-    }
-    function pickRight(btn, word) {
-      if (btn.disabled || !sel) return;
-      if (sel.dataset.idx === String(word.en)) {
-        sel.classList.remove("sel");
-        sel.classList.add("ok");
-        sel.disabled = true;
-        btn.classList.add("ok");
-        btn.disabled = true;
-        sel = null;
-        done++;
-        refresh();
-        if (done === 10) finish();
+      play("match", itemAudio("match", it, side));
+      if (!sel) { sel = { btn: btn, it: it, side: side }; btn.classList.add("sel"); return; }
+      if (sel.btn === btn) { btn.classList.remove("sel"); sel = null; return; }
+      if (sel.side === side) {
+        sel.btn.classList.remove("sel");
+        sel = { btn: btn, it: it, side: side };
+        btn.classList.add("sel");
+        return;
+      }
+      if (sel.it.id === it.id) {
+        var a = sel.btn;
+        a.classList.remove("sel"); a.classList.add("ok"); a.disabled = true;
+        btn.classList.add("ok"); btn.disabled = true;
+        sel = null; done++; refresh();
+        if (done === total) finish();
       } else {
         wrong++;
+        var was = sel.btn;
         btn.classList.add("bad");
-        var was = sel;
         was.classList.remove("sel");
         was.classList.add("bad");
+        sel = null;
         setTimeout(function () {
           btn.classList.remove("bad");
           was.classList.remove("bad");
         }, 620);
-        sel = null;
       }
     }
 
-    lefts.forEach(function (w) {
-      var b = el("button", "mbtn mbtn-en", w.en);
+    lefts.forEach(function (it) {
+      var b = el("button", "mbtn mbtn-en", it.en);
       b.type = "button";
-      b.addEventListener("click", function () { pickLeft(b, w); });
+      b.addEventListener("click", function () { tap(b, it, "e"); });
       colL.appendChild(b);
     });
-    rights.forEach(function (w) {
-      var b = el("button", "mbtn mbtn-ko", w.ko);
+    rights.forEach(function (it) {
+      var b = el("button", "mbtn mbtn-ko", it.ko);
       b.type = "button";
-      b.addEventListener("click", function () { pickRight(b, w); });
+      b.addEventListener("click", function () { tap(b, it, "k"); });
       colR.appendChild(b);
     });
     cols.appendChild(colL);
@@ -387,22 +373,24 @@
     refresh();
   }
 
+  /* ---------- pair: memory ---------- */
   function renderMemory(panel, sheet) {
+    var total = sheet.items.length;
     head(panel, "Step 2 — Memory", "Turn two cards. Match each English word with its Korean meaning.");
-    panel.appendChild(stageBar(2));
+    panel.appendChild(stageBar(sheet, 2));
     play("memory", "ph1.mp3");
 
     var rand = mulberry32(sheet.n * 7919 + Date.now() % 100000);
     var cards = [];
-    sheet.words.forEach(function (w, i) {
-      cards.push({ key: i, label: w.en, word: w, side: "en" });
-      cards.push({ key: i, label: w.ko, word: w, side: "ko" });
+    sheet.items.forEach(function (it) {
+      cards.push({ id: it.id, label: it.en, it: it, side: "e" });
+      cards.push({ id: it.id, label: it.ko, it: it, side: "k" });
     });
     cards = shuffle(cards, rand);
 
     var grid = el("div", "mem-grid");
     var open = [], matched = 0, moves = 0, locked = false;
-    var status = el("div", "status", "0 of 10 pairs");
+    var status = el("div", "status", "0 of " + total + " pairs");
     var prog = el("div", "progress");
     var fill = el("div", "progress-fill");
     prog.appendChild(fill);
@@ -412,31 +400,30 @@
       var inner = el("div", "mcard-inner");
       var back = el("div", "mcard-face mcard-back");
       back.appendChild(el("span", "mcard-mark", "?"));
-      var front = el("div", "mcard-face mcard-front " + (c.side === "ko" ? "is-ko" : "is-en"), c.label);
+      var front = el("div", "mcard-face mcard-front " + (c.side === "k" ? "is-ko" : "is-en"), c.label);
       inner.appendChild(back);
       inner.appendChild(front);
       card.appendChild(inner);
-      card.dataset.key = String(c.key);
       card.addEventListener("click", function () {
         if (locked || card.classList.contains("matched") || card.classList.contains("open")) return;
         card.classList.add("open");
-        play("memory", wordAudioFile(sheet, c.word));
-        open.push({ card: card, key: c.key });
+        play("memory", itemAudio("memory", c.it, c.side));
+        open.push({ card: card, id: c.id, it: c.it });
         if (open.length < 2) return;
         moves++;
         var a = open[0], b = open[1];
-        if (a.key === b.key) {
+        if (a.id === b.id) {
           a.card.classList.add("matched");
           b.card.classList.add("matched");
           open = [];
           matched++;
-          status.textContent = matched + " of 10 pairs";
-          fill.style.width = (matched / 10) * 100 + "%";
-          if (matched === 10) {
+          status.textContent = matched + " of " + total + " pairs";
+          fill.style.width = (matched / total) * 100 + "%";
+          if (matched === total) {
             status.className = "status ok";
-            status.textContent = "All ten pairs in " + moves + " tries.";
+            status.textContent = "All pairs found in " + moves + " tries.";
             play("memory", "ph3.mp3");
-            stepRow(sheet, "memory", 10, 10, { moves: moves });
+            stepRow(sheet, "memory", total, total, { moves: moves });
             setTimeout(function () { renderGate(panel, sheet); }, 1400);
           }
         } else {
@@ -457,6 +444,91 @@
     panel.appendChild(grid);
   }
 
+  /* ---------- sort sheets (01, 02, 05) ---------- */
+  function renderSort(panel, sheet, roundIndex, stageNum) {
+    var round = sheet.rounds[roundIndex];
+    var total = round.items.length;
+    head(panel, "Step " + (roundIndex + 1) + " — " + (roundIndex === 0 ? "Sort" : "Sort again"), round.ask);
+    panel.appendChild(stageBar(sheet, roundIndex + 1));
+    play(round.voice, roundIndex === 0 ? "ph1.mp3" : "ph4.mp3");
+
+    var queue = shuffle(round.items, mulberry32(roundIndex * 31 + 7));
+    var done = 0, wrong = 0, locked = false;
+
+    var prog = el("div", "progress");
+    var fill = el("div", "progress-fill");
+    prog.appendChild(fill);
+    var status = el("div", "status", "0 of " + total);
+    panel.appendChild(prog);
+    panel.appendChild(status);
+
+    var card = el("div", "sortcard");
+    var word = el("div", "sortword", "");
+    card.appendChild(word);
+    panel.appendChild(card);
+
+    var opts = el("div", "sortopts");
+    var buttons = round.options.map(function (o, j) {
+      var b = el("button", "btn sortbtn", o.label);
+      b.type = "button";
+      b.addEventListener("click", function () {
+        if (locked) return;
+        play(round.voice, round.audio + "-opt" + j + ".mp3");
+        answer(o.key, b);
+      });
+      opts.appendChild(b);
+      return { b: b, key: o.key };
+    });
+    panel.appendChild(opts);
+
+    function show() {
+      var it = queue[0];
+      word.textContent = it.q;
+      card.classList.remove("bad");
+      status.textContent = done + " of " + total + "  ·  " + round.ask;
+      play(round.voice, it.id + ".mp3");
+    }
+
+    function answer(key, btn) {
+      var it = queue[0];
+      if (key === it.a) {
+        done++;
+        fill.style.width = (done / total) * 100 + "%";
+        queue.shift();
+        btn.classList.add("ok");
+        setTimeout(function () { btn.classList.remove("ok"); }, 320);
+        if (!queue.length) return finish();
+        show();
+      } else {
+        wrong++;
+        locked = true;
+        card.classList.add("bad");
+        btn.classList.add("bad");
+        play(round.voice, "ph2.mp3");
+        setTimeout(function () {
+          btn.classList.remove("bad");
+          locked = false;
+          queue.push(queue.shift());
+          show();
+        }, 900);
+      }
+    }
+
+    function finish() {
+      status.className = "status ok";
+      status.textContent = "Round done." + (wrong ? " " + wrong + " wrong tries." : " No mistakes.");
+      play(round.voice, "ph3.mp3");
+      stepRow(sheet, "sort" + (roundIndex + 1), total, total, { wrong: wrong });
+      setTimeout(function () {
+        if (roundIndex + 1 < sheet.rounds.length) renderSort(panel, sheet, roundIndex + 1, roundIndex + 2);
+        else renderGate(panel, sheet);
+      }, 1400);
+    }
+
+    show();
+  }
+
+  /* ---------- quiz ---------- */
   function norm(s) {
     return String(s || "")
       .replace(/[\u2018\u2019]/g, "'")
@@ -466,19 +538,32 @@
       .replace(/[.!?]+$/, "")
       .replace(/\s*'\s*/g, "'");
   }
+  var CONTRACTIONS = [
+    ["do not", "don't"], ["does not", "doesn't"], ["did not", "didn't"],
+    ["is not", "isn't"], ["are not", "aren't"], ["cannot", "can't"],
+    ["will not", "won't"], ["has not", "hasn't"], ["have not", "haven't"],
+    ["let us", "let's"], ["i am", "i'm"], ["it is", "it's"]
+  ];
+  function variants(s) {
+    var u = norm(s), out = [u];
+    CONTRACTIONS.forEach(function (p) {
+      if (u.indexOf(p[0]) >= 0) out.push(u.split(p[0]).join(p[1]));
+      if (u.indexOf(p[1]) >= 0) out.push(u.split(p[1]).join(p[0]));
+    });
+    return out;
+  }
   function matches(input, accept) {
     var u = norm(input);
-    var bare = u.replace(/'/g, "");
+    var got = variants(u);
     return (accept || []).some(function (a) {
-      var n = norm(a);
-      return n === u || n.replace(/'/g, "") === bare;
+      var want = variants(a);
+      return got.some(function (g) { return want.indexOf(g) >= 0; });
     });
   }
 
   function pickThree(sheet) {
-    var pool = sheet.words.slice(0, 5);
+    var bag = sheet.quiz.slice();
     var picks = [];
-    var bag = pool.slice();
     while (picks.length < 3 && bag.length) {
       picks.push(bag.splice(Math.floor(Math.random() * bag.length), 1)[0]);
     }
@@ -486,14 +571,14 @@
   }
 
   function renderGate(panel, sheet) {
-    head(panel, "Step 3 — Three questions",
-      "Read the Korean. Type the English. Three correct answers in a row let you start the paper. A wrong answer starts the three again.");
-    panel.appendChild(stageBar(3));
+    head(panel, "Step 3 — Three questions", sheet.kind === "sort"
+      ? "Choose the right label. Three correct answers in a row let you start the paper."
+      : "Read the Korean. Type the English. Three correct answers in a row let you start the paper.");
+    panel.appendChild(stageBar(sheet, 3));
     play("quiz", "ph1.mp3");
 
     var qs = pickThree(sheet);
-    var streak = 0;
-    var attempts = 0;
+    var streak = 0, attempts = 0;
     var bar = el("div", "status", "");
     var host = el("div", "gate-host");
     panel.appendChild(host);
@@ -503,8 +588,42 @@
       clear(host);
       var q = qs[streak];
       var box = el("div", "q");
+
+      if (sheet.kind === "sort") {
+        box.appendChild(el("div", "qtext", "‘" + q.q + "’"));
+        var row = el("div", "answer-row");
+        q.options.forEach(function (o) {
+          var b = el("button", "btn", o.label);
+          b.type = "button";
+          b.addEventListener("click", function () {
+            if (b.disabled) return;
+            q.options.forEach(function (_, j) { row.children[j].disabled = true; });
+            if (o.key === q.a) {
+              streak++;
+              play("quiz", "ph2.mp3");
+              bar.className = "status ok";
+              bar.textContent = streak + " of 3 correct.";
+              if (streak === 3) { finishPass(attempts); return; }
+              setTimeout(draw, 500);
+            } else {
+              attempts++;
+              play("quiz", "ph3.mp3");
+              bar.className = "status bad";
+              bar.textContent = "The three start again.";
+              streak = 0;
+              setTimeout(draw, 1200);
+            }
+          });
+          row.appendChild(b);
+        });
+        box.appendChild(row);
+        host.appendChild(box);
+        play("quiz", q.id + ".mp3");
+        return;
+      }
+
       box.appendChild(el("div", "qtext", "‘" + q.ko + "’"));
-      var row = el("div", "answer-row");
+      var row2 = el("div", "answer-row");
       var inp = document.createElement("input");
       inp.type = "text";
       inp.autocomplete = "off";
@@ -513,12 +632,12 @@
       inp.setAttribute("aria-label", "English for " + q.ko);
       var go = el("button", "btn primary", "Check");
       go.type = "button";
-      row.appendChild(inp);
-      row.appendChild(go);
-      box.appendChild(row);
+      row2.appendChild(inp);
+      row2.appendChild(go);
+      box.appendChild(row2);
       host.appendChild(box);
       inp.focus();
-      play("quiz", wordAudioFile(sheet, q));
+      play("quiz", q.id + "-k.mp3");
 
       function check() {
         if (go.disabled) return;
@@ -539,7 +658,7 @@
           bar.className = "status bad";
           bar.textContent = "‘" + q.ko + "’ is “" + q.en + "”. The three start again.";
           streak = 0;
-          setTimeout(draw, 1400);
+          setTimeout(draw, 1600);
         }
       }
       go.addEventListener("click", check);
@@ -550,14 +669,13 @@
 
     function finishPass(tries) {
       head(panel, "Word practice complete");
-      panel.appendChild(stageBar(4));
+      panel.appendChild(stageBar(sheet, 4));
       panel.appendChild(el("div", "unlock",
         "You may start Worksheet " + pad2(sheet.n) + " on paper. Print it and work by hand."));
       play("quiz", "ph4.mp3");
       var when = new Date().toISOString().slice(0, 10);
       setSheetState(sheet.n, { gate: when, attempts: tries });
       gateRow(sheet, true, tries);
-      stepRow(sheet, "gate", 3, 3, { attempts: tries });
       var btn = el("a", "btn primary", "Print the sheet");
       if (sheet.pdf) {
         btn.href = sheet.pdf;

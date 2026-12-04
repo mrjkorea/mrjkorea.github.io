@@ -1,0 +1,8264 @@
+{
+ "voices": {
+  "match": "Dolly Parton",
+  "memory": "Morgan Freeman",
+  "quiz": "Inquisitive Quizmaster"
+ },
+ "clips": [
+  {
+   "stage": "match",
+   "rel": "ph1.mp3",
+   "text": "Listen. Match each English word with its Korean meaning."
+  },
+  {
+   "stage": "match",
+   "rel": "ph2.mp3",
+   "text": "Try again."
+  },
+  {
+   "stage": "match",
+   "rel": "ph3.mp3",
+   "text": "All ten matched. Well done."
+  },
+  {
+   "stage": "memory",
+   "rel": "ph1.mp3",
+   "text": "Turn two cards. Find each English word and its Korean meaning."
+  },
+  {
+   "stage": "memory",
+   "rel": "ph2.mp3",
+   "text": "Try again."
+  },
+  {
+   "stage": "memory",
+   "rel": "ph3.mp3",
+   "text": "All ten pairs found. Well done."
+  },
+  {
+   "stage": "match",
+   "rel": "ph4.mp3",
+   "text": "Sort each one. Tap the right label."
+  },
+  {
+   "stage": "memory",
+   "rel": "ph4.mp3",
+   "text": "Sort each one. Tap the right label."
+  },
+  {
+   "stage": "quiz",
+   "rel": "ph1.mp3",
+   "text": "Three questions. Three correct in a row."
+  },
+  {
+   "stage": "quiz",
+   "rel": "ph2.mp3",
+   "text": "Correct."
+  },
+  {
+   "stage": "quiz",
+   "rel": "ph3.mp3",
+   "text": "Not quite."
+  },
+  {
+   "stage": "quiz",
+   "rel": "ph4.mp3",
+   "text": "You may start the worksheet on paper now."
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-0.mp3",
+   "text": "letter A"
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-1.mp3",
+   "text": "letter E"
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-2.mp3",
+   "text": "letter B"
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-3.mp3",
+   "text": "letter M"
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-4.mp3",
+   "text": "letter Y"
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-5.mp3",
+   "text": "letter Z"
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-opt0.mp3",
+   "text": "모음"
+  },
+  {
+   "stage": "match",
+   "rel": "ws01-r1-opt1.mp3",
+   "text": "자음"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws01-r2-6.mp3",
+   "text": "letter A"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws01-r2-7.mp3",
+   "text": "letter a"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws01-r2-8.mp3",
+   "text": "letter M"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws01-r2-9.mp3",
+   "text": "letter m"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws01-r2-opt0.mp3",
+   "text": "대문자"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws01-r2-opt1.mp3",
+   "text": "소문자"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r1-0.mp3",
+   "text": "letter A"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r1-1.mp3",
+   "text": "letter E"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r1-2.mp3",
+   "text": "letter B"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r1-3.mp3",
+   "text": "letter M"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r1-4.mp3",
+   "text": "letter Y"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r1-5.mp3",
+   "text": "letter Z"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r2-6.mp3",
+   "text": "letter A"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r2-7.mp3",
+   "text": "letter a"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r2-8.mp3",
+   "text": "letter M"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws01-r2-9.mp3",
+   "text": "letter m"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-0.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-1.mp3",
+   "text": "school"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-2.mp3",
+   "text": "water"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-3.mp3",
+   "text": "money"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-4.mp3",
+   "text": "cat"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-5.mp3",
+   "text": "table"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-6.mp3",
+   "text": "peace"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-7.mp3",
+   "text": "book"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-8.mp3",
+   "text": "good"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-9.mp3",
+   "text": "say"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-opt0.mp3",
+   "text": "명사"
+  },
+  {
+   "stage": "match",
+   "rel": "ws02-r1-opt1.mp3",
+   "text": "명사 아님"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-0.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-1.mp3",
+   "text": "school"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-2.mp3",
+   "text": "water"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-3.mp3",
+   "text": "money"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-4.mp3",
+   "text": "cat"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-5.mp3",
+   "text": "table"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-6.mp3",
+   "text": "peace"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-7.mp3",
+   "text": "book"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-opt0.mp3",
+   "text": "셀 수 있다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws02-r2-opt1.mp3",
+   "text": "셀 수 없다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-0.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-1.mp3",
+   "text": "school"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-2.mp3",
+   "text": "water"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-3.mp3",
+   "text": "money"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-4.mp3",
+   "text": "cat"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-5.mp3",
+   "text": "table"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-6.mp3",
+   "text": "peace"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-7.mp3",
+   "text": "book"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-8.mp3",
+   "text": "good"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r1-9.mp3",
+   "text": "say"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-0.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-1.mp3",
+   "text": "school"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-2.mp3",
+   "text": "water"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-3.mp3",
+   "text": "money"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-4.mp3",
+   "text": "cat"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-5.mp3",
+   "text": "table"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-6.mp3",
+   "text": "peace"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws02-r2-7.mp3",
+   "text": "book"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-0-e.mp3",
+   "text": "a cow"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-0-k.mp3",
+   "text": "소"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-0-e.mp3",
+   "text": "a cow"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-0-k.mp3",
+   "text": "소"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-0-k.mp3",
+   "text": "소"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-1-e.mp3",
+   "text": "one cow"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-1-k.mp3",
+   "text": "소 하나"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-1-e.mp3",
+   "text": "one cow"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-1-k.mp3",
+   "text": "소 하나"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-1-k.mp3",
+   "text": "소 하나"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-2-e.mp3",
+   "text": "cows"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-2-k.mp3",
+   "text": "소들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-2-e.mp3",
+   "text": "cows"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-2-k.mp3",
+   "text": "소들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-2-k.mp3",
+   "text": "소들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-3-e.mp3",
+   "text": "a monkey"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-3-k.mp3",
+   "text": "원숭이"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-3-e.mp3",
+   "text": "a monkey"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-3-k.mp3",
+   "text": "원숭이"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-3-k.mp3",
+   "text": "원숭이"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-4-e.mp3",
+   "text": "one monkey"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-4-k.mp3",
+   "text": "원숭이 하나"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-4-e.mp3",
+   "text": "one monkey"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-4-k.mp3",
+   "text": "원숭이 하나"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-4-k.mp3",
+   "text": "원숭이 하나"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-5-e.mp3",
+   "text": "dolls"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-5-k.mp3",
+   "text": "인형들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-5-e.mp3",
+   "text": "dolls"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-5-k.mp3",
+   "text": "인형들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-5-k.mp3",
+   "text": "인형들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-6-e.mp3",
+   "text": "one pencil"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-6-k.mp3",
+   "text": "연필 하나"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-6-e.mp3",
+   "text": "one pencil"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-6-k.mp3",
+   "text": "연필 하나"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-6-k.mp3",
+   "text": "연필 하나"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-7-e.mp3",
+   "text": "ten boys"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-7-k.mp3",
+   "text": "소년 열 명"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-7-e.mp3",
+   "text": "ten boys"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-7-k.mp3",
+   "text": "소년 열 명"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-7-k.mp3",
+   "text": "소년 열 명"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-8-e.mp3",
+   "text": "an elephant"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-8-k.mp3",
+   "text": "코끼리"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-8-e.mp3",
+   "text": "an elephant"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-8-k.mp3",
+   "text": "코끼리"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-8-k.mp3",
+   "text": "코끼리"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-9-e.mp3",
+   "text": "cats"
+  },
+  {
+   "stage": "match",
+   "rel": "ws03-9-k.mp3",
+   "text": "고양이들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-9-e.mp3",
+   "text": "cats"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws03-9-k.mp3",
+   "text": "고양이들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws03-9-k.mp3",
+   "text": "고양이들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-0-e.mp3",
+   "text": "a sheep"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-0-k.mp3",
+   "text": "양"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-0-e.mp3",
+   "text": "a sheep"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-0-k.mp3",
+   "text": "양"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-0-k.mp3",
+   "text": "양"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-1-e.mp3",
+   "text": "sheep"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-1-k.mp3",
+   "text": "양들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-1-e.mp3",
+   "text": "sheep"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-1-k.mp3",
+   "text": "양들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-1-k.mp3",
+   "text": "양들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-2-e.mp3",
+   "text": "a mouse"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-2-k.mp3",
+   "text": "쥐"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-2-e.mp3",
+   "text": "a mouse"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-2-k.mp3",
+   "text": "쥐"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-2-k.mp3",
+   "text": "쥐"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-3-e.mp3",
+   "text": "mice"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-3-k.mp3",
+   "text": "쥐들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-3-e.mp3",
+   "text": "mice"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-3-k.mp3",
+   "text": "쥐들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-3-k.mp3",
+   "text": "쥐들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-4-e.mp3",
+   "text": "a foot"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-4-k.mp3",
+   "text": "발"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-4-e.mp3",
+   "text": "a foot"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-4-k.mp3",
+   "text": "발"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-4-k.mp3",
+   "text": "발"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-5-e.mp3",
+   "text": "feet"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-5-k.mp3",
+   "text": "발들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-5-e.mp3",
+   "text": "feet"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-5-k.mp3",
+   "text": "발들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-5-k.mp3",
+   "text": "발들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-6-e.mp3",
+   "text": "children"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-6-k.mp3",
+   "text": "어린이들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-6-e.mp3",
+   "text": "children"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-6-k.mp3",
+   "text": "어린이들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-6-k.mp3",
+   "text": "어린이들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-7-e.mp3",
+   "text": "men"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-7-k.mp3",
+   "text": "남자들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-7-e.mp3",
+   "text": "men"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-7-k.mp3",
+   "text": "남자들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-7-k.mp3",
+   "text": "남자들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-8-e.mp3",
+   "text": "cities"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-8-k.mp3",
+   "text": "도시들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-8-e.mp3",
+   "text": "cities"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-8-k.mp3",
+   "text": "도시들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-8-k.mp3",
+   "text": "도시들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-9-e.mp3",
+   "text": "knives"
+  },
+  {
+   "stage": "match",
+   "rel": "ws04-9-k.mp3",
+   "text": "칼들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-9-e.mp3",
+   "text": "knives"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws04-9-k.mp3",
+   "text": "칼들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws04-9-k.mp3",
+   "text": "칼들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-0.mp3",
+   "text": "umbrella"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-1.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-2.mp3",
+   "text": "igloo"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-3.mp3",
+   "text": "ox"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-4.mp3",
+   "text": "egg"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-5.mp3",
+   "text": "house"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-6.mp3",
+   "text": "money"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-7.mp3",
+   "text": "furniture"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-opt0.mp3",
+   "text": "a"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-opt1.mp3",
+   "text": "an"
+  },
+  {
+   "stage": "match",
+   "rel": "ws05-r1-opt2.mp3",
+   "text": "없음"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws05-r2-1.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws05-r2-5.mp3",
+   "text": "house"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws05-r2-opt0.mp3",
+   "text": "the"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws05-r2-opt1.mp3",
+   "text": "a"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-0.mp3",
+   "text": "umbrella"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-1.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-2.mp3",
+   "text": "igloo"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-3.mp3",
+   "text": "ox"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-4.mp3",
+   "text": "egg"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-5.mp3",
+   "text": "house"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-6.mp3",
+   "text": "money"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r1-7.mp3",
+   "text": "furniture"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r2-1.mp3",
+   "text": "man"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws05-r2-5.mp3",
+   "text": "house"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-0-e.mp3",
+   "text": "This is an apple."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-0-k.mp3",
+   "text": "이것은 사과야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-0-e.mp3",
+   "text": "This is an apple."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-0-k.mp3",
+   "text": "이것은 사과야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-0-k.mp3",
+   "text": "이것은 사과야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-1-e.mp3",
+   "text": "That is a melon."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-1-k.mp3",
+   "text": "저것은 멜론이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-1-e.mp3",
+   "text": "That is a melon."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-1-k.mp3",
+   "text": "저것은 멜론이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-1-k.mp3",
+   "text": "저것은 멜론이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-2-e.mp3",
+   "text": "It is a watermelon."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-2-k.mp3",
+   "text": "그것은 수박이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-2-e.mp3",
+   "text": "It is a watermelon."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-2-k.mp3",
+   "text": "그것은 수박이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-2-k.mp3",
+   "text": "그것은 수박이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-3-e.mp3",
+   "text": "This is a cat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-3-k.mp3",
+   "text": "이것은 고양이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-3-e.mp3",
+   "text": "This is a cat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-3-k.mp3",
+   "text": "이것은 고양이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-3-k.mp3",
+   "text": "이것은 고양이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-4-e.mp3",
+   "text": "That is a bear."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-4-k.mp3",
+   "text": "저것은 곰이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-4-e.mp3",
+   "text": "That is a bear."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-4-k.mp3",
+   "text": "저것은 곰이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-4-k.mp3",
+   "text": "저것은 곰이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-5-e.mp3",
+   "text": "It is a monkey."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-5-k.mp3",
+   "text": "그것은 원숭이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-5-e.mp3",
+   "text": "It is a monkey."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-5-k.mp3",
+   "text": "그것은 원숭이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-5-k.mp3",
+   "text": "그것은 원숭이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-6-e.mp3",
+   "text": "This is a pig."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-6-k.mp3",
+   "text": "이것은 돼지야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-6-e.mp3",
+   "text": "This is a pig."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-6-k.mp3",
+   "text": "이것은 돼지야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-6-k.mp3",
+   "text": "이것은 돼지야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-7-e.mp3",
+   "text": "It is a box."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-7-k.mp3",
+   "text": "그것은 상자야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-7-e.mp3",
+   "text": "It is a box."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-7-k.mp3",
+   "text": "그것은 상자야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-7-k.mp3",
+   "text": "그것은 상자야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-8-e.mp3",
+   "text": "That is a doll."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-8-k.mp3",
+   "text": "저것은 인형이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-8-e.mp3",
+   "text": "That is a doll."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-8-k.mp3",
+   "text": "저것은 인형이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-8-k.mp3",
+   "text": "저것은 인형이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-9-e.mp3",
+   "text": "That is a car."
+  },
+  {
+   "stage": "match",
+   "rel": "ws06-9-k.mp3",
+   "text": "저것은 차야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-9-e.mp3",
+   "text": "That is a car."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws06-9-k.mp3",
+   "text": "저것은 차야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws06-9-k.mp3",
+   "text": "저것은 차야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-0-e.mp3",
+   "text": "This pet is weak."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-0-k.mp3",
+   "text": "이 애완동물은 약해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-0-e.mp3",
+   "text": "This pet is weak."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-0-k.mp3",
+   "text": "이 애완동물은 약해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-0-k.mp3",
+   "text": "이 애완동물은 약해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-1-e.mp3",
+   "text": "That pet is weak."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-1-k.mp3",
+   "text": "저 애완동물은 약해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-1-e.mp3",
+   "text": "That pet is weak."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-1-k.mp3",
+   "text": "저 애완동물은 약해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-1-k.mp3",
+   "text": "저 애완동물은 약해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-2-e.mp3",
+   "text": "This book is big."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-2-k.mp3",
+   "text": "이 책은 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-2-e.mp3",
+   "text": "This book is big."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-2-k.mp3",
+   "text": "이 책은 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-2-k.mp3",
+   "text": "이 책은 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-3-e.mp3",
+   "text": "That cat is fat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-3-k.mp3",
+   "text": "저 고양이는 뚱뚱해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-3-e.mp3",
+   "text": "That cat is fat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-3-k.mp3",
+   "text": "저 고양이는 뚱뚱해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-3-k.mp3",
+   "text": "저 고양이는 뚱뚱해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-4-e.mp3",
+   "text": "This is a big book."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-4-k.mp3",
+   "text": "이것은 큰 책이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-4-e.mp3",
+   "text": "This is a big book."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-4-k.mp3",
+   "text": "이것은 큰 책이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-4-k.mp3",
+   "text": "이것은 큰 책이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-5-e.mp3",
+   "text": "That is a fat cat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-5-k.mp3",
+   "text": "저것은 뚱뚱한 고양이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-5-e.mp3",
+   "text": "That is a fat cat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-5-k.mp3",
+   "text": "저것은 뚱뚱한 고양이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-5-k.mp3",
+   "text": "저것은 뚱뚱한 고양이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-6-e.mp3",
+   "text": "These cookies are good."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-6-k.mp3",
+   "text": "이 쿠키들은 좋아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-6-e.mp3",
+   "text": "These cookies are good."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-6-k.mp3",
+   "text": "이 쿠키들은 좋아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-6-k.mp3",
+   "text": "이 쿠키들은 좋아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-7-e.mp3",
+   "text": "Those cakes are bad."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-7-k.mp3",
+   "text": "저 케이크들은 나빠"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-7-e.mp3",
+   "text": "Those cakes are bad."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-7-k.mp3",
+   "text": "저 케이크들은 나빠"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-7-k.mp3",
+   "text": "저 케이크들은 나빠"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-8-e.mp3",
+   "text": "These cars are fast."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-8-k.mp3",
+   "text": "이 차들은 빨라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-8-e.mp3",
+   "text": "These cars are fast."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-8-k.mp3",
+   "text": "이 차들은 빨라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-8-k.mp3",
+   "text": "이 차들은 빨라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-9-e.mp3",
+   "text": "This map is good."
+  },
+  {
+   "stage": "match",
+   "rel": "ws07-9-k.mp3",
+   "text": "이 지도는 좋아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-9-e.mp3",
+   "text": "This map is good."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws07-9-k.mp3",
+   "text": "이 지도는 좋아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws07-9-k.mp3",
+   "text": "이 지도는 좋아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-0-e.mp3",
+   "text": "This is an apple."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-0-k.mp3",
+   "text": "이것은 사과야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-0-e.mp3",
+   "text": "This is an apple."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-0-k.mp3",
+   "text": "이것은 사과야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-0-k.mp3",
+   "text": "이것은 사과야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-1-e.mp3",
+   "text": "That is a melon."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-1-k.mp3",
+   "text": "저것은 멜론이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-1-e.mp3",
+   "text": "That is a melon."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-1-k.mp3",
+   "text": "저것은 멜론이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-1-k.mp3",
+   "text": "저것은 멜론이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-2-e.mp3",
+   "text": "It is a watermelon."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-2-k.mp3",
+   "text": "그것은 수박이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-2-e.mp3",
+   "text": "It is a watermelon."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-2-k.mp3",
+   "text": "그것은 수박이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-2-k.mp3",
+   "text": "그것은 수박이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-3-e.mp3",
+   "text": "These are grapes."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-3-k.mp3",
+   "text": "이것들은 포도들이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-3-e.mp3",
+   "text": "These are grapes."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-3-k.mp3",
+   "text": "이것들은 포도들이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-3-k.mp3",
+   "text": "이것들은 포도들이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-4-e.mp3",
+   "text": "Those are apples."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-4-k.mp3",
+   "text": "저것들은 사과들이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-4-e.mp3",
+   "text": "Those are apples."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-4-k.mp3",
+   "text": "저것들은 사과들이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-4-k.mp3",
+   "text": "저것들은 사과들이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-5-e.mp3",
+   "text": "They are melons."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-5-k.mp3",
+   "text": "그것들은 멜론들이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-5-e.mp3",
+   "text": "They are melons."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-5-k.mp3",
+   "text": "그것들은 멜론들이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-5-k.mp3",
+   "text": "그것들은 멜론들이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-6-e.mp3",
+   "text": "This is a peach."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-6-k.mp3",
+   "text": "이것은 복숭아야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-6-e.mp3",
+   "text": "This is a peach."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-6-k.mp3",
+   "text": "이것은 복숭아야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-6-k.mp3",
+   "text": "이것은 복숭아야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-7-e.mp3",
+   "text": "These are oranges."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-7-k.mp3",
+   "text": "이것들은 오렌지들이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-7-e.mp3",
+   "text": "These are oranges."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-7-k.mp3",
+   "text": "이것들은 오렌지들이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-7-k.mp3",
+   "text": "이것들은 오렌지들이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-8-e.mp3",
+   "text": "That is a kiwi."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-8-k.mp3",
+   "text": "저것은 키위야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-8-e.mp3",
+   "text": "That is a kiwi."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-8-k.mp3",
+   "text": "저것은 키위야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-8-k.mp3",
+   "text": "저것은 키위야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-9-e.mp3",
+   "text": "Those are pears."
+  },
+  {
+   "stage": "match",
+   "rel": "ws08-9-k.mp3",
+   "text": "저것들은 배들이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-9-e.mp3",
+   "text": "Those are pears."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws08-9-k.mp3",
+   "text": "저것들은 배들이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws08-9-k.mp3",
+   "text": "저것들은 배들이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-0-e.mp3",
+   "text": "I"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-0-k.mp3",
+   "text": "나는"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-0-e.mp3",
+   "text": "I"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-0-k.mp3",
+   "text": "나는"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-0-k.mp3",
+   "text": "나는"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-1-e.mp3",
+   "text": "you"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-1-k.mp3",
+   "text": "너는"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-1-e.mp3",
+   "text": "you"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-1-k.mp3",
+   "text": "너는"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-1-k.mp3",
+   "text": "너는"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-2-e.mp3",
+   "text": "he"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-2-k.mp3",
+   "text": "그는"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-2-e.mp3",
+   "text": "he"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-2-k.mp3",
+   "text": "그는"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-2-k.mp3",
+   "text": "그는"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-3-e.mp3",
+   "text": "she"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-3-k.mp3",
+   "text": "그녀는"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-3-e.mp3",
+   "text": "she"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-3-k.mp3",
+   "text": "그녀는"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-3-k.mp3",
+   "text": "그녀는"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-4-e.mp3",
+   "text": "we"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-4-k.mp3",
+   "text": "우리는"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-4-e.mp3",
+   "text": "we"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-4-k.mp3",
+   "text": "우리는"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-4-k.mp3",
+   "text": "우리는"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-5-e.mp3",
+   "text": "they"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-5-k.mp3",
+   "text": "그들은"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-5-e.mp3",
+   "text": "they"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-5-k.mp3",
+   "text": "그들은"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-5-k.mp3",
+   "text": "그들은"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-6-e.mp3",
+   "text": "this"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-6-k.mp3",
+   "text": "이것은"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-6-e.mp3",
+   "text": "this"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-6-k.mp3",
+   "text": "이것은"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-6-k.mp3",
+   "text": "이것은"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-7-e.mp3",
+   "text": "those"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-7-k.mp3",
+   "text": "저것들은"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-7-e.mp3",
+   "text": "those"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-7-k.mp3",
+   "text": "저것들은"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-7-k.mp3",
+   "text": "저것들은"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-8-e.mp3",
+   "text": "I swam."
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-8-k.mp3",
+   "text": "나는 수영했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-8-e.mp3",
+   "text": "I swam."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-8-k.mp3",
+   "text": "나는 수영했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-8-k.mp3",
+   "text": "나는 수영했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-9-e.mp3",
+   "text": "They swam."
+  },
+  {
+   "stage": "match",
+   "rel": "ws09-9-k.mp3",
+   "text": "그들은 수영했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-9-e.mp3",
+   "text": "They swam."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws09-9-k.mp3",
+   "text": "그들은 수영했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws09-9-k.mp3",
+   "text": "그들은 수영했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-0-e.mp3",
+   "text": "I met him."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-0-k.mp3",
+   "text": "나는 그를 만났다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-0-e.mp3",
+   "text": "I met him."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-0-k.mp3",
+   "text": "나는 그를 만났다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-0-k.mp3",
+   "text": "나는 그를 만났다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-1-e.mp3",
+   "text": "He met me."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-1-k.mp3",
+   "text": "그는 나를 만났다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-1-e.mp3",
+   "text": "He met me."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-1-k.mp3",
+   "text": "그는 나를 만났다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-1-k.mp3",
+   "text": "그는 나를 만났다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-2-e.mp3",
+   "text": "She met us."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-2-k.mp3",
+   "text": "그녀는 우리를 만났다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-2-e.mp3",
+   "text": "She met us."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-2-k.mp3",
+   "text": "그녀는 우리를 만났다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-2-k.mp3",
+   "text": "그녀는 우리를 만났다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-3-e.mp3",
+   "text": "We met them."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-3-k.mp3",
+   "text": "우리는 그들을 만났다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-3-e.mp3",
+   "text": "We met them."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-3-k.mp3",
+   "text": "우리는 그들을 만났다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-3-k.mp3",
+   "text": "우리는 그들을 만났다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-4-e.mp3",
+   "text": "You met her."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-4-k.mp3",
+   "text": "너는 그녀를 만났다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-4-e.mp3",
+   "text": "You met her."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-4-k.mp3",
+   "text": "너는 그녀를 만났다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-4-k.mp3",
+   "text": "너는 그녀를 만났다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-5-e.mp3",
+   "text": "It met you."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-5-k.mp3",
+   "text": "그것은 너를 만났다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-5-e.mp3",
+   "text": "It met you."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-5-k.mp3",
+   "text": "그것은 너를 만났다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-5-k.mp3",
+   "text": "그것은 너를 만났다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-6-e.mp3",
+   "text": "I saw them."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-6-k.mp3",
+   "text": "나는 그들을 봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-6-e.mp3",
+   "text": "I saw them."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-6-k.mp3",
+   "text": "나는 그들을 봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-6-k.mp3",
+   "text": "나는 그들을 봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-7-e.mp3",
+   "text": "She saw me."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-7-k.mp3",
+   "text": "그녀는 나를 봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-7-e.mp3",
+   "text": "She saw me."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-7-k.mp3",
+   "text": "그녀는 나를 봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-7-k.mp3",
+   "text": "그녀는 나를 봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-8-e.mp3",
+   "text": "They saw us."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-8-k.mp3",
+   "text": "그것들은 우리를 봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-8-e.mp3",
+   "text": "They saw us."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-8-k.mp3",
+   "text": "그것들은 우리를 봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-8-k.mp3",
+   "text": "그것들은 우리를 봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-9-e.mp3",
+   "text": "You saw him."
+  },
+  {
+   "stage": "match",
+   "rel": "ws10-9-k.mp3",
+   "text": "너는 그를 봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-9-e.mp3",
+   "text": "You saw him."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws10-9-k.mp3",
+   "text": "너는 그를 봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws10-9-k.mp3",
+   "text": "너는 그를 봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-0-e.mp3",
+   "text": "my book"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-0-k.mp3",
+   "text": "나의 책"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-0-e.mp3",
+   "text": "my book"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-0-k.mp3",
+   "text": "나의 책"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-0-k.mp3",
+   "text": "나의 책"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-1-e.mp3",
+   "text": "mine"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-1-k.mp3",
+   "text": "나의것"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-1-e.mp3",
+   "text": "mine"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-1-k.mp3",
+   "text": "나의것"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-1-k.mp3",
+   "text": "나의것"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-2-e.mp3",
+   "text": "his cat"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-2-k.mp3",
+   "text": "그의 고양이"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-2-e.mp3",
+   "text": "his cat"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-2-k.mp3",
+   "text": "그의 고양이"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-2-k.mp3",
+   "text": "그의 고양이"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-3-e.mp3",
+   "text": "his"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-3-k.mp3",
+   "text": "그의것"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-3-e.mp3",
+   "text": "his"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-3-k.mp3",
+   "text": "그의것"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-3-k.mp3",
+   "text": "그의것"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-4-e.mp3",
+   "text": "hers"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-4-k.mp3",
+   "text": "그녀의것"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-4-e.mp3",
+   "text": "hers"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-4-k.mp3",
+   "text": "그녀의것"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-4-k.mp3",
+   "text": "그녀의것"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-5-e.mp3",
+   "text": "our book"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-5-k.mp3",
+   "text": "우리의 책"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-5-e.mp3",
+   "text": "our book"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-5-k.mp3",
+   "text": "우리의 책"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-5-k.mp3",
+   "text": "우리의 책"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-6-e.mp3",
+   "text": "ours"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-6-k.mp3",
+   "text": "우리의것"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-6-e.mp3",
+   "text": "ours"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-6-k.mp3",
+   "text": "우리의것"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-6-k.mp3",
+   "text": "우리의것"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-7-e.mp3",
+   "text": "theirs"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-7-k.mp3",
+   "text": "그들의것"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-7-e.mp3",
+   "text": "theirs"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-7-k.mp3",
+   "text": "그들의것"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-7-k.mp3",
+   "text": "그들의것"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-8-e.mp3",
+   "text": "yours"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-8-k.mp3",
+   "text": "너의것"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-8-e.mp3",
+   "text": "yours"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-8-k.mp3",
+   "text": "너의것"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-8-k.mp3",
+   "text": "너의것"
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-9-e.mp3",
+   "text": "Our book is big."
+  },
+  {
+   "stage": "match",
+   "rel": "ws11-9-k.mp3",
+   "text": "우리의 책은 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-9-e.mp3",
+   "text": "Our book is big."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws11-9-k.mp3",
+   "text": "우리의 책은 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws11-9-k.mp3",
+   "text": "우리의 책은 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-0-e.mp3",
+   "text": "I am quiet."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-0-k.mp3",
+   "text": "나는 조용해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-0-e.mp3",
+   "text": "I am quiet."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-0-k.mp3",
+   "text": "나는 조용해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-0-k.mp3",
+   "text": "나는 조용해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-1-e.mp3",
+   "text": "You are sad."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-1-k.mp3",
+   "text": "너는 슬퍼"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-1-e.mp3",
+   "text": "You are sad."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-1-k.mp3",
+   "text": "너는 슬퍼"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-1-k.mp3",
+   "text": "너는 슬퍼"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-2-e.mp3",
+   "text": "It is a cat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-2-k.mp3",
+   "text": "그것은 고양이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-2-e.mp3",
+   "text": "It is a cat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-2-k.mp3",
+   "text": "그것은 고양이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-2-k.mp3",
+   "text": "그것은 고양이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-3-e.mp3",
+   "text": "He is a dad."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-3-k.mp3",
+   "text": "그는 아빠야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-3-e.mp3",
+   "text": "He is a dad."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-3-k.mp3",
+   "text": "그는 아빠야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-3-k.mp3",
+   "text": "그는 아빠야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-4-e.mp3",
+   "text": "They are here."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-4-k.mp3",
+   "text": "그들은 여기 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-4-e.mp3",
+   "text": "They are here."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-4-k.mp3",
+   "text": "그들은 여기 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-4-k.mp3",
+   "text": "그들은 여기 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-5-e.mp3",
+   "text": "Cats are there."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-5-k.mp3",
+   "text": "고양이들은 저기 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-5-e.mp3",
+   "text": "Cats are there."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-5-k.mp3",
+   "text": "고양이들은 저기 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-5-k.mp3",
+   "text": "고양이들은 저기 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-6-e.mp3",
+   "text": "Jinho is Asian."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-6-k.mp3",
+   "text": "진호는 아시아인이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-6-e.mp3",
+   "text": "Jinho is Asian."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-6-k.mp3",
+   "text": "진호는 아시아인이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-6-k.mp3",
+   "text": "진호는 아시아인이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-7-e.mp3",
+   "text": "You are cute."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-7-k.mp3",
+   "text": "너는 귀여워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-7-e.mp3",
+   "text": "You are cute."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-7-k.mp3",
+   "text": "너는 귀여워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-7-k.mp3",
+   "text": "너는 귀여워"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-8-e.mp3",
+   "text": "A cat is cute."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-8-k.mp3",
+   "text": "고양이는 귀여워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-8-e.mp3",
+   "text": "A cat is cute."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-8-k.mp3",
+   "text": "고양이는 귀여워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-8-k.mp3",
+   "text": "고양이는 귀여워"
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-9-e.mp3",
+   "text": "We are the best."
+  },
+  {
+   "stage": "match",
+   "rel": "ws12-9-k.mp3",
+   "text": "우리는 최고야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-9-e.mp3",
+   "text": "We are the best."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws12-9-k.mp3",
+   "text": "우리는 최고야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws12-9-k.mp3",
+   "text": "우리는 최고야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-0-e.mp3",
+   "text": "I am Asian."
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-0-k.mp3",
+   "text": "나는 아시아인이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-0-e.mp3",
+   "text": "I am Asian."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-0-k.mp3",
+   "text": "나는 아시아인이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-0-k.mp3",
+   "text": "나는 아시아인이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-1-e.mp3",
+   "text": "I am not Asian."
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-1-k.mp3",
+   "text": "나는 아시아인이 아니야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-1-e.mp3",
+   "text": "I am not Asian."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-1-k.mp3",
+   "text": "나는 아시아인이 아니야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-1-k.mp3",
+   "text": "나는 아시아인이 아니야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-2-e.mp3",
+   "text": "Am I Asian?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-2-k.mp3",
+   "text": "나는 아시아인이니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-2-e.mp3",
+   "text": "Am I Asian?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-2-k.mp3",
+   "text": "나는 아시아인이니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-2-k.mp3",
+   "text": "나는 아시아인이니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-3-e.mp3",
+   "text": "He is great."
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-3-k.mp3",
+   "text": "그는 대단해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-3-e.mp3",
+   "text": "He is great."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-3-k.mp3",
+   "text": "그는 대단해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-3-k.mp3",
+   "text": "그는 대단해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-4-e.mp3",
+   "text": "He is not great."
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-4-k.mp3",
+   "text": "그는 대단하지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-4-e.mp3",
+   "text": "He is not great."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-4-k.mp3",
+   "text": "그는 대단하지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-4-k.mp3",
+   "text": "그는 대단하지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-5-e.mp3",
+   "text": "Is he great?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-5-k.mp3",
+   "text": "그는 대단하니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-5-e.mp3",
+   "text": "Is he great?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-5-k.mp3",
+   "text": "그는 대단하니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-5-k.mp3",
+   "text": "그는 대단하니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-6-e.mp3",
+   "text": "They are here."
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-6-k.mp3",
+   "text": "그들은 여기에 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-6-e.mp3",
+   "text": "They are here."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-6-k.mp3",
+   "text": "그들은 여기에 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-6-k.mp3",
+   "text": "그들은 여기에 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-7-e.mp3",
+   "text": "They are not here."
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-7-k.mp3",
+   "text": "그들은 여기에 있지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-7-e.mp3",
+   "text": "They are not here."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-7-k.mp3",
+   "text": "그들은 여기에 있지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-7-k.mp3",
+   "text": "그들은 여기에 있지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-8-e.mp3",
+   "text": "Are they here?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-8-k.mp3",
+   "text": "그들은 여기에 있니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-8-e.mp3",
+   "text": "Are they here?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-8-k.mp3",
+   "text": "그들은 여기에 있니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-8-k.mp3",
+   "text": "그들은 여기에 있니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-9-e.mp3",
+   "text": "Cats are big."
+  },
+  {
+   "stage": "match",
+   "rel": "ws13-9-k.mp3",
+   "text": "고양이들은 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-9-e.mp3",
+   "text": "Cats are big."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws13-9-k.mp3",
+   "text": "고양이들은 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws13-9-k.mp3",
+   "text": "고양이들은 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-0-e.mp3",
+   "text": "The pet is fat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-0-k.mp3",
+   "text": "이 애완동물은 뚱뚱해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-0-e.mp3",
+   "text": "The pet is fat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-0-k.mp3",
+   "text": "이 애완동물은 뚱뚱해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-0-k.mp3",
+   "text": "이 애완동물은 뚱뚱해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-1-e.mp3",
+   "text": "It is a fat pet."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-1-k.mp3",
+   "text": "그것은 뚱뚱한 애완동물이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-1-e.mp3",
+   "text": "It is a fat pet."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-1-k.mp3",
+   "text": "그것은 뚱뚱한 애완동물이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-1-k.mp3",
+   "text": "그것은 뚱뚱한 애완동물이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-2-e.mp3",
+   "text": "The car is long."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-2-k.mp3",
+   "text": "이 차는 길어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-2-e.mp3",
+   "text": "The car is long."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-2-k.mp3",
+   "text": "이 차는 길어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-2-k.mp3",
+   "text": "이 차는 길어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-3-e.mp3",
+   "text": "It is a long car."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-3-k.mp3",
+   "text": "그것은 긴 차야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-3-e.mp3",
+   "text": "It is a long car."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-3-k.mp3",
+   "text": "그것은 긴 차야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-3-k.mp3",
+   "text": "그것은 긴 차야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-4-e.mp3",
+   "text": "The god is weak."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-4-k.mp3",
+   "text": "이 신은 약해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-4-e.mp3",
+   "text": "The god is weak."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-4-k.mp3",
+   "text": "이 신은 약해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-4-k.mp3",
+   "text": "이 신은 약해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-5-e.mp3",
+   "text": "It is a weak god."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-5-k.mp3",
+   "text": "그것은 약한 신이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-5-e.mp3",
+   "text": "It is a weak god."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-5-k.mp3",
+   "text": "그것은 약한 신이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-5-k.mp3",
+   "text": "그것은 약한 신이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-6-e.mp3",
+   "text": "The game is good."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-6-k.mp3",
+   "text": "이 게임은 좋아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-6-e.mp3",
+   "text": "The game is good."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-6-k.mp3",
+   "text": "이 게임은 좋아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-6-k.mp3",
+   "text": "이 게임은 좋아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-7-e.mp3",
+   "text": "It is a good game."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-7-k.mp3",
+   "text": "그것은 좋은 게임이야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-7-e.mp3",
+   "text": "It is a good game."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-7-k.mp3",
+   "text": "그것은 좋은 게임이야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-7-k.mp3",
+   "text": "그것은 좋은 게임이야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-8-e.mp3",
+   "text": "The book is big."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-8-k.mp3",
+   "text": "이 책은 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-8-e.mp3",
+   "text": "The book is big."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-8-k.mp3",
+   "text": "이 책은 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-8-k.mp3",
+   "text": "이 책은 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-9-e.mp3",
+   "text": "The cat is fat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws14-9-k.mp3",
+   "text": "저 고양이는 뚱뚱해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-9-e.mp3",
+   "text": "The cat is fat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws14-9-k.mp3",
+   "text": "저 고양이는 뚱뚱해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws14-9-k.mp3",
+   "text": "저 고양이는 뚱뚱해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-0-e.mp3",
+   "text": "She plays."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-0-k.mp3",
+   "text": "그녀는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-0-e.mp3",
+   "text": "She plays."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-0-k.mp3",
+   "text": "그녀는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-0-k.mp3",
+   "text": "그녀는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-1-e.mp3",
+   "text": "We play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-1-k.mp3",
+   "text": "우리는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-1-e.mp3",
+   "text": "We play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-1-k.mp3",
+   "text": "우리는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-1-k.mp3",
+   "text": "우리는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-2-e.mp3",
+   "text": "Jinho plays."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-2-k.mp3",
+   "text": "진호는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-2-e.mp3",
+   "text": "Jinho plays."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-2-k.mp3",
+   "text": "진호는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-2-k.mp3",
+   "text": "진호는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-3-e.mp3",
+   "text": "I play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-3-k.mp3",
+   "text": "나는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-3-e.mp3",
+   "text": "I play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-3-k.mp3",
+   "text": "나는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-3-k.mp3",
+   "text": "나는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-4-e.mp3",
+   "text": "He plays."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-4-k.mp3",
+   "text": "그는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-4-e.mp3",
+   "text": "He plays."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-4-k.mp3",
+   "text": "그는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-4-k.mp3",
+   "text": "그는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-5-e.mp3",
+   "text": "You play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-5-k.mp3",
+   "text": "너는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-5-e.mp3",
+   "text": "You play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-5-k.mp3",
+   "text": "너는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-5-k.mp3",
+   "text": "너는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-6-e.mp3",
+   "text": "A cat plays."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-6-k.mp3",
+   "text": "고양이는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-6-e.mp3",
+   "text": "A cat plays."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-6-k.mp3",
+   "text": "고양이는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-6-k.mp3",
+   "text": "고양이는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-7-e.mp3",
+   "text": "The dogs play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-7-k.mp3",
+   "text": "개들은 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-7-e.mp3",
+   "text": "The dogs play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-7-k.mp3",
+   "text": "개들은 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-7-k.mp3",
+   "text": "개들은 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-8-e.mp3",
+   "text": "Birds play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-8-k.mp3",
+   "text": "새들은 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-8-e.mp3",
+   "text": "Birds play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-8-k.mp3",
+   "text": "새들은 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-8-k.mp3",
+   "text": "새들은 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-9-e.mp3",
+   "text": "A man plays."
+  },
+  {
+   "stage": "match",
+   "rel": "ws15-9-k.mp3",
+   "text": "남자는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-9-e.mp3",
+   "text": "A man plays."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws15-9-k.mp3",
+   "text": "남자는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws15-9-k.mp3",
+   "text": "남자는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-0-e.mp3",
+   "text": "She plays."
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-0-k.mp3",
+   "text": "그녀는 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-0-e.mp3",
+   "text": "She plays."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-0-k.mp3",
+   "text": "그녀는 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-0-k.mp3",
+   "text": "그녀는 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-1-e.mp3",
+   "text": "She does not play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-1-k.mp3",
+   "text": "그녀는 놀지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-1-e.mp3",
+   "text": "She does not play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-1-k.mp3",
+   "text": "그녀는 놀지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-1-k.mp3",
+   "text": "그녀는 놀지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-2-e.mp3",
+   "text": "Does she play?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-2-k.mp3",
+   "text": "그녀는 노니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-2-e.mp3",
+   "text": "Does she play?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-2-k.mp3",
+   "text": "그녀는 노니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-2-k.mp3",
+   "text": "그녀는 노니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-3-e.mp3",
+   "text": "Dogs play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-3-k.mp3",
+   "text": "개들은 논다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-3-e.mp3",
+   "text": "Dogs play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-3-k.mp3",
+   "text": "개들은 논다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-3-k.mp3",
+   "text": "개들은 논다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-4-e.mp3",
+   "text": "Dogs do not play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-4-k.mp3",
+   "text": "개들은 놀지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-4-e.mp3",
+   "text": "Dogs do not play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-4-k.mp3",
+   "text": "개들은 놀지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-4-k.mp3",
+   "text": "개들은 놀지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-5-e.mp3",
+   "text": "Do dogs play?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-5-k.mp3",
+   "text": "개들은 노니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-5-e.mp3",
+   "text": "Do dogs play?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-5-k.mp3",
+   "text": "개들은 노니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-5-k.mp3",
+   "text": "개들은 노니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-6-e.mp3",
+   "text": "Jinho does not play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-6-k.mp3",
+   "text": "진호는 놀지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-6-e.mp3",
+   "text": "Jinho does not play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-6-k.mp3",
+   "text": "진호는 놀지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-6-k.mp3",
+   "text": "진호는 놀지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-7-e.mp3",
+   "text": "I do not play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-7-k.mp3",
+   "text": "나는 놀지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-7-e.mp3",
+   "text": "I do not play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-7-k.mp3",
+   "text": "나는 놀지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-7-k.mp3",
+   "text": "나는 놀지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-8-e.mp3",
+   "text": "Do you play?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-8-k.mp3",
+   "text": "너는 노니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-8-e.mp3",
+   "text": "Do you play?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-8-k.mp3",
+   "text": "너는 노니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-8-k.mp3",
+   "text": "너는 노니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-9-e.mp3",
+   "text": "A cat does not play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws16-9-k.mp3",
+   "text": "고양이는 놀지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-9-e.mp3",
+   "text": "A cat does not play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws16-9-k.mp3",
+   "text": "고양이는 놀지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws16-9-k.mp3",
+   "text": "고양이는 놀지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-0-e.mp3",
+   "text": "She has love."
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-0-k.mp3",
+   "text": "그녀는 사랑을 가진다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-0-e.mp3",
+   "text": "She has love."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-0-k.mp3",
+   "text": "그녀는 사랑을 가진다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-0-k.mp3",
+   "text": "그녀는 사랑을 가진다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-1-e.mp3",
+   "text": "Dogs have bones."
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-1-k.mp3",
+   "text": "개들은 뼈를 가진다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-1-e.mp3",
+   "text": "Dogs have bones."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-1-k.mp3",
+   "text": "개들은 뼈를 가진다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-1-k.mp3",
+   "text": "개들은 뼈를 가진다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-2-e.mp3",
+   "text": "She does not have work."
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-2-k.mp3",
+   "text": "그녀는 일을 가지지 않는다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-2-e.mp3",
+   "text": "She does not have work."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-2-k.mp3",
+   "text": "그녀는 일을 가지지 않는다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-2-k.mp3",
+   "text": "그녀는 일을 가지지 않는다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-3-e.mp3",
+   "text": "Dogs do not have wings."
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-3-k.mp3",
+   "text": "개들은 날개를 가지지 않는다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-3-e.mp3",
+   "text": "Dogs do not have wings."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-3-k.mp3",
+   "text": "개들은 날개를 가지지 않는다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-3-k.mp3",
+   "text": "개들은 날개를 가지지 않는다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-4-e.mp3",
+   "text": "Does she have friends?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-4-k.mp3",
+   "text": "그녀는 친구를 가지니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-4-e.mp3",
+   "text": "Does she have friends?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-4-k.mp3",
+   "text": "그녀는 친구를 가지니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-4-k.mp3",
+   "text": "그녀는 친구를 가지니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-5-e.mp3",
+   "text": "Do dogs play golf?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-5-k.mp3",
+   "text": "개들은 골프를 치니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-5-e.mp3",
+   "text": "Do dogs play golf?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-5-k.mp3",
+   "text": "개들은 골프를 치니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-5-k.mp3",
+   "text": "개들은 골프를 치니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-6-e.mp3",
+   "text": "have money"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-6-k.mp3",
+   "text": "돈이 있다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-6-e.mp3",
+   "text": "have money"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-6-k.mp3",
+   "text": "돈이 있다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-6-k.mp3",
+   "text": "돈이 있다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-7-e.mp3",
+   "text": "have a shower"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-7-k.mp3",
+   "text": "샤워하다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-7-e.mp3",
+   "text": "have a shower"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-7-k.mp3",
+   "text": "샤워하다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-7-k.mp3",
+   "text": "샤워하다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-8-e.mp3",
+   "text": "have a good time"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-8-k.mp3",
+   "text": "좋은 시간을 보내다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-8-e.mp3",
+   "text": "have a good time"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-8-k.mp3",
+   "text": "좋은 시간을 보내다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-8-k.mp3",
+   "text": "좋은 시간을 보내다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-9-e.mp3",
+   "text": "have lunch"
+  },
+  {
+   "stage": "match",
+   "rel": "ws17-9-k.mp3",
+   "text": "점심을 먹다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-9-e.mp3",
+   "text": "have lunch"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws17-9-k.mp3",
+   "text": "점심을 먹다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws17-9-k.mp3",
+   "text": "점심을 먹다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-0-e.mp3",
+   "text": "I come."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-0-k.mp3",
+   "text": "나는 와"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-0-e.mp3",
+   "text": "I come."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-0-k.mp3",
+   "text": "나는 와"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-0-k.mp3",
+   "text": "나는 와"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-1-e.mp3",
+   "text": "I am bad."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-1-k.mp3",
+   "text": "나는 나빠"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-1-e.mp3",
+   "text": "I am bad."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-1-k.mp3",
+   "text": "나는 나빠"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-1-k.mp3",
+   "text": "나는 나빠"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-2-e.mp3",
+   "text": "I study."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-2-k.mp3",
+   "text": "나는 공부해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-2-e.mp3",
+   "text": "I study."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-2-k.mp3",
+   "text": "나는 공부해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-2-k.mp3",
+   "text": "나는 공부해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-3-e.mp3",
+   "text": "I eat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-3-k.mp3",
+   "text": "나는 먹어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-3-e.mp3",
+   "text": "I eat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-3-k.mp3",
+   "text": "나는 먹어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-3-k.mp3",
+   "text": "나는 먹어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-4-e.mp3",
+   "text": "I play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-4-k.mp3",
+   "text": "나는 놀아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-4-e.mp3",
+   "text": "I play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-4-k.mp3",
+   "text": "나는 놀아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-4-k.mp3",
+   "text": "나는 놀아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-5-e.mp3",
+   "text": "I am cold."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-5-k.mp3",
+   "text": "나는 추워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-5-e.mp3",
+   "text": "I am cold."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-5-k.mp3",
+   "text": "나는 추워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-5-k.mp3",
+   "text": "나는 추워"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-6-e.mp3",
+   "text": "I sleep."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-6-k.mp3",
+   "text": "나는 자"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-6-e.mp3",
+   "text": "I sleep."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-6-k.mp3",
+   "text": "나는 자"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-6-k.mp3",
+   "text": "나는 자"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-7-e.mp3",
+   "text": "I am short."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-7-k.mp3",
+   "text": "나는 작아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-7-e.mp3",
+   "text": "I am short."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-7-k.mp3",
+   "text": "나는 작아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-7-k.mp3",
+   "text": "나는 작아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-8-e.mp3",
+   "text": "He is rich."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-8-k.mp3",
+   "text": "그는 부자야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-8-e.mp3",
+   "text": "He is rich."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-8-k.mp3",
+   "text": "그는 부자야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-8-k.mp3",
+   "text": "그는 부자야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-9-e.mp3",
+   "text": "He is big."
+  },
+  {
+   "stage": "match",
+   "rel": "ws18-9-k.mp3",
+   "text": "그는 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-9-e.mp3",
+   "text": "He is big."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws18-9-k.mp3",
+   "text": "그는 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws18-9-k.mp3",
+   "text": "그는 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-0-e.mp3",
+   "text": "I am going."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-0-k.mp3",
+   "text": "나는 가고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-0-e.mp3",
+   "text": "I am going."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-0-k.mp3",
+   "text": "나는 가고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-0-k.mp3",
+   "text": "나는 가고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-1-e.mp3",
+   "text": "I am making."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-1-k.mp3",
+   "text": "나는 만들고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-1-e.mp3",
+   "text": "I am making."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-1-k.mp3",
+   "text": "나는 만들고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-1-k.mp3",
+   "text": "나는 만들고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-2-e.mp3",
+   "text": "A cat is running."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-2-k.mp3",
+   "text": "고양이는 달리고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-2-e.mp3",
+   "text": "A cat is running."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-2-k.mp3",
+   "text": "고양이는 달리고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-2-k.mp3",
+   "text": "고양이는 달리고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-3-e.mp3",
+   "text": "They are eating."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-3-k.mp3",
+   "text": "그들은 먹고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-3-e.mp3",
+   "text": "They are eating."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-3-k.mp3",
+   "text": "그들은 먹고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-3-k.mp3",
+   "text": "그들은 먹고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-4-e.mp3",
+   "text": "Jinho is sleeping."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-4-k.mp3",
+   "text": "진호는 자고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-4-e.mp3",
+   "text": "Jinho is sleeping."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-4-k.mp3",
+   "text": "진호는 자고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-4-k.mp3",
+   "text": "진호는 자고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-5-e.mp3",
+   "text": "Birds are sleeping."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-5-k.mp3",
+   "text": "새들은 자고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-5-e.mp3",
+   "text": "Birds are sleeping."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-5-k.mp3",
+   "text": "새들은 자고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-5-k.mp3",
+   "text": "새들은 자고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-6-e.mp3",
+   "text": "We are swimming."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-6-k.mp3",
+   "text": "우리는 수영하고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-6-e.mp3",
+   "text": "We are swimming."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-6-k.mp3",
+   "text": "우리는 수영하고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-6-k.mp3",
+   "text": "우리는 수영하고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-7-e.mp3",
+   "text": "A man is tying."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-7-k.mp3",
+   "text": "남자는 묶고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-7-e.mp3",
+   "text": "A man is tying."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-7-k.mp3",
+   "text": "남자는 묶고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-7-k.mp3",
+   "text": "남자는 묶고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-8-e.mp3",
+   "text": "You are riding."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-8-k.mp3",
+   "text": "너는 타고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-8-e.mp3",
+   "text": "You are riding."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-8-k.mp3",
+   "text": "너는 타고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-8-k.mp3",
+   "text": "너는 타고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-9-e.mp3",
+   "text": "They are lying."
+  },
+  {
+   "stage": "match",
+   "rel": "ws19-9-k.mp3",
+   "text": "그들은 눕고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-9-e.mp3",
+   "text": "They are lying."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws19-9-k.mp3",
+   "text": "그들은 눕고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws19-9-k.mp3",
+   "text": "그들은 눕고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-0-e.mp3",
+   "text": "I am going."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-0-k.mp3",
+   "text": "나는 가고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-0-e.mp3",
+   "text": "I am going."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-0-k.mp3",
+   "text": "나는 가고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-0-k.mp3",
+   "text": "나는 가고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-1-e.mp3",
+   "text": "I am not going."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-1-k.mp3",
+   "text": "나는 가고 있지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-1-e.mp3",
+   "text": "I am not going."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-1-k.mp3",
+   "text": "나는 가고 있지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-1-k.mp3",
+   "text": "나는 가고 있지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-2-e.mp3",
+   "text": "Am I going?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-2-k.mp3",
+   "text": "나는 가고 있니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-2-e.mp3",
+   "text": "Am I going?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-2-k.mp3",
+   "text": "나는 가고 있니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-2-k.mp3",
+   "text": "나는 가고 있니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-3-e.mp3",
+   "text": "He is eating."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-3-k.mp3",
+   "text": "그는 먹고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-3-e.mp3",
+   "text": "He is eating."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-3-k.mp3",
+   "text": "그는 먹고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-3-k.mp3",
+   "text": "그는 먹고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-4-e.mp3",
+   "text": "He is not eating."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-4-k.mp3",
+   "text": "그는 먹고 있지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-4-e.mp3",
+   "text": "He is not eating."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-4-k.mp3",
+   "text": "그는 먹고 있지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-4-k.mp3",
+   "text": "그는 먹고 있지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-5-e.mp3",
+   "text": "They are coming."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-5-k.mp3",
+   "text": "그들은 오고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-5-e.mp3",
+   "text": "They are coming."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-5-k.mp3",
+   "text": "그들은 오고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-5-k.mp3",
+   "text": "그들은 오고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-6-e.mp3",
+   "text": "A cat is sleeping."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-6-k.mp3",
+   "text": "고양이는 자고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-6-e.mp3",
+   "text": "A cat is sleeping."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-6-k.mp3",
+   "text": "고양이는 자고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-6-k.mp3",
+   "text": "고양이는 자고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-7-e.mp3",
+   "text": "Cats are not sleeping."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-7-k.mp3",
+   "text": "고양이들은 자고 있지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-7-e.mp3",
+   "text": "Cats are not sleeping."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-7-k.mp3",
+   "text": "고양이들은 자고 있지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-7-k.mp3",
+   "text": "고양이들은 자고 있지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-8-e.mp3",
+   "text": "Are cats sleeping?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-8-k.mp3",
+   "text": "고양이들은 자고 있니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-8-e.mp3",
+   "text": "Are cats sleeping?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-8-k.mp3",
+   "text": "고양이들은 자고 있니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-8-k.mp3",
+   "text": "고양이들은 자고 있니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-9-e.mp3",
+   "text": "Cats are coming."
+  },
+  {
+   "stage": "match",
+   "rel": "ws20-9-k.mp3",
+   "text": "고양이들은 오고 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-9-e.mp3",
+   "text": "Cats are coming."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws20-9-k.mp3",
+   "text": "고양이들은 오고 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws20-9-k.mp3",
+   "text": "고양이들은 오고 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-0-e.mp3",
+   "text": "I can go."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-0-k.mp3",
+   "text": "나는 갈 수 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-0-e.mp3",
+   "text": "I can go."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-0-k.mp3",
+   "text": "나는 갈 수 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-0-k.mp3",
+   "text": "나는 갈 수 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-1-e.mp3",
+   "text": "I cannot go."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-1-k.mp3",
+   "text": "나는 갈 수 없어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-1-e.mp3",
+   "text": "I cannot go."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-1-k.mp3",
+   "text": "나는 갈 수 없어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-1-k.mp3",
+   "text": "나는 갈 수 없어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-2-e.mp3",
+   "text": "Can I go?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-2-k.mp3",
+   "text": "나는 갈 수 있니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-2-e.mp3",
+   "text": "Can I go?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-2-k.mp3",
+   "text": "나는 갈 수 있니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-2-k.mp3",
+   "text": "나는 갈 수 있니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-3-e.mp3",
+   "text": "He can see."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-3-k.mp3",
+   "text": "그는 볼 수 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-3-e.mp3",
+   "text": "He can see."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-3-k.mp3",
+   "text": "그는 볼 수 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-3-k.mp3",
+   "text": "그는 볼 수 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-4-e.mp3",
+   "text": "They cannot eat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-4-k.mp3",
+   "text": "그들은 먹을 수 없어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-4-e.mp3",
+   "text": "They cannot eat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-4-k.mp3",
+   "text": "그들은 먹을 수 없어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-4-k.mp3",
+   "text": "그들은 먹을 수 없어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-5-e.mp3",
+   "text": "A cat can come."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-5-k.mp3",
+   "text": "고양이는 올 수 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-5-e.mp3",
+   "text": "A cat can come."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-5-k.mp3",
+   "text": "고양이는 올 수 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-5-k.mp3",
+   "text": "고양이는 올 수 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-6-e.mp3",
+   "text": "Cats can sleep."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-6-k.mp3",
+   "text": "고양이들은 잘 수 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-6-e.mp3",
+   "text": "Cats can sleep."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-6-k.mp3",
+   "text": "고양이들은 잘 수 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-6-k.mp3",
+   "text": "고양이들은 잘 수 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-7-e.mp3",
+   "text": "I can swim."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-7-k.mp3",
+   "text": "나는 수영할 수 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-7-e.mp3",
+   "text": "I can swim."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-7-k.mp3",
+   "text": "나는 수영할 수 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-7-k.mp3",
+   "text": "나는 수영할 수 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-8-e.mp3",
+   "text": "Can they play?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-8-k.mp3",
+   "text": "그들은 놀 수 있니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-8-e.mp3",
+   "text": "Can they play?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-8-k.mp3",
+   "text": "그들은 놀 수 있니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-8-k.mp3",
+   "text": "그들은 놀 수 있니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-9-e.mp3",
+   "text": "He cannot go."
+  },
+  {
+   "stage": "match",
+   "rel": "ws21-9-k.mp3",
+   "text": "그는 갈 수 없어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-9-e.mp3",
+   "text": "He cannot go."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws21-9-k.mp3",
+   "text": "그는 갈 수 없어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws21-9-k.mp3",
+   "text": "그는 갈 수 없어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-0-e.mp3",
+   "text": "how many"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-0-k.mp3",
+   "text": "얼마나 많은"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-0-e.mp3",
+   "text": "how many"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-0-k.mp3",
+   "text": "얼마나 많은"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-0-k.mp3",
+   "text": "얼마나 많은"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-1-e.mp3",
+   "text": "how much"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-1-k.mp3",
+   "text": "얼마나"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-1-e.mp3",
+   "text": "how much"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-1-k.mp3",
+   "text": "얼마나"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-1-k.mp3",
+   "text": "얼마나"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-2-e.mp3",
+   "text": "how long"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-2-k.mp3",
+   "text": "얼마나 긴"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-2-e.mp3",
+   "text": "how long"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-2-k.mp3",
+   "text": "얼마나 긴"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-2-k.mp3",
+   "text": "얼마나 긴"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-3-e.mp3",
+   "text": "how big"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-3-k.mp3",
+   "text": "얼마나 큰"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-3-e.mp3",
+   "text": "how big"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-3-k.mp3",
+   "text": "얼마나 큰"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-3-k.mp3",
+   "text": "얼마나 큰"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-4-e.mp3",
+   "text": "how strong"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-4-k.mp3",
+   "text": "얼마나 강한"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-4-e.mp3",
+   "text": "how strong"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-4-k.mp3",
+   "text": "얼마나 강한"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-4-k.mp3",
+   "text": "얼마나 강한"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-5-e.mp3",
+   "text": "how fast"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-5-k.mp3",
+   "text": "얼마나 빠른"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-5-e.mp3",
+   "text": "how fast"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-5-k.mp3",
+   "text": "얼마나 빠른"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-5-k.mp3",
+   "text": "얼마나 빠른"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-6-e.mp3",
+   "text": "what time"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-6-k.mp3",
+   "text": "무슨 시간"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-6-e.mp3",
+   "text": "what time"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-6-k.mp3",
+   "text": "무슨 시간"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-6-k.mp3",
+   "text": "무슨 시간"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-7-e.mp3",
+   "text": "what color"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-7-k.mp3",
+   "text": "무슨 색"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-7-e.mp3",
+   "text": "what color"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-7-k.mp3",
+   "text": "무슨 색"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-7-k.mp3",
+   "text": "무슨 색"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-8-e.mp3",
+   "text": "what day"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-8-k.mp3",
+   "text": "무슨 요일"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-8-e.mp3",
+   "text": "what day"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-8-k.mp3",
+   "text": "무슨 요일"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-8-k.mp3",
+   "text": "무슨 요일"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-9-e.mp3",
+   "text": "what books"
+  },
+  {
+   "stage": "match",
+   "rel": "ws22-9-k.mp3",
+   "text": "무슨 책들"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-9-e.mp3",
+   "text": "what books"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws22-9-k.mp3",
+   "text": "무슨 책들"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws22-9-k.mp3",
+   "text": "무슨 책들"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-0-e.mp3",
+   "text": "at"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-0-k.mp3",
+   "text": "시각"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-0-e.mp3",
+   "text": "at"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-0-k.mp3",
+   "text": "시각"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-0-k.mp3",
+   "text": "시각"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-1-e.mp3",
+   "text": "on"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-1-k.mp3",
+   "text": "날"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-1-e.mp3",
+   "text": "on"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-1-k.mp3",
+   "text": "날"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-1-k.mp3",
+   "text": "날"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-2-e.mp3",
+   "text": "in"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-2-k.mp3",
+   "text": "월/연"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-2-e.mp3",
+   "text": "in"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-2-k.mp3",
+   "text": "월/연"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-2-k.mp3",
+   "text": "월/연"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-3-e.mp3",
+   "text": "well"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-3-k.mp3",
+   "text": "좋게"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-3-e.mp3",
+   "text": "well"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-3-k.mp3",
+   "text": "좋게"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-3-k.mp3",
+   "text": "좋게"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-4-e.mp3",
+   "text": "late"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-4-k.mp3",
+   "text": "늦게"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-4-e.mp3",
+   "text": "late"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-4-k.mp3",
+   "text": "늦게"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-4-k.mp3",
+   "text": "늦게"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-5-e.mp3",
+   "text": "slowly"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-5-k.mp3",
+   "text": "느리게"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-5-e.mp3",
+   "text": "slowly"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-5-k.mp3",
+   "text": "느리게"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-5-k.mp3",
+   "text": "느리게"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-6-e.mp3",
+   "text": "loudly"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-6-k.mp3",
+   "text": "시끄럽게"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-6-e.mp3",
+   "text": "loudly"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-6-k.mp3",
+   "text": "시끄럽게"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-6-k.mp3",
+   "text": "시끄럽게"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-7-e.mp3",
+   "text": "happily"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-7-k.mp3",
+   "text": "행복하게"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-7-e.mp3",
+   "text": "happily"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-7-k.mp3",
+   "text": "행복하게"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-7-k.mp3",
+   "text": "행복하게"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-8-e.mp3",
+   "text": "easily"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-8-k.mp3",
+   "text": "쉽게"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-8-e.mp3",
+   "text": "easily"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-8-k.mp3",
+   "text": "쉽게"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-8-k.mp3",
+   "text": "쉽게"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-9-e.mp3",
+   "text": "a fast car"
+  },
+  {
+   "stage": "match",
+   "rel": "ws23-9-k.mp3",
+   "text": "빠른 차"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-9-e.mp3",
+   "text": "a fast car"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws23-9-k.mp3",
+   "text": "빠른 차"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws23-9-k.mp3",
+   "text": "빠른 차"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-0-e.mp3",
+   "text": "eat"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-0-k.mp3",
+   "text": "먹어라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-0-e.mp3",
+   "text": "eat"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-0-k.mp3",
+   "text": "먹어라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-0-k.mp3",
+   "text": "먹어라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-1-e.mp3",
+   "text": "do not eat"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-1-k.mp3",
+   "text": "먹지 마라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-1-e.mp3",
+   "text": "do not eat"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-1-k.mp3",
+   "text": "먹지 마라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-1-k.mp3",
+   "text": "먹지 마라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-2-e.mp3",
+   "text": "let's eat"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-2-k.mp3",
+   "text": "먹자"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-2-e.mp3",
+   "text": "let's eat"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-2-k.mp3",
+   "text": "먹자"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-2-k.mp3",
+   "text": "먹자"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-3-e.mp3",
+   "text": "go"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-3-k.mp3",
+   "text": "가라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-3-e.mp3",
+   "text": "go"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-3-k.mp3",
+   "text": "가라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-3-k.mp3",
+   "text": "가라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-4-e.mp3",
+   "text": "do not go"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-4-k.mp3",
+   "text": "가지 마라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-4-e.mp3",
+   "text": "do not go"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-4-k.mp3",
+   "text": "가지 마라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-4-k.mp3",
+   "text": "가지 마라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-5-e.mp3",
+   "text": "let's go"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-5-k.mp3",
+   "text": "가자"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-5-e.mp3",
+   "text": "let's go"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-5-k.mp3",
+   "text": "가자"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-5-k.mp3",
+   "text": "가자"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-6-e.mp3",
+   "text": "fight"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-6-k.mp3",
+   "text": "싸워라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-6-e.mp3",
+   "text": "fight"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-6-k.mp3",
+   "text": "싸워라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-6-k.mp3",
+   "text": "싸워라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-7-e.mp3",
+   "text": "don't fight"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-7-k.mp3",
+   "text": "싸우지 마라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-7-e.mp3",
+   "text": "don't fight"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-7-k.mp3",
+   "text": "싸우지 마라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-7-k.mp3",
+   "text": "싸우지 마라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-8-e.mp3",
+   "text": "let's fight"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-8-k.mp3",
+   "text": "싸우자"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-8-e.mp3",
+   "text": "let's fight"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-8-k.mp3",
+   "text": "싸우자"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-8-k.mp3",
+   "text": "싸우자"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-9-e.mp3",
+   "text": "be quiet"
+  },
+  {
+   "stage": "match",
+   "rel": "ws24-9-k.mp3",
+   "text": "조용해라"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-9-e.mp3",
+   "text": "be quiet"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws24-9-k.mp3",
+   "text": "조용해라"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws24-9-k.mp3",
+   "text": "조용해라"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-0-e.mp3",
+   "text": "There is a cat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-0-k.mp3",
+   "text": "고양이가 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-0-e.mp3",
+   "text": "There is a cat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-0-k.mp3",
+   "text": "고양이가 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-0-k.mp3",
+   "text": "고양이가 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-1-e.mp3",
+   "text": "There is not a cat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-1-k.mp3",
+   "text": "고양이가 없어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-1-e.mp3",
+   "text": "There is not a cat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-1-k.mp3",
+   "text": "고양이가 없어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-1-k.mp3",
+   "text": "고양이가 없어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-2-e.mp3",
+   "text": "Is there a cat?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-2-k.mp3",
+   "text": "고양이가 있니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-2-e.mp3",
+   "text": "Is there a cat?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-2-k.mp3",
+   "text": "고양이가 있니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-2-k.mp3",
+   "text": "고양이가 있니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-3-e.mp3",
+   "text": "There are dogs."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-3-k.mp3",
+   "text": "개들이 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-3-e.mp3",
+   "text": "There are dogs."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-3-k.mp3",
+   "text": "개들이 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-3-k.mp3",
+   "text": "개들이 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-4-e.mp3",
+   "text": "There are desks."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-4-k.mp3",
+   "text": "책상들이 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-4-e.mp3",
+   "text": "There are desks."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-4-k.mp3",
+   "text": "책상들이 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-4-k.mp3",
+   "text": "책상들이 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-5-e.mp3",
+   "text": "There is juice."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-5-k.mp3",
+   "text": "주스가 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-5-e.mp3",
+   "text": "There is juice."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-5-k.mp3",
+   "text": "주스가 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-5-k.mp3",
+   "text": "주스가 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-6-e.mp3",
+   "text": "There is time."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-6-k.mp3",
+   "text": "시간이 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-6-e.mp3",
+   "text": "There is time."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-6-k.mp3",
+   "text": "시간이 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-6-k.mp3",
+   "text": "시간이 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-7-e.mp3",
+   "text": "There is a boy."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-7-k.mp3",
+   "text": "소년이 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-7-e.mp3",
+   "text": "There is a boy."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-7-k.mp3",
+   "text": "소년이 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-7-k.mp3",
+   "text": "소년이 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-8-e.mp3",
+   "text": "There is a car."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-8-k.mp3",
+   "text": "자동차가 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-8-e.mp3",
+   "text": "There is a car."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-8-k.mp3",
+   "text": "자동차가 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-8-k.mp3",
+   "text": "자동차가 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-9-e.mp3",
+   "text": "There are children."
+  },
+  {
+   "stage": "match",
+   "rel": "ws25-9-k.mp3",
+   "text": "아이들이 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-9-e.mp3",
+   "text": "There are children."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws25-9-k.mp3",
+   "text": "아이들이 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws25-9-k.mp3",
+   "text": "아이들이 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-0-e.mp3",
+   "text": "Am I big?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-0-k.mp3",
+   "text": "내가 커?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-0-e.mp3",
+   "text": "Am I big?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-0-k.mp3",
+   "text": "내가 커?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-0-k.mp3",
+   "text": "내가 커?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-1-e.mp3",
+   "text": "Yes, you are."
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-1-k.mp3",
+   "text": "응, 너는 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-1-e.mp3",
+   "text": "Yes, you are."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-1-k.mp3",
+   "text": "응, 너는 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-1-k.mp3",
+   "text": "응, 너는 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-2-e.mp3",
+   "text": "Can I go?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-2-k.mp3",
+   "text": "나는 갈 수 있어?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-2-e.mp3",
+   "text": "Can I go?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-2-k.mp3",
+   "text": "나는 갈 수 있어?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-2-k.mp3",
+   "text": "나는 갈 수 있어?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-3-e.mp3",
+   "text": "Yes, you can."
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-3-k.mp3",
+   "text": "응, 너는 갈 수 있어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-3-e.mp3",
+   "text": "Yes, you can."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-3-k.mp3",
+   "text": "응, 너는 갈 수 있어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-3-k.mp3",
+   "text": "응, 너는 갈 수 있어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-4-e.mp3",
+   "text": "Do I see?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-4-k.mp3",
+   "text": "나는 보니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-4-e.mp3",
+   "text": "Do I see?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-4-k.mp3",
+   "text": "나는 보니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-4-k.mp3",
+   "text": "나는 보니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-5-e.mp3",
+   "text": "Yes, you do."
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-5-k.mp3",
+   "text": "응, 너는 봐"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-5-e.mp3",
+   "text": "Yes, you do."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-5-k.mp3",
+   "text": "응, 너는 봐"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-5-k.mp3",
+   "text": "응, 너는 봐"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-6-e.mp3",
+   "text": "Is a cat big?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-6-k.mp3",
+   "text": "고양이는 커?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-6-e.mp3",
+   "text": "Is a cat big?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-6-k.mp3",
+   "text": "고양이는 커?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-6-k.mp3",
+   "text": "고양이는 커?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-7-e.mp3",
+   "text": "Yes, it is."
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-7-k.mp3",
+   "text": "응, 그것은 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-7-e.mp3",
+   "text": "Yes, it is."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-7-k.mp3",
+   "text": "응, 그것은 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-7-k.mp3",
+   "text": "응, 그것은 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-8-e.mp3",
+   "text": "Do dogs see?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-8-k.mp3",
+   "text": "개들은 보니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-8-e.mp3",
+   "text": "Do dogs see?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-8-k.mp3",
+   "text": "개들은 보니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-8-k.mp3",
+   "text": "개들은 보니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-9-e.mp3",
+   "text": "No, they do not."
+  },
+  {
+   "stage": "match",
+   "rel": "ws26-9-k.mp3",
+   "text": "아니, 그들은 보지 않아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-9-e.mp3",
+   "text": "No, they do not."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws26-9-k.mp3",
+   "text": "아니, 그들은 보지 않아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws26-9-k.mp3",
+   "text": "아니, 그들은 보지 않아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-0-e.mp3",
+   "text": "You will go."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-0-k.mp3",
+   "text": "너는 갈 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-0-e.mp3",
+   "text": "You will go."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-0-k.mp3",
+   "text": "너는 갈 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-0-k.mp3",
+   "text": "너는 갈 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-1-e.mp3",
+   "text": "You will not go."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-1-k.mp3",
+   "text": "너는 가지 않을 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-1-e.mp3",
+   "text": "You will not go."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-1-k.mp3",
+   "text": "너는 가지 않을 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-1-k.mp3",
+   "text": "너는 가지 않을 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-2-e.mp3",
+   "text": "We will see."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-2-k.mp3",
+   "text": "우리는 볼 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-2-e.mp3",
+   "text": "We will see."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-2-k.mp3",
+   "text": "우리는 볼 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-2-k.mp3",
+   "text": "우리는 볼 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-3-e.mp3",
+   "text": "We will find."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-3-k.mp3",
+   "text": "우리는 찾을 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-3-e.mp3",
+   "text": "We will find."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-3-k.mp3",
+   "text": "우리는 찾을 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-3-k.mp3",
+   "text": "우리는 찾을 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-4-e.mp3",
+   "text": "A man will sleep."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-4-k.mp3",
+   "text": "남자는 잘 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-4-e.mp3",
+   "text": "A man will sleep."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-4-k.mp3",
+   "text": "남자는 잘 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-4-k.mp3",
+   "text": "남자는 잘 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-5-e.mp3",
+   "text": "A girl will be able to go."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-5-k.mp3",
+   "text": "여자아이는 갈 수 있을 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-5-e.mp3",
+   "text": "A girl will be able to go."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-5-k.mp3",
+   "text": "여자아이는 갈 수 있을 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-5-k.mp3",
+   "text": "여자아이는 갈 수 있을 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-6-e.mp3",
+   "text": "Jinho will play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-6-k.mp3",
+   "text": "진호는 놀 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-6-e.mp3",
+   "text": "Jinho will play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-6-k.mp3",
+   "text": "진호는 놀 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-6-k.mp3",
+   "text": "진호는 놀 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-7-e.mp3",
+   "text": "Birds will die."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-7-k.mp3",
+   "text": "새들은 죽을 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-7-e.mp3",
+   "text": "Birds will die."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-7-k.mp3",
+   "text": "새들은 죽을 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-7-k.mp3",
+   "text": "새들은 죽을 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-8-e.mp3",
+   "text": "They will not see."
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-8-k.mp3",
+   "text": "그들은 보지 않을 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-8-e.mp3",
+   "text": "They will not see."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-8-k.mp3",
+   "text": "그들은 보지 않을 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-8-k.mp3",
+   "text": "그들은 보지 않을 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-9-e.mp3",
+   "text": "Will you fight?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws27-9-k.mp3",
+   "text": "너는 싸울 거니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-9-e.mp3",
+   "text": "Will you fight?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws27-9-k.mp3",
+   "text": "너는 싸울 거니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws27-9-k.mp3",
+   "text": "너는 싸울 거니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-0-e.mp3",
+   "text": "She is going to be mad."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-0-k.mp3",
+   "text": "그녀는 화날 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-0-e.mp3",
+   "text": "She is going to be mad."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-0-k.mp3",
+   "text": "그녀는 화날 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-0-k.mp3",
+   "text": "그녀는 화날 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-1-e.mp3",
+   "text": "They are going to be mad."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-1-k.mp3",
+   "text": "그들은 화날 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-1-e.mp3",
+   "text": "They are going to be mad."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-1-k.mp3",
+   "text": "그들은 화날 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-1-k.mp3",
+   "text": "그들은 화날 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-2-e.mp3",
+   "text": "I am going to call."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-2-k.mp3",
+   "text": "나는 전화할 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-2-e.mp3",
+   "text": "I am going to call."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-2-k.mp3",
+   "text": "나는 전화할 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-2-k.mp3",
+   "text": "나는 전화할 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-3-e.mp3",
+   "text": "You are going to be sad."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-3-k.mp3",
+   "text": "너는 슬플 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-3-e.mp3",
+   "text": "You are going to be sad."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-3-k.mp3",
+   "text": "너는 슬플 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-3-k.mp3",
+   "text": "너는 슬플 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-4-e.mp3",
+   "text": "I am going to use."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-4-k.mp3",
+   "text": "나는 사용할 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-4-e.mp3",
+   "text": "I am going to use."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-4-k.mp3",
+   "text": "나는 사용할 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-4-k.mp3",
+   "text": "나는 사용할 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-5-e.mp3",
+   "text": "They are going to move."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-5-k.mp3",
+   "text": "그들은 이사할 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-5-e.mp3",
+   "text": "They are going to move."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-5-k.mp3",
+   "text": "그들은 이사할 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-5-k.mp3",
+   "text": "그들은 이사할 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-6-e.mp3",
+   "text": "He is going to live."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-6-k.mp3",
+   "text": "그는 살 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-6-e.mp3",
+   "text": "He is going to live."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-6-k.mp3",
+   "text": "그는 살 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-6-k.mp3",
+   "text": "그는 살 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-7-e.mp3",
+   "text": "It is going to change."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-7-k.mp3",
+   "text": "그것은 바뀔 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-7-e.mp3",
+   "text": "It is going to change."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-7-k.mp3",
+   "text": "그것은 바뀔 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-7-k.mp3",
+   "text": "그것은 바뀔 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-8-e.mp3",
+   "text": "I am going to try."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-8-k.mp3",
+   "text": "나는 시도할 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-8-e.mp3",
+   "text": "I am going to try."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-8-k.mp3",
+   "text": "나는 시도할 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-8-k.mp3",
+   "text": "나는 시도할 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-9-e.mp3",
+   "text": "You are going to stop."
+  },
+  {
+   "stage": "match",
+   "rel": "ws28-9-k.mp3",
+   "text": "너는 멈출 거야"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-9-e.mp3",
+   "text": "You are going to stop."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws28-9-k.mp3",
+   "text": "너는 멈출 거야"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws28-9-k.mp3",
+   "text": "너는 멈출 거야"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-0-e.mp3",
+   "text": "They wanted."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-0-k.mp3",
+   "text": "그들은 원했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-0-e.mp3",
+   "text": "They wanted."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-0-k.mp3",
+   "text": "그들은 원했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-0-k.mp3",
+   "text": "그들은 원했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-1-e.mp3",
+   "text": "She moved."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-1-k.mp3",
+   "text": "그녀는 움직였다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-1-e.mp3",
+   "text": "She moved."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-1-k.mp3",
+   "text": "그녀는 움직였다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-1-k.mp3",
+   "text": "그녀는 움직였다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-2-e.mp3",
+   "text": "Cats applied."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-2-k.mp3",
+   "text": "고양이들은 지원했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-2-e.mp3",
+   "text": "Cats applied."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-2-k.mp3",
+   "text": "고양이들은 지원했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-2-k.mp3",
+   "text": "고양이들은 지원했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-3-e.mp3",
+   "text": "We shopped."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-3-k.mp3",
+   "text": "우리는 쇼핑했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-3-e.mp3",
+   "text": "We shopped."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-3-k.mp3",
+   "text": "우리는 쇼핑했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-3-k.mp3",
+   "text": "우리는 쇼핑했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-4-e.mp3",
+   "text": "She played."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-4-k.mp3",
+   "text": "그녀는 놀았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-4-e.mp3",
+   "text": "She played."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-4-k.mp3",
+   "text": "그녀는 놀았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-4-k.mp3",
+   "text": "그녀는 놀았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-5-e.mp3",
+   "text": "Jinho waited."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-5-k.mp3",
+   "text": "진호는 기다렸다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-5-e.mp3",
+   "text": "Jinho waited."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-5-k.mp3",
+   "text": "진호는 기다렸다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-5-k.mp3",
+   "text": "진호는 기다렸다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-6-e.mp3",
+   "text": "She did not play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-6-k.mp3",
+   "text": "그녀는 놀지 않았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-6-e.mp3",
+   "text": "She did not play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-6-k.mp3",
+   "text": "그녀는 놀지 않았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-6-k.mp3",
+   "text": "그녀는 놀지 않았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-7-e.mp3",
+   "text": "Jinho did not wait."
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-7-k.mp3",
+   "text": "진호는 기다리지 않았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-7-e.mp3",
+   "text": "Jinho did not wait."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-7-k.mp3",
+   "text": "진호는 기다리지 않았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-7-k.mp3",
+   "text": "진호는 기다리지 않았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-8-e.mp3",
+   "text": "Did she play?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-8-k.mp3",
+   "text": "그녀는 놀았니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-8-e.mp3",
+   "text": "Did she play?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-8-k.mp3",
+   "text": "그녀는 놀았니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-8-k.mp3",
+   "text": "그녀는 놀았니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-9-e.mp3",
+   "text": "Did Jinho wait?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws29-9-k.mp3",
+   "text": "진호는 기다렸니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-9-e.mp3",
+   "text": "Did Jinho wait?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws29-9-k.mp3",
+   "text": "진호는 기다렸니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws29-9-k.mp3",
+   "text": "진호는 기다렸니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-0-e.mp3",
+   "text": "went"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-0-k.mp3",
+   "text": "갔다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-0-e.mp3",
+   "text": "went"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-0-k.mp3",
+   "text": "갔다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-0-k.mp3",
+   "text": "갔다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-1-e.mp3",
+   "text": "saw"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-1-k.mp3",
+   "text": "봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-1-e.mp3",
+   "text": "saw"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-1-k.mp3",
+   "text": "봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-1-k.mp3",
+   "text": "봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-2-e.mp3",
+   "text": "ate"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-2-k.mp3",
+   "text": "먹었다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-2-e.mp3",
+   "text": "ate"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-2-k.mp3",
+   "text": "먹었다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-2-k.mp3",
+   "text": "먹었다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-3-e.mp3",
+   "text": "made"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-3-k.mp3",
+   "text": "만들었다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-3-e.mp3",
+   "text": "made"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-3-k.mp3",
+   "text": "만들었다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-3-k.mp3",
+   "text": "만들었다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-4-e.mp3",
+   "text": "bought"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-4-k.mp3",
+   "text": "샀다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-4-e.mp3",
+   "text": "bought"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-4-k.mp3",
+   "text": "샀다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-4-k.mp3",
+   "text": "샀다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-5-e.mp3",
+   "text": "slept"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-5-k.mp3",
+   "text": "잤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-5-e.mp3",
+   "text": "slept"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-5-k.mp3",
+   "text": "잤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-5-k.mp3",
+   "text": "잤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-6-e.mp3",
+   "text": "She saw."
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-6-k.mp3",
+   "text": "그녀는 봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-6-e.mp3",
+   "text": "She saw."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-6-k.mp3",
+   "text": "그녀는 봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-6-k.mp3",
+   "text": "그녀는 봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-7-e.mp3",
+   "text": "They ate."
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-7-k.mp3",
+   "text": "그들은 먹었다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-7-e.mp3",
+   "text": "They ate."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-7-k.mp3",
+   "text": "그들은 먹었다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-7-k.mp3",
+   "text": "그들은 먹었다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-8-e.mp3",
+   "text": "They did not eat."
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-8-k.mp3",
+   "text": "그들은 먹지 않았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-8-e.mp3",
+   "text": "They did not eat."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-8-k.mp3",
+   "text": "그들은 먹지 않았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-8-k.mp3",
+   "text": "그들은 먹지 않았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-9-e.mp3",
+   "text": "Did they eat?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws30-9-k.mp3",
+   "text": "그들은 먹었니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-9-e.mp3",
+   "text": "Did they eat?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws30-9-k.mp3",
+   "text": "그들은 먹었니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws30-9-k.mp3",
+   "text": "그들은 먹었니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-0-e.mp3",
+   "text": "I used to study."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-0-k.mp3",
+   "text": "나는 공부하곤 했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-0-e.mp3",
+   "text": "I used to study."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-0-k.mp3",
+   "text": "나는 공부하곤 했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-0-k.mp3",
+   "text": "나는 공부하곤 했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-1-e.mp3",
+   "text": "I didn't use to study."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-1-k.mp3",
+   "text": "나는 공부하곤 하지 않았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-1-e.mp3",
+   "text": "I didn't use to study."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-1-k.mp3",
+   "text": "나는 공부하곤 하지 않았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-1-k.mp3",
+   "text": "나는 공부하곤 하지 않았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-2-e.mp3",
+   "text": "Did you use to study?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-2-k.mp3",
+   "text": "나는 공부하곤 했니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-2-e.mp3",
+   "text": "Did you use to study?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-2-k.mp3",
+   "text": "나는 공부하곤 했니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-2-k.mp3",
+   "text": "나는 공부하곤 했니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-3-e.mp3",
+   "text": "He used to play."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-3-k.mp3",
+   "text": "그는 놀곤 했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-3-e.mp3",
+   "text": "He used to play."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-3-k.mp3",
+   "text": "그는 놀곤 했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-3-k.mp3",
+   "text": "그는 놀곤 했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-4-e.mp3",
+   "text": "He used to watch cartoons."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-4-k.mp3",
+   "text": "그는 만화를 보곤 했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-4-e.mp3",
+   "text": "He used to watch cartoons."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-4-k.mp3",
+   "text": "그는 만화를 보곤 했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-4-k.mp3",
+   "text": "그는 만화를 보곤 했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-5-e.mp3",
+   "text": "They used to lie."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-5-k.mp3",
+   "text": "그들은 거짓말하곤 했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-5-e.mp3",
+   "text": "They used to lie."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-5-k.mp3",
+   "text": "그들은 거짓말하곤 했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-5-k.mp3",
+   "text": "그들은 거짓말하곤 했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-6-e.mp3",
+   "text": "They didn't use to lie."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-6-k.mp3",
+   "text": "그들은 거짓말하곤 하지 않았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-6-e.mp3",
+   "text": "They didn't use to lie."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-6-k.mp3",
+   "text": "그들은 거짓말하곤 하지 않았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-6-k.mp3",
+   "text": "그들은 거짓말하곤 하지 않았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-7-e.mp3",
+   "text": "Did you use to fight?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-7-k.mp3",
+   "text": "너는 싸우곤 했니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-7-e.mp3",
+   "text": "Did you use to fight?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-7-k.mp3",
+   "text": "너는 싸우곤 했니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-7-k.mp3",
+   "text": "너는 싸우곤 했니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-8-e.mp3",
+   "text": "People used to read books."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-8-k.mp3",
+   "text": "사람들은 책을 읽곤 했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-8-e.mp3",
+   "text": "People used to read books."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-8-k.mp3",
+   "text": "사람들은 책을 읽곤 했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-8-k.mp3",
+   "text": "사람들은 책을 읽곤 했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-9-e.mp3",
+   "text": "Koreans didn't use to speak English."
+  },
+  {
+   "stage": "match",
+   "rel": "ws31-9-k.mp3",
+   "text": "한국인들은 영어를 말하곤 하지 않았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-9-e.mp3",
+   "text": "Koreans didn't use to speak English."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws31-9-k.mp3",
+   "text": "한국인들은 영어를 말하곤 하지 않았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws31-9-k.mp3",
+   "text": "한국인들은 영어를 말하곤 하지 않았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-0-e.mp3",
+   "text": "have seen"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-0-k.mp3",
+   "text": "봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-0-e.mp3",
+   "text": "have seen"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-0-k.mp3",
+   "text": "봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-0-k.mp3",
+   "text": "봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-1-e.mp3",
+   "text": "have heard"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-1-k.mp3",
+   "text": "들었다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-1-e.mp3",
+   "text": "have heard"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-1-k.mp3",
+   "text": "들었다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-1-k.mp3",
+   "text": "들었다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-2-e.mp3",
+   "text": "have eaten"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-2-k.mp3",
+   "text": "먹었다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-2-e.mp3",
+   "text": "have eaten"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-2-k.mp3",
+   "text": "먹었다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-2-k.mp3",
+   "text": "먹었다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-3-e.mp3",
+   "text": "have gone"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-3-k.mp3",
+   "text": "갔다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-3-e.mp3",
+   "text": "have gone"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-3-k.mp3",
+   "text": "갔다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-3-k.mp3",
+   "text": "갔다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-4-e.mp3",
+   "text": "have bought"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-4-k.mp3",
+   "text": "샀다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-4-e.mp3",
+   "text": "have bought"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-4-k.mp3",
+   "text": "샀다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-4-k.mp3",
+   "text": "샀다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-5-e.mp3",
+   "text": "have said"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-5-k.mp3",
+   "text": "말했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-5-e.mp3",
+   "text": "have said"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-5-k.mp3",
+   "text": "말했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-5-k.mp3",
+   "text": "말했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-6-e.mp3",
+   "text": "She has seen."
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-6-k.mp3",
+   "text": "그녀는 봤다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-6-e.mp3",
+   "text": "She has seen."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-6-k.mp3",
+   "text": "그녀는 봤다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-6-k.mp3",
+   "text": "그녀는 봤다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-7-e.mp3",
+   "text": "She has not seen."
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-7-k.mp3",
+   "text": "그녀는 보지 않았다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-7-e.mp3",
+   "text": "She has not seen."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-7-k.mp3",
+   "text": "그녀는 보지 않았다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-7-k.mp3",
+   "text": "그녀는 보지 않았다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-8-e.mp3",
+   "text": "Has she seen?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-8-k.mp3",
+   "text": "그녀는 봤니?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-8-e.mp3",
+   "text": "Has she seen?"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-8-k.mp3",
+   "text": "그녀는 봤니?"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-8-k.mp3",
+   "text": "그녀는 봤니?"
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-9-e.mp3",
+   "text": "They have started."
+  },
+  {
+   "stage": "match",
+   "rel": "ws32-9-k.mp3",
+   "text": "그들은 시작했다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-9-e.mp3",
+   "text": "They have started."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws32-9-k.mp3",
+   "text": "그들은 시작했다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws32-9-k.mp3",
+   "text": "그들은 시작했다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-0-e.mp3",
+   "text": "I am smarter than you."
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-0-k.mp3",
+   "text": "나는 너보다 더 똑똑해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-0-e.mp3",
+   "text": "I am smarter than you."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-0-k.mp3",
+   "text": "나는 너보다 더 똑똑해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-0-k.mp3",
+   "text": "나는 너보다 더 똑똑해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-1-e.mp3",
+   "text": "I am smarter than a monkey."
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-1-k.mp3",
+   "text": "나는 원숭이보다 더 똑똑해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-1-e.mp3",
+   "text": "I am smarter than a monkey."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-1-k.mp3",
+   "text": "나는 원숭이보다 더 똑똑해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-1-k.mp3",
+   "text": "나는 원숭이보다 더 똑똑해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-2-e.mp3",
+   "text": "Jinho is more interesting than you."
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-2-k.mp3",
+   "text": "진호는 너보다 더 재밌어"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-2-e.mp3",
+   "text": "Jinho is more interesting than you."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-2-k.mp3",
+   "text": "진호는 너보다 더 재밌어"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-2-k.mp3",
+   "text": "진호는 너보다 더 재밌어"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-3-e.mp3",
+   "text": "I am bigger than you."
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-3-k.mp3",
+   "text": "나는 너보다 더 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-3-e.mp3",
+   "text": "I am bigger than you."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-3-k.mp3",
+   "text": "나는 너보다 더 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-3-k.mp3",
+   "text": "나는 너보다 더 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-4-e.mp3",
+   "text": "I am smaller than you."
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-4-k.mp3",
+   "text": "나는 너보다 더 작아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-4-e.mp3",
+   "text": "I am smaller than you."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-4-k.mp3",
+   "text": "나는 너보다 더 작아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-4-k.mp3",
+   "text": "나는 너보다 더 작아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-5-e.mp3",
+   "text": "It is more difficult."
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-5-k.mp3",
+   "text": "그것은 더 어려워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-5-e.mp3",
+   "text": "It is more difficult."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-5-k.mp3",
+   "text": "그것은 더 어려워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-5-k.mp3",
+   "text": "그것은 더 어려워"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-6-e.mp3",
+   "text": "longer"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-6-k.mp3",
+   "text": "더 긴"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-6-e.mp3",
+   "text": "longer"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-6-k.mp3",
+   "text": "더 긴"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-6-k.mp3",
+   "text": "더 긴"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-7-e.mp3",
+   "text": "bigger"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-7-k.mp3",
+   "text": "더 큰"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-7-e.mp3",
+   "text": "bigger"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-7-k.mp3",
+   "text": "더 큰"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-7-k.mp3",
+   "text": "더 큰"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-8-e.mp3",
+   "text": "than"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-8-k.mp3",
+   "text": "~보다"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-8-e.mp3",
+   "text": "than"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-8-k.mp3",
+   "text": "~보다"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-8-k.mp3",
+   "text": "~보다"
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-9-e.mp3",
+   "text": "My mom is more beautiful than your mom."
+  },
+  {
+   "stage": "match",
+   "rel": "ws33-9-k.mp3",
+   "text": "나의 엄마는 너의 엄마보다 더 아름다워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-9-e.mp3",
+   "text": "My mom is more beautiful than your mom."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws33-9-k.mp3",
+   "text": "나의 엄마는 너의 엄마보다 더 아름다워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws33-9-k.mp3",
+   "text": "나의 엄마는 너의 엄마보다 더 아름다워"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-0-e.mp3",
+   "text": "Jinho is the loudest in Korea."
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-0-k.mp3",
+   "text": "진호는 한국에서 가장 시끄러워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-0-e.mp3",
+   "text": "Jinho is the loudest in Korea."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-0-k.mp3",
+   "text": "진호는 한국에서 가장 시끄러워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-0-k.mp3",
+   "text": "진호는 한국에서 가장 시끄러워"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-1-e.mp3",
+   "text": "I am the most important here."
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-1-k.mp3",
+   "text": "나는 여기서 가장 중요해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-1-e.mp3",
+   "text": "I am the most important here."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-1-k.mp3",
+   "text": "나는 여기서 가장 중요해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-1-k.mp3",
+   "text": "나는 여기서 가장 중요해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-2-e.mp3",
+   "text": "I am the smallest."
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-2-k.mp3",
+   "text": "나는 가장 작아"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-2-e.mp3",
+   "text": "I am the smallest."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-2-k.mp3",
+   "text": "나는 가장 작아"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-2-k.mp3",
+   "text": "나는 가장 작아"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-3-e.mp3",
+   "text": "It is the most difficult."
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-3-k.mp3",
+   "text": "그것은 가장 어려워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-3-e.mp3",
+   "text": "It is the most difficult."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-3-k.mp3",
+   "text": "그것은 가장 어려워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-3-k.mp3",
+   "text": "그것은 가장 어려워"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-4-e.mp3",
+   "text": "He is the biggest in the world."
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-4-k.mp3",
+   "text": "그는 세상에서 가장 커"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-4-e.mp3",
+   "text": "He is the biggest in the world."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-4-k.mp3",
+   "text": "그는 세상에서 가장 커"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-4-k.mp3",
+   "text": "그는 세상에서 가장 커"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-5-e.mp3",
+   "text": "They are the most important in Korea."
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-5-k.mp3",
+   "text": "그들은 한국에서 가장 중요해"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-5-e.mp3",
+   "text": "They are the most important in Korea."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-5-k.mp3",
+   "text": "그들은 한국에서 가장 중요해"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-5-k.mp3",
+   "text": "그들은 한국에서 가장 중요해"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-6-e.mp3",
+   "text": "the longest"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-6-k.mp3",
+   "text": "가장 긴"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-6-e.mp3",
+   "text": "the longest"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-6-k.mp3",
+   "text": "가장 긴"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-6-k.mp3",
+   "text": "가장 긴"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-7-e.mp3",
+   "text": "the biggest"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-7-k.mp3",
+   "text": "가장 큰"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-7-e.mp3",
+   "text": "the biggest"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-7-k.mp3",
+   "text": "가장 큰"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-7-k.mp3",
+   "text": "가장 큰"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-8-e.mp3",
+   "text": "here"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-8-k.mp3",
+   "text": "여기서"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-8-e.mp3",
+   "text": "here"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-8-k.mp3",
+   "text": "여기서"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-8-k.mp3",
+   "text": "여기서"
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-9-e.mp3",
+   "text": "My mom is the most beautiful."
+  },
+  {
+   "stage": "match",
+   "rel": "ws34-9-k.mp3",
+   "text": "나의 엄마는 가장 아름다워"
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-9-e.mp3",
+   "text": "My mom is the most beautiful."
+  },
+  {
+   "stage": "memory",
+   "rel": "ws34-9-k.mp3",
+   "text": "나의 엄마는 가장 아름다워"
+  },
+  {
+   "stage": "quiz",
+   "rel": "ws34-9-k.mp3",
+   "text": "나의 엄마는 가장 아름다워"
+  }
+ ]
+}

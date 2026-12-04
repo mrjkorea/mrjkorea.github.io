@@ -1,2690 +1,6629 @@
 {
+ "version": "20261204a",
  "sheets": [
   {
    "n": 1,
    "topic": "Capital letters, vowels, and consonants",
-   "words": [
+   "img": "img/ws01.png",
+   "pdf": "pdf/ws01.pdf",
+   "kind": "sort",
+   "rounds": [
     {
-     "en": "capital",
-     "ko": "대문자",
-     "accept": [
-      "capital"
-     ]
+     "stage": 1,
+     "voice": "match",
+     "ask": "모음인가요, 자음인가요?",
+     "options": [
+      {
+       "key": "vowel",
+       "label": "모음"
+      },
+      {
+       "key": "consonant",
+       "label": "자음"
+      }
+     ],
+     "items": [
+      {
+       "id": "ws01-r1-0",
+       "q": "A",
+       "say": "letter A",
+       "a": "vowel"
+      },
+      {
+       "id": "ws01-r1-1",
+       "q": "E",
+       "say": "letter E",
+       "a": "vowel"
+      },
+      {
+       "id": "ws01-r1-2",
+       "q": "B",
+       "say": "letter B",
+       "a": "consonant"
+      },
+      {
+       "id": "ws01-r1-3",
+       "q": "M",
+       "say": "letter M",
+       "a": "consonant"
+      },
+      {
+       "id": "ws01-r1-4",
+       "q": "Y",
+       "say": "letter Y",
+       "a": "consonant"
+      },
+      {
+       "id": "ws01-r1-5",
+       "q": "Z",
+       "say": "letter Z",
+       "a": "consonant"
+      }
+     ],
+     "audio": "ws01-r1"
     },
     {
-     "en": "small",
-     "ko": "소문자",
-     "accept": [
-      "small"
-     ]
-    },
-    {
-     "en": "vowel",
-     "ko": "모음",
-     "accept": [
-      "vowel"
-     ]
-    },
-    {
-     "en": "consonant",
-     "ko": "자음",
-     "accept": [
-      "consonant"
-     ]
-    },
-    {
-     "en": "alphabet",
-     "ko": "알파벳",
-     "accept": [
-      "alphabet"
-     ]
-    },
-    {
-     "en": "letter",
-     "ko": "글자",
-     "accept": [
-      "letter"
-     ]
-    },
-    {
-     "en": "word",
-     "ko": "단어",
-     "accept": [
-      "word"
-     ]
-    },
-    {
-     "en": "name",
-     "ko": "이름",
-     "accept": [
-      "name"
-     ]
-    },
-    {
-     "en": "box",
-     "ko": "상자",
-     "accept": [
-      "box"
-     ]
-    },
-    {
-     "en": "train",
-     "ko": "기차",
-     "accept": [
-      "train"
-     ]
+     "stage": 2,
+     "voice": "memory",
+     "ask": "대문자인가요, 소문자인가요?",
+     "options": [
+      {
+       "key": "capital",
+       "label": "대문자"
+      },
+      {
+       "key": "lowercase",
+       "label": "소문자"
+      }
+     ],
+     "items": [
+      {
+       "id": "ws01-r2-6",
+       "q": "A",
+       "say": "letter A",
+       "a": "capital"
+      },
+      {
+       "id": "ws01-r2-7",
+       "q": "a",
+       "say": "letter a",
+       "a": "lowercase"
+      },
+      {
+       "id": "ws01-r2-8",
+       "q": "M",
+       "say": "letter M",
+       "a": "capital"
+      },
+      {
+       "id": "ws01-r2-9",
+       "q": "m",
+       "say": "letter m",
+       "a": "lowercase"
+      }
+     ],
+     "audio": "ws01-r2"
     }
    ],
-   "img": "img/ws01.png",
-   "pdf": "pdf/ws01.pdf"
+   "quiz": [
+    {
+     "id": "ws01-r1-0",
+     "q": "A",
+     "say": "letter A",
+     "a": "vowel",
+     "options": [
+      {
+       "key": "vowel",
+       "label": "모음"
+      },
+      {
+       "key": "consonant",
+       "label": "자음"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r1-1",
+     "q": "E",
+     "say": "letter E",
+     "a": "vowel",
+     "options": [
+      {
+       "key": "vowel",
+       "label": "모음"
+      },
+      {
+       "key": "consonant",
+       "label": "자음"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r1-2",
+     "q": "B",
+     "say": "letter B",
+     "a": "consonant",
+     "options": [
+      {
+       "key": "vowel",
+       "label": "모음"
+      },
+      {
+       "key": "consonant",
+       "label": "자음"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r1-3",
+     "q": "M",
+     "say": "letter M",
+     "a": "consonant",
+     "options": [
+      {
+       "key": "vowel",
+       "label": "모음"
+      },
+      {
+       "key": "consonant",
+       "label": "자음"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r1-4",
+     "q": "Y",
+     "say": "letter Y",
+     "a": "consonant",
+     "options": [
+      {
+       "key": "vowel",
+       "label": "모음"
+      },
+      {
+       "key": "consonant",
+       "label": "자음"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r1-5",
+     "q": "Z",
+     "say": "letter Z",
+     "a": "consonant",
+     "options": [
+      {
+       "key": "vowel",
+       "label": "모음"
+      },
+      {
+       "key": "consonant",
+       "label": "자음"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r2-6",
+     "q": "A",
+     "say": "letter A",
+     "a": "capital",
+     "options": [
+      {
+       "key": "capital",
+       "label": "대문자"
+      },
+      {
+       "key": "lowercase",
+       "label": "소문자"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r2-7",
+     "q": "a",
+     "say": "letter a",
+     "a": "lowercase",
+     "options": [
+      {
+       "key": "capital",
+       "label": "대문자"
+      },
+      {
+       "key": "lowercase",
+       "label": "소문자"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r2-8",
+     "q": "M",
+     "say": "letter M",
+     "a": "capital",
+     "options": [
+      {
+       "key": "capital",
+       "label": "대문자"
+      },
+      {
+       "key": "lowercase",
+       "label": "소문자"
+      }
+     ]
+    },
+    {
+     "id": "ws01-r2-9",
+     "q": "m",
+     "say": "letter m",
+     "a": "lowercase",
+     "options": [
+      {
+       "key": "capital",
+       "label": "대문자"
+      },
+      {
+       "key": "lowercase",
+       "label": "소문자"
+      }
+     ]
+    }
+   ]
   },
   {
    "n": 2,
    "topic": "Nouns: people, places, things, and animals",
-   "words": [
+   "img": "img/ws02.png",
+   "pdf": "pdf/ws02.pdf",
+   "kind": "sort",
+   "rounds": [
     {
-     "en": "noun",
-     "ko": "명사",
-     "accept": [
-      "noun"
-     ]
+     "stage": 1,
+     "voice": "match",
+     "ask": "명사인가요?",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ],
+     "items": [
+      {
+       "id": "ws02-r1-0",
+       "q": "man",
+       "say": "man",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-1",
+       "q": "school",
+       "say": "school",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-2",
+       "q": "water",
+       "say": "water",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-3",
+       "q": "money",
+       "say": "money",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-4",
+       "q": "cat",
+       "say": "cat",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-5",
+       "q": "table",
+       "say": "table",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-6",
+       "q": "peace",
+       "say": "peace",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-7",
+       "q": "book",
+       "say": "book",
+       "a": "noun"
+      },
+      {
+       "id": "ws02-r1-8",
+       "q": "good",
+       "say": "good",
+       "a": "notnoun"
+      },
+      {
+       "id": "ws02-r1-9",
+       "q": "say",
+       "say": "say",
+       "a": "notnoun"
+      }
+     ],
+     "audio": "ws02-r1"
     },
     {
-     "en": "person",
-     "ko": "사람",
-     "accept": [
-      "person"
-     ]
-    },
-    {
-     "en": "place",
-     "ko": "장소",
-     "accept": [
-      "place"
-     ]
-    },
-    {
-     "en": "thing",
-     "ko": "사물",
-     "accept": [
-      "thing"
-     ]
-    },
-    {
-     "en": "animal",
-     "ko": "동물",
-     "accept": [
-      "animal"
-     ]
-    },
-    {
-     "en": "countable",
-     "ko": "셀 수 있는",
-     "accept": [
-      "countable"
-     ]
-    },
-    {
-     "en": "uncountable",
-     "ko": "셀 수 없는",
-     "accept": [
-      "uncountable"
-     ]
-    },
-    {
-     "en": "man",
-     "ko": "남자",
-     "accept": [
-      "man"
-     ]
-    },
-    {
-     "en": "school",
-     "ko": "학교",
-     "accept": [
-      "school"
-     ]
-    },
-    {
-     "en": "water",
-     "ko": "물",
-     "accept": [
-      "water"
-     ]
+     "stage": 2,
+     "voice": "memory",
+     "ask": "셀 수 있나요?",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ],
+     "items": [
+      {
+       "id": "ws02-r2-0",
+       "q": "man",
+       "say": "man",
+       "a": "count"
+      },
+      {
+       "id": "ws02-r2-1",
+       "q": "school",
+       "say": "school",
+       "a": "count"
+      },
+      {
+       "id": "ws02-r2-2",
+       "q": "water",
+       "say": "water",
+       "a": "noncount"
+      },
+      {
+       "id": "ws02-r2-3",
+       "q": "money",
+       "say": "money",
+       "a": "noncount"
+      },
+      {
+       "id": "ws02-r2-4",
+       "q": "cat",
+       "say": "cat",
+       "a": "count"
+      },
+      {
+       "id": "ws02-r2-5",
+       "q": "table",
+       "say": "table",
+       "a": "count"
+      },
+      {
+       "id": "ws02-r2-6",
+       "q": "peace",
+       "say": "peace",
+       "a": "noncount"
+      },
+      {
+       "id": "ws02-r2-7",
+       "q": "book",
+       "say": "book",
+       "a": "count"
+      }
+     ],
+     "audio": "ws02-r2"
     }
    ],
-   "img": "img/ws02.png",
-   "pdf": "pdf/ws02.pdf"
+   "quiz": [
+    {
+     "id": "ws02-r1-0",
+     "q": "man",
+     "say": "man",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-1",
+     "q": "school",
+     "say": "school",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-2",
+     "q": "water",
+     "say": "water",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-3",
+     "q": "money",
+     "say": "money",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-4",
+     "q": "cat",
+     "say": "cat",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-5",
+     "q": "table",
+     "say": "table",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-6",
+     "q": "peace",
+     "say": "peace",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-7",
+     "q": "book",
+     "say": "book",
+     "a": "noun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-8",
+     "q": "good",
+     "say": "good",
+     "a": "notnoun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r1-9",
+     "q": "say",
+     "say": "say",
+     "a": "notnoun",
+     "options": [
+      {
+       "key": "noun",
+       "label": "명사"
+      },
+      {
+       "key": "notnoun",
+       "label": "명사 아님"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-0",
+     "q": "man",
+     "say": "man",
+     "a": "count",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-1",
+     "q": "school",
+     "say": "school",
+     "a": "count",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-2",
+     "q": "water",
+     "say": "water",
+     "a": "noncount",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-3",
+     "q": "money",
+     "say": "money",
+     "a": "noncount",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-4",
+     "q": "cat",
+     "say": "cat",
+     "a": "count",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-5",
+     "q": "table",
+     "say": "table",
+     "a": "count",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-6",
+     "q": "peace",
+     "say": "peace",
+     "a": "noncount",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    },
+    {
+     "id": "ws02-r2-7",
+     "q": "book",
+     "say": "book",
+     "a": "count",
+     "options": [
+      {
+       "key": "count",
+       "label": "셀 수 있다"
+      },
+      {
+       "key": "noncount",
+       "label": "셀 수 없다"
+      }
+     ]
+    }
+   ]
   },
   {
    "n": 3,
    "topic": "a, one, and plural -s",
-   "words": [
+   "img": "img/ws03.png",
+   "pdf": "pdf/ws03.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "a",
-     "ko": "하나의",
+     "id": "ws03-0",
+     "ko": "소",
+     "en": "a cow",
      "accept": [
-      "a"
+      "a cow"
      ]
     },
     {
-     "en": "one",
-     "ko": "하나",
+     "id": "ws03-1",
+     "ko": "소 하나",
+     "en": "one cow",
      "accept": [
-      "one"
+      "one cow"
      ]
     },
     {
-     "en": "two",
-     "ko": "둘",
+     "id": "ws03-2",
+     "ko": "소들",
+     "en": "cows",
      "accept": [
-      "two"
+      "cows"
      ]
     },
     {
-     "en": "three",
-     "ko": "셋",
+     "id": "ws03-3",
+     "ko": "원숭이",
+     "en": "a monkey",
      "accept": [
-      "three"
+      "a monkey"
      ]
     },
     {
-     "en": "plural",
-     "ko": "복수",
+     "id": "ws03-4",
+     "ko": "원숭이 하나",
+     "en": "one monkey",
      "accept": [
-      "plural"
+      "one monkey"
      ]
     },
     {
-     "en": "cat",
-     "ko": "고양이",
+     "id": "ws03-5",
+     "ko": "인형들",
+     "en": "dolls",
      "accept": [
-      "cat"
+      "dolls"
      ]
     },
     {
-     "en": "cats",
+     "id": "ws03-6",
+     "ko": "연필 하나",
+     "en": "one pencil",
+     "accept": [
+      "one pencil"
+     ]
+    },
+    {
+     "id": "ws03-7",
+     "ko": "소년 열 명",
+     "en": "ten boys",
+     "accept": [
+      "ten boys"
+     ]
+    },
+    {
+     "id": "ws03-8",
+     "ko": "코끼리",
+     "en": "an elephant",
+     "accept": [
+      "an elephant"
+     ]
+    },
+    {
+     "id": "ws03-9",
      "ko": "고양이들",
+     "en": "cats",
      "accept": [
       "cats"
      ]
-    },
-    {
-     "en": "book",
-     "ko": "책",
-     "accept": [
-      "book"
-     ]
-    },
-    {
-     "en": "books",
-     "ko": "책들",
-     "accept": [
-      "books"
-     ]
-    },
-    {
-     "en": "dog",
-     "ko": "개",
-     "accept": [
-      "dog"
-     ]
     }
    ],
-   "img": "img/ws03.png",
-   "pdf": "pdf/ws03.pdf"
+   "quiz": [
+    {
+     "id": "ws03-0",
+     "ko": "소",
+     "en": "a cow",
+     "accept": [
+      "a cow"
+     ],
+     "say": "소"
+    },
+    {
+     "id": "ws03-1",
+     "ko": "소 하나",
+     "en": "one cow",
+     "accept": [
+      "one cow"
+     ],
+     "say": "소 하나"
+    },
+    {
+     "id": "ws03-2",
+     "ko": "소들",
+     "en": "cows",
+     "accept": [
+      "cows"
+     ],
+     "say": "소들"
+    },
+    {
+     "id": "ws03-3",
+     "ko": "원숭이",
+     "en": "a monkey",
+     "accept": [
+      "a monkey"
+     ],
+     "say": "원숭이"
+    },
+    {
+     "id": "ws03-4",
+     "ko": "원숭이 하나",
+     "en": "one monkey",
+     "accept": [
+      "one monkey"
+     ],
+     "say": "원숭이 하나"
+    },
+    {
+     "id": "ws03-5",
+     "ko": "인형들",
+     "en": "dolls",
+     "accept": [
+      "dolls"
+     ],
+     "say": "인형들"
+    },
+    {
+     "id": "ws03-6",
+     "ko": "연필 하나",
+     "en": "one pencil",
+     "accept": [
+      "one pencil"
+     ],
+     "say": "연필 하나"
+    },
+    {
+     "id": "ws03-7",
+     "ko": "소년 열 명",
+     "en": "ten boys",
+     "accept": [
+      "ten boys"
+     ],
+     "say": "소년 열 명"
+    },
+    {
+     "id": "ws03-8",
+     "ko": "코끼리",
+     "en": "an elephant",
+     "accept": [
+      "an elephant"
+     ],
+     "say": "코끼리"
+    },
+    {
+     "id": "ws03-9",
+     "ko": "고양이들",
+     "en": "cats",
+     "accept": [
+      "cats"
+     ],
+     "say": "고양이들"
+    }
+   ]
   },
   {
    "n": 4,
    "topic": "Irregular plurals",
-   "words": [
+   "img": "img/ws04.png",
+   "pdf": "pdf/ws04.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "irregular",
-     "ko": "불규칙",
+     "id": "ws04-0",
+     "ko": "양",
+     "en": "a sheep",
      "accept": [
-      "irregular"
+      "a sheep"
      ]
     },
     {
-     "en": "plural",
-     "ko": "복수",
-     "accept": [
-      "plural"
-     ]
-    },
-    {
+     "id": "ws04-1",
+     "ko": "양들",
      "en": "sheep",
-     "ko": "양(복수도 sheep)",
      "accept": [
       "sheep"
      ]
     },
     {
-     "en": "mice",
+     "id": "ws04-2",
+     "ko": "쥐",
+     "en": "a mouse",
+     "accept": [
+      "a mouse"
+     ]
+    },
+    {
+     "id": "ws04-3",
      "ko": "쥐들",
+     "en": "mice",
      "accept": [
       "mice"
      ]
     },
     {
-     "en": "fish",
-     "ko": "물고기(복수도 fish)",
+     "id": "ws04-4",
+     "ko": "발",
+     "en": "a foot",
      "accept": [
-      "fish"
+      "a foot"
      ]
     },
     {
+     "id": "ws04-5",
+     "ko": "발들",
+     "en": "feet",
+     "accept": [
+      "feet"
+     ]
+    },
+    {
+     "id": "ws04-6",
+     "ko": "어린이들",
      "en": "children",
-     "ko": "아이들",
      "accept": [
       "children"
      ]
     },
     {
-     "en": "wives",
-     "ko": "아내들",
-     "accept": [
-      "wives"
-     ]
-    },
-    {
-     "en": "stories",
-     "ko": "이야기들",
-     "accept": [
-      "stories"
-     ]
-    },
-    {
-     "en": "geese",
-     "ko": "거위들",
-     "accept": [
-      "geese"
-     ]
-    },
-    {
-     "en": "men",
+     "id": "ws04-7",
      "ko": "남자들",
+     "en": "men",
      "accept": [
       "men"
      ]
+    },
+    {
+     "id": "ws04-8",
+     "ko": "도시들",
+     "en": "cities",
+     "accept": [
+      "cities"
+     ]
+    },
+    {
+     "id": "ws04-9",
+     "ko": "칼들",
+     "en": "knives",
+     "accept": [
+      "knives"
+     ]
     }
    ],
-   "img": "img/ws04.png",
-   "pdf": "pdf/ws04.pdf"
+   "quiz": [
+    {
+     "id": "ws04-0",
+     "ko": "양",
+     "en": "a sheep",
+     "accept": [
+      "a sheep"
+     ],
+     "say": "양"
+    },
+    {
+     "id": "ws04-1",
+     "ko": "양들",
+     "en": "sheep",
+     "accept": [
+      "sheep"
+     ],
+     "say": "양들"
+    },
+    {
+     "id": "ws04-2",
+     "ko": "쥐",
+     "en": "a mouse",
+     "accept": [
+      "a mouse"
+     ],
+     "say": "쥐"
+    },
+    {
+     "id": "ws04-3",
+     "ko": "쥐들",
+     "en": "mice",
+     "accept": [
+      "mice"
+     ],
+     "say": "쥐들"
+    },
+    {
+     "id": "ws04-4",
+     "ko": "발",
+     "en": "a foot",
+     "accept": [
+      "a foot"
+     ],
+     "say": "발"
+    },
+    {
+     "id": "ws04-5",
+     "ko": "발들",
+     "en": "feet",
+     "accept": [
+      "feet"
+     ],
+     "say": "발들"
+    },
+    {
+     "id": "ws04-6",
+     "ko": "어린이들",
+     "en": "children",
+     "accept": [
+      "children"
+     ],
+     "say": "어린이들"
+    },
+    {
+     "id": "ws04-7",
+     "ko": "남자들",
+     "en": "men",
+     "accept": [
+      "men"
+     ],
+     "say": "남자들"
+    },
+    {
+     "id": "ws04-8",
+     "ko": "도시들",
+     "en": "cities",
+     "accept": [
+      "cities"
+     ],
+     "say": "도시들"
+    },
+    {
+     "id": "ws04-9",
+     "ko": "칼들",
+     "en": "knives",
+     "accept": [
+      "knives"
+     ],
+     "say": "칼들"
+    }
+   ]
   },
   {
    "n": 5,
    "topic": "Articles a, an, and the",
-   "words": [
+   "img": "img/ws05.png",
+   "pdf": "pdf/ws05.pdf",
+   "kind": "sort",
+   "rounds": [
     {
-     "en": "a",
-     "ko": "하나의 (자음 앞)",
-     "accept": [
-      "a"
-     ]
+     "stage": 1,
+     "voice": "match",
+     "ask": "a, an, 아니면 없음?",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ],
+     "items": [
+      {
+       "id": "ws05-r1-0",
+       "q": "umbrella",
+       "say": "umbrella",
+       "a": "an"
+      },
+      {
+       "id": "ws05-r1-1",
+       "q": "man",
+       "say": "man",
+       "a": "a"
+      },
+      {
+       "id": "ws05-r1-2",
+       "q": "igloo",
+       "say": "igloo",
+       "a": "an"
+      },
+      {
+       "id": "ws05-r1-3",
+       "q": "ox",
+       "say": "ox",
+       "a": "an"
+      },
+      {
+       "id": "ws05-r1-4",
+       "q": "egg",
+       "say": "egg",
+       "a": "an"
+      },
+      {
+       "id": "ws05-r1-5",
+       "q": "house",
+       "say": "house",
+       "a": "a"
+      },
+      {
+       "id": "ws05-r1-6",
+       "q": "money",
+       "say": "money",
+       "a": "none"
+      },
+      {
+       "id": "ws05-r1-7",
+       "q": "furniture",
+       "say": "furniture",
+       "a": "none"
+      }
+     ],
+     "audio": "ws05-r1"
     },
     {
-     "en": "an",
-     "ko": "하나의 (모음 앞)",
-     "accept": [
-      "an"
-     ]
-    },
-    {
-     "en": "the",
-     "ko": "그",
-     "accept": [
-      "the"
-     ]
-    },
-    {
-     "en": "an apple",
-     "ko": "사과 하나",
-     "accept": [
-      "an apple"
-     ]
-    },
-    {
-     "en": "a book",
-     "ko": "책 한 권",
-     "accept": [
-      "a book"
-     ]
-    },
-    {
-     "en": "an orange",
-     "ko": "오렌지 하나",
-     "accept": [
-      "an orange"
-     ]
-    },
-    {
-     "en": "a man",
-     "ko": "남자 한 명",
-     "accept": [
-      "a man"
-     ]
-    },
-    {
-     "en": "the sun",
-     "ko": "저 태양",
-     "accept": [
-      "the sun"
-     ]
-    },
-    {
-     "en": "umbrella",
-     "ko": "우산",
-     "accept": [
-      "umbrella"
-     ]
-    },
-    {
-     "en": "elephant",
-     "ko": "코끼리",
-     "accept": [
-      "elephant"
-     ]
+     "stage": 2,
+     "voice": "memory",
+     "ask": "‘그’를 붙이면?",
+     "options": [
+      {
+       "key": "the",
+       "label": "the"
+      },
+      {
+       "key": "a",
+       "label": "a"
+      }
+     ],
+     "items": [
+      {
+       "id": "ws05-r2-1",
+       "q": "man",
+       "say": "man",
+       "a": "a"
+      },
+      {
+       "id": "ws05-r2-5",
+       "q": "house",
+       "say": "house",
+       "a": "a"
+      }
+     ],
+     "audio": "ws05-r2"
     }
    ],
-   "img": "img/ws05.png",
-   "pdf": "pdf/ws05.pdf"
+   "quiz": [
+    {
+     "id": "ws05-r1-0",
+     "q": "umbrella",
+     "say": "umbrella",
+     "a": "an",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r1-1",
+     "q": "man",
+     "say": "man",
+     "a": "a",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r1-2",
+     "q": "igloo",
+     "say": "igloo",
+     "a": "an",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r1-3",
+     "q": "ox",
+     "say": "ox",
+     "a": "an",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r1-4",
+     "q": "egg",
+     "say": "egg",
+     "a": "an",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r1-5",
+     "q": "house",
+     "say": "house",
+     "a": "a",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r1-6",
+     "q": "money",
+     "say": "money",
+     "a": "none",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r1-7",
+     "q": "furniture",
+     "say": "furniture",
+     "a": "none",
+     "options": [
+      {
+       "key": "a",
+       "label": "a"
+      },
+      {
+       "key": "an",
+       "label": "an"
+      },
+      {
+       "key": "none",
+       "label": "없음"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r2-1",
+     "q": "man",
+     "say": "man",
+     "a": "a",
+     "options": [
+      {
+       "key": "the",
+       "label": "the"
+      },
+      {
+       "key": "a",
+       "label": "a"
+      }
+     ]
+    },
+    {
+     "id": "ws05-r2-5",
+     "q": "house",
+     "say": "house",
+     "a": "a",
+     "options": [
+      {
+       "key": "the",
+       "label": "the"
+      },
+      {
+       "key": "a",
+       "label": "a"
+      }
+     ]
+    }
+   ]
   },
   {
    "n": 6,
    "topic": "it and this",
-   "words": [
+   "img": "img/ws06.png",
+   "pdf": "pdf/ws06.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "it",
-     "ko": "그것",
+     "id": "ws06-0",
+     "ko": "이것은 사과야",
+     "en": "This is an apple.",
      "accept": [
-      "it"
+      "This is an apple."
      ]
     },
     {
-     "en": "this",
-     "ko": "이것",
+     "id": "ws06-1",
+     "ko": "저것은 멜론이야",
+     "en": "That is a melon.",
      "accept": [
-      "this"
+      "That is a melon."
      ]
     },
     {
-     "en": "that",
-     "ko": "저것",
+     "id": "ws06-2",
+     "ko": "그것은 수박이야",
+     "en": "It is a watermelon.",
      "accept": [
-      "that"
+      "It is a watermelon."
      ]
     },
     {
-     "en": "this is",
-     "ko": "이것은 ~이다",
+     "id": "ws06-3",
+     "ko": "이것은 고양이야",
+     "en": "This is a cat.",
      "accept": [
-      "this is"
+      "This is a cat."
      ]
     },
     {
-     "en": "that is",
-     "ko": "저것은 ~이다",
+     "id": "ws06-4",
+     "ko": "저것은 곰이야",
+     "en": "That is a bear.",
      "accept": [
-      "that is"
+      "That is a bear."
      ]
     },
     {
-     "en": "what is",
-     "ko": "~은 무엇인가?",
+     "id": "ws06-5",
+     "ko": "그것은 원숭이야",
+     "en": "It is a monkey.",
      "accept": [
-      "what is"
+      "It is a monkey."
      ]
     },
     {
-     "en": "apple",
-     "ko": "사과",
+     "id": "ws06-6",
+     "ko": "이것은 돼지야",
+     "en": "This is a pig.",
      "accept": [
-      "apple"
+      "This is a pig."
      ]
     },
     {
-     "en": "book",
-     "ko": "책",
+     "id": "ws06-7",
+     "ko": "그것은 상자야",
+     "en": "It is a box.",
      "accept": [
-      "book"
+      "It is a box."
      ]
     },
     {
-     "en": "cat",
-     "ko": "고양이",
+     "id": "ws06-8",
+     "ko": "저것은 인형이야",
+     "en": "That is a doll.",
      "accept": [
-      "cat"
+      "That is a doll."
      ]
     },
     {
-     "en": "box",
-     "ko": "상자",
+     "id": "ws06-9",
+     "ko": "저것은 차야",
+     "en": "That is a car.",
      "accept": [
-      "box"
+      "That is a car."
      ]
     }
    ],
-   "img": "img/ws06.png",
-   "pdf": "pdf/ws06.pdf"
+   "quiz": [
+    {
+     "id": "ws06-0",
+     "ko": "이것은 사과야",
+     "en": "This is an apple.",
+     "accept": [
+      "This is an apple."
+     ],
+     "say": "이것은 사과야"
+    },
+    {
+     "id": "ws06-1",
+     "ko": "저것은 멜론이야",
+     "en": "That is a melon.",
+     "accept": [
+      "That is a melon."
+     ],
+     "say": "저것은 멜론이야"
+    },
+    {
+     "id": "ws06-2",
+     "ko": "그것은 수박이야",
+     "en": "It is a watermelon.",
+     "accept": [
+      "It is a watermelon."
+     ],
+     "say": "그것은 수박이야"
+    },
+    {
+     "id": "ws06-3",
+     "ko": "이것은 고양이야",
+     "en": "This is a cat.",
+     "accept": [
+      "This is a cat."
+     ],
+     "say": "이것은 고양이야"
+    },
+    {
+     "id": "ws06-4",
+     "ko": "저것은 곰이야",
+     "en": "That is a bear.",
+     "accept": [
+      "That is a bear."
+     ],
+     "say": "저것은 곰이야"
+    },
+    {
+     "id": "ws06-5",
+     "ko": "그것은 원숭이야",
+     "en": "It is a monkey.",
+     "accept": [
+      "It is a monkey."
+     ],
+     "say": "그것은 원숭이야"
+    },
+    {
+     "id": "ws06-6",
+     "ko": "이것은 돼지야",
+     "en": "This is a pig.",
+     "accept": [
+      "This is a pig."
+     ],
+     "say": "이것은 돼지야"
+    },
+    {
+     "id": "ws06-7",
+     "ko": "그것은 상자야",
+     "en": "It is a box.",
+     "accept": [
+      "It is a box."
+     ],
+     "say": "그것은 상자야"
+    },
+    {
+     "id": "ws06-8",
+     "ko": "저것은 인형이야",
+     "en": "That is a doll.",
+     "accept": [
+      "That is a doll."
+     ],
+     "say": "저것은 인형이야"
+    },
+    {
+     "id": "ws06-9",
+     "ko": "저것은 차야",
+     "en": "That is a car.",
+     "accept": [
+      "That is a car."
+     ],
+     "say": "저것은 차야"
+    }
+   ]
   },
   {
    "n": 7,
    "topic": "this and that with adjectives",
-   "words": [
+   "img": "img/ws07.png",
+   "pdf": "pdf/ws07.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "this",
-     "ko": "이",
+     "id": "ws07-0",
+     "ko": "이 애완동물은 약해",
+     "en": "This pet is weak.",
      "accept": [
-      "this"
+      "This pet is weak."
      ]
     },
     {
-     "en": "that",
-     "ko": "저",
+     "id": "ws07-1",
+     "ko": "저 애완동물은 약해",
+     "en": "That pet is weak.",
      "accept": [
-      "that"
+      "That pet is weak."
      ]
     },
     {
-     "en": "big",
-     "ko": "큰",
+     "id": "ws07-2",
+     "ko": "이 책은 커",
+     "en": "This book is big.",
      "accept": [
-      "big"
+      "This book is big."
      ]
     },
     {
-     "en": "small",
-     "ko": "작은",
+     "id": "ws07-3",
+     "ko": "저 고양이는 뚱뚱해",
+     "en": "That cat is fat.",
      "accept": [
-      "small"
+      "That cat is fat."
      ]
     },
     {
-     "en": "fat",
-     "ko": "뚱뚱한",
+     "id": "ws07-4",
+     "ko": "이것은 큰 책이야",
+     "en": "This is a big book.",
      "accept": [
-      "fat"
+      "This is a big book."
      ]
     },
     {
-     "en": "thin",
-     "ko": "마른",
+     "id": "ws07-5",
+     "ko": "저것은 뚱뚱한 고양이야",
+     "en": "That is a fat cat.",
      "accept": [
-      "thin"
+      "That is a fat cat."
      ]
     },
     {
-     "en": "new",
-     "ko": "새로운",
+     "id": "ws07-6",
+     "ko": "이 쿠키들은 좋아",
+     "en": "These cookies are good.",
      "accept": [
-      "new"
+      "These cookies are good."
      ]
     },
     {
-     "en": "old",
-     "ko": "오래된",
+     "id": "ws07-7",
+     "ko": "저 케이크들은 나빠",
+     "en": "Those cakes are bad.",
      "accept": [
-      "old"
+      "Those cakes are bad."
      ]
     },
     {
-     "en": "this book",
-     "ko": "이 책",
+     "id": "ws07-8",
+     "ko": "이 차들은 빨라",
+     "en": "These cars are fast.",
      "accept": [
-      "this book"
+      "These cars are fast."
      ]
     },
     {
-     "en": "that cat",
-     "ko": "저 고양이",
+     "id": "ws07-9",
+     "ko": "이 지도는 좋아",
+     "en": "This map is good.",
      "accept": [
-      "that cat"
+      "This map is good."
      ]
     }
    ],
-   "img": "img/ws07.png",
-   "pdf": "pdf/ws07.pdf"
+   "quiz": [
+    {
+     "id": "ws07-0",
+     "ko": "이 애완동물은 약해",
+     "en": "This pet is weak.",
+     "accept": [
+      "This pet is weak."
+     ],
+     "say": "이 애완동물은 약해"
+    },
+    {
+     "id": "ws07-1",
+     "ko": "저 애완동물은 약해",
+     "en": "That pet is weak.",
+     "accept": [
+      "That pet is weak."
+     ],
+     "say": "저 애완동물은 약해"
+    },
+    {
+     "id": "ws07-2",
+     "ko": "이 책은 커",
+     "en": "This book is big.",
+     "accept": [
+      "This book is big."
+     ],
+     "say": "이 책은 커"
+    },
+    {
+     "id": "ws07-3",
+     "ko": "저 고양이는 뚱뚱해",
+     "en": "That cat is fat.",
+     "accept": [
+      "That cat is fat."
+     ],
+     "say": "저 고양이는 뚱뚱해"
+    },
+    {
+     "id": "ws07-4",
+     "ko": "이것은 큰 책이야",
+     "en": "This is a big book.",
+     "accept": [
+      "This is a big book."
+     ],
+     "say": "이것은 큰 책이야"
+    },
+    {
+     "id": "ws07-5",
+     "ko": "저것은 뚱뚱한 고양이야",
+     "en": "That is a fat cat.",
+     "accept": [
+      "That is a fat cat."
+     ],
+     "say": "저것은 뚱뚱한 고양이야"
+    },
+    {
+     "id": "ws07-6",
+     "ko": "이 쿠키들은 좋아",
+     "en": "These cookies are good.",
+     "accept": [
+      "These cookies are good."
+     ],
+     "say": "이 쿠키들은 좋아"
+    },
+    {
+     "id": "ws07-7",
+     "ko": "저 케이크들은 나빠",
+     "en": "Those cakes are bad.",
+     "accept": [
+      "Those cakes are bad."
+     ],
+     "say": "저 케이크들은 나빠"
+    },
+    {
+     "id": "ws07-8",
+     "ko": "이 차들은 빨라",
+     "en": "These cars are fast.",
+     "accept": [
+      "These cars are fast."
+     ],
+     "say": "이 차들은 빨라"
+    },
+    {
+     "id": "ws07-9",
+     "ko": "이 지도는 좋아",
+     "en": "This map is good.",
+     "accept": [
+      "This map is good."
+     ],
+     "say": "이 지도는 좋아"
+    }
+   ]
   },
   {
    "n": 8,
    "topic": "This is and That is",
-   "words": [
+   "img": "img/ws08.png",
+   "pdf": "pdf/ws08.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "this is",
-     "ko": "이것은 ~이다",
+     "id": "ws08-0",
+     "ko": "이것은 사과야",
+     "en": "This is an apple.",
      "accept": [
-      "this is"
+      "This is an apple."
      ]
     },
     {
-     "en": "that is",
-     "ko": "저것은 ~이다",
+     "id": "ws08-1",
+     "ko": "저것은 멜론이야",
+     "en": "That is a melon.",
      "accept": [
-      "that is"
+      "That is a melon."
      ]
     },
     {
-     "en": "these are",
-     "ko": "이것들은 ~이다",
+     "id": "ws08-2",
+     "ko": "그것은 수박이야",
+     "en": "It is a watermelon.",
      "accept": [
-      "these are"
+      "It is a watermelon."
      ]
     },
     {
-     "en": "those are",
-     "ko": "저것들은 ~이다",
+     "id": "ws08-3",
+     "ko": "이것들은 포도들이야",
+     "en": "These are grapes.",
      "accept": [
-      "those are"
+      "These are grapes."
      ]
     },
     {
-     "en": "is",
-     "ko": "~이다 (단수)",
+     "id": "ws08-4",
+     "ko": "저것들은 사과들이야",
+     "en": "Those are apples.",
      "accept": [
-      "is"
+      "Those are apples."
      ]
     },
     {
-     "en": "are",
-     "ko": "~이다 (복수)",
+     "id": "ws08-5",
+     "ko": "그것들은 멜론들이야",
+     "en": "They are melons.",
      "accept": [
-      "are"
+      "They are melons."
      ]
     },
     {
-     "en": "apple",
-     "ko": "사과",
+     "id": "ws08-6",
+     "ko": "이것은 복숭아야",
+     "en": "This is a peach.",
      "accept": [
-      "apple"
+      "This is a peach."
      ]
     },
     {
-     "en": "grape",
-     "ko": "포도",
+     "id": "ws08-7",
+     "ko": "이것들은 오렌지들이야",
+     "en": "These are oranges.",
      "accept": [
-      "grape"
+      "These are oranges."
      ]
     },
     {
-     "en": "melon",
-     "ko": "멜론",
+     "id": "ws08-8",
+     "ko": "저것은 키위야",
+     "en": "That is a kiwi.",
      "accept": [
-      "melon"
+      "That is a kiwi."
      ]
     },
     {
-     "en": "watermelon",
-     "ko": "수박",
+     "id": "ws08-9",
+     "ko": "저것들은 배들이야",
+     "en": "Those are pears.",
      "accept": [
-      "watermelon"
+      "Those are pears."
      ]
     }
    ],
-   "img": "img/ws08.png",
-   "pdf": "pdf/ws08.pdf"
+   "quiz": [
+    {
+     "id": "ws08-0",
+     "ko": "이것은 사과야",
+     "en": "This is an apple.",
+     "accept": [
+      "This is an apple."
+     ],
+     "say": "이것은 사과야"
+    },
+    {
+     "id": "ws08-1",
+     "ko": "저것은 멜론이야",
+     "en": "That is a melon.",
+     "accept": [
+      "That is a melon."
+     ],
+     "say": "저것은 멜론이야"
+    },
+    {
+     "id": "ws08-2",
+     "ko": "그것은 수박이야",
+     "en": "It is a watermelon.",
+     "accept": [
+      "It is a watermelon."
+     ],
+     "say": "그것은 수박이야"
+    },
+    {
+     "id": "ws08-3",
+     "ko": "이것들은 포도들이야",
+     "en": "These are grapes.",
+     "accept": [
+      "These are grapes."
+     ],
+     "say": "이것들은 포도들이야"
+    },
+    {
+     "id": "ws08-4",
+     "ko": "저것들은 사과들이야",
+     "en": "Those are apples.",
+     "accept": [
+      "Those are apples."
+     ],
+     "say": "저것들은 사과들이야"
+    },
+    {
+     "id": "ws08-5",
+     "ko": "그것들은 멜론들이야",
+     "en": "They are melons.",
+     "accept": [
+      "They are melons."
+     ],
+     "say": "그것들은 멜론들이야"
+    },
+    {
+     "id": "ws08-6",
+     "ko": "이것은 복숭아야",
+     "en": "This is a peach.",
+     "accept": [
+      "This is a peach."
+     ],
+     "say": "이것은 복숭아야"
+    },
+    {
+     "id": "ws08-7",
+     "ko": "이것들은 오렌지들이야",
+     "en": "These are oranges.",
+     "accept": [
+      "These are oranges."
+     ],
+     "say": "이것들은 오렌지들이야"
+    },
+    {
+     "id": "ws08-8",
+     "ko": "저것은 키위야",
+     "en": "That is a kiwi.",
+     "accept": [
+      "That is a kiwi."
+     ],
+     "say": "저것은 키위야"
+    },
+    {
+     "id": "ws08-9",
+     "ko": "저것들은 배들이야",
+     "en": "Those are pears.",
+     "accept": [
+      "Those are pears."
+     ],
+     "say": "저것들은 배들이야"
+    }
+   ]
   },
   {
    "n": 9,
    "topic": "Personal pronouns",
-   "words": [
+   "img": "img/ws09.png",
+   "pdf": "pdf/ws09.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "I",
+     "id": "ws09-0",
      "ko": "나는",
+     "en": "I",
      "accept": [
       "I"
      ]
     },
     {
-     "en": "you",
+     "id": "ws09-1",
      "ko": "너는",
+     "en": "you",
      "accept": [
       "you"
      ]
     },
     {
-     "en": "he",
+     "id": "ws09-2",
      "ko": "그는",
+     "en": "he",
      "accept": [
       "he"
      ]
     },
     {
-     "en": "she",
+     "id": "ws09-3",
      "ko": "그녀는",
+     "en": "she",
      "accept": [
       "she"
      ]
     },
     {
-     "en": "it",
-     "ko": "그것은",
-     "accept": [
-      "it"
-     ]
-    },
-    {
-     "en": "we",
+     "id": "ws09-4",
      "ko": "우리는",
+     "en": "we",
      "accept": [
       "we"
      ]
     },
     {
-     "en": "they",
+     "id": "ws09-5",
      "ko": "그들은",
+     "en": "they",
      "accept": [
       "they"
      ]
     },
     {
-     "en": "my",
-     "ko": "나의",
+     "id": "ws09-6",
+     "ko": "이것은",
+     "en": "this",
      "accept": [
-      "my"
+      "this"
      ]
     },
     {
-     "en": "your",
-     "ko": "너의",
+     "id": "ws09-7",
+     "ko": "저것들은",
+     "en": "those",
      "accept": [
-      "your"
+      "those"
      ]
     },
     {
-     "en": "their",
-     "ko": "그들의",
+     "id": "ws09-8",
+     "ko": "나는 수영했다",
+     "en": "I swam.",
      "accept": [
-      "their"
+      "I swam."
+     ]
+    },
+    {
+     "id": "ws09-9",
+     "ko": "그들은 수영했다",
+     "en": "They swam.",
+     "accept": [
+      "They swam."
      ]
     }
    ],
-   "img": "img/ws09.png",
-   "pdf": "pdf/ws09.pdf"
+   "quiz": [
+    {
+     "id": "ws09-0",
+     "ko": "나는",
+     "en": "I",
+     "accept": [
+      "I"
+     ],
+     "say": "나는"
+    },
+    {
+     "id": "ws09-1",
+     "ko": "너는",
+     "en": "you",
+     "accept": [
+      "you"
+     ],
+     "say": "너는"
+    },
+    {
+     "id": "ws09-2",
+     "ko": "그는",
+     "en": "he",
+     "accept": [
+      "he"
+     ],
+     "say": "그는"
+    },
+    {
+     "id": "ws09-3",
+     "ko": "그녀는",
+     "en": "she",
+     "accept": [
+      "she"
+     ],
+     "say": "그녀는"
+    },
+    {
+     "id": "ws09-4",
+     "ko": "우리는",
+     "en": "we",
+     "accept": [
+      "we"
+     ],
+     "say": "우리는"
+    },
+    {
+     "id": "ws09-5",
+     "ko": "그들은",
+     "en": "they",
+     "accept": [
+      "they"
+     ],
+     "say": "그들은"
+    },
+    {
+     "id": "ws09-6",
+     "ko": "이것은",
+     "en": "this",
+     "accept": [
+      "this"
+     ],
+     "say": "이것은"
+    },
+    {
+     "id": "ws09-7",
+     "ko": "저것들은",
+     "en": "those",
+     "accept": [
+      "those"
+     ],
+     "say": "저것들은"
+    },
+    {
+     "id": "ws09-8",
+     "ko": "나는 수영했다",
+     "en": "I swam.",
+     "accept": [
+      "I swam."
+     ],
+     "say": "나는 수영했다"
+    },
+    {
+     "id": "ws09-9",
+     "ko": "그들은 수영했다",
+     "en": "They swam.",
+     "accept": [
+      "They swam."
+     ],
+     "say": "그들은 수영했다"
+    }
+   ]
   },
   {
    "n": 10,
    "topic": "Subject and object pronouns",
-   "words": [
+   "img": "img/ws10.png",
+   "pdf": "pdf/ws10.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "I",
-     "ko": "나는 (주격)",
+     "id": "ws10-0",
+     "ko": "나는 그를 만났다",
+     "en": "I met him.",
      "accept": [
-      "I"
+      "I met him."
      ]
     },
     {
-     "en": "me",
-     "ko": "나를 (목적격)",
+     "id": "ws10-1",
+     "ko": "그는 나를 만났다",
+     "en": "He met me.",
      "accept": [
-      "me"
+      "He met me."
      ]
     },
     {
-     "en": "you",
-     "ko": "너를",
+     "id": "ws10-2",
+     "ko": "그녀는 우리를 만났다",
+     "en": "She met us.",
      "accept": [
-      "you"
+      "She met us."
      ]
     },
     {
-     "en": "him",
-     "ko": "그를",
+     "id": "ws10-3",
+     "ko": "우리는 그들을 만났다",
+     "en": "We met them.",
      "accept": [
-      "him"
+      "We met them."
      ]
     },
     {
-     "en": "her",
-     "ko": "그녀를",
+     "id": "ws10-4",
+     "ko": "너는 그녀를 만났다",
+     "en": "You met her.",
      "accept": [
-      "her"
+      "You met her."
      ]
     },
     {
-     "en": "us",
-     "ko": "우리를",
+     "id": "ws10-5",
+     "ko": "그것은 너를 만났다",
+     "en": "It met you.",
      "accept": [
-      "us"
+      "It met you."
      ]
     },
     {
-     "en": "them",
-     "ko": "그들을",
+     "id": "ws10-6",
+     "ko": "나는 그들을 봤다",
+     "en": "I saw them.",
      "accept": [
-      "them"
+      "I saw them."
      ]
     },
     {
-     "en": "he",
-     "ko": "그는",
+     "id": "ws10-7",
+     "ko": "그녀는 나를 봤다",
+     "en": "She saw me.",
      "accept": [
-      "he"
+      "She saw me."
      ]
     },
     {
-     "en": "we",
-     "ko": "우리는",
+     "id": "ws10-8",
+     "ko": "그것들은 우리를 봤다",
+     "en": "They saw us.",
      "accept": [
-      "we"
+      "They saw us."
      ]
     },
     {
-     "en": "they",
-     "ko": "그들은",
+     "id": "ws10-9",
+     "ko": "너는 그를 봤다",
+     "en": "You saw him.",
      "accept": [
-      "they"
+      "You saw him."
      ]
     }
    ],
-   "img": "img/ws10.png",
-   "pdf": "pdf/ws10.pdf"
+   "quiz": [
+    {
+     "id": "ws10-0",
+     "ko": "나는 그를 만났다",
+     "en": "I met him.",
+     "accept": [
+      "I met him."
+     ],
+     "say": "나는 그를 만났다"
+    },
+    {
+     "id": "ws10-1",
+     "ko": "그는 나를 만났다",
+     "en": "He met me.",
+     "accept": [
+      "He met me."
+     ],
+     "say": "그는 나를 만났다"
+    },
+    {
+     "id": "ws10-2",
+     "ko": "그녀는 우리를 만났다",
+     "en": "She met us.",
+     "accept": [
+      "She met us."
+     ],
+     "say": "그녀는 우리를 만났다"
+    },
+    {
+     "id": "ws10-3",
+     "ko": "우리는 그들을 만났다",
+     "en": "We met them.",
+     "accept": [
+      "We met them."
+     ],
+     "say": "우리는 그들을 만났다"
+    },
+    {
+     "id": "ws10-4",
+     "ko": "너는 그녀를 만났다",
+     "en": "You met her.",
+     "accept": [
+      "You met her."
+     ],
+     "say": "너는 그녀를 만났다"
+    },
+    {
+     "id": "ws10-5",
+     "ko": "그것은 너를 만났다",
+     "en": "It met you.",
+     "accept": [
+      "It met you."
+     ],
+     "say": "그것은 너를 만났다"
+    },
+    {
+     "id": "ws10-6",
+     "ko": "나는 그들을 봤다",
+     "en": "I saw them.",
+     "accept": [
+      "I saw them."
+     ],
+     "say": "나는 그들을 봤다"
+    },
+    {
+     "id": "ws10-7",
+     "ko": "그녀는 나를 봤다",
+     "en": "She saw me.",
+     "accept": [
+      "She saw me."
+     ],
+     "say": "그녀는 나를 봤다"
+    },
+    {
+     "id": "ws10-8",
+     "ko": "그것들은 우리를 봤다",
+     "en": "They saw us.",
+     "accept": [
+      "They saw us."
+     ],
+     "say": "그것들은 우리를 봤다"
+    },
+    {
+     "id": "ws10-9",
+     "ko": "너는 그를 봤다",
+     "en": "You saw him.",
+     "accept": [
+      "You saw him."
+     ],
+     "say": "너는 그를 봤다"
+    }
+   ]
   },
   {
    "n": 11,
    "topic": "Possessive pronouns",
-   "words": [
+   "img": "img/ws11.png",
+   "pdf": "pdf/ws11.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "my",
-     "ko": "나의",
+     "id": "ws11-0",
+     "ko": "나의 책",
+     "en": "my book",
      "accept": [
-      "my"
+      "my book"
      ]
     },
     {
+     "id": "ws11-1",
+     "ko": "나의것",
      "en": "mine",
-     "ko": "나의 것",
      "accept": [
       "mine"
      ]
     },
     {
-     "en": "your",
-     "ko": "너의",
+     "id": "ws11-2",
+     "ko": "그의 고양이",
+     "en": "his cat",
      "accept": [
-      "your"
+      "his cat"
      ]
     },
     {
-     "en": "yours",
-     "ko": "너의 것",
-     "accept": [
-      "yours"
-     ]
-    },
-    {
+     "id": "ws11-3",
+     "ko": "그의것",
      "en": "his",
-     "ko": "그의 것",
      "accept": [
       "his"
      ]
     },
     {
+     "id": "ws11-4",
+     "ko": "그녀의것",
      "en": "hers",
-     "ko": "그녀의 것",
      "accept": [
       "hers"
      ]
     },
     {
-     "en": "our",
-     "ko": "우리의",
+     "id": "ws11-5",
+     "ko": "우리의 책",
+     "en": "our book",
      "accept": [
-      "our"
+      "our book"
      ]
     },
     {
+     "id": "ws11-6",
+     "ko": "우리의것",
      "en": "ours",
-     "ko": "우리의 것",
      "accept": [
       "ours"
      ]
     },
     {
+     "id": "ws11-7",
+     "ko": "그들의것",
      "en": "theirs",
-     "ko": "그들의 것",
      "accept": [
       "theirs"
      ]
     },
     {
-     "en": "book",
-     "ko": "책",
+     "id": "ws11-8",
+     "ko": "너의것",
+     "en": "yours",
      "accept": [
-      "book"
+      "yours"
+     ]
+    },
+    {
+     "id": "ws11-9",
+     "ko": "우리의 책은 커",
+     "en": "Our book is big.",
+     "accept": [
+      "Our book is big."
      ]
     }
    ],
-   "img": "img/ws11.png",
-   "pdf": "pdf/ws11.pdf"
+   "quiz": [
+    {
+     "id": "ws11-0",
+     "ko": "나의 책",
+     "en": "my book",
+     "accept": [
+      "my book"
+     ],
+     "say": "나의 책"
+    },
+    {
+     "id": "ws11-1",
+     "ko": "나의것",
+     "en": "mine",
+     "accept": [
+      "mine"
+     ],
+     "say": "나의것"
+    },
+    {
+     "id": "ws11-2",
+     "ko": "그의 고양이",
+     "en": "his cat",
+     "accept": [
+      "his cat"
+     ],
+     "say": "그의 고양이"
+    },
+    {
+     "id": "ws11-3",
+     "ko": "그의것",
+     "en": "his",
+     "accept": [
+      "his"
+     ],
+     "say": "그의것"
+    },
+    {
+     "id": "ws11-4",
+     "ko": "그녀의것",
+     "en": "hers",
+     "accept": [
+      "hers"
+     ],
+     "say": "그녀의것"
+    },
+    {
+     "id": "ws11-5",
+     "ko": "우리의 책",
+     "en": "our book",
+     "accept": [
+      "our book"
+     ],
+     "say": "우리의 책"
+    },
+    {
+     "id": "ws11-6",
+     "ko": "우리의것",
+     "en": "ours",
+     "accept": [
+      "ours"
+     ],
+     "say": "우리의것"
+    },
+    {
+     "id": "ws11-7",
+     "ko": "그들의것",
+     "en": "theirs",
+     "accept": [
+      "theirs"
+     ],
+     "say": "그들의것"
+    },
+    {
+     "id": "ws11-8",
+     "ko": "너의것",
+     "en": "yours",
+     "accept": [
+      "yours"
+     ],
+     "say": "너의것"
+    },
+    {
+     "id": "ws11-9",
+     "ko": "우리의 책은 커",
+     "en": "Our book is big.",
+     "accept": [
+      "Our book is big."
+     ],
+     "say": "우리의 책은 커"
+    }
+   ]
   },
   {
    "n": 12,
    "topic": "Be-verb affirmative",
-   "words": [
+   "img": "img/ws12.png",
+   "pdf": "pdf/ws12.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "I am",
-     "ko": "나는 ~이다",
+     "id": "ws12-0",
+     "ko": "나는 조용해",
+     "en": "I am quiet.",
      "accept": [
-      "I am",
-      "i'm"
+      "I am quiet."
      ]
     },
     {
-     "en": "you are",
-     "ko": "너는 ~이다",
+     "id": "ws12-1",
+     "ko": "너는 슬퍼",
+     "en": "You are sad.",
      "accept": [
-      "you are",
-      "you're"
+      "You are sad."
      ]
     },
     {
-     "en": "he is",
-     "ko": "그는 ~이다",
+     "id": "ws12-2",
+     "ko": "그것은 고양이야",
+     "en": "It is a cat.",
      "accept": [
-      "he is",
-      "he's"
+      "It is a cat."
      ]
     },
     {
-     "en": "she is",
-     "ko": "그녀는 ~이다",
+     "id": "ws12-3",
+     "ko": "그는 아빠야",
+     "en": "He is a dad.",
      "accept": [
-      "she is",
-      "she's"
+      "He is a dad."
      ]
     },
     {
-     "en": "it is",
-     "ko": "그것은 ~이다",
+     "id": "ws12-4",
+     "ko": "그들은 여기 있어",
+     "en": "They are here.",
      "accept": [
-      "it is",
-      "it's"
+      "They are here."
      ]
     },
     {
-     "en": "we are",
-     "ko": "우리는 ~이다",
+     "id": "ws12-5",
+     "ko": "고양이들은 저기 있어",
+     "en": "Cats are there.",
      "accept": [
-      "we are",
-      "we're"
+      "Cats are there."
      ]
     },
     {
-     "en": "they are",
-     "ko": "그들은 ~이다",
+     "id": "ws12-6",
+     "ko": "진호는 아시아인이야",
+     "en": "Jinho is Asian.",
      "accept": [
-      "they are",
-      "they're"
+      "Jinho is Asian."
      ]
     },
     {
-     "en": "am",
-     "ko": "~이다 (I)",
+     "id": "ws12-7",
+     "ko": "너는 귀여워",
+     "en": "You are cute.",
      "accept": [
-      "am"
+      "You are cute."
      ]
     },
     {
-     "en": "is",
-     "ko": "~이다 (he)",
+     "id": "ws12-8",
+     "ko": "고양이는 귀여워",
+     "en": "A cat is cute.",
      "accept": [
-      "is"
+      "A cat is cute."
      ]
     },
     {
-     "en": "are",
-     "ko": "~이다 (they)",
+     "id": "ws12-9",
+     "ko": "우리는 최고야",
+     "en": "We are the best.",
      "accept": [
-      "are"
+      "We are the best."
      ]
     }
    ],
-   "img": "img/ws12.png",
-   "pdf": "pdf/ws12.pdf"
+   "quiz": [
+    {
+     "id": "ws12-0",
+     "ko": "나는 조용해",
+     "en": "I am quiet.",
+     "accept": [
+      "I am quiet."
+     ],
+     "say": "나는 조용해"
+    },
+    {
+     "id": "ws12-1",
+     "ko": "너는 슬퍼",
+     "en": "You are sad.",
+     "accept": [
+      "You are sad."
+     ],
+     "say": "너는 슬퍼"
+    },
+    {
+     "id": "ws12-2",
+     "ko": "그것은 고양이야",
+     "en": "It is a cat.",
+     "accept": [
+      "It is a cat."
+     ],
+     "say": "그것은 고양이야"
+    },
+    {
+     "id": "ws12-3",
+     "ko": "그는 아빠야",
+     "en": "He is a dad.",
+     "accept": [
+      "He is a dad."
+     ],
+     "say": "그는 아빠야"
+    },
+    {
+     "id": "ws12-4",
+     "ko": "그들은 여기 있어",
+     "en": "They are here.",
+     "accept": [
+      "They are here."
+     ],
+     "say": "그들은 여기 있어"
+    },
+    {
+     "id": "ws12-5",
+     "ko": "고양이들은 저기 있어",
+     "en": "Cats are there.",
+     "accept": [
+      "Cats are there."
+     ],
+     "say": "고양이들은 저기 있어"
+    },
+    {
+     "id": "ws12-6",
+     "ko": "진호는 아시아인이야",
+     "en": "Jinho is Asian.",
+     "accept": [
+      "Jinho is Asian."
+     ],
+     "say": "진호는 아시아인이야"
+    },
+    {
+     "id": "ws12-7",
+     "ko": "너는 귀여워",
+     "en": "You are cute.",
+     "accept": [
+      "You are cute."
+     ],
+     "say": "너는 귀여워"
+    },
+    {
+     "id": "ws12-8",
+     "ko": "고양이는 귀여워",
+     "en": "A cat is cute.",
+     "accept": [
+      "A cat is cute."
+     ],
+     "say": "고양이는 귀여워"
+    },
+    {
+     "id": "ws12-9",
+     "ko": "우리는 최고야",
+     "en": "We are the best.",
+     "accept": [
+      "We are the best."
+     ],
+     "say": "우리는 최고야"
+    }
+   ]
   },
   {
    "n": 13,
    "topic": "Be-verb practice",
-   "words": [
+   "img": "img/ws13.png",
+   "pdf": "pdf/ws13.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "am",
-     "ko": "~이다 (I)",
+     "id": "ws13-0",
+     "ko": "나는 아시아인이야",
+     "en": "I am Asian.",
      "accept": [
-      "am"
+      "I am Asian."
      ]
     },
     {
-     "en": "is",
-     "ko": "~이다 (he)",
+     "id": "ws13-1",
+     "ko": "나는 아시아인이 아니야",
+     "en": "I am not Asian.",
      "accept": [
-      "is"
+      "I am not Asian."
      ]
     },
     {
-     "en": "are",
-     "ko": "~이다 (they)",
+     "id": "ws13-2",
+     "ko": "나는 아시아인이니?",
+     "en": "Am I Asian?",
      "accept": [
-      "are"
+      "Am I Asian?"
      ]
     },
     {
-     "en": "I am",
-     "ko": "나는 ~이다",
+     "id": "ws13-3",
+     "ko": "그는 대단해",
+     "en": "He is great.",
      "accept": [
-      "I am",
-      "i'm"
+      "He is great."
      ]
     },
     {
-     "en": "he is",
-     "ko": "그는 ~이다",
+     "id": "ws13-4",
+     "ko": "그는 대단하지 않아",
+     "en": "He is not great.",
      "accept": [
-      "he is",
-      "he's"
+      "He is not great."
      ]
     },
     {
-     "en": "they are",
-     "ko": "그들은 ~이다",
+     "id": "ws13-5",
+     "ko": "그는 대단하니?",
+     "en": "Is he great?",
      "accept": [
-      "they are",
-      "they're"
+      "Is he great?"
      ]
     },
     {
-     "en": "it is",
-     "ko": "그것은 ~이다",
+     "id": "ws13-6",
+     "ko": "그들은 여기에 있어",
+     "en": "They are here.",
      "accept": [
-      "it is",
-      "it's"
+      "They are here."
      ]
     },
     {
-     "en": "we are",
-     "ko": "우리는 ~이다",
+     "id": "ws13-7",
+     "ko": "그들은 여기에 있지 않아",
+     "en": "They are not here.",
      "accept": [
-      "we are",
-      "we're"
+      "They are not here."
      ]
     },
     {
-     "en": "you are",
-     "ko": "너는 ~이다",
+     "id": "ws13-8",
+     "ko": "그들은 여기에 있니?",
+     "en": "Are they here?",
      "accept": [
-      "you are",
-      "you're"
+      "Are they here?"
      ]
     },
     {
-     "en": "not",
-     "ko": "아니다",
+     "id": "ws13-9",
+     "ko": "고양이들은 커",
+     "en": "Cats are big.",
      "accept": [
-      "not"
+      "Cats are big."
      ]
     }
    ],
-   "img": "img/ws13.png",
-   "pdf": "pdf/ws13.pdf"
+   "quiz": [
+    {
+     "id": "ws13-0",
+     "ko": "나는 아시아인이야",
+     "en": "I am Asian.",
+     "accept": [
+      "I am Asian."
+     ],
+     "say": "나는 아시아인이야"
+    },
+    {
+     "id": "ws13-1",
+     "ko": "나는 아시아인이 아니야",
+     "en": "I am not Asian.",
+     "accept": [
+      "I am not Asian."
+     ],
+     "say": "나는 아시아인이 아니야"
+    },
+    {
+     "id": "ws13-2",
+     "ko": "나는 아시아인이니?",
+     "en": "Am I Asian?",
+     "accept": [
+      "Am I Asian?"
+     ],
+     "say": "나는 아시아인이니?"
+    },
+    {
+     "id": "ws13-3",
+     "ko": "그는 대단해",
+     "en": "He is great.",
+     "accept": [
+      "He is great."
+     ],
+     "say": "그는 대단해"
+    },
+    {
+     "id": "ws13-4",
+     "ko": "그는 대단하지 않아",
+     "en": "He is not great.",
+     "accept": [
+      "He is not great."
+     ],
+     "say": "그는 대단하지 않아"
+    },
+    {
+     "id": "ws13-5",
+     "ko": "그는 대단하니?",
+     "en": "Is he great?",
+     "accept": [
+      "Is he great?"
+     ],
+     "say": "그는 대단하니?"
+    },
+    {
+     "id": "ws13-6",
+     "ko": "그들은 여기에 있어",
+     "en": "They are here.",
+     "accept": [
+      "They are here."
+     ],
+     "say": "그들은 여기에 있어"
+    },
+    {
+     "id": "ws13-7",
+     "ko": "그들은 여기에 있지 않아",
+     "en": "They are not here.",
+     "accept": [
+      "They are not here."
+     ],
+     "say": "그들은 여기에 있지 않아"
+    },
+    {
+     "id": "ws13-8",
+     "ko": "그들은 여기에 있니?",
+     "en": "Are they here?",
+     "accept": [
+      "Are they here?"
+     ],
+     "say": "그들은 여기에 있니?"
+    },
+    {
+     "id": "ws13-9",
+     "ko": "고양이들은 커",
+     "en": "Cats are big.",
+     "accept": [
+      "Cats are big."
+     ],
+     "say": "고양이들은 커"
+    }
+   ]
   },
   {
    "n": 14,
    "topic": "Adjectives",
-   "words": [
+   "img": "img/ws14.png",
+   "pdf": "pdf/ws14.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "adjective",
-     "ko": "형용사",
+     "id": "ws14-0",
+     "ko": "이 애완동물은 뚱뚱해",
+     "en": "The pet is fat.",
      "accept": [
-      "adjective"
+      "The pet is fat."
      ]
     },
     {
-     "en": "big",
-     "ko": "큰",
+     "id": "ws14-1",
+     "ko": "그것은 뚱뚱한 애완동물이야",
+     "en": "It is a fat pet.",
      "accept": [
-      "big"
+      "It is a fat pet."
      ]
     },
     {
-     "en": "small",
-     "ko": "작은",
+     "id": "ws14-2",
+     "ko": "이 차는 길어",
+     "en": "The car is long.",
      "accept": [
-      "small"
+      "The car is long."
      ]
     },
     {
-     "en": "long",
-     "ko": "긴",
+     "id": "ws14-3",
+     "ko": "그것은 긴 차야",
+     "en": "It is a long car.",
      "accept": [
-      "long"
+      "It is a long car."
      ]
     },
     {
-     "en": "short",
-     "ko": "짧은",
+     "id": "ws14-4",
+     "ko": "이 신은 약해",
+     "en": "The god is weak.",
      "accept": [
-      "short"
+      "The god is weak."
      ]
     },
     {
-     "en": "hot",
-     "ko": "뜨거운",
+     "id": "ws14-5",
+     "ko": "그것은 약한 신이야",
+     "en": "It is a weak god.",
      "accept": [
-      "hot"
+      "It is a weak god."
      ]
     },
     {
-     "en": "cold",
-     "ko": "차가운",
+     "id": "ws14-6",
+     "ko": "이 게임은 좋아",
+     "en": "The game is good.",
      "accept": [
-      "cold"
+      "The game is good."
      ]
     },
     {
-     "en": "new",
-     "ko": "새로운",
+     "id": "ws14-7",
+     "ko": "그것은 좋은 게임이야",
+     "en": "It is a good game.",
      "accept": [
-      "new"
+      "It is a good game."
      ]
     },
     {
-     "en": "old",
-     "ko": "오래된",
+     "id": "ws14-8",
+     "ko": "이 책은 커",
+     "en": "The book is big.",
      "accept": [
-      "old"
+      "The book is big."
      ]
     },
     {
-     "en": "good",
-     "ko": "좋은",
+     "id": "ws14-9",
+     "ko": "저 고양이는 뚱뚱해",
+     "en": "The cat is fat.",
      "accept": [
-      "good"
+      "The cat is fat."
      ]
     }
    ],
-   "img": "img/ws14.png",
-   "pdf": "pdf/ws14.pdf"
+   "quiz": [
+    {
+     "id": "ws14-0",
+     "ko": "이 애완동물은 뚱뚱해",
+     "en": "The pet is fat.",
+     "accept": [
+      "The pet is fat."
+     ],
+     "say": "이 애완동물은 뚱뚱해"
+    },
+    {
+     "id": "ws14-1",
+     "ko": "그것은 뚱뚱한 애완동물이야",
+     "en": "It is a fat pet.",
+     "accept": [
+      "It is a fat pet."
+     ],
+     "say": "그것은 뚱뚱한 애완동물이야"
+    },
+    {
+     "id": "ws14-2",
+     "ko": "이 차는 길어",
+     "en": "The car is long.",
+     "accept": [
+      "The car is long."
+     ],
+     "say": "이 차는 길어"
+    },
+    {
+     "id": "ws14-3",
+     "ko": "그것은 긴 차야",
+     "en": "It is a long car.",
+     "accept": [
+      "It is a long car."
+     ],
+     "say": "그것은 긴 차야"
+    },
+    {
+     "id": "ws14-4",
+     "ko": "이 신은 약해",
+     "en": "The god is weak.",
+     "accept": [
+      "The god is weak."
+     ],
+     "say": "이 신은 약해"
+    },
+    {
+     "id": "ws14-5",
+     "ko": "그것은 약한 신이야",
+     "en": "It is a weak god.",
+     "accept": [
+      "It is a weak god."
+     ],
+     "say": "그것은 약한 신이야"
+    },
+    {
+     "id": "ws14-6",
+     "ko": "이 게임은 좋아",
+     "en": "The game is good.",
+     "accept": [
+      "The game is good."
+     ],
+     "say": "이 게임은 좋아"
+    },
+    {
+     "id": "ws14-7",
+     "ko": "그것은 좋은 게임이야",
+     "en": "It is a good game.",
+     "accept": [
+      "It is a good game."
+     ],
+     "say": "그것은 좋은 게임이야"
+    },
+    {
+     "id": "ws14-8",
+     "ko": "이 책은 커",
+     "en": "The book is big.",
+     "accept": [
+      "The book is big."
+     ],
+     "say": "이 책은 커"
+    },
+    {
+     "id": "ws14-9",
+     "ko": "저 고양이는 뚱뚱해",
+     "en": "The cat is fat.",
+     "accept": [
+      "The cat is fat."
+     ],
+     "say": "저 고양이는 뚱뚱해"
+    }
+   ]
   },
   {
    "n": 15,
    "topic": "Simple present affirmative",
-   "words": [
+   "img": "img/ws15.png",
+   "pdf": "pdf/ws15.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "play",
-     "ko": "놀다",
+     "id": "ws15-0",
+     "ko": "그녀는 논다",
+     "en": "She plays.",
      "accept": [
-      "play"
+      "She plays."
      ]
     },
     {
-     "en": "plays",
-     "ko": "논다 (3인칭)",
+     "id": "ws15-1",
+     "ko": "우리는 논다",
+     "en": "We play.",
      "accept": [
-      "plays"
+      "We play."
      ]
     },
     {
-     "en": "I play",
+     "id": "ws15-2",
+     "ko": "진호는 논다",
+     "en": "Jinho plays.",
+     "accept": [
+      "Jinho plays."
+     ]
+    },
+    {
+     "id": "ws15-3",
      "ko": "나는 논다",
+     "en": "I play.",
      "accept": [
-      "I play"
+      "I play."
      ]
     },
     {
-     "en": "he plays",
+     "id": "ws15-4",
      "ko": "그는 논다",
+     "en": "He plays.",
      "accept": [
-      "he plays"
+      "He plays."
      ]
     },
     {
-     "en": "go",
-     "ko": "가다",
+     "id": "ws15-5",
+     "ko": "너는 논다",
+     "en": "You play.",
      "accept": [
-      "go"
+      "You play."
      ]
     },
     {
-     "en": "goes",
-     "ko": "간다 (3인칭)",
+     "id": "ws15-6",
+     "ko": "고양이는 논다",
+     "en": "A cat plays.",
      "accept": [
-      "goes"
+      "A cat plays."
      ]
     },
     {
-     "en": "like",
-     "ko": "좋아하다",
+     "id": "ws15-7",
+     "ko": "개들은 논다",
+     "en": "The dogs play.",
      "accept": [
-      "like"
+      "The dogs play."
      ]
     },
     {
-     "en": "likes",
-     "ko": "좋아한다 (3인칭)",
+     "id": "ws15-8",
+     "ko": "새들은 논다",
+     "en": "Birds play.",
      "accept": [
-      "likes"
+      "Birds play."
      ]
     },
     {
-     "en": "eat",
-     "ko": "먹다",
+     "id": "ws15-9",
+     "ko": "남자는 논다",
+     "en": "A man plays.",
      "accept": [
-      "eat"
-     ]
-    },
-    {
-     "en": "eats",
-     "ko": "먹는다 (3인칭)",
-     "accept": [
-      "eats"
+      "A man plays."
      ]
     }
    ],
-   "img": "img/ws15.png",
-   "pdf": "pdf/ws15.pdf"
+   "quiz": [
+    {
+     "id": "ws15-0",
+     "ko": "그녀는 논다",
+     "en": "She plays.",
+     "accept": [
+      "She plays."
+     ],
+     "say": "그녀는 논다"
+    },
+    {
+     "id": "ws15-1",
+     "ko": "우리는 논다",
+     "en": "We play.",
+     "accept": [
+      "We play."
+     ],
+     "say": "우리는 논다"
+    },
+    {
+     "id": "ws15-2",
+     "ko": "진호는 논다",
+     "en": "Jinho plays.",
+     "accept": [
+      "Jinho plays."
+     ],
+     "say": "진호는 논다"
+    },
+    {
+     "id": "ws15-3",
+     "ko": "나는 논다",
+     "en": "I play.",
+     "accept": [
+      "I play."
+     ],
+     "say": "나는 논다"
+    },
+    {
+     "id": "ws15-4",
+     "ko": "그는 논다",
+     "en": "He plays.",
+     "accept": [
+      "He plays."
+     ],
+     "say": "그는 논다"
+    },
+    {
+     "id": "ws15-5",
+     "ko": "너는 논다",
+     "en": "You play.",
+     "accept": [
+      "You play."
+     ],
+     "say": "너는 논다"
+    },
+    {
+     "id": "ws15-6",
+     "ko": "고양이는 논다",
+     "en": "A cat plays.",
+     "accept": [
+      "A cat plays."
+     ],
+     "say": "고양이는 논다"
+    },
+    {
+     "id": "ws15-7",
+     "ko": "개들은 논다",
+     "en": "The dogs play.",
+     "accept": [
+      "The dogs play."
+     ],
+     "say": "개들은 논다"
+    },
+    {
+     "id": "ws15-8",
+     "ko": "새들은 논다",
+     "en": "Birds play.",
+     "accept": [
+      "Birds play."
+     ],
+     "say": "새들은 논다"
+    },
+    {
+     "id": "ws15-9",
+     "ko": "남자는 논다",
+     "en": "A man plays.",
+     "accept": [
+      "A man plays."
+     ],
+     "say": "남자는 논다"
+    }
+   ]
   },
   {
    "n": 16,
    "topic": "Simple present questions and negatives",
-   "words": [
+   "img": "img/ws16.png",
+   "pdf": "pdf/ws16.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "do",
-     "ko": "~하니?",
+     "id": "ws16-0",
+     "ko": "그녀는 논다",
+     "en": "She plays.",
      "accept": [
-      "do"
+      "She plays."
      ]
     },
     {
-     "en": "does",
-     "ko": "~하니? (3인칭)",
+     "id": "ws16-1",
+     "ko": "그녀는 놀지 않아",
+     "en": "She does not play.",
      "accept": [
-      "does"
+      "She does not play."
      ]
     },
     {
-     "en": "don't",
-     "ko": "~하지 않는다",
+     "id": "ws16-2",
+     "ko": "그녀는 노니?",
+     "en": "Does she play?",
      "accept": [
-      "don't",
-      "do not"
+      "Does she play?"
      ]
     },
     {
-     "en": "doesn't",
-     "ko": "~하지 않는다 (3인칭)",
+     "id": "ws16-3",
+     "ko": "개들은 논다",
+     "en": "Dogs play.",
      "accept": [
-      "doesn't",
-      "does not"
+      "Dogs play."
      ]
     },
     {
-     "en": "Do you",
-     "ko": "너는 ~하니?",
+     "id": "ws16-4",
+     "ko": "개들은 놀지 않아",
+     "en": "Dogs do not play.",
      "accept": [
-      "Do you"
+      "Dogs do not play."
      ]
     },
     {
-     "en": "Does he",
-     "ko": "그는 ~하니?",
+     "id": "ws16-5",
+     "ko": "개들은 노니?",
+     "en": "Do dogs play?",
      "accept": [
-      "Does he"
+      "Do dogs play?"
      ]
     },
     {
-     "en": "I don't",
-     "ko": "나는 ~하지 않는다",
+     "id": "ws16-6",
+     "ko": "진호는 놀지 않아",
+     "en": "Jinho does not play.",
      "accept": [
-      "I don't",
-      "i do not"
+      "Jinho does not play."
      ]
     },
     {
-     "en": "he doesn't",
-     "ko": "그는 ~하지 않는다",
+     "id": "ws16-7",
+     "ko": "나는 놀지 않아",
+     "en": "I do not play.",
      "accept": [
-      "he doesn't",
-      "he does not"
+      "I do not play."
      ]
     },
     {
-     "en": "play",
-     "ko": "놀다",
+     "id": "ws16-8",
+     "ko": "너는 노니?",
+     "en": "Do you play?",
      "accept": [
-      "play"
+      "Do you play?"
      ]
     },
     {
-     "en": "plays",
-     "ko": "논다",
+     "id": "ws16-9",
+     "ko": "고양이는 놀지 않아",
+     "en": "A cat does not play.",
      "accept": [
-      "plays"
+      "A cat does not play."
      ]
     }
    ],
-   "img": "img/ws16.png",
-   "pdf": "pdf/ws16.pdf"
+   "quiz": [
+    {
+     "id": "ws16-0",
+     "ko": "그녀는 논다",
+     "en": "She plays.",
+     "accept": [
+      "She plays."
+     ],
+     "say": "그녀는 논다"
+    },
+    {
+     "id": "ws16-1",
+     "ko": "그녀는 놀지 않아",
+     "en": "She does not play.",
+     "accept": [
+      "She does not play."
+     ],
+     "say": "그녀는 놀지 않아"
+    },
+    {
+     "id": "ws16-2",
+     "ko": "그녀는 노니?",
+     "en": "Does she play?",
+     "accept": [
+      "Does she play?"
+     ],
+     "say": "그녀는 노니?"
+    },
+    {
+     "id": "ws16-3",
+     "ko": "개들은 논다",
+     "en": "Dogs play.",
+     "accept": [
+      "Dogs play."
+     ],
+     "say": "개들은 논다"
+    },
+    {
+     "id": "ws16-4",
+     "ko": "개들은 놀지 않아",
+     "en": "Dogs do not play.",
+     "accept": [
+      "Dogs do not play."
+     ],
+     "say": "개들은 놀지 않아"
+    },
+    {
+     "id": "ws16-5",
+     "ko": "개들은 노니?",
+     "en": "Do dogs play?",
+     "accept": [
+      "Do dogs play?"
+     ],
+     "say": "개들은 노니?"
+    },
+    {
+     "id": "ws16-6",
+     "ko": "진호는 놀지 않아",
+     "en": "Jinho does not play.",
+     "accept": [
+      "Jinho does not play."
+     ],
+     "say": "진호는 놀지 않아"
+    },
+    {
+     "id": "ws16-7",
+     "ko": "나는 놀지 않아",
+     "en": "I do not play.",
+     "accept": [
+      "I do not play."
+     ],
+     "say": "나는 놀지 않아"
+    },
+    {
+     "id": "ws16-8",
+     "ko": "너는 노니?",
+     "en": "Do you play?",
+     "accept": [
+      "Do you play?"
+     ],
+     "say": "너는 노니?"
+    },
+    {
+     "id": "ws16-9",
+     "ko": "고양이는 놀지 않아",
+     "en": "A cat does not play.",
+     "accept": [
+      "A cat does not play."
+     ],
+     "say": "고양이는 놀지 않아"
+    }
+   ]
   },
   {
    "n": 17,
    "topic": "have and has",
-   "words": [
+   "img": "img/ws17.png",
+   "pdf": "pdf/ws17.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "have",
-     "ko": "가지다",
+     "id": "ws17-0",
+     "ko": "그녀는 사랑을 가진다",
+     "en": "She has love.",
      "accept": [
-      "have"
+      "She has love."
      ]
     },
     {
-     "en": "has",
-     "ko": "가진다 (3인칭)",
+     "id": "ws17-1",
+     "ko": "개들은 뼈를 가진다",
+     "en": "Dogs have bones.",
      "accept": [
-      "has"
+      "Dogs have bones."
      ]
     },
     {
-     "en": "I have",
-     "ko": "나는 ~이 있다",
+     "id": "ws17-2",
+     "ko": "그녀는 일을 가지지 않는다",
+     "en": "She does not have work.",
      "accept": [
-      "I have"
+      "She does not have work."
      ]
     },
     {
-     "en": "he has",
-     "ko": "그는 ~이 있다",
+     "id": "ws17-3",
+     "ko": "개들은 날개를 가지지 않는다",
+     "en": "Dogs do not have wings.",
      "accept": [
-      "he has"
+      "Dogs do not have wings."
      ]
     },
     {
-     "en": "money",
-     "ko": "돈",
+     "id": "ws17-4",
+     "ko": "그녀는 친구를 가지니?",
+     "en": "Does she have friends?",
      "accept": [
-      "money"
+      "Does she have friends?"
      ]
     },
     {
-     "en": "time",
-     "ko": "시간",
+     "id": "ws17-5",
+     "ko": "개들은 골프를 치니?",
+     "en": "Do dogs play golf?",
      "accept": [
-      "time"
+      "Do dogs play golf?"
      ]
     },
     {
-     "en": "lunch",
-     "ko": "점심",
+     "id": "ws17-6",
+     "ko": "돈이 있다",
+     "en": "have money",
      "accept": [
-      "lunch"
+      "have money"
      ]
     },
     {
-     "en": "love",
-     "ko": "사랑",
+     "id": "ws17-7",
+     "ko": "샤워하다",
+     "en": "have a shower",
      "accept": [
-      "love"
+      "have a shower"
      ]
     },
     {
-     "en": "friend",
-     "ko": "친구",
+     "id": "ws17-8",
+     "ko": "좋은 시간을 보내다",
+     "en": "have a good time",
      "accept": [
-      "friend"
+      "have a good time"
      ]
     },
     {
-     "en": "work",
-     "ko": "일",
+     "id": "ws17-9",
+     "ko": "점심을 먹다",
+     "en": "have lunch",
      "accept": [
-      "work"
+      "have lunch"
      ]
     }
    ],
-   "img": "img/ws17.png",
-   "pdf": "pdf/ws17.pdf"
+   "quiz": [
+    {
+     "id": "ws17-0",
+     "ko": "그녀는 사랑을 가진다",
+     "en": "She has love.",
+     "accept": [
+      "She has love."
+     ],
+     "say": "그녀는 사랑을 가진다"
+    },
+    {
+     "id": "ws17-1",
+     "ko": "개들은 뼈를 가진다",
+     "en": "Dogs have bones.",
+     "accept": [
+      "Dogs have bones."
+     ],
+     "say": "개들은 뼈를 가진다"
+    },
+    {
+     "id": "ws17-2",
+     "ko": "그녀는 일을 가지지 않는다",
+     "en": "She does not have work.",
+     "accept": [
+      "She does not have work."
+     ],
+     "say": "그녀는 일을 가지지 않는다"
+    },
+    {
+     "id": "ws17-3",
+     "ko": "개들은 날개를 가지지 않는다",
+     "en": "Dogs do not have wings.",
+     "accept": [
+      "Dogs do not have wings."
+     ],
+     "say": "개들은 날개를 가지지 않는다"
+    },
+    {
+     "id": "ws17-4",
+     "ko": "그녀는 친구를 가지니?",
+     "en": "Does she have friends?",
+     "accept": [
+      "Does she have friends?"
+     ],
+     "say": "그녀는 친구를 가지니?"
+    },
+    {
+     "id": "ws17-5",
+     "ko": "개들은 골프를 치니?",
+     "en": "Do dogs play golf?",
+     "accept": [
+      "Do dogs play golf?"
+     ],
+     "say": "개들은 골프를 치니?"
+    },
+    {
+     "id": "ws17-6",
+     "ko": "돈이 있다",
+     "en": "have money",
+     "accept": [
+      "have money"
+     ],
+     "say": "돈이 있다"
+    },
+    {
+     "id": "ws17-7",
+     "ko": "샤워하다",
+     "en": "have a shower",
+     "accept": [
+      "have a shower"
+     ],
+     "say": "샤워하다"
+    },
+    {
+     "id": "ws17-8",
+     "ko": "좋은 시간을 보내다",
+     "en": "have a good time",
+     "accept": [
+      "have a good time"
+     ],
+     "say": "좋은 시간을 보내다"
+    },
+    {
+     "id": "ws17-9",
+     "ko": "점심을 먹다",
+     "en": "have lunch",
+     "accept": [
+      "have lunch"
+     ],
+     "say": "점심을 먹다"
+    }
+   ]
   },
   {
    "n": 18,
    "topic": "Be or do",
-   "words": [
+   "img": "img/ws18.png",
+   "pdf": "pdf/ws18.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "am",
-     "ko": "~이다 (I)",
+     "id": "ws18-0",
+     "ko": "나는 와",
+     "en": "I come.",
      "accept": [
-      "am"
+      "I come."
      ]
     },
     {
-     "en": "is",
-     "ko": "~이다 (he)",
+     "id": "ws18-1",
+     "ko": "나는 나빠",
+     "en": "I am bad.",
      "accept": [
-      "is"
+      "I am bad."
      ]
     },
     {
-     "en": "are",
-     "ko": "~이다 (they)",
+     "id": "ws18-2",
+     "ko": "나는 공부해",
+     "en": "I study.",
      "accept": [
-      "are"
+      "I study."
      ]
     },
     {
-     "en": "do",
-     "ko": "하다",
+     "id": "ws18-3",
+     "ko": "나는 먹어",
+     "en": "I eat.",
      "accept": [
-      "do"
+      "I eat."
      ]
     },
     {
-     "en": "does",
-     "ko": "한다 (3인칭)",
+     "id": "ws18-4",
+     "ko": "나는 놀아",
+     "en": "I play.",
      "accept": [
-      "does"
+      "I play."
      ]
     },
     {
-     "en": "don't",
-     "ko": "하지 않는다",
+     "id": "ws18-5",
+     "ko": "나는 추워",
+     "en": "I am cold.",
      "accept": [
-      "don't",
-      "do not"
+      "I am cold."
      ]
     },
     {
-     "en": "doesn't",
-     "ko": "하지 않는다 (3인칭)",
+     "id": "ws18-6",
+     "ko": "나는 자",
+     "en": "I sleep.",
      "accept": [
-      "doesn't",
-      "does not"
+      "I sleep."
      ]
     },
     {
-     "en": "I am",
-     "ko": "나는 ~이다",
+     "id": "ws18-7",
+     "ko": "나는 작아",
+     "en": "I am short.",
      "accept": [
-      "I am",
-      "i'm"
+      "I am short."
      ]
     },
     {
-     "en": "Do you",
-     "ko": "너는 ~하니?",
+     "id": "ws18-8",
+     "ko": "그는 부자야",
+     "en": "He is rich.",
      "accept": [
-      "Do you"
+      "He is rich."
      ]
     },
     {
-     "en": "Is he",
-     "ko": "그는 ~이니?",
+     "id": "ws18-9",
+     "ko": "그는 커",
+     "en": "He is big.",
      "accept": [
-      "Is he"
+      "He is big."
      ]
     }
    ],
-   "img": "img/ws18.png",
-   "pdf": "pdf/ws18.pdf"
+   "quiz": [
+    {
+     "id": "ws18-0",
+     "ko": "나는 와",
+     "en": "I come.",
+     "accept": [
+      "I come."
+     ],
+     "say": "나는 와"
+    },
+    {
+     "id": "ws18-1",
+     "ko": "나는 나빠",
+     "en": "I am bad.",
+     "accept": [
+      "I am bad."
+     ],
+     "say": "나는 나빠"
+    },
+    {
+     "id": "ws18-2",
+     "ko": "나는 공부해",
+     "en": "I study.",
+     "accept": [
+      "I study."
+     ],
+     "say": "나는 공부해"
+    },
+    {
+     "id": "ws18-3",
+     "ko": "나는 먹어",
+     "en": "I eat.",
+     "accept": [
+      "I eat."
+     ],
+     "say": "나는 먹어"
+    },
+    {
+     "id": "ws18-4",
+     "ko": "나는 놀아",
+     "en": "I play.",
+     "accept": [
+      "I play."
+     ],
+     "say": "나는 놀아"
+    },
+    {
+     "id": "ws18-5",
+     "ko": "나는 추워",
+     "en": "I am cold.",
+     "accept": [
+      "I am cold."
+     ],
+     "say": "나는 추워"
+    },
+    {
+     "id": "ws18-6",
+     "ko": "나는 자",
+     "en": "I sleep.",
+     "accept": [
+      "I sleep."
+     ],
+     "say": "나는 자"
+    },
+    {
+     "id": "ws18-7",
+     "ko": "나는 작아",
+     "en": "I am short.",
+     "accept": [
+      "I am short."
+     ],
+     "say": "나는 작아"
+    },
+    {
+     "id": "ws18-8",
+     "ko": "그는 부자야",
+     "en": "He is rich.",
+     "accept": [
+      "He is rich."
+     ],
+     "say": "그는 부자야"
+    },
+    {
+     "id": "ws18-9",
+     "ko": "그는 커",
+     "en": "He is big.",
+     "accept": [
+      "He is big."
+     ],
+     "say": "그는 커"
+    }
+   ]
   },
   {
    "n": 19,
    "topic": "Present continuous affirmative",
-   "words": [
+   "img": "img/ws19.png",
+   "pdf": "pdf/ws19.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "playing",
-     "ko": "노는 중 (play)",
+     "id": "ws19-0",
+     "ko": "나는 가고 있어",
+     "en": "I am going.",
      "accept": [
-      "playing"
+      "I am going."
      ]
     },
     {
-     "en": "running",
-     "ko": "달리는 중 (run)",
+     "id": "ws19-1",
+     "ko": "나는 만들고 있어",
+     "en": "I am making.",
      "accept": [
-      "running"
+      "I am making."
      ]
     },
     {
-     "en": "swimming",
-     "ko": "수영하는 중 (swim)",
+     "id": "ws19-2",
+     "ko": "고양이는 달리고 있어",
+     "en": "A cat is running.",
      "accept": [
-      "swimming"
+      "A cat is running."
      ]
     },
     {
-     "en": "making",
-     "ko": "만드는 중 (make)",
+     "id": "ws19-3",
+     "ko": "그들은 먹고 있어",
+     "en": "They are eating.",
      "accept": [
-      "making"
+      "They are eating."
      ]
     },
     {
-     "en": "sitting",
-     "ko": "앉는 중 (sit)",
+     "id": "ws19-4",
+     "ko": "진호는 자고 있어",
+     "en": "Jinho is sleeping.",
      "accept": [
-      "sitting"
+      "Jinho is sleeping."
      ]
     },
     {
-     "en": "eating",
-     "ko": "먹는 중 (eat)",
+     "id": "ws19-5",
+     "ko": "새들은 자고 있어",
+     "en": "Birds are sleeping.",
      "accept": [
-      "eating"
+      "Birds are sleeping."
      ]
     },
     {
-     "en": "riding",
-     "ko": "타는 중 (ride)",
+     "id": "ws19-6",
+     "ko": "우리는 수영하고 있어",
+     "en": "We are swimming.",
      "accept": [
-      "riding"
+      "We are swimming."
      ]
     },
     {
-     "en": "cutting",
-     "ko": "자르는 중 (cut)",
+     "id": "ws19-7",
+     "ko": "남자는 묶고 있어",
+     "en": "A man is tying.",
      "accept": [
-      "cutting"
+      "A man is tying."
      ]
     },
     {
-     "en": "lying",
-     "ko": "눕는 중 (lie)",
+     "id": "ws19-8",
+     "ko": "너는 타고 있어",
+     "en": "You are riding.",
      "accept": [
-      "lying"
+      "You are riding."
      ]
     },
     {
-     "en": "studying",
-     "ko": "공부하는 중 (study)",
+     "id": "ws19-9",
+     "ko": "그들은 눕고 있어",
+     "en": "They are lying.",
      "accept": [
-      "studying"
+      "They are lying."
      ]
     }
    ],
-   "img": "img/ws19.png",
-   "pdf": "pdf/ws19.pdf"
+   "quiz": [
+    {
+     "id": "ws19-0",
+     "ko": "나는 가고 있어",
+     "en": "I am going.",
+     "accept": [
+      "I am going."
+     ],
+     "say": "나는 가고 있어"
+    },
+    {
+     "id": "ws19-1",
+     "ko": "나는 만들고 있어",
+     "en": "I am making.",
+     "accept": [
+      "I am making."
+     ],
+     "say": "나는 만들고 있어"
+    },
+    {
+     "id": "ws19-2",
+     "ko": "고양이는 달리고 있어",
+     "en": "A cat is running.",
+     "accept": [
+      "A cat is running."
+     ],
+     "say": "고양이는 달리고 있어"
+    },
+    {
+     "id": "ws19-3",
+     "ko": "그들은 먹고 있어",
+     "en": "They are eating.",
+     "accept": [
+      "They are eating."
+     ],
+     "say": "그들은 먹고 있어"
+    },
+    {
+     "id": "ws19-4",
+     "ko": "진호는 자고 있어",
+     "en": "Jinho is sleeping.",
+     "accept": [
+      "Jinho is sleeping."
+     ],
+     "say": "진호는 자고 있어"
+    },
+    {
+     "id": "ws19-5",
+     "ko": "새들은 자고 있어",
+     "en": "Birds are sleeping.",
+     "accept": [
+      "Birds are sleeping."
+     ],
+     "say": "새들은 자고 있어"
+    },
+    {
+     "id": "ws19-6",
+     "ko": "우리는 수영하고 있어",
+     "en": "We are swimming.",
+     "accept": [
+      "We are swimming."
+     ],
+     "say": "우리는 수영하고 있어"
+    },
+    {
+     "id": "ws19-7",
+     "ko": "남자는 묶고 있어",
+     "en": "A man is tying.",
+     "accept": [
+      "A man is tying."
+     ],
+     "say": "남자는 묶고 있어"
+    },
+    {
+     "id": "ws19-8",
+     "ko": "너는 타고 있어",
+     "en": "You are riding.",
+     "accept": [
+      "You are riding."
+     ],
+     "say": "너는 타고 있어"
+    },
+    {
+     "id": "ws19-9",
+     "ko": "그들은 눕고 있어",
+     "en": "They are lying.",
+     "accept": [
+      "They are lying."
+     ],
+     "say": "그들은 눕고 있어"
+    }
+   ]
   },
   {
    "n": 20,
    "topic": "Present continuous all forms",
-   "words": [
+   "img": "img/ws20.png",
+   "pdf": "pdf/ws20.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "am ~ing",
-     "ko": "~하는 중이다 (I)",
+     "id": "ws20-0",
+     "ko": "나는 가고 있어",
+     "en": "I am going.",
      "accept": [
-      "am ~ing"
+      "I am going."
      ]
     },
     {
-     "en": "is ~ing",
-     "ko": "~하는 중이다 (he)",
+     "id": "ws20-1",
+     "ko": "나는 가고 있지 않아",
+     "en": "I am not going.",
      "accept": [
-      "is ~ing"
+      "I am not going."
      ]
     },
     {
-     "en": "are ~ing",
-     "ko": "~하는 중이다 (they)",
+     "id": "ws20-2",
+     "ko": "나는 가고 있니?",
+     "en": "Am I going?",
      "accept": [
-      "are ~ing"
+      "Am I going?"
      ]
     },
     {
-     "en": "Are you ~ing?",
-     "ko": "너는 ~하는 중이니?",
+     "id": "ws20-3",
+     "ko": "그는 먹고 있어",
+     "en": "He is eating.",
      "accept": [
-      "Are you ~ing?"
+      "He is eating."
      ]
     },
     {
-     "en": "Is he ~ing?",
-     "ko": "그는 ~하는 중이니?",
+     "id": "ws20-4",
+     "ko": "그는 먹고 있지 않아",
+     "en": "He is not eating.",
      "accept": [
-      "Is he ~ing?"
+      "He is not eating."
      ]
     },
     {
-     "en": "not ~ing",
-     "ko": "~하는 중이 아니다",
+     "id": "ws20-5",
+     "ko": "그들은 오고 있어",
+     "en": "They are coming.",
      "accept": [
-      "not ~ing"
+      "They are coming."
      ]
     },
     {
-     "en": "playing",
-     "ko": "노는 중",
+     "id": "ws20-6",
+     "ko": "고양이는 자고 있어",
+     "en": "A cat is sleeping.",
      "accept": [
-      "playing"
+      "A cat is sleeping."
      ]
     },
     {
-     "en": "running",
-     "ko": "달리는 중",
+     "id": "ws20-7",
+     "ko": "고양이들은 자고 있지 않아",
+     "en": "Cats are not sleeping.",
      "accept": [
-      "running"
+      "Cats are not sleeping."
      ]
     },
     {
-     "en": "swimming",
-     "ko": "수영하는 중",
+     "id": "ws20-8",
+     "ko": "고양이들은 자고 있니?",
+     "en": "Are cats sleeping?",
      "accept": [
-      "swimming"
+      "Are cats sleeping?"
      ]
     },
     {
-     "en": "eating",
-     "ko": "먹는 중",
+     "id": "ws20-9",
+     "ko": "고양이들은 오고 있어",
+     "en": "Cats are coming.",
      "accept": [
-      "eating"
+      "Cats are coming."
      ]
     }
    ],
-   "img": "img/ws20.png",
-   "pdf": "pdf/ws20.pdf"
+   "quiz": [
+    {
+     "id": "ws20-0",
+     "ko": "나는 가고 있어",
+     "en": "I am going.",
+     "accept": [
+      "I am going."
+     ],
+     "say": "나는 가고 있어"
+    },
+    {
+     "id": "ws20-1",
+     "ko": "나는 가고 있지 않아",
+     "en": "I am not going.",
+     "accept": [
+      "I am not going."
+     ],
+     "say": "나는 가고 있지 않아"
+    },
+    {
+     "id": "ws20-2",
+     "ko": "나는 가고 있니?",
+     "en": "Am I going?",
+     "accept": [
+      "Am I going?"
+     ],
+     "say": "나는 가고 있니?"
+    },
+    {
+     "id": "ws20-3",
+     "ko": "그는 먹고 있어",
+     "en": "He is eating.",
+     "accept": [
+      "He is eating."
+     ],
+     "say": "그는 먹고 있어"
+    },
+    {
+     "id": "ws20-4",
+     "ko": "그는 먹고 있지 않아",
+     "en": "He is not eating.",
+     "accept": [
+      "He is not eating."
+     ],
+     "say": "그는 먹고 있지 않아"
+    },
+    {
+     "id": "ws20-5",
+     "ko": "그들은 오고 있어",
+     "en": "They are coming.",
+     "accept": [
+      "They are coming."
+     ],
+     "say": "그들은 오고 있어"
+    },
+    {
+     "id": "ws20-6",
+     "ko": "고양이는 자고 있어",
+     "en": "A cat is sleeping.",
+     "accept": [
+      "A cat is sleeping."
+     ],
+     "say": "고양이는 자고 있어"
+    },
+    {
+     "id": "ws20-7",
+     "ko": "고양이들은 자고 있지 않아",
+     "en": "Cats are not sleeping.",
+     "accept": [
+      "Cats are not sleeping."
+     ],
+     "say": "고양이들은 자고 있지 않아"
+    },
+    {
+     "id": "ws20-8",
+     "ko": "고양이들은 자고 있니?",
+     "en": "Are cats sleeping?",
+     "accept": [
+      "Are cats sleeping?"
+     ],
+     "say": "고양이들은 자고 있니?"
+    },
+    {
+     "id": "ws20-9",
+     "ko": "고양이들은 오고 있어",
+     "en": "Cats are coming.",
+     "accept": [
+      "Cats are coming."
+     ],
+     "say": "고양이들은 오고 있어"
+    }
+   ]
   },
   {
    "n": 21,
    "topic": "can",
-   "words": [
+   "img": "img/ws21.png",
+   "pdf": "pdf/ws21.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "can",
-     "ko": "~할 수 있다",
+     "id": "ws21-0",
+     "ko": "나는 갈 수 있어",
+     "en": "I can go.",
      "accept": [
-      "can"
+      "I can go."
      ]
     },
     {
-     "en": "can't",
-     "ko": "~할 수 없다",
+     "id": "ws21-1",
+     "ko": "나는 갈 수 없어",
+     "en": "I cannot go.",
      "accept": [
-      "can't",
-      "cannot",
-      "can not"
+      "I cannot go."
      ]
     },
     {
-     "en": "Can you",
-     "ko": "너는 ~할 수 있니?",
+     "id": "ws21-2",
+     "ko": "나는 갈 수 있니?",
+     "en": "Can I go?",
      "accept": [
-      "Can you"
+      "Can I go?"
      ]
     },
     {
-     "en": "I can",
-     "ko": "나는 ~할 수 있다",
+     "id": "ws21-3",
+     "ko": "그는 볼 수 있어",
+     "en": "He can see.",
      "accept": [
-      "I can"
+      "He can see."
      ]
     },
     {
-     "en": "he can",
-     "ko": "그는 ~할 수 있다",
+     "id": "ws21-4",
+     "ko": "그들은 먹을 수 없어",
+     "en": "They cannot eat.",
      "accept": [
-      "he can"
+      "They cannot eat."
      ]
     },
     {
-     "en": "play",
-     "ko": "놀다",
+     "id": "ws21-5",
+     "ko": "고양이는 올 수 있어",
+     "en": "A cat can come.",
      "accept": [
-      "play"
+      "A cat can come."
      ]
     },
     {
-     "en": "swim",
-     "ko": "수영하다",
+     "id": "ws21-6",
+     "ko": "고양이들은 잘 수 있어",
+     "en": "Cats can sleep.",
      "accept": [
-      "swim"
+      "Cats can sleep."
      ]
     },
     {
-     "en": "run",
-     "ko": "달리다",
+     "id": "ws21-7",
+     "ko": "나는 수영할 수 있어",
+     "en": "I can swim.",
      "accept": [
-      "run"
+      "I can swim."
      ]
     },
     {
-     "en": "sing",
-     "ko": "노래하다",
+     "id": "ws21-8",
+     "ko": "그들은 놀 수 있니?",
+     "en": "Can they play?",
      "accept": [
-      "sing"
+      "Can they play?"
      ]
     },
     {
-     "en": "jump",
-     "ko": "뛰다",
+     "id": "ws21-9",
+     "ko": "그는 갈 수 없어",
+     "en": "He cannot go.",
      "accept": [
-      "jump"
+      "He cannot go."
      ]
     }
    ],
-   "img": "img/ws21.png",
-   "pdf": "pdf/ws21.pdf"
+   "quiz": [
+    {
+     "id": "ws21-0",
+     "ko": "나는 갈 수 있어",
+     "en": "I can go.",
+     "accept": [
+      "I can go."
+     ],
+     "say": "나는 갈 수 있어"
+    },
+    {
+     "id": "ws21-1",
+     "ko": "나는 갈 수 없어",
+     "en": "I cannot go.",
+     "accept": [
+      "I cannot go."
+     ],
+     "say": "나는 갈 수 없어"
+    },
+    {
+     "id": "ws21-2",
+     "ko": "나는 갈 수 있니?",
+     "en": "Can I go?",
+     "accept": [
+      "Can I go?"
+     ],
+     "say": "나는 갈 수 있니?"
+    },
+    {
+     "id": "ws21-3",
+     "ko": "그는 볼 수 있어",
+     "en": "He can see.",
+     "accept": [
+      "He can see."
+     ],
+     "say": "그는 볼 수 있어"
+    },
+    {
+     "id": "ws21-4",
+     "ko": "그들은 먹을 수 없어",
+     "en": "They cannot eat.",
+     "accept": [
+      "They cannot eat."
+     ],
+     "say": "그들은 먹을 수 없어"
+    },
+    {
+     "id": "ws21-5",
+     "ko": "고양이는 올 수 있어",
+     "en": "A cat can come.",
+     "accept": [
+      "A cat can come."
+     ],
+     "say": "고양이는 올 수 있어"
+    },
+    {
+     "id": "ws21-6",
+     "ko": "고양이들은 잘 수 있어",
+     "en": "Cats can sleep.",
+     "accept": [
+      "Cats can sleep."
+     ],
+     "say": "고양이들은 잘 수 있어"
+    },
+    {
+     "id": "ws21-7",
+     "ko": "나는 수영할 수 있어",
+     "en": "I can swim.",
+     "accept": [
+      "I can swim."
+     ],
+     "say": "나는 수영할 수 있어"
+    },
+    {
+     "id": "ws21-8",
+     "ko": "그들은 놀 수 있니?",
+     "en": "Can they play?",
+     "accept": [
+      "Can they play?"
+     ],
+     "say": "그들은 놀 수 있니?"
+    },
+    {
+     "id": "ws21-9",
+     "ko": "그는 갈 수 없어",
+     "en": "He cannot go.",
+     "accept": [
+      "He cannot go."
+     ],
+     "say": "그는 갈 수 없어"
+    }
+   ]
   },
   {
    "n": 22,
    "topic": "what and how questions",
-   "words": [
+   "img": "img/ws22.png",
+   "pdf": "pdf/ws22.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "what",
-     "ko": "무엇",
-     "accept": [
-      "what"
-     ]
-    },
-    {
-     "en": "how",
-     "ko": "어떻게",
-     "accept": [
-      "how"
-     ]
-    },
-    {
-     "en": "how much",
-     "ko": "얼마나 (양)",
-     "accept": [
-      "how much"
-     ]
-    },
-    {
+     "id": "ws22-0",
+     "ko": "얼마나 많은",
      "en": "how many",
-     "ko": "몇 개",
      "accept": [
       "how many"
      ]
     },
     {
-     "en": "what is",
-     "ko": "~은 무엇인가?",
+     "id": "ws22-1",
+     "ko": "얼마나",
+     "en": "how much",
      "accept": [
-      "what is"
+      "how much"
      ]
     },
     {
-     "en": "who",
-     "ko": "누구",
+     "id": "ws22-2",
+     "ko": "얼마나 긴",
+     "en": "how long",
      "accept": [
-      "who"
+      "how long"
      ]
     },
     {
-     "en": "where",
-     "ko": "어디",
+     "id": "ws22-3",
+     "ko": "얼마나 큰",
+     "en": "how big",
      "accept": [
-      "where"
+      "how big"
      ]
     },
     {
-     "en": "when",
-     "ko": "언제",
+     "id": "ws22-4",
+     "ko": "얼마나 강한",
+     "en": "how strong",
      "accept": [
-      "when"
+      "how strong"
      ]
     },
     {
-     "en": "why",
-     "ko": "왜",
+     "id": "ws22-5",
+     "ko": "얼마나 빠른",
+     "en": "how fast",
      "accept": [
-      "why"
+      "how fast"
      ]
     },
     {
-     "en": "which",
-     "ko": "어느",
+     "id": "ws22-6",
+     "ko": "무슨 시간",
+     "en": "what time",
      "accept": [
-      "which"
+      "what time"
+     ]
+    },
+    {
+     "id": "ws22-7",
+     "ko": "무슨 색",
+     "en": "what color",
+     "accept": [
+      "what color"
+     ]
+    },
+    {
+     "id": "ws22-8",
+     "ko": "무슨 요일",
+     "en": "what day",
+     "accept": [
+      "what day"
+     ]
+    },
+    {
+     "id": "ws22-9",
+     "ko": "무슨 책들",
+     "en": "what books",
+     "accept": [
+      "what books"
      ]
     }
    ],
-   "img": "img/ws22.png",
-   "pdf": "pdf/ws22.pdf"
+   "quiz": [
+    {
+     "id": "ws22-0",
+     "ko": "얼마나 많은",
+     "en": "how many",
+     "accept": [
+      "how many"
+     ],
+     "say": "얼마나 많은"
+    },
+    {
+     "id": "ws22-1",
+     "ko": "얼마나",
+     "en": "how much",
+     "accept": [
+      "how much"
+     ],
+     "say": "얼마나"
+    },
+    {
+     "id": "ws22-2",
+     "ko": "얼마나 긴",
+     "en": "how long",
+     "accept": [
+      "how long"
+     ],
+     "say": "얼마나 긴"
+    },
+    {
+     "id": "ws22-3",
+     "ko": "얼마나 큰",
+     "en": "how big",
+     "accept": [
+      "how big"
+     ],
+     "say": "얼마나 큰"
+    },
+    {
+     "id": "ws22-4",
+     "ko": "얼마나 강한",
+     "en": "how strong",
+     "accept": [
+      "how strong"
+     ],
+     "say": "얼마나 강한"
+    },
+    {
+     "id": "ws22-5",
+     "ko": "얼마나 빠른",
+     "en": "how fast",
+     "accept": [
+      "how fast"
+     ],
+     "say": "얼마나 빠른"
+    },
+    {
+     "id": "ws22-6",
+     "ko": "무슨 시간",
+     "en": "what time",
+     "accept": [
+      "what time"
+     ],
+     "say": "무슨 시간"
+    },
+    {
+     "id": "ws22-7",
+     "ko": "무슨 색",
+     "en": "what color",
+     "accept": [
+      "what color"
+     ],
+     "say": "무슨 색"
+    },
+    {
+     "id": "ws22-8",
+     "ko": "무슨 요일",
+     "en": "what day",
+     "accept": [
+      "what day"
+     ],
+     "say": "무슨 요일"
+    },
+    {
+     "id": "ws22-9",
+     "ko": "무슨 책들",
+     "en": "what books",
+     "accept": [
+      "what books"
+     ],
+     "say": "무슨 책들"
+    }
+   ]
   },
   {
    "n": 23,
    "topic": "Time words and adverbs",
-   "words": [
+   "img": "img/ws23.png",
+   "pdf": "pdf/ws23.pdf",
+   "kind": "pair",
+   "items": [
     {
+     "id": "ws23-0",
+     "ko": "시각",
      "en": "at",
-     "ko": "~에 (시각)",
      "accept": [
       "at"
      ]
     },
     {
+     "id": "ws23-1",
+     "ko": "날",
      "en": "on",
-     "ko": "~에 (요일·날짜)",
      "accept": [
       "on"
      ]
     },
     {
+     "id": "ws23-2",
+     "ko": "월/연",
      "en": "in",
-     "ko": "~에 (월·년)",
      "accept": [
       "in"
      ]
     },
     {
-     "en": "always",
-     "ko": "항상",
+     "id": "ws23-3",
+     "ko": "좋게",
+     "en": "well",
      "accept": [
-      "always"
+      "well"
      ]
     },
     {
-     "en": "usually",
-     "ko": "보통",
+     "id": "ws23-4",
+     "ko": "늦게",
+     "en": "late",
      "accept": [
-      "usually"
+      "late"
      ]
     },
     {
-     "en": "often",
-     "ko": "자주",
+     "id": "ws23-5",
+     "ko": "느리게",
+     "en": "slowly",
      "accept": [
-      "often"
+      "slowly"
      ]
     },
     {
-     "en": "sometimes",
-     "ko": "때때로",
+     "id": "ws23-6",
+     "ko": "시끄럽게",
+     "en": "loudly",
      "accept": [
-      "sometimes"
+      "loudly"
      ]
     },
     {
-     "en": "never",
-     "ko": "절대 ~않다",
+     "id": "ws23-7",
+     "ko": "행복하게",
+     "en": "happily",
      "accept": [
-      "never"
+      "happily"
      ]
     },
     {
-     "en": "now",
-     "ko": "지금",
+     "id": "ws23-8",
+     "ko": "쉽게",
+     "en": "easily",
      "accept": [
-      "now"
+      "easily"
      ]
     },
     {
-     "en": "yesterday",
-     "ko": "어제",
+     "id": "ws23-9",
+     "ko": "빠른 차",
+     "en": "a fast car",
      "accept": [
-      "yesterday"
+      "a fast car"
      ]
     }
    ],
-   "img": "img/ws23.png",
-   "pdf": "pdf/ws23.pdf"
+   "quiz": [
+    {
+     "id": "ws23-0",
+     "ko": "시각",
+     "en": "at",
+     "accept": [
+      "at"
+     ],
+     "say": "시각"
+    },
+    {
+     "id": "ws23-1",
+     "ko": "날",
+     "en": "on",
+     "accept": [
+      "on"
+     ],
+     "say": "날"
+    },
+    {
+     "id": "ws23-2",
+     "ko": "월/연",
+     "en": "in",
+     "accept": [
+      "in"
+     ],
+     "say": "월/연"
+    },
+    {
+     "id": "ws23-3",
+     "ko": "좋게",
+     "en": "well",
+     "accept": [
+      "well"
+     ],
+     "say": "좋게"
+    },
+    {
+     "id": "ws23-4",
+     "ko": "늦게",
+     "en": "late",
+     "accept": [
+      "late"
+     ],
+     "say": "늦게"
+    },
+    {
+     "id": "ws23-5",
+     "ko": "느리게",
+     "en": "slowly",
+     "accept": [
+      "slowly"
+     ],
+     "say": "느리게"
+    },
+    {
+     "id": "ws23-6",
+     "ko": "시끄럽게",
+     "en": "loudly",
+     "accept": [
+      "loudly"
+     ],
+     "say": "시끄럽게"
+    },
+    {
+     "id": "ws23-7",
+     "ko": "행복하게",
+     "en": "happily",
+     "accept": [
+      "happily"
+     ],
+     "say": "행복하게"
+    },
+    {
+     "id": "ws23-8",
+     "ko": "쉽게",
+     "en": "easily",
+     "accept": [
+      "easily"
+     ],
+     "say": "쉽게"
+    },
+    {
+     "id": "ws23-9",
+     "ko": "빠른 차",
+     "en": "a fast car",
+     "accept": [
+      "a fast car"
+     ],
+     "say": "빠른 차"
+    }
+   ]
   },
   {
    "n": 24,
    "topic": "Commands, do not, and let us",
-   "words": [
+   "img": "img/ws24.png",
+   "pdf": "pdf/ws24.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "sit down",
-     "ko": "앉아라",
+     "id": "ws24-0",
+     "ko": "먹어라",
+     "en": "eat",
      "accept": [
-      "sit down"
+      "eat"
      ]
     },
     {
-     "en": "stand up",
-     "ko": "일어나라",
+     "id": "ws24-1",
+     "ko": "먹지 마라",
+     "en": "do not eat",
      "accept": [
-      "stand up"
+      "do not eat"
      ]
     },
     {
-     "en": "come here",
-     "ko": "이리 와라",
+     "id": "ws24-2",
+     "ko": "먹자",
+     "en": "let's eat",
      "accept": [
-      "come here"
+      "let's eat"
      ]
     },
     {
+     "id": "ws24-3",
+     "ko": "가라",
+     "en": "go",
+     "accept": [
+      "go"
+     ]
+    },
+    {
+     "id": "ws24-4",
+     "ko": "가지 마라",
+     "en": "do not go",
+     "accept": [
+      "do not go"
+     ]
+    },
+    {
+     "id": "ws24-5",
+     "ko": "가자",
+     "en": "let's go",
+     "accept": [
+      "let's go"
+     ]
+    },
+    {
+     "id": "ws24-6",
+     "ko": "싸워라",
+     "en": "fight",
+     "accept": [
+      "fight"
+     ]
+    },
+    {
+     "id": "ws24-7",
+     "ko": "싸우지 마라",
+     "en": "don't fight",
+     "accept": [
+      "don't fight"
+     ]
+    },
+    {
+     "id": "ws24-8",
+     "ko": "싸우자",
+     "en": "let's fight",
+     "accept": [
+      "let's fight"
+     ]
+    },
+    {
+     "id": "ws24-9",
+     "ko": "조용해라",
      "en": "be quiet",
-     "ko": "조용히 해라",
      "accept": [
       "be quiet"
      ]
-    },
-    {
-     "en": "open the door",
-     "ko": "문을 열어라",
-     "accept": [
-      "open the door"
-     ]
-    },
-    {
-     "en": "close the door",
-     "ko": "문을 닫아라",
-     "accept": [
-      "close the door"
-     ]
-    },
-    {
-     "en": "don't",
-     "ko": "~하지 마라",
-     "accept": [
-      "don't",
-      "do not"
-     ]
-    },
-    {
-     "en": "let's",
-     "ko": "~하자",
-     "accept": [
-      "let's",
-      "let us"
-     ]
-    },
-    {
-     "en": "please",
-     "ko": "제발",
-     "accept": [
-      "please"
-     ]
-    },
-    {
-     "en": "listen",
-     "ko": "들어라",
-     "accept": [
-      "listen"
-     ]
     }
    ],
-   "img": "img/ws24.png",
-   "pdf": "pdf/ws24.pdf"
+   "quiz": [
+    {
+     "id": "ws24-0",
+     "ko": "먹어라",
+     "en": "eat",
+     "accept": [
+      "eat"
+     ],
+     "say": "먹어라"
+    },
+    {
+     "id": "ws24-1",
+     "ko": "먹지 마라",
+     "en": "do not eat",
+     "accept": [
+      "do not eat"
+     ],
+     "say": "먹지 마라"
+    },
+    {
+     "id": "ws24-2",
+     "ko": "먹자",
+     "en": "let's eat",
+     "accept": [
+      "let's eat"
+     ],
+     "say": "먹자"
+    },
+    {
+     "id": "ws24-3",
+     "ko": "가라",
+     "en": "go",
+     "accept": [
+      "go"
+     ],
+     "say": "가라"
+    },
+    {
+     "id": "ws24-4",
+     "ko": "가지 마라",
+     "en": "do not go",
+     "accept": [
+      "do not go"
+     ],
+     "say": "가지 마라"
+    },
+    {
+     "id": "ws24-5",
+     "ko": "가자",
+     "en": "let's go",
+     "accept": [
+      "let's go"
+     ],
+     "say": "가자"
+    },
+    {
+     "id": "ws24-6",
+     "ko": "싸워라",
+     "en": "fight",
+     "accept": [
+      "fight"
+     ],
+     "say": "싸워라"
+    },
+    {
+     "id": "ws24-7",
+     "ko": "싸우지 마라",
+     "en": "don't fight",
+     "accept": [
+      "don't fight"
+     ],
+     "say": "싸우지 마라"
+    },
+    {
+     "id": "ws24-8",
+     "ko": "싸우자",
+     "en": "let's fight",
+     "accept": [
+      "let's fight"
+     ],
+     "say": "싸우자"
+    },
+    {
+     "id": "ws24-9",
+     "ko": "조용해라",
+     "en": "be quiet",
+     "accept": [
+      "be quiet"
+     ],
+     "say": "조용해라"
+    }
+   ]
   },
   {
    "n": 25,
    "topic": "There is and there are",
-   "words": [
+   "img": "img/ws25.png",
+   "pdf": "pdf/ws25.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "there is",
-     "ko": "~이 있다 (단수)",
+     "id": "ws25-0",
+     "ko": "고양이가 있어",
+     "en": "There is a cat.",
      "accept": [
-      "there is"
+      "There is a cat."
      ]
     },
     {
-     "en": "there are",
-     "ko": "~이 있다 (복수)",
+     "id": "ws25-1",
+     "ko": "고양이가 없어",
+     "en": "There is not a cat.",
      "accept": [
-      "there are"
+      "There is not a cat."
      ]
     },
     {
-     "en": "Is there",
-     "ko": "~이 있니? (단수)",
+     "id": "ws25-2",
+     "ko": "고양이가 있니?",
+     "en": "Is there a cat?",
      "accept": [
-      "Is there"
+      "Is there a cat?"
      ]
     },
     {
-     "en": "Are there",
-     "ko": "~들이 있니? (복수)",
+     "id": "ws25-3",
+     "ko": "개들이 있어",
+     "en": "There are dogs.",
      "accept": [
-      "Are there"
+      "There are dogs."
      ]
     },
     {
-     "en": "some",
-     "ko": "몇몇의",
+     "id": "ws25-4",
+     "ko": "책상들이 있어",
+     "en": "There are desks.",
      "accept": [
-      "some"
+      "There are desks."
      ]
     },
     {
-     "en": "any",
-     "ko": "어떤",
+     "id": "ws25-5",
+     "ko": "주스가 있어",
+     "en": "There is juice.",
      "accept": [
-      "any"
+      "There is juice."
      ]
     },
     {
-     "en": "a lot of",
-     "ko": "많은",
+     "id": "ws25-6",
+     "ko": "시간이 있어",
+     "en": "There is time.",
      "accept": [
-      "a lot of"
+      "There is time."
      ]
     },
     {
-     "en": "cat",
-     "ko": "고양이",
+     "id": "ws25-7",
+     "ko": "소년이 있어",
+     "en": "There is a boy.",
      "accept": [
-      "cat"
+      "There is a boy."
      ]
     },
     {
-     "en": "dogs",
-     "ko": "개들",
+     "id": "ws25-8",
+     "ko": "자동차가 있어",
+     "en": "There is a car.",
      "accept": [
-      "dogs"
+      "There is a car."
      ]
     },
     {
-     "en": "water",
-     "ko": "물",
+     "id": "ws25-9",
+     "ko": "아이들이 있어",
+     "en": "There are children.",
      "accept": [
-      "water"
+      "There are children."
      ]
     }
    ],
-   "img": "img/ws25.png",
-   "pdf": "pdf/ws25.pdf"
+   "quiz": [
+    {
+     "id": "ws25-0",
+     "ko": "고양이가 있어",
+     "en": "There is a cat.",
+     "accept": [
+      "There is a cat."
+     ],
+     "say": "고양이가 있어"
+    },
+    {
+     "id": "ws25-1",
+     "ko": "고양이가 없어",
+     "en": "There is not a cat.",
+     "accept": [
+      "There is not a cat."
+     ],
+     "say": "고양이가 없어"
+    },
+    {
+     "id": "ws25-2",
+     "ko": "고양이가 있니?",
+     "en": "Is there a cat?",
+     "accept": [
+      "Is there a cat?"
+     ],
+     "say": "고양이가 있니?"
+    },
+    {
+     "id": "ws25-3",
+     "ko": "개들이 있어",
+     "en": "There are dogs.",
+     "accept": [
+      "There are dogs."
+     ],
+     "say": "개들이 있어"
+    },
+    {
+     "id": "ws25-4",
+     "ko": "책상들이 있어",
+     "en": "There are desks.",
+     "accept": [
+      "There are desks."
+     ],
+     "say": "책상들이 있어"
+    },
+    {
+     "id": "ws25-5",
+     "ko": "주스가 있어",
+     "en": "There is juice.",
+     "accept": [
+      "There is juice."
+     ],
+     "say": "주스가 있어"
+    },
+    {
+     "id": "ws25-6",
+     "ko": "시간이 있어",
+     "en": "There is time.",
+     "accept": [
+      "There is time."
+     ],
+     "say": "시간이 있어"
+    },
+    {
+     "id": "ws25-7",
+     "ko": "소년이 있어",
+     "en": "There is a boy.",
+     "accept": [
+      "There is a boy."
+     ],
+     "say": "소년이 있어"
+    },
+    {
+     "id": "ws25-8",
+     "ko": "자동차가 있어",
+     "en": "There is a car.",
+     "accept": [
+      "There is a car."
+     ],
+     "say": "자동차가 있어"
+    },
+    {
+     "id": "ws25-9",
+     "ko": "아이들이 있어",
+     "en": "There are children.",
+     "accept": [
+      "There are children."
+     ],
+     "say": "아이들이 있어"
+    }
+   ]
   },
   {
    "n": 26,
    "topic": "Yes-no questions and short answers",
-   "words": [
+   "img": "img/ws26.png",
+   "pdf": "pdf/ws26.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "Are you",
-     "ko": "너는 ~이니?",
+     "id": "ws26-0",
+     "ko": "내가 커?",
+     "en": "Am I big?",
      "accept": [
-      "Are you"
+      "Am I big?"
      ]
     },
     {
-     "en": "Is he",
-     "ko": "그는 ~이니?",
+     "id": "ws26-1",
+     "ko": "응, 너는 커",
+     "en": "Yes, you are.",
      "accept": [
-      "Is he"
+      "Yes, you are."
      ]
     },
     {
-     "en": "Do you",
-     "ko": "너는 ~하니?",
+     "id": "ws26-2",
+     "ko": "나는 갈 수 있어?",
+     "en": "Can I go?",
      "accept": [
-      "Do you"
+      "Can I go?"
      ]
     },
     {
-     "en": "Does he",
-     "ko": "그는 ~하니?",
+     "id": "ws26-3",
+     "ko": "응, 너는 갈 수 있어",
+     "en": "Yes, you can.",
      "accept": [
-      "Does he"
+      "Yes, you can."
      ]
     },
     {
-     "en": "Yes, I am.",
-     "ko": "응, 그래 (I am)",
+     "id": "ws26-4",
+     "ko": "나는 보니?",
+     "en": "Do I see?",
      "accept": [
-      "Yes, I am.",
-      "yes i am"
+      "Do I see?"
      ]
     },
     {
-     "en": "No, I'm not.",
-     "ko": "아니 (I am not)",
+     "id": "ws26-5",
+     "ko": "응, 너는 봐",
+     "en": "Yes, you do.",
      "accept": [
-      "No, I'm not.",
-      "no i am not",
-      "no, i am not"
+      "Yes, you do."
      ]
     },
     {
-     "en": "Yes, he is.",
-     "ko": "응, 그래 (he is)",
+     "id": "ws26-6",
+     "ko": "고양이는 커?",
+     "en": "Is a cat big?",
      "accept": [
-      "Yes, he is.",
-      "yes he is"
+      "Is a cat big?"
      ]
     },
     {
-     "en": "No, he isn't.",
-     "ko": "아니 (he is not)",
+     "id": "ws26-7",
+     "ko": "응, 그것은 커",
+     "en": "Yes, it is.",
      "accept": [
-      "No, he isn't.",
-      "no he is not"
+      "Yes, it is."
      ]
     },
     {
-     "en": "Yes, I do.",
-     "ko": "응, 그래 (~한다)",
+     "id": "ws26-8",
+     "ko": "개들은 보니?",
+     "en": "Do dogs see?",
      "accept": [
-      "Yes, I do.",
-      "yes i do"
+      "Do dogs see?"
      ]
     },
     {
-     "en": "No, I don't.",
-     "ko": "아니 (~하지 않는다)",
+     "id": "ws26-9",
+     "ko": "아니, 그들은 보지 않아",
+     "en": "No, they do not.",
      "accept": [
-      "No, I don't.",
-      "no i do not"
+      "No, they do not."
      ]
     }
    ],
-   "img": "img/ws26.png",
-   "pdf": "pdf/ws26.pdf"
+   "quiz": [
+    {
+     "id": "ws26-0",
+     "ko": "내가 커?",
+     "en": "Am I big?",
+     "accept": [
+      "Am I big?"
+     ],
+     "say": "내가 커?"
+    },
+    {
+     "id": "ws26-1",
+     "ko": "응, 너는 커",
+     "en": "Yes, you are.",
+     "accept": [
+      "Yes, you are."
+     ],
+     "say": "응, 너는 커"
+    },
+    {
+     "id": "ws26-2",
+     "ko": "나는 갈 수 있어?",
+     "en": "Can I go?",
+     "accept": [
+      "Can I go?"
+     ],
+     "say": "나는 갈 수 있어?"
+    },
+    {
+     "id": "ws26-3",
+     "ko": "응, 너는 갈 수 있어",
+     "en": "Yes, you can.",
+     "accept": [
+      "Yes, you can."
+     ],
+     "say": "응, 너는 갈 수 있어"
+    },
+    {
+     "id": "ws26-4",
+     "ko": "나는 보니?",
+     "en": "Do I see?",
+     "accept": [
+      "Do I see?"
+     ],
+     "say": "나는 보니?"
+    },
+    {
+     "id": "ws26-5",
+     "ko": "응, 너는 봐",
+     "en": "Yes, you do.",
+     "accept": [
+      "Yes, you do."
+     ],
+     "say": "응, 너는 봐"
+    },
+    {
+     "id": "ws26-6",
+     "ko": "고양이는 커?",
+     "en": "Is a cat big?",
+     "accept": [
+      "Is a cat big?"
+     ],
+     "say": "고양이는 커?"
+    },
+    {
+     "id": "ws26-7",
+     "ko": "응, 그것은 커",
+     "en": "Yes, it is.",
+     "accept": [
+      "Yes, it is."
+     ],
+     "say": "응, 그것은 커"
+    },
+    {
+     "id": "ws26-8",
+     "ko": "개들은 보니?",
+     "en": "Do dogs see?",
+     "accept": [
+      "Do dogs see?"
+     ],
+     "say": "개들은 보니?"
+    },
+    {
+     "id": "ws26-9",
+     "ko": "아니, 그들은 보지 않아",
+     "en": "No, they do not.",
+     "accept": [
+      "No, they do not."
+     ],
+     "say": "아니, 그들은 보지 않아"
+    }
+   ]
   },
   {
    "n": 27,
    "topic": "will",
-   "words": [
+   "img": "img/ws27.png",
+   "pdf": "pdf/ws27.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "will",
-     "ko": "~할 것이다",
+     "id": "ws27-0",
+     "ko": "너는 갈 거야",
+     "en": "You will go.",
      "accept": [
-      "will"
+      "You will go."
      ]
     },
     {
-     "en": "won't",
-     "ko": "~하지 않을 것이다",
+     "id": "ws27-1",
+     "ko": "너는 가지 않을 거야",
+     "en": "You will not go.",
      "accept": [
-      "won't",
-      "will not"
+      "You will not go."
      ]
     },
     {
-     "en": "Will you",
-     "ko": "너는 ~할 것이니?",
+     "id": "ws27-2",
+     "ko": "우리는 볼 거야",
+     "en": "We will see.",
      "accept": [
-      "Will you"
+      "We will see."
      ]
     },
     {
-     "en": "I will",
-     "ko": "나는 ~할 것이다",
+     "id": "ws27-3",
+     "ko": "우리는 찾을 거야",
+     "en": "We will find.",
      "accept": [
-      "I will"
+      "We will find."
      ]
     },
     {
-     "en": "he will",
-     "ko": "그는 ~할 것이다",
+     "id": "ws27-4",
+     "ko": "남자는 잘 거야",
+     "en": "A man will sleep.",
      "accept": [
-      "he will"
+      "A man will sleep."
      ]
     },
     {
-     "en": "tomorrow",
-     "ko": "내일",
+     "id": "ws27-5",
+     "ko": "여자아이는 갈 수 있을 거야",
+     "en": "A girl will be able to go.",
      "accept": [
-      "tomorrow"
+      "A girl will be able to go."
      ]
     },
     {
-     "en": "next week",
-     "ko": "다음 주",
+     "id": "ws27-6",
+     "ko": "진호는 놀 거야",
+     "en": "Jinho will play.",
      "accept": [
-      "next week"
+      "Jinho will play."
      ]
     },
     {
-     "en": "soon",
-     "ko": "곧",
+     "id": "ws27-7",
+     "ko": "새들은 죽을 거야",
+     "en": "Birds will die.",
      "accept": [
-      "soon"
+      "Birds will die."
      ]
     },
     {
-     "en": "later",
-     "ko": "나중에",
+     "id": "ws27-8",
+     "ko": "그들은 보지 않을 거야",
+     "en": "They will not see.",
      "accept": [
-      "later"
+      "They will not see."
      ]
     },
     {
-     "en": "go",
-     "ko": "가다",
+     "id": "ws27-9",
+     "ko": "너는 싸울 거니?",
+     "en": "Will you fight?",
      "accept": [
-      "go"
+      "Will you fight?"
      ]
     }
    ],
-   "img": "img/ws27.png",
-   "pdf": "pdf/ws27.pdf"
+   "quiz": [
+    {
+     "id": "ws27-0",
+     "ko": "너는 갈 거야",
+     "en": "You will go.",
+     "accept": [
+      "You will go."
+     ],
+     "say": "너는 갈 거야"
+    },
+    {
+     "id": "ws27-1",
+     "ko": "너는 가지 않을 거야",
+     "en": "You will not go.",
+     "accept": [
+      "You will not go."
+     ],
+     "say": "너는 가지 않을 거야"
+    },
+    {
+     "id": "ws27-2",
+     "ko": "우리는 볼 거야",
+     "en": "We will see.",
+     "accept": [
+      "We will see."
+     ],
+     "say": "우리는 볼 거야"
+    },
+    {
+     "id": "ws27-3",
+     "ko": "우리는 찾을 거야",
+     "en": "We will find.",
+     "accept": [
+      "We will find."
+     ],
+     "say": "우리는 찾을 거야"
+    },
+    {
+     "id": "ws27-4",
+     "ko": "남자는 잘 거야",
+     "en": "A man will sleep.",
+     "accept": [
+      "A man will sleep."
+     ],
+     "say": "남자는 잘 거야"
+    },
+    {
+     "id": "ws27-5",
+     "ko": "여자아이는 갈 수 있을 거야",
+     "en": "A girl will be able to go.",
+     "accept": [
+      "A girl will be able to go."
+     ],
+     "say": "여자아이는 갈 수 있을 거야"
+    },
+    {
+     "id": "ws27-6",
+     "ko": "진호는 놀 거야",
+     "en": "Jinho will play.",
+     "accept": [
+      "Jinho will play."
+     ],
+     "say": "진호는 놀 거야"
+    },
+    {
+     "id": "ws27-7",
+     "ko": "새들은 죽을 거야",
+     "en": "Birds will die.",
+     "accept": [
+      "Birds will die."
+     ],
+     "say": "새들은 죽을 거야"
+    },
+    {
+     "id": "ws27-8",
+     "ko": "그들은 보지 않을 거야",
+     "en": "They will not see.",
+     "accept": [
+      "They will not see."
+     ],
+     "say": "그들은 보지 않을 거야"
+    },
+    {
+     "id": "ws27-9",
+     "ko": "너는 싸울 거니?",
+     "en": "Will you fight?",
+     "accept": [
+      "Will you fight?"
+     ],
+     "say": "너는 싸울 거니?"
+    }
+   ]
   },
   {
    "n": 28,
    "topic": "be going to",
-   "words": [
+   "img": "img/ws28.png",
+   "pdf": "pdf/ws28.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "be going to",
-     "ko": "~할 예정이다",
+     "id": "ws28-0",
+     "ko": "그녀는 화날 거야",
+     "en": "She is going to be mad.",
      "accept": [
-      "be going to",
-      "going to"
+      "She is going to be mad."
      ]
     },
     {
-     "en": "I am going to",
-     "ko": "나는 ~할 예정이다",
+     "id": "ws28-1",
+     "ko": "그들은 화날 거야",
+     "en": "They are going to be mad.",
      "accept": [
-      "I am going to"
+      "They are going to be mad."
      ]
     },
     {
-     "en": "is going to",
-     "ko": "~할 예정이다 (3인칭)",
+     "id": "ws28-2",
+     "ko": "나는 전화할 거야",
+     "en": "I am going to call.",
      "accept": [
-      "is going to"
+      "I am going to call."
      ]
     },
     {
-     "en": "are going to",
-     "ko": "~할 예정이다 (복수)",
+     "id": "ws28-3",
+     "ko": "너는 슬플 거야",
+     "en": "You are going to be sad.",
      "accept": [
-      "are going to"
+      "You are going to be sad."
      ]
     },
     {
-     "en": "not going to",
-     "ko": "~할 예정이 아니다",
+     "id": "ws28-4",
+     "ko": "나는 사용할 거야",
+     "en": "I am going to use.",
      "accept": [
-      "not going to"
+      "I am going to use."
      ]
     },
     {
-     "en": "tomorrow",
-     "ko": "내일",
+     "id": "ws28-5",
+     "ko": "그들은 이사할 거야",
+     "en": "They are going to move.",
      "accept": [
-      "tomorrow"
+      "They are going to move."
      ]
     },
     {
-     "en": "plan",
-     "ko": "계획",
+     "id": "ws28-6",
+     "ko": "그는 살 거야",
+     "en": "He is going to live.",
      "accept": [
-      "plan"
+      "He is going to live."
      ]
     },
     {
-     "en": "going",
-     "ko": "가는 중",
+     "id": "ws28-7",
+     "ko": "그것은 바뀔 거야",
+     "en": "It is going to change.",
      "accept": [
-      "going"
+      "It is going to change."
      ]
     },
     {
-     "en": "will",
-     "ko": "~할 것이다",
+     "id": "ws28-8",
+     "ko": "나는 시도할 거야",
+     "en": "I am going to try.",
      "accept": [
-      "will"
+      "I am going to try."
      ]
     },
     {
-     "en": "want",
-     "ko": "원하다",
+     "id": "ws28-9",
+     "ko": "너는 멈출 거야",
+     "en": "You are going to stop.",
      "accept": [
-      "want"
+      "You are going to stop."
      ]
     }
    ],
-   "img": "img/ws28.png",
-   "pdf": "pdf/ws28.pdf"
+   "quiz": [
+    {
+     "id": "ws28-0",
+     "ko": "그녀는 화날 거야",
+     "en": "She is going to be mad.",
+     "accept": [
+      "She is going to be mad."
+     ],
+     "say": "그녀는 화날 거야"
+    },
+    {
+     "id": "ws28-1",
+     "ko": "그들은 화날 거야",
+     "en": "They are going to be mad.",
+     "accept": [
+      "They are going to be mad."
+     ],
+     "say": "그들은 화날 거야"
+    },
+    {
+     "id": "ws28-2",
+     "ko": "나는 전화할 거야",
+     "en": "I am going to call.",
+     "accept": [
+      "I am going to call."
+     ],
+     "say": "나는 전화할 거야"
+    },
+    {
+     "id": "ws28-3",
+     "ko": "너는 슬플 거야",
+     "en": "You are going to be sad.",
+     "accept": [
+      "You are going to be sad."
+     ],
+     "say": "너는 슬플 거야"
+    },
+    {
+     "id": "ws28-4",
+     "ko": "나는 사용할 거야",
+     "en": "I am going to use.",
+     "accept": [
+      "I am going to use."
+     ],
+     "say": "나는 사용할 거야"
+    },
+    {
+     "id": "ws28-5",
+     "ko": "그들은 이사할 거야",
+     "en": "They are going to move.",
+     "accept": [
+      "They are going to move."
+     ],
+     "say": "그들은 이사할 거야"
+    },
+    {
+     "id": "ws28-6",
+     "ko": "그는 살 거야",
+     "en": "He is going to live.",
+     "accept": [
+      "He is going to live."
+     ],
+     "say": "그는 살 거야"
+    },
+    {
+     "id": "ws28-7",
+     "ko": "그것은 바뀔 거야",
+     "en": "It is going to change.",
+     "accept": [
+      "It is going to change."
+     ],
+     "say": "그것은 바뀔 거야"
+    },
+    {
+     "id": "ws28-8",
+     "ko": "나는 시도할 거야",
+     "en": "I am going to try.",
+     "accept": [
+      "I am going to try."
+     ],
+     "say": "나는 시도할 거야"
+    },
+    {
+     "id": "ws28-9",
+     "ko": "너는 멈출 거야",
+     "en": "You are going to stop.",
+     "accept": [
+      "You are going to stop."
+     ],
+     "say": "너는 멈출 거야"
+    }
+   ]
   },
   {
    "n": 29,
    "topic": "Past tense with -ed",
-   "words": [
+   "img": "img/ws29.png",
+   "pdf": "pdf/ws29.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "played",
-     "ko": "놀았다 (play)",
+     "id": "ws29-0",
+     "ko": "그들은 원했다",
+     "en": "They wanted.",
      "accept": [
-      "played"
+      "They wanted."
      ]
     },
     {
-     "en": "worked",
-     "ko": "일했다 (work)",
+     "id": "ws29-1",
+     "ko": "그녀는 움직였다",
+     "en": "She moved.",
      "accept": [
-      "worked"
+      "She moved."
      ]
     },
     {
-     "en": "wanted",
-     "ko": "원했다 (want)",
+     "id": "ws29-2",
+     "ko": "고양이들은 지원했다",
+     "en": "Cats applied.",
      "accept": [
-      "wanted"
+      "Cats applied."
      ]
     },
     {
-     "en": "studied",
-     "ko": "공부했다 (study)",
+     "id": "ws29-3",
+     "ko": "우리는 쇼핑했다",
+     "en": "We shopped.",
      "accept": [
-      "studied"
+      "We shopped."
      ]
     },
     {
-     "en": "stopped",
-     "ko": "멈췄다 (stop)",
+     "id": "ws29-4",
+     "ko": "그녀는 놀았다",
+     "en": "She played.",
      "accept": [
-      "stopped"
+      "She played."
      ]
     },
     {
-     "en": "tried",
-     "ko": "시도했다 (try)",
+     "id": "ws29-5",
+     "ko": "진호는 기다렸다",
+     "en": "Jinho waited.",
      "accept": [
-      "tried"
+      "Jinho waited."
      ]
     },
     {
-     "en": "lived",
-     "ko": "살았다 (live)",
+     "id": "ws29-6",
+     "ko": "그녀는 놀지 않았다",
+     "en": "She did not play.",
      "accept": [
-      "lived"
+      "She did not play."
      ]
     },
     {
-     "en": "moved",
-     "ko": "움직였다 (move)",
+     "id": "ws29-7",
+     "ko": "진호는 기다리지 않았다",
+     "en": "Jinho did not wait.",
      "accept": [
-      "moved"
+      "Jinho did not wait."
      ]
     },
     {
-     "en": "called",
-     "ko": "불렀다 (call)",
+     "id": "ws29-8",
+     "ko": "그녀는 놀았니?",
+     "en": "Did she play?",
      "accept": [
-      "called"
+      "Did she play?"
      ]
     },
     {
-     "en": "asked",
-     "ko": "물었다 (ask)",
+     "id": "ws29-9",
+     "ko": "진호는 기다렸니?",
+     "en": "Did Jinho wait?",
      "accept": [
-      "asked"
+      "Did Jinho wait?"
      ]
     }
    ],
-   "img": "img/ws29.png",
-   "pdf": "pdf/ws29.pdf"
+   "quiz": [
+    {
+     "id": "ws29-0",
+     "ko": "그들은 원했다",
+     "en": "They wanted.",
+     "accept": [
+      "They wanted."
+     ],
+     "say": "그들은 원했다"
+    },
+    {
+     "id": "ws29-1",
+     "ko": "그녀는 움직였다",
+     "en": "She moved.",
+     "accept": [
+      "She moved."
+     ],
+     "say": "그녀는 움직였다"
+    },
+    {
+     "id": "ws29-2",
+     "ko": "고양이들은 지원했다",
+     "en": "Cats applied.",
+     "accept": [
+      "Cats applied."
+     ],
+     "say": "고양이들은 지원했다"
+    },
+    {
+     "id": "ws29-3",
+     "ko": "우리는 쇼핑했다",
+     "en": "We shopped.",
+     "accept": [
+      "We shopped."
+     ],
+     "say": "우리는 쇼핑했다"
+    },
+    {
+     "id": "ws29-4",
+     "ko": "그녀는 놀았다",
+     "en": "She played.",
+     "accept": [
+      "She played."
+     ],
+     "say": "그녀는 놀았다"
+    },
+    {
+     "id": "ws29-5",
+     "ko": "진호는 기다렸다",
+     "en": "Jinho waited.",
+     "accept": [
+      "Jinho waited."
+     ],
+     "say": "진호는 기다렸다"
+    },
+    {
+     "id": "ws29-6",
+     "ko": "그녀는 놀지 않았다",
+     "en": "She did not play.",
+     "accept": [
+      "She did not play."
+     ],
+     "say": "그녀는 놀지 않았다"
+    },
+    {
+     "id": "ws29-7",
+     "ko": "진호는 기다리지 않았다",
+     "en": "Jinho did not wait.",
+     "accept": [
+      "Jinho did not wait."
+     ],
+     "say": "진호는 기다리지 않았다"
+    },
+    {
+     "id": "ws29-8",
+     "ko": "그녀는 놀았니?",
+     "en": "Did she play?",
+     "accept": [
+      "Did she play?"
+     ],
+     "say": "그녀는 놀았니?"
+    },
+    {
+     "id": "ws29-9",
+     "ko": "진호는 기다렸니?",
+     "en": "Did Jinho wait?",
+     "accept": [
+      "Did Jinho wait?"
+     ],
+     "say": "진호는 기다렸니?"
+    }
+   ]
   },
   {
    "n": 30,
    "topic": "Irregular past tense",
-   "words": [
+   "img": "img/ws30.png",
+   "pdf": "pdf/ws30.pdf",
+   "kind": "pair",
+   "items": [
     {
+     "id": "ws30-0",
+     "ko": "갔다",
      "en": "went",
-     "ko": "갔다 (go)",
      "accept": [
       "went"
      ]
     },
     {
+     "id": "ws30-1",
+     "ko": "봤다",
      "en": "saw",
-     "ko": "봤다 (see)",
      "accept": [
       "saw"
      ]
     },
     {
+     "id": "ws30-2",
+     "ko": "먹었다",
      "en": "ate",
-     "ko": "먹었다 (eat)",
      "accept": [
       "ate"
      ]
     },
     {
-     "en": "came",
-     "ko": "왔다 (come)",
-     "accept": [
-      "came"
-     ]
-    },
-    {
+     "id": "ws30-3",
+     "ko": "만들었다",
      "en": "made",
-     "ko": "만들었다 (make)",
      "accept": [
       "made"
      ]
     },
     {
-     "en": "slept",
-     "ko": "잤다 (sleep)",
-     "accept": [
-      "slept"
-     ]
-    },
-    {
+     "id": "ws30-4",
+     "ko": "샀다",
      "en": "bought",
-     "ko": "샀다 (buy)",
      "accept": [
       "bought"
      ]
     },
     {
-     "en": "said",
-     "ko": "말했다 (say)",
+     "id": "ws30-5",
+     "ko": "잤다",
+     "en": "slept",
      "accept": [
-      "said"
+      "slept"
      ]
     },
     {
-     "en": "knew",
-     "ko": "알았다 (know)",
+     "id": "ws30-6",
+     "ko": "그녀는 봤다",
+     "en": "She saw.",
      "accept": [
-      "knew"
+      "She saw."
      ]
     },
     {
-     "en": "gave",
-     "ko": "줬다 (give)",
+     "id": "ws30-7",
+     "ko": "그들은 먹었다",
+     "en": "They ate.",
      "accept": [
-      "gave"
+      "They ate."
+     ]
+    },
+    {
+     "id": "ws30-8",
+     "ko": "그들은 먹지 않았다",
+     "en": "They did not eat.",
+     "accept": [
+      "They did not eat."
+     ]
+    },
+    {
+     "id": "ws30-9",
+     "ko": "그들은 먹었니?",
+     "en": "Did they eat?",
+     "accept": [
+      "Did they eat?"
      ]
     }
    ],
-   "img": "img/ws30.png",
-   "pdf": "pdf/ws30.pdf"
+   "quiz": [
+    {
+     "id": "ws30-0",
+     "ko": "갔다",
+     "en": "went",
+     "accept": [
+      "went"
+     ],
+     "say": "갔다"
+    },
+    {
+     "id": "ws30-1",
+     "ko": "봤다",
+     "en": "saw",
+     "accept": [
+      "saw"
+     ],
+     "say": "봤다"
+    },
+    {
+     "id": "ws30-2",
+     "ko": "먹었다",
+     "en": "ate",
+     "accept": [
+      "ate"
+     ],
+     "say": "먹었다"
+    },
+    {
+     "id": "ws30-3",
+     "ko": "만들었다",
+     "en": "made",
+     "accept": [
+      "made"
+     ],
+     "say": "만들었다"
+    },
+    {
+     "id": "ws30-4",
+     "ko": "샀다",
+     "en": "bought",
+     "accept": [
+      "bought"
+     ],
+     "say": "샀다"
+    },
+    {
+     "id": "ws30-5",
+     "ko": "잤다",
+     "en": "slept",
+     "accept": [
+      "slept"
+     ],
+     "say": "잤다"
+    },
+    {
+     "id": "ws30-6",
+     "ko": "그녀는 봤다",
+     "en": "She saw.",
+     "accept": [
+      "She saw."
+     ],
+     "say": "그녀는 봤다"
+    },
+    {
+     "id": "ws30-7",
+     "ko": "그들은 먹었다",
+     "en": "They ate.",
+     "accept": [
+      "They ate."
+     ],
+     "say": "그들은 먹었다"
+    },
+    {
+     "id": "ws30-8",
+     "ko": "그들은 먹지 않았다",
+     "en": "They did not eat.",
+     "accept": [
+      "They did not eat."
+     ],
+     "say": "그들은 먹지 않았다"
+    },
+    {
+     "id": "ws30-9",
+     "ko": "그들은 먹었니?",
+     "en": "Did they eat?",
+     "accept": [
+      "Did they eat?"
+     ],
+     "say": "그들은 먹었니?"
+    }
+   ]
   },
   {
    "n": 31,
    "topic": "used to",
-   "words": [
+   "img": "img/ws31.png",
+   "pdf": "pdf/ws31.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "used to",
-     "ko": "~하곤 했다",
+     "id": "ws31-0",
+     "ko": "나는 공부하곤 했다",
+     "en": "I used to study.",
      "accept": [
-      "used to"
+      "I used to study."
      ]
     },
     {
-     "en": "didn't use to",
-     "ko": "~하곤 하지 않았다",
+     "id": "ws31-1",
+     "ko": "나는 공부하곤 하지 않았다",
+     "en": "I didn't use to study.",
      "accept": [
-      "didn't use to",
-      "did not use to"
+      "I didn't use to study."
      ]
     },
     {
-     "en": "Did you use to",
-     "ko": "너는 ~하곤 했니?",
+     "id": "ws31-2",
+     "ko": "나는 공부하곤 했니?",
+     "en": "Did you use to study?",
      "accept": [
-      "Did you use to"
+      "Did you use to study?"
      ]
     },
     {
-     "en": "I used to",
-     "ko": "나는 ~하곤 했다",
+     "id": "ws31-3",
+     "ko": "그는 놀곤 했다",
+     "en": "He used to play.",
      "accept": [
-      "I used to"
+      "He used to play."
      ]
     },
     {
-     "en": "past",
-     "ko": "과거",
+     "id": "ws31-4",
+     "ko": "그는 만화를 보곤 했다",
+     "en": "He used to watch cartoons.",
      "accept": [
-      "past"
+      "He used to watch cartoons."
      ]
     },
     {
-     "en": "ago",
-     "ko": "~ 전에",
+     "id": "ws31-5",
+     "ko": "그들은 거짓말하곤 했다",
+     "en": "They used to lie.",
      "accept": [
-      "ago"
+      "They used to lie."
      ]
     },
     {
-     "en": "when I was young",
-     "ko": "내가 어렸을 때",
+     "id": "ws31-6",
+     "ko": "그들은 거짓말하곤 하지 않았다",
+     "en": "They didn't use to lie.",
      "accept": [
-      "when I was young"
+      "They didn't use to lie."
      ]
     },
     {
-     "en": "never",
-     "ko": "한 번도 ~않았다",
+     "id": "ws31-7",
+     "ko": "너는 싸우곤 했니?",
+     "en": "Did you use to fight?",
      "accept": [
-      "never"
+      "Did you use to fight?"
      ]
     },
     {
-     "en": "study",
-     "ko": "공부하다",
+     "id": "ws31-8",
+     "ko": "사람들은 책을 읽곤 했다",
+     "en": "People used to read books.",
      "accept": [
-      "study"
+      "People used to read books."
      ]
     },
     {
-     "en": "play",
-     "ko": "놀다",
+     "id": "ws31-9",
+     "ko": "한국인들은 영어를 말하곤 하지 않았다",
+     "en": "Koreans didn't use to speak English.",
      "accept": [
-      "play"
+      "Koreans didn't use to speak English."
      ]
     }
    ],
-   "img": "img/ws31.png",
-   "pdf": "pdf/ws31.pdf"
+   "quiz": [
+    {
+     "id": "ws31-0",
+     "ko": "나는 공부하곤 했다",
+     "en": "I used to study.",
+     "accept": [
+      "I used to study."
+     ],
+     "say": "나는 공부하곤 했다"
+    },
+    {
+     "id": "ws31-1",
+     "ko": "나는 공부하곤 하지 않았다",
+     "en": "I didn't use to study.",
+     "accept": [
+      "I didn't use to study."
+     ],
+     "say": "나는 공부하곤 하지 않았다"
+    },
+    {
+     "id": "ws31-2",
+     "ko": "나는 공부하곤 했니?",
+     "en": "Did you use to study?",
+     "accept": [
+      "Did you use to study?"
+     ],
+     "say": "나는 공부하곤 했니?"
+    },
+    {
+     "id": "ws31-3",
+     "ko": "그는 놀곤 했다",
+     "en": "He used to play.",
+     "accept": [
+      "He used to play."
+     ],
+     "say": "그는 놀곤 했다"
+    },
+    {
+     "id": "ws31-4",
+     "ko": "그는 만화를 보곤 했다",
+     "en": "He used to watch cartoons.",
+     "accept": [
+      "He used to watch cartoons."
+     ],
+     "say": "그는 만화를 보곤 했다"
+    },
+    {
+     "id": "ws31-5",
+     "ko": "그들은 거짓말하곤 했다",
+     "en": "They used to lie.",
+     "accept": [
+      "They used to lie."
+     ],
+     "say": "그들은 거짓말하곤 했다"
+    },
+    {
+     "id": "ws31-6",
+     "ko": "그들은 거짓말하곤 하지 않았다",
+     "en": "They didn't use to lie.",
+     "accept": [
+      "They didn't use to lie."
+     ],
+     "say": "그들은 거짓말하곤 하지 않았다"
+    },
+    {
+     "id": "ws31-7",
+     "ko": "너는 싸우곤 했니?",
+     "en": "Did you use to fight?",
+     "accept": [
+      "Did you use to fight?"
+     ],
+     "say": "너는 싸우곤 했니?"
+    },
+    {
+     "id": "ws31-8",
+     "ko": "사람들은 책을 읽곤 했다",
+     "en": "People used to read books.",
+     "accept": [
+      "People used to read books."
+     ],
+     "say": "사람들은 책을 읽곤 했다"
+    },
+    {
+     "id": "ws31-9",
+     "ko": "한국인들은 영어를 말하곤 하지 않았다",
+     "en": "Koreans didn't use to speak English.",
+     "accept": [
+      "Koreans didn't use to speak English."
+     ],
+     "say": "한국인들은 영어를 말하곤 하지 않았다"
+    }
+   ]
   },
   {
    "n": 32,
    "topic": "Present perfect",
-   "words": [
+   "img": "img/ws32.png",
+   "pdf": "pdf/ws32.pdf",
+   "kind": "pair",
+   "items": [
     {
+     "id": "ws32-0",
+     "ko": "봤다",
      "en": "have seen",
-     "ko": "봤다 (경험)",
      "accept": [
       "have seen"
      ]
     },
     {
-     "en": "has gone",
-     "ko": "가버렸다 (has gone)",
+     "id": "ws32-1",
+     "ko": "들었다",
+     "en": "have heard",
      "accept": [
-      "has gone"
+      "have heard"
      ]
     },
     {
-     "en": "have",
-     "ko": "~한 적이 있다 (have)",
+     "id": "ws32-2",
+     "ko": "먹었다",
+     "en": "have eaten",
      "accept": [
-      "have"
+      "have eaten"
      ]
     },
     {
-     "en": "has",
-     "ko": "~한 적이 있다 (has)",
+     "id": "ws32-3",
+     "ko": "갔다",
+     "en": "have gone",
      "accept": [
-      "has"
+      "have gone"
      ]
     },
     {
-     "en": "just",
-     "ko": "방금",
+     "id": "ws32-4",
+     "ko": "샀다",
+     "en": "have bought",
      "accept": [
-      "just"
+      "have bought"
      ]
     },
     {
-     "en": "already",
-     "ko": "이미",
+     "id": "ws32-5",
+     "ko": "말했다",
+     "en": "have said",
      "accept": [
-      "already"
+      "have said"
      ]
     },
     {
-     "en": "yet",
-     "ko": "아직",
+     "id": "ws32-6",
+     "ko": "그녀는 봤다",
+     "en": "She has seen.",
      "accept": [
-      "yet"
+      "She has seen."
      ]
     },
     {
-     "en": "never",
-     "ko": "한 번도 ~않다",
+     "id": "ws32-7",
+     "ko": "그녀는 보지 않았다",
+     "en": "She has not seen.",
      "accept": [
-      "never"
+      "She has not seen."
      ]
     },
     {
-     "en": "ever",
-     "ko": "지금까지",
+     "id": "ws32-8",
+     "ko": "그녀는 봤니?",
+     "en": "Has she seen?",
      "accept": [
-      "ever"
+      "Has she seen?"
      ]
     },
     {
-     "en": "since",
-     "ko": "~ 이래로",
+     "id": "ws32-9",
+     "ko": "그들은 시작했다",
+     "en": "They have started.",
      "accept": [
-      "since"
+      "They have started."
      ]
     }
    ],
-   "img": "img/ws32.png",
-   "pdf": "pdf/ws32.pdf"
+   "quiz": [
+    {
+     "id": "ws32-0",
+     "ko": "봤다",
+     "en": "have seen",
+     "accept": [
+      "have seen"
+     ],
+     "say": "봤다"
+    },
+    {
+     "id": "ws32-1",
+     "ko": "들었다",
+     "en": "have heard",
+     "accept": [
+      "have heard"
+     ],
+     "say": "들었다"
+    },
+    {
+     "id": "ws32-2",
+     "ko": "먹었다",
+     "en": "have eaten",
+     "accept": [
+      "have eaten"
+     ],
+     "say": "먹었다"
+    },
+    {
+     "id": "ws32-3",
+     "ko": "갔다",
+     "en": "have gone",
+     "accept": [
+      "have gone"
+     ],
+     "say": "갔다"
+    },
+    {
+     "id": "ws32-4",
+     "ko": "샀다",
+     "en": "have bought",
+     "accept": [
+      "have bought"
+     ],
+     "say": "샀다"
+    },
+    {
+     "id": "ws32-5",
+     "ko": "말했다",
+     "en": "have said",
+     "accept": [
+      "have said"
+     ],
+     "say": "말했다"
+    },
+    {
+     "id": "ws32-6",
+     "ko": "그녀는 봤다",
+     "en": "She has seen.",
+     "accept": [
+      "She has seen."
+     ],
+     "say": "그녀는 봤다"
+    },
+    {
+     "id": "ws32-7",
+     "ko": "그녀는 보지 않았다",
+     "en": "She has not seen.",
+     "accept": [
+      "She has not seen."
+     ],
+     "say": "그녀는 보지 않았다"
+    },
+    {
+     "id": "ws32-8",
+     "ko": "그녀는 봤니?",
+     "en": "Has she seen?",
+     "accept": [
+      "Has she seen?"
+     ],
+     "say": "그녀는 봤니?"
+    },
+    {
+     "id": "ws32-9",
+     "ko": "그들은 시작했다",
+     "en": "They have started.",
+     "accept": [
+      "They have started."
+     ],
+     "say": "그들은 시작했다"
+    }
+   ]
   },
   {
    "n": 33,
    "topic": "Comparatives with -er and more",
-   "words": [
+   "img": "img/ws33.png",
+   "pdf": "pdf/ws33.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "bigger",
-     "ko": "더 큰 (big)",
+     "id": "ws33-0",
+     "ko": "나는 너보다 더 똑똑해",
+     "en": "I am smarter than you.",
      "accept": [
-      "bigger"
+      "I am smarter than you."
      ]
     },
     {
-     "en": "smaller",
-     "ko": "더 작은 (small)",
+     "id": "ws33-1",
+     "ko": "나는 원숭이보다 더 똑똑해",
+     "en": "I am smarter than a monkey.",
      "accept": [
-      "smaller"
+      "I am smarter than a monkey."
      ]
     },
     {
+     "id": "ws33-2",
+     "ko": "진호는 너보다 더 재밌어",
+     "en": "Jinho is more interesting than you.",
+     "accept": [
+      "Jinho is more interesting than you."
+     ]
+    },
+    {
+     "id": "ws33-3",
+     "ko": "나는 너보다 더 커",
+     "en": "I am bigger than you.",
+     "accept": [
+      "I am bigger than you."
+     ]
+    },
+    {
+     "id": "ws33-4",
+     "ko": "나는 너보다 더 작아",
+     "en": "I am smaller than you.",
+     "accept": [
+      "I am smaller than you."
+     ]
+    },
+    {
+     "id": "ws33-5",
+     "ko": "그것은 더 어려워",
+     "en": "It is more difficult.",
+     "accept": [
+      "It is more difficult."
+     ]
+    },
+    {
+     "id": "ws33-6",
+     "ko": "더 긴",
      "en": "longer",
-     "ko": "더 긴 (long)",
      "accept": [
       "longer"
      ]
     },
     {
-     "en": "more difficult",
-     "ko": "더 어려운 (difficult)",
+     "id": "ws33-7",
+     "ko": "더 큰",
+     "en": "bigger",
      "accept": [
-      "more difficult"
+      "bigger"
      ]
     },
     {
-     "en": "than",
+     "id": "ws33-8",
      "ko": "~보다",
+     "en": "than",
      "accept": [
       "than"
      ]
     },
     {
-     "en": "as ~ as",
-     "ko": "~만큼 ~한",
+     "id": "ws33-9",
+     "ko": "나의 엄마는 너의 엄마보다 더 아름다워",
+     "en": "My mom is more beautiful than your mom.",
      "accept": [
-      "as ~ as"
-     ]
-    },
-    {
-     "en": "better",
-     "ko": "더 좋은 (good)",
-     "accept": [
-      "better"
-     ]
-    },
-    {
-     "en": "worse",
-     "ko": "더 나쁜 (bad)",
-     "accept": [
-      "worse"
-     ]
-    },
-    {
-     "en": "more",
-     "ko": "더 (긴 형용사)",
-     "accept": [
-      "more"
-     ]
-    },
-    {
-     "en": "the best",
-     "ko": "최고의",
-     "accept": [
-      "the best"
+      "My mom is more beautiful than your mom."
      ]
     }
    ],
-   "img": "img/ws33.png",
-   "pdf": "pdf/ws33.pdf"
+   "quiz": [
+    {
+     "id": "ws33-0",
+     "ko": "나는 너보다 더 똑똑해",
+     "en": "I am smarter than you.",
+     "accept": [
+      "I am smarter than you."
+     ],
+     "say": "나는 너보다 더 똑똑해"
+    },
+    {
+     "id": "ws33-1",
+     "ko": "나는 원숭이보다 더 똑똑해",
+     "en": "I am smarter than a monkey.",
+     "accept": [
+      "I am smarter than a monkey."
+     ],
+     "say": "나는 원숭이보다 더 똑똑해"
+    },
+    {
+     "id": "ws33-2",
+     "ko": "진호는 너보다 더 재밌어",
+     "en": "Jinho is more interesting than you.",
+     "accept": [
+      "Jinho is more interesting than you."
+     ],
+     "say": "진호는 너보다 더 재밌어"
+    },
+    {
+     "id": "ws33-3",
+     "ko": "나는 너보다 더 커",
+     "en": "I am bigger than you.",
+     "accept": [
+      "I am bigger than you."
+     ],
+     "say": "나는 너보다 더 커"
+    },
+    {
+     "id": "ws33-4",
+     "ko": "나는 너보다 더 작아",
+     "en": "I am smaller than you.",
+     "accept": [
+      "I am smaller than you."
+     ],
+     "say": "나는 너보다 더 작아"
+    },
+    {
+     "id": "ws33-5",
+     "ko": "그것은 더 어려워",
+     "en": "It is more difficult.",
+     "accept": [
+      "It is more difficult."
+     ],
+     "say": "그것은 더 어려워"
+    },
+    {
+     "id": "ws33-6",
+     "ko": "더 긴",
+     "en": "longer",
+     "accept": [
+      "longer"
+     ],
+     "say": "더 긴"
+    },
+    {
+     "id": "ws33-7",
+     "ko": "더 큰",
+     "en": "bigger",
+     "accept": [
+      "bigger"
+     ],
+     "say": "더 큰"
+    },
+    {
+     "id": "ws33-8",
+     "ko": "~보다",
+     "en": "than",
+     "accept": [
+      "than"
+     ],
+     "say": "~보다"
+    },
+    {
+     "id": "ws33-9",
+     "ko": "나의 엄마는 너의 엄마보다 더 아름다워",
+     "en": "My mom is more beautiful than your mom.",
+     "accept": [
+      "My mom is more beautiful than your mom."
+     ],
+     "say": "나의 엄마는 너의 엄마보다 더 아름다워"
+    }
+   ]
   },
   {
    "n": 34,
    "topic": "Superlatives with -est and most",
-   "words": [
+   "img": "img/ws34.png",
+   "pdf": "pdf/ws34.pdf",
+   "kind": "pair",
+   "items": [
     {
-     "en": "biggest",
-     "ko": "가장 큰 (big)",
+     "id": "ws34-0",
+     "ko": "진호는 한국에서 가장 시끄러워",
+     "en": "Jinho is the loudest in Korea.",
      "accept": [
-      "biggest"
+      "Jinho is the loudest in Korea."
      ]
     },
     {
-     "en": "smallest",
-     "ko": "가장 작은 (small)",
+     "id": "ws34-1",
+     "ko": "나는 여기서 가장 중요해",
+     "en": "I am the most important here.",
      "accept": [
-      "smallest"
+      "I am the most important here."
      ]
     },
     {
-     "en": "longest",
-     "ko": "가장 긴 (long)",
+     "id": "ws34-2",
+     "ko": "나는 가장 작아",
+     "en": "I am the smallest.",
      "accept": [
-      "longest"
+      "I am the smallest."
      ]
     },
     {
-     "en": "the most difficult",
-     "ko": "가장 어려운 (difficult)",
+     "id": "ws34-3",
+     "ko": "그것은 가장 어려워",
+     "en": "It is the most difficult.",
      "accept": [
-      "the most difficult"
+      "It is the most difficult."
      ]
     },
     {
-     "en": "the most",
-     "ko": "가장 (긴 형용사)",
+     "id": "ws34-4",
+     "ko": "그는 세상에서 가장 커",
+     "en": "He is the biggest in the world.",
      "accept": [
-      "the most"
+      "He is the biggest in the world."
      ]
     },
     {
-     "en": "in",
-     "ko": "~ 안에서",
+     "id": "ws34-5",
+     "ko": "그들은 한국에서 가장 중요해",
+     "en": "They are the most important in Korea.",
      "accept": [
-      "in"
+      "They are the most important in Korea."
      ]
     },
     {
-     "en": "of",
-     "ko": "~ 중에서",
+     "id": "ws34-6",
+     "ko": "가장 긴",
+     "en": "the longest",
      "accept": [
-      "of"
+      "the longest"
      ]
     },
     {
-     "en": "the best",
-     "ko": "최고의",
+     "id": "ws34-7",
+     "ko": "가장 큰",
+     "en": "the biggest",
      "accept": [
-      "the best"
+      "the biggest"
      ]
     },
     {
-     "en": "the worst",
-     "ko": "최악의",
+     "id": "ws34-8",
+     "ko": "여기서",
+     "en": "here",
      "accept": [
-      "the worst"
+      "here"
      ]
     },
     {
-     "en": "person",
-     "ko": "사람",
+     "id": "ws34-9",
+     "ko": "나의 엄마는 가장 아름다워",
+     "en": "My mom is the most beautiful.",
      "accept": [
-      "person"
+      "My mom is the most beautiful."
      ]
     }
    ],
-   "img": "img/ws34.png",
-   "pdf": "pdf/ws34.pdf"
+   "quiz": [
+    {
+     "id": "ws34-0",
+     "ko": "진호는 한국에서 가장 시끄러워",
+     "en": "Jinho is the loudest in Korea.",
+     "accept": [
+      "Jinho is the loudest in Korea."
+     ],
+     "say": "진호는 한국에서 가장 시끄러워"
+    },
+    {
+     "id": "ws34-1",
+     "ko": "나는 여기서 가장 중요해",
+     "en": "I am the most important here.",
+     "accept": [
+      "I am the most important here."
+     ],
+     "say": "나는 여기서 가장 중요해"
+    },
+    {
+     "id": "ws34-2",
+     "ko": "나는 가장 작아",
+     "en": "I am the smallest.",
+     "accept": [
+      "I am the smallest."
+     ],
+     "say": "나는 가장 작아"
+    },
+    {
+     "id": "ws34-3",
+     "ko": "그것은 가장 어려워",
+     "en": "It is the most difficult.",
+     "accept": [
+      "It is the most difficult."
+     ],
+     "say": "그것은 가장 어려워"
+    },
+    {
+     "id": "ws34-4",
+     "ko": "그는 세상에서 가장 커",
+     "en": "He is the biggest in the world.",
+     "accept": [
+      "He is the biggest in the world."
+     ],
+     "say": "그는 세상에서 가장 커"
+    },
+    {
+     "id": "ws34-5",
+     "ko": "그들은 한국에서 가장 중요해",
+     "en": "They are the most important in Korea.",
+     "accept": [
+      "They are the most important in Korea."
+     ],
+     "say": "그들은 한국에서 가장 중요해"
+    },
+    {
+     "id": "ws34-6",
+     "ko": "가장 긴",
+     "en": "the longest",
+     "accept": [
+      "the longest"
+     ],
+     "say": "가장 긴"
+    },
+    {
+     "id": "ws34-7",
+     "ko": "가장 큰",
+     "en": "the biggest",
+     "accept": [
+      "the biggest"
+     ],
+     "say": "가장 큰"
+    },
+    {
+     "id": "ws34-8",
+     "ko": "여기서",
+     "en": "here",
+     "accept": [
+      "here"
+     ],
+     "say": "여기서"
+    },
+    {
+     "id": "ws34-9",
+     "ko": "나의 엄마는 가장 아름다워",
+     "en": "My mom is the most beautiful.",
+     "accept": [
+      "My mom is the most beautiful."
+     ],
+     "say": "나의 엄마는 가장 아름다워"
+    }
+   ]
   }
  ]
 }
