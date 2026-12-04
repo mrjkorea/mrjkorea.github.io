@@ -367,14 +367,6 @@ button.ch, button.chip { cursor: pointer; }
 }
 .choice.o { background: #d8f3dc; color: #145c32; }
 .choice.enter { background: #d6e6fa; color: #163a66; }
-.stage.show-keys .overlay {
-  z-index: 9;
-  padding-bottom: calc(200px + env(safe-area-inset-bottom));
-}
-.stage.show-keys .linebox {
-  position: relative;
-  z-index: 10;
-}
 .keyboard {
   position: fixed;
   left: 0;
@@ -642,4 +634,183 @@ body.index #app { height: auto; }
   .film-explode .shard, .film-explode .burst { opacity: 1; }
   .film-pop .sprite-boy { left: var(--reach, 70%) !important; transform: none; opacity: 1; }
   .film-rebuild .sprite-drone { opacity: 1; transform: none; }
+}
+
+/* ------------------------------------------------------------------
+   4 Dec 2026: minimal typing screen (Jay).
+   No dark panel, no notes. The picture stays almost fully visible. The typed
+   letters and the shortest cue sit at the bottom middle, in the clear walking
+   path of the side-view backgrounds, as outlined text with no box behind it.
+   When the keyboard shows (after a wrong key only) the letters lift just above
+   it (--kb-h is measured in player.js) so both fit.
+   ------------------------------------------------------------------ */
+:root {
+  --outline: 0 0 3px #0b1820, 0 0 6px #0b1820, 0 2px 4px rgba(0, 0, 0, 0.7);
+  --stroke: 5px rgba(11, 24, 32, 0.92);
+  --floor: clamp(14px, 6vh, 70px);
+}
+.stage { --kb-h: 0px; }
+.overlay {
+  top: 0;
+  bottom: 0;
+  justify-content: flex-end;
+  padding: 0 10px calc(var(--floor) + var(--kb-h) + env(safe-area-inset-bottom));
+}
+.stage.show-keys .overlay { z-index: 9; padding-bottom: calc(var(--floor) * 0.5 + var(--kb-h) + env(safe-area-inset-bottom)); }
+.top {
+  position: absolute;
+  top: calc(6px + env(safe-area-inset-top));
+  left: 0;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 8px;
+  pointer-events: none;
+}
+body.embed .top { padding-left: 84px; padding-right: 8px; }
+.top .stage-btn, .top .teacher-row, .top .stages, .top .titlebar { pointer-events: auto; }
+.stage-btn.quiet, .top .stage-btn.quiet {
+  background: transparent;
+  color: #fffaf3;
+  text-shadow: var(--outline);
+  min-height: 28px;
+  font-size: 13px;
+}
+.kicker { background: transparent; color: #fffaf3; text-shadow: var(--outline); padding: 2px 8px; font-size: 14px; }
+.stage-btn { background: #102028a0; font-size: 13px; min-height: 28px; padding: 2px 9px; }
+.stage-btn.on { background: var(--gold); }
+.teacher-row, .stages { margin-top: 4px; }
+
+.arena, .hud {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 940px;
+}
+.linebox {
+  width: auto;
+  max-width: min(940px, 96vw);
+  margin: 0 auto;
+  padding: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.prompt { min-height: 0; justify-content: center; gap: 2px 10px; }
+.ch {
+  color: #ffffff;
+  font-size: clamp(2.4rem, 9vh, 4.8rem);
+  text-shadow: var(--outline);
+  -webkit-text-stroke: var(--stroke);
+  paint-order: stroke fill;
+  border-bottom-width: 4px;
+}
+.ch.done { color: #c9f5d2; }
+.ch.now, button.ch.now { color: #fff6c9; border-bottom-color: var(--gold); }
+.chip {
+  min-height: 0;
+  padding: 2px 10px;
+  color: #fff;
+  background: rgba(11, 24, 32, 0.4);
+  border-color: rgba(255, 255, 255, 0.85);
+  font-size: clamp(14px, 2.4vh, 19px);
+  text-shadow: var(--outline);
+}
+.chip.now, button.chip.now { color: #1c1400; background: var(--gold); text-shadow: none; }
+.chip.done { color: #c9f5d2; }
+.hidden-line, .father, .where, .ask, .hint, .done, .father-note, .msg, .endnote {
+  color: #fffaf3;
+  font-weight: 800;
+  text-shadow: var(--outline);
+  -webkit-text-stroke: 3px rgba(11, 24, 32, 0.85);
+  paint-order: stroke fill;
+}
+.hidden-line { font-size: clamp(16px, 2.6vh, 22px); margin: 2px 0; }
+.father { font-size: clamp(18px, 3.4vh, 28px); line-height: 1.25; margin: 0 0 4px; }
+.where, .ask, .hint, .father-note { font-size: clamp(14px, 2.4vh, 18px); line-height: 1.25; margin: 2px auto; max-width: min(900px, 94vw); }
+.done { font-size: clamp(22px, 4.4vh, 36px); }
+.msg, .msg.bad, .msg.good, .msg.info {
+  background: none;
+  padding: 0;
+  margin: 2px auto 4px;
+  font-size: clamp(15px, 2.6vh, 20px);
+}
+.msg.bad { color: #ffd2cc; }
+.msg.good { color: #d8f9de; }
+.msg.info { color: #fffaf3; }
+.endnote { background: none; border: 0; padding: 0; color: #fff6c9; }
+.hear {
+  min-height: 0;
+  margin: 2px auto 0;
+  padding: 2px 8px;
+  background: none;
+  color: #fffaf3;
+  font-size: clamp(13px, 2.2vh, 16px);
+  text-decoration: underline;
+  text-shadow: var(--outline);
+}
+.picture-mode .where, .picture-mode .ask {
+  background: none;
+  width: auto;
+  padding: 0;
+  margin: 2px auto;
+  text-shadow: var(--outline);
+}
+.pic { width: auto; margin: 0 auto 4px; }
+.picture-mode .pic { margin-top: 0; }
+.pic img {
+  max-height: min(18vh, 170px);
+  border-radius: 14px;
+  box-shadow: 0 6px 16px rgba(16, 24, 32, 0.35);
+}
+.choices { width: min(460px, 86vw); margin: 4px auto; gap: 8px; }
+.choice { min-height: clamp(44px, 8vh, 60px); font-size: clamp(24px, 4.4vh, 32px); border-radius: 14px; }
+.banner, .stage-banner, .cap { display: none !important; }
+.film-caption {
+  top: auto;
+  bottom: calc(var(--floor) + env(safe-area-inset-bottom));
+  background: none;
+  padding: 0;
+  max-width: 94vw;
+  text-align: center;
+  text-shadow: var(--outline);
+  font-size: clamp(16px, 3vh, 24px);
+}
+.start { margin: 0 auto 8px; min-height: 64px; font-size: 28px; }
+
+.keyboard {
+  background: none;
+  padding: 0 6px calc(6px + env(safe-area-inset-bottom));
+  pointer-events: none;
+}
+.keyboard .key { pointer-events: auto; }
+.row { gap: 4px; margin-bottom: 3px; }
+.key {
+  min-height: clamp(22px, 4.4vh, 32px);
+  max-width: 46px;
+  font-size: clamp(13px, 2.4vh, 17px);
+  box-shadow: inset 0 -3px #0000001f, 0 2px 6px rgba(0, 0, 0, 0.45);
+}
+.spacebar { flex: 0 1 300px; max-width: min(300px, 60vw); }
+.key.next { outline: 4px solid var(--gold); background: #fff6d0; box-shadow: 0 0 18px 4px rgba(255, 214, 90, 0.9); }
+
+@media (max-width: 700px) {
+  .ch { font-size: clamp(1.8rem, 9vw, 2.9rem); }
+  .key { max-width: 34px; }
+  .pic img { max-height: min(16vh, 130px); }
+  body.embed .top { padding-left: 76px; }
+}
+@media (max-height: 500px) {
+  :root { --floor: clamp(8px, 4vh, 24px); }
+  .ch { font-size: clamp(1.8rem, 12vh, 3rem); }
+  .pic img { max-height: 20vh; }
+  .choice { min-height: 40px; font-size: 22px; }
+  .hear { display: none; }
+  .key { min-height: 20px; max-width: 40px; font-size: 13px; }
 }

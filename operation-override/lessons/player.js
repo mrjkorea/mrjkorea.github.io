@@ -809,7 +809,7 @@
 
       function showBanner(text) {
         const banner = document.getElementById("stage-banner");
-        if (!banner) return;
+        if (!banner || !banner.hasAttribute("data-allow")) return; // 4 Dec 2026: no stage-name flash while typing
         banner.textContent = text;
         banner.hidden = false;
         window.clearTimeout(bannerTimer);
@@ -1399,6 +1399,16 @@
         return html;
       }
 
+      // The typed letters sit at the bottom middle. When the keyboard shows (after a wrong key
+      // only) they lift just above it, so both fit and the keyboard never covers the letters.
+      function syncKeyboardLift() {
+        const st = document.getElementById("stage");
+        if (!st) return;
+        const kb = document.querySelector(".keyboard");
+        st.style.setProperty("--kb-h", kb ? Math.ceil(kb.getBoundingClientRect().height) + "px" : "0px");
+      }
+      window.addEventListener("resize", syncKeyboardLift);
+
       function buildShell() {
         let shards = "";
         for (let i = 1; i <= 14; i += 1) shards += '<i class="shard s' + i + '"></i>';
@@ -1507,20 +1517,29 @@
 
         const heard = !!state.fatherHeard;
         const replayIntro = heard;
-        let topHtml = '<div class="titlebar"><p class="kicker">' + esc(say(lesson.title)) + "</p></div>";
-        topHtml += '<nav class="stages" aria-label="Replay a part">';
-        if (lesson.kind === "review") topHtml += '<button type="button" class="stage-btn' + (film && state.film === "open" ? " on" : "") + '" data-zap="1"' + (replayIntro ? "" : " disabled") + ">" + esc(how.t("ui.how.btn_zap")) + "</button>";
-        else topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1"' + (replayIntro ? "" : " disabled") + ">" + esc(how.t("ui.how.btn_father")) + "</button>";
-        api.STAGES.forEach(function (item, index) {
-          const on = !father && !gate && !film && index === state.stageIndex && state.phase !== "all-clear";
-          const open = Gate.stageOpen(asTeacher(progress), lesson.id, index, heard);
-          topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (open ? "" : ' disabled title="Not yet"') + ">" + esc(how.stageName(item.name)) + "</button>";
-        });
-        if (chrome.showIndex) topHtml += '<a class="stage-btn menu-link" href="index.html">' + esc(t("ui.index", "Index")) + "</a>";
-        else topHtml += '<button type="button" class="stage-btn" id="leave-lesson">' + esc(t("ui.leave", "Leave")) + "</button>";
-        topHtml += "</nav>";
-        topHtml += teacherBar();
-        topHtml += '<p class="banner">This is a test. Short o, sh, f, t, h, s, n, and r are phonetic recordings by margo_heston (Freesound, English Phonemes, 2013), license CC BY-NC 4.0. Fine for this test. Not cleared for the finished game.</p>';
+        // 4 Dec 2026: the typing screen shows as little as possible. Students get only a tiny
+        // way out. The lesson title, stage tabs, test notice and teacher tools are teacher-only.
+        const teacherView = teacherOn();
+        let topHtml = "";
+        if (teacherView) {
+          topHtml += '<div class="titlebar"><p class="kicker">' + esc(say(lesson.title)) + "</p></div>";
+          topHtml += '<nav class="stages" aria-label="Replay a part">';
+          if (lesson.kind === "review") topHtml += '<button type="button" class="stage-btn' + (film && state.film === "open" ? " on" : "") + '" data-zap="1"' + (replayIntro ? "" : " disabled") + ">" + esc(how.t("ui.how.btn_zap")) + "</button>";
+          else topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1"' + (replayIntro ? "" : " disabled") + ">" + esc(how.t("ui.how.btn_father")) + "</button>";
+          api.STAGES.forEach(function (item, index) {
+            const on = !father && !gate && !film && index === state.stageIndex && state.phase !== "all-clear";
+            const open = Gate.stageOpen(asTeacher(progress), lesson.id, index, heard);
+            topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (open ? "" : ' disabled title="Not yet"') + ">" + esc(how.stageName(item.name)) + "</button>";
+          });
+          if (chrome.showIndex) topHtml += '<a class="stage-btn menu-link" href="index.html">' + esc(t("ui.index", "Index")) + "</a>";
+          else topHtml += '<button type="button" class="stage-btn" id="leave-lesson">' + esc(t("ui.leave", "Leave")) + "</button>";
+          topHtml += "</nav>";
+          topHtml += teacherBar();
+        } else if (!embed) {
+          if (chrome.showIndex) topHtml += '<a class="stage-btn menu-link quiet" href="index.html">' + esc(t("ui.index", "Index")) + "</a>";
+          else topHtml += '<button type="button" class="stage-btn quiet" id="leave-lesson">' + esc(t("ui.leave", "Leave")) + "</button>";
+          topHtml += teacherBar();
+        }
         top.innerHTML = topHtml;
 
         let arenaHtml = "";
@@ -1528,12 +1547,13 @@
           const picture = stage.pictures[state.itemIndex];
           arenaHtml += '<button type="button" class="pic" id="pic-word">';
           arenaHtml += '<img src="' + esc(assetUrl(picture.file)) + '" data-fallbacks="' + esc(assetCandidates(picture.file).slice(1).join("|")) + '" alt="' + esc(picture.word) + '">';
-          if (picture.placeholder) arenaHtml += '<span class="cap">Placeholder picture. The game had no picture for this word.</span>';
           arenaHtml += "</button>";
         }
         arena.innerHTML = arenaHtml;
 
-        const where = '<p class="where">' + esc(how.stageName(stage.name)) + " · " + esc(how.progress(Math.min(state.completed + (state.phase === "play" ? 1 : 0), total), total)) + "</p>";
+        // The place-in-lesson label stays as data (tests and resume read it); it is not drawn.
+        const whereText = how.stageName(stage.name) + " · " + how.progress(Math.min(state.completed + (state.phase === "play" ? 1 : 0), total), total);
+        stageEl.dataset.where = whereText;
         let body = "";
         if (gate) {
           body += '<button type="button" class="start" id="start">' + (lesson.kind === "review" ? t("ui.startReview", "Start the review") : t("ui.startLesson", "Start the lesson")) + "</button>";
@@ -1556,7 +1576,7 @@
           const line = stage.lines[state.itemIndex];
           const steps = api.flatten(line);
           const nextKey = state.keyIndex < steps.length ? steps[state.keyIndex].key : "";
-          body += '<div class="linebox">' + where;
+          body += '<div class="linebox">';
           body += renderLine(line, state.phase === "stage-clear" ? steps.length : state.keyIndex, hidden);
           if (stage.hidden && state.challenge.revealed && state.phase === "play") {
             body += '<p class="hint">' + esc(how.t("ui.how.revealed")) + "</p>";
@@ -1576,7 +1596,6 @@
           const nextName = state.stageIndex < api.STAGES.length - 1 ? api.STAGES[state.stageIndex + 1].name : (lesson.kind === "review" ? "the way out" : "the end");
           body += '<p class="hint">' + esc(say("On to " + nextName + ".")) + "</p>";
         } else {
-          body += where;
           const picture = stage.pictures[state.itemIndex];
           body += '<p class="ask">' + esc(say((lesson.pictureAsk && lesson.pictureAsk[stage.ask]) || "Hear the word. Do not type the word.")) + "</p>";
           const wordUrl = harperUrl(picture.word);
@@ -1592,6 +1611,7 @@
         }
         if (state.message && state.message !== lesson.done) body += '<p class="msg ' + esc(state.messageKind) + '">' + esc(say(state.message)) + "</p>";
         hud.innerHTML = body;
+        syncKeyboardLift();
         shake = false;
         armAdvance();
         const startBtn = document.getElementById("start");

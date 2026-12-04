@@ -109,6 +109,33 @@ const browser = await chromium.launch({
   args: ["--autoplay-policy=no-user-gesture-required", "--mute-audio"],
 });
 
+// The live folder holds the game until a student signs in. For the headless run only,
+// stub the sign-in so the game starts as a student (same stub the live timeline-play uses).
+if (siteDir === "operation-override") {
+  const rawNewPage = browser.newPage.bind(browser);
+  browser.newPage = async (...args) => {
+    const page = await rawNewPage(...args);
+    await page.route("**/mrj-signin/**", (route) => route.abort());
+    await page.addInitScript(() => {
+      window.MRJ_AUTH = {
+        student() { return { id: "ui-rules-live-test" }; },
+        isTeacher() { return false; },
+        packReady() { return true; },
+        loadPack() { return Promise.resolve({ ok: false }); },
+        savePack() { return Promise.resolve({ ok: true }); },
+        noteScore() {},
+      };
+      // The live game keeps progress under the student's own key. Mirror the test seed there.
+      const rawSet = Storage.prototype.setItem;
+      Storage.prototype.setItem = function (key, value) {
+        if (key === "oo-game-try-progress-v1") rawSet.call(this, "operation-override-progress-v1:ui-rules-live-test", value);
+        return rawSet.call(this, key, value);
+      };
+    });
+    return page;
+  };
+}
+
 try {
   // 1) Student / not signed in: no Skip on the opening film.
   {
