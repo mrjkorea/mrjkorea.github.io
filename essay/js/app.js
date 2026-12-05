@@ -59,7 +59,9 @@
       readingNone: "Say the sentences below. Your reading score appears here.",
       readingLines: "{n} of {m} sentences passed",
       readTitle: "Say each sentence",
-      readHow: "Listen to one sentence, then say it. Each sentence needs {n}% to pass.",
+      readHow: "Listen to one sentence, then say it. Each sentence needs {n}% to pass. You get five tries, then go on to the next sentence.",
+      tries: "Try {a} of {b}",
+      moveOn: "Five tries. Go on to the next sentence.",
       hear: "Listen",
       sayBtn: "Say it",
       recording: "Recording… say the sentence now",
@@ -148,7 +150,9 @@
       readingNone: "아래 문장을 소리 내어 읽어. 그러면 읽기 점수가 여기에 나와.",
       readingLines: "문장 {m}개 중 {n}개 통과",
       readTitle: "문장 하나씩 말하기",
-      readHow: "한 문장을 듣고 따라 말해. 문장마다 {n}% 이상이면 통과야.",
+      readHow: "한 문장을 듣고 따라 말해. 문장마다 {n}% 이상이면 통과야. 다섯 번까지 해 볼 수 있고, 그 뒤에는 다음 문장으로 가.",
+      tries: "다섯 번 중 {a}번째",
+      moveOn: "다섯 번 했어. 다음 문장으로 가자.",
       hear: "듣기",
       sayBtn: "말하기",
       recording: "녹음 중… 지금 문장을 말해.",
@@ -899,6 +903,7 @@
         labels: {
           readTitle: t("readTitle"), readHow: t("readHow"), hear: t("hear"), sayBtn: t("sayBtn"),
           recording: t("recording"), checking: t("checking"), again: t("again"), lineOk: t("lineOk"),
+          tries: t("tries"), moveOn: t("moveOn"),
           dlWait: t("dlWait"), dlReady: t("dlReady"), dlFail: t("dlFail"), micNo: t("micNo")
         },
         onUpdate: function (summary) { saveRead(e.topicId, summary); }
@@ -953,11 +958,11 @@
       itemType: "pronunciation",
       scoreValue: summary.pct,
       scoreMax: 100,
-      correctness: summary.pct >= 50 ? "correct" : "incorrect",
+      correctness: summary.pct >= 70 ? "correct" : "incorrect",
       metadata: {
         title: row.title, step: 3, lines: summary.total, passed: summary.passed,
         level: row.level || "", school: row.school || "", words: row.words || "",
-        essayWords: row.wordCount || "", source: "essay-speak", grader: "hubert-phoneme", passMark: 50
+        essayWords: row.wordCount || "", source: "essay-speak", grader: "hubert-phoneme", passMark: 70, passAt70: summary.passed === summary.total
       }
     });
   }

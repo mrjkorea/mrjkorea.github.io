@@ -7,7 +7,8 @@
   "use strict";
 
   var SHARED = "https://mrjkorea.github.io/pronounce/src/shared.js";
-  var PASS = 50;
+  var PASS = 70;
+  var MAX_TRIES = 5;
   var SILENCE_MS = 1300;
   var SILENCE_GRACE_MS = 900;
   var SILENCE_CHECK_MS = 120;
@@ -270,14 +271,26 @@
     var chips = li.querySelector(".chips");
     var note = li.querySelector(".sentNote");
     var score = li.querySelector(".sentScore");
+    var triesNow = li.querySelector(".sentTries");
+    var sayBtn = li.querySelector(".say");
     if (st.words) chips.innerHTML = chipsHtml(st.words);
+    if (triesNow) {
+      if (st.tries > 0 && !(st.best != null && st.best >= PASS)) {
+        triesNow.hidden = false;
+        triesNow.textContent = L("tries").replace("{a}", String(st.tries)).replace("{b}", String(MAX_TRIES));
+      } else {
+        triesNow.hidden = true;
+      }
+    }
     if (st.last != null) {
       score.hidden = false;
       var passed = st.best != null && st.best >= PASS;
       score.className = "sentScore " + (passed ? "pass" : "fail");
-      score.innerHTML = '<b>' + Math.round(st.last) + '%</b>' +
+      score.innerHTML = '<b>' + Math.round(passed ? st.best : st.last) + '%</b>' +
         (passed ? ' <span class="ok">\u2713 ' + esc(L("lineOk")) + '</span>' : "");
       li.classList.toggle("done", passed);
+      li.classList.toggle("spent", !!st.spent);
+      if (sayBtn) sayBtn.disabled = !!st.spent;
     }
     if (st.note) { note.textContent = st.note; note.hidden = false; }
     else note.hidden = true;
@@ -296,14 +309,16 @@
     var passed = 0;
     var sum = 0;
     var tried = 0;
+    var settled = 0;
     state.forEach(function (st) {
       if (st.best == null) return;
       tried += 1;
       sum += st.best;
-      if (st.best >= PASS) passed += 1;
+      if (st.best >= PASS) { passed += 1; settled += 1; }
+      else if (st.spent) { settled += 1; }
     });
     var pct = tried ? Math.round(sum / tried) : 0;
-    var done = total > 0 && passed === total;
+    var done = total > 0 && settled === total;
     if (hooks.onUpdate) {
       try {
         hooks.onUpdate({ runId: runId, total: total, tried: tried, passed: passed, pct: pct, done: done });
@@ -374,10 +389,14 @@
       } else {
         st.note = L("again");
       }
+      if (st.tries >= MAX_TRIES && !(st.best != null && st.best >= PASS)) {
+        st.spent = true;
+        st.note = L("moveOn");
+      }
       setBusy(i, false);
       btn.textContent = L("sayBtn");
       paint(i);
-      if (!res.doorFail && pct >= PASS && i + 1 < sents.length) {
+      if (i + 1 < sents.length && (st.spent || (!res.doorFail && pct >= PASS))) {
         var next = box.querySelector('.sent[data-i="' + (i + 1) + '"]');
         if (next) { try { next.scrollIntoView({ block: "nearest", behavior: "smooth" }); } catch (e) {} }
       }
@@ -396,7 +415,7 @@
     box = el;
     dead = false;
     sents = splitSentences(text);
-    state = sents.map(function () { return { tries: 0, best: null, last: null, words: null, note: "" }; });
+    state = sents.map(function () { return { tries: 0, best: null, last: null, words: null, note: "", spent: false }; });
     runId = Date.now();
     if (!sents.length) { box.innerHTML = ""; return null; }
 
@@ -412,6 +431,7 @@
             '<button type="button" class="teal say">' + esc(L("sayBtn")) + '</button>' +
           '</div>' +
           '<p class="sentNote" hidden></p>' +
+          '<p class="sentTries" hidden></p>' +
           '<p class="sentScore" hidden></p>' +
           '<div class="chips"></div></li>';
       }).join("") + '</ol></div>';

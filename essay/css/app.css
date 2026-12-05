@@ -356,3 +356,5 @@ body { color: var(--ink); }
 .chip.green { background: #dcf6e4; color: #14602f; border-color: #a9dfba; }
 .chip.yellow { background: #fdf1cd; color: #6f4a00; border-color: #e9cf87; }
 .chip.red { background: #fde7e4; color: #8f2318; border-color: #f0bdb6; }
+.sentTries { margin: 8px 0 0; font-size: 0.9rem; color: #6b5344; font-weight: 700; }
+.sent.spent { border-left-color: #c98a1e; background: #fffaf0; }
