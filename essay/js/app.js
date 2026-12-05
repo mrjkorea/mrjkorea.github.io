@@ -26,9 +26,9 @@
       more: "Show more",
       back: "Back",
       easy: "Easy", medium: "Medium", hard: "Hard",
-      easyB: "8 sentences. Each body has a point and one example or explanation.",
-      medB: "13 sentences. Each body has a point, a real example, and an explanation.",
-      hardB: "18 sentences. Each body also ends by coming back to your opinion.",
+      easyB: "8 sentences. Each body: one point, then an example or an explanation.",
+      medB: "13 sentences. Each body: one point, one example, one explanation.",
+      hardB: "18 sentences. Each body: one point, two examples, one explanation.",
       write: "Write in the boxes. Spelling can be bad. Every box needs your own idea.",
       help: "?",
       make: "Make my essay",
@@ -73,15 +73,18 @@
       opinion: "One sentence. Say your opinion.",
       topic: "One plain sentence that names the topic.",
       map: "One sentence that names your three reasons.",
-      point: "One sentence. This is the reason.",
-      support: "One sentence. An example or an explanation. One is enough. It must be true.",
-      example: "One real example from your life, in your own words.",
-      explain: "One sentence that explains how the example supports your opinion.",
+      point: "One sentence. This is the reason. Start with First of all, To start with, Secondly, or Finally.",
+      support: "One sentence. An example or an explanation of your point. One is enough.",
+      example: "One example that backs up your point.",
+      example2: "A second example for the same point.",
+      explain: "One sentence that explains why your example backs up the point.",
       link: "One sentence that comes back to your opinion.",
       end: "The same opinion, in new words.",
       look: "One sentence that looks back at the three reasons.",
       last: "One last line a reader can remember.",
-      body: "Body"
+      body: "Body",
+      intro: "Introduction",
+      conclusion: "Conclusion"
     },
     ko: {
       tag: "사흘. 처음 생각은 네 생각.",
@@ -100,9 +103,9 @@
       more: "더 보기",
       back: "뒤로",
       easy: "쉬움", medium: "보통", hard: "어려움",
-      easyB: "8문장. 각 본론은 이유 하나와 예시 또는 설명 하나.",
-      medB: "13문장. 각 본론은 이유, 진짜 예시, 설명.",
-      hardB: "18문장. 각 본론의 마지막은 네 의견으로 돌아와.",
+      easyB: "8문장. 각 본론: 이유 하나, 그다음 예시나 설명 하나.",
+      medB: "13문장. 각 본론: 이유 하나, 예시 하나, 설명 하나.",
+      hardB: "18문장. 각 본론: 이유 하나, 예시 둘, 설명 하나.",
       write: "칸을 채워. 철자가 틀려도 돼. 모든 칸에 네 생각이 있어야 해.",
       help: "?",
       make: "내 글 만들기",
@@ -147,22 +150,25 @@
       opinion: "한 문장. 네 의견을 말해.",
       topic: "주제를 말하는 평범한 한 문장.",
       map: "이유 세 가지의 이름을 말하는 한 문장.",
-      point: "한 문장. 이것이 이유야.",
-      support: "한 문장. 예시나 설명. 하나만 해도 돼. 사실이어야 해.",
-      example: "네 삶에서 온 진짜 예시 한 문장. 네 말로.",
-      explain: "그 예시가 네 의견을 어떻게 돕는지 한 문장.",
+      point: "한 문장. 이것이 이유야. First of all, To start with, Secondly, Finally 같은 말로 시작해.",
+      support: "한 문장. 이유에 대한 예시나 설명. 하나만 해도 돼.",
+      example: "네 이유를 받쳐 주는 예시 한 문장.",
+      example2: "같은 이유에 대한 두 번째 예시.",
+      explain: "그 예시가 왜 이유를 받쳐 주는지 한 문장.",
       link: "네 의견으로 돌아오는 한 문장.",
       end: "같은 의견을 새로운 말로.",
       look: "이유 세 가지를 돌아보는 한 문장.",
       last: "독자가 기억할 마지막 한 줄.",
-      body: "본론"
+      body: "본론",
+      intro: "서론",
+      conclusion: "결론"
     }
   };
 
   var PLANS = {
     easy: {
       intro: [{ id: "opinion", role: "opinion" }],
-      body: [{ id: "point", role: "point" }, { id: "support", role: "example" }],
+      body: [{ id: "point", role: "point" }, { id: "support", role: "support" }],
       ending: [{ id: "end", role: "end" }]
     },
     medium: {
@@ -183,8 +189,8 @@
       body: [
         { id: "point", role: "point" },
         { id: "example", role: "example" },
-        { id: "explain", role: "explain" },
-        { id: "link", role: "link" }
+        { id: "example2", role: "example2" },
+        { id: "explain", role: "explain" }
       ],
       ending: [
         { id: "end", role: "end" },
@@ -194,138 +200,14 @@
     }
   };
 
-  /* Ten examples for each box. Every box asks for a different kind of
-     sentence, so the examples never repeat across boxes. */
+  /* Short names for each box, used on the box and in the help sheet. */
   var ROLE_NAMES = {
     en: { topic: "Topic sentence", opinion: "Opinion sentence", map: "Three reasons", point: "Point",
-      example: "Example", explain: "Explanation", link: "Tie-back", end: "Ending", look: "Look back",
-      last: "Last line" },
+      example: "Example", example2: "Second example", explain: "Explanation", link: "Tie-back",
+      end: "Conclusion", look: "Look back", last: "Last line", support: "Example or explanation" },
     ko: { topic: "주제 문장", opinion: "의견 문장", map: "이유 세 가지", point: "이유",
-      example: "예시", explain: "설명", link: "다시 잇기", end: "끝맺음", look: "돌아보기",
-      last: "마지막 한 줄" }
-  };
-
-  var EXAMPLES = {
-    topic: [
-      "This essay is about school lunches.",
-      "This essay is about my grandmother's house.",
-      "This essay is about why students need sleep.",
-      "This essay is about the beach near my town.",
-      "This essay is about learning to swim.",
-      "This essay is about phones in the classroom.",
-      "This essay is about my first part-time job.",
-      "This essay is about winter in Korea.",
-      "This essay is about helping at home.",
-      "This essay is about the best season for sports."
-    ],
-    opinion: [
-      "I think every school should have a small garden.",
-      "Students should get more time to eat lunch.",
-      "My town needs a bigger library.",
-      "Learning to cook is more useful than learning to sew.",
-      "A pet makes a home happier.",
-      "Middle school should not start before nine o'clock.",
-      "Riding a bike to school is better than taking the bus.",
-      "Everyone should learn one song by heart.",
-      "Short videos are a waste of a free afternoon.",
-      "Families should eat dinner together once a week."
-    ],
-    map: [
-      "The three reasons are money, time, and safety.",
-      "The three reasons are my mother, my coach, and my own first try.",
-      "The three reasons are cost, health, and the weather.",
-      "The three reasons are noise, space, and a place to sit.",
-      "The three reasons are learning, friendship, and fun.",
-      "My three reasons are the bus, the walk, and the rain.",
-      "The three reasons are the food, the price, and the people.",
-      "The three reasons are practice, patience, and a good teacher.",
-      "The three reasons are my sister, my neighbour, and one letter.",
-      "The three reasons are sleep, breakfast, and a quiet morning."
-    ],
-    point: [
-      "The first reason is money.",
-      "The second reason is time.",
-      "The third reason is safety.",
-      "First, a school garden is cheap to start.",
-      "Second, a garden gives students something to do after lunch.",
-      "Third, a garden teaches patience.",
-      "My first reason is my grandmother's cooking.",
-      "The main reason is the long walk home.",
-      "Another reason is that the library is always full.",
-      "The first reason is that swimming can save a life."
-    ],
-    example: [
-      "Last summer my family grew tomatoes on our balcony.",
-      "My class has thirty-two students and one small table for lunch.",
-      "On Saturday I waited forty minutes for a seat at the library.",
-      "My cousin cooked rice and eggs for us when his mother was sick.",
-      "Our dog waits by the door every day at four o'clock.",
-      "Last Monday I fell asleep in second period because I woke up at six.",
-      "I rode my bike to school for two weeks in October.",
-      "My teacher sang an old song at the school festival.",
-      "I watched short videos for three hours last Sunday.",
-      "My family eats dinner together on Sundays, and that is when we talk."
-    ],
-    explain: [
-      "That small garden made our balcony a place we wanted to be.",
-      "Because everyone eats at the same time, the slow eaters get no chance.",
-      "When the library is full, students go home instead of reading.",
-      "If a fifteen-year-old can cook a meal, he can take care of himself.",
-      "That one dog shows how much a pet gives to a house.",
-      "If class started at nine, I could sleep enough and listen better.",
-      "Riding gave me twenty quiet minutes before the noise of school.",
-      "One song can take a hundred people to the same feeling.",
-      "Losing those three hours made me tired on Monday.",
-      "When we talk at dinner, I learn what my parents really think."
-    ],
-    link: [
-      "That is why a small garden belongs in every school.",
-      "So money is one real reason for a longer lunch break.",
-      "A full library is exactly why our town needs a bigger one.",
-      "Cooking for himself is the reason I say cooking matters more.",
-      "A dog at the door is one reason a pet makes a home happier.",
-      "That morning shows why nine o'clock is the right start.",
-      "Twenty quiet minutes are why the bike wins.",
-      "That feeling is why one song is worth learning.",
-      "Those three hours are why I stopped watching short videos.",
-      "That table talk is why dinner together matters."
-    ],
-    end: [
-      "For these reasons, every school should have a garden.",
-      "In short, students need a longer lunch break.",
-      "So our town should build a bigger library.",
-      "Anyone can learn to cook, and that is why it matters.",
-      "A pet is worth the work, and a home feels better with one.",
-      "Middle school should begin at nine o'clock.",
-      "The bike, not the bus, is the better way to school.",
-      "Everyone should learn one song by heart.",
-      "Short videos are not worth a free afternoon.",
-      "Families should eat dinner together once a week."
-    ],
-    look: [
-      "Money, time, and safety all point the same way.",
-      "My mother, my coach, and my first try told me the same thing.",
-      "Cost, health, and weather are three good reasons.",
-      "The food, the price, and the people were all in the same place.",
-      "Practice, patience, and a good teacher all matter.",
-      "Sleep, breakfast, and a quiet morning work together.",
-      "The bus, the walk, and the rain were all part of my answer.",
-      "Learning, friendship, and fun came from one small club.",
-      "My sister, my neighbour, and one letter are enough proof.",
-      "Noise, space, and a place to sit were the three problems."
-    ],
-    last: [
-      "A garden grows more than food.",
-      "Thirty minutes can change a whole afternoon.",
-      "A full library is a good problem to fix.",
-      "If you can feed yourself, you can live anywhere.",
-      "A dog at the door is worth every walk.",
-      "Sleep first, then school.",
-      "Two wheels beat four on a school morning.",
-      "One song is a small thing that stays.",
-      "Put the phone down and the afternoon comes back.",
-      "One dinner a week is a small promise that holds."
-    ]
+      example: "예시", example2: "두 번째 예시", explain: "설명", link: "다시 잇기",
+      end: "결론", look: "돌아보기", last: "마지막 한 줄", support: "예시 또는 설명" }
   };
 
   var SCHOOLS = ["kindergarten", "elementary", "middle school", "high school", "university"];
@@ -561,10 +443,9 @@
         var e = d.essays[c.ids[j]];
         if (e && e.day1) done++;
       }
-      var bg = c.c1 === "rainbow"
-        ? "linear-gradient(135deg,#ff4d6d,#ffb703,#4cc9f0)"
-        : "linear-gradient(135deg," + c.c1 + "," + c.c2 + ")";
-      return '<button class="cat" data-cat="' + esc(c.id) + '" style="background:' + esc(bg) + ';animation-delay:' + (i * 45) + 'ms">' +
+      var a = c.c1 === "rainbow" ? "#ff4d6d" : c.c1;
+      var b = c.c2 === "rainbow" ? "#4cc9f0" : c.c2;
+      return '<button class="cat" data-cat="' + esc(c.id) + '" style="--c1:' + esc(a) + ';--c2:' + esc(b) + ';animation-delay:' + (i * 45) + 'ms">' +
         '<span class="catIcon" aria-hidden="true">' + (ICONS[c.id] || "") + '</span>' +
         '<span class="catText"><b>' + esc(c.name) + '</b>' +
         '<small class="catTr" data-cat="' + esc(c.id) + '"></small>' +
@@ -684,17 +565,43 @@
     if (!e) { view.name = "topics"; render(); return; }
     var level = e.level || "easy";
     var fields = boxesOf(level);
+    var names = ROLE_NAMES[data().lang] || ROLE_NAMES.en;
+
+    function boxHtml(field, index) {
+      var label = names[field.role] || names.point;
+      return '<div class="box" style="animation-delay:' + (index * 30) + 'ms">' +
+        '<div class="head"><label class="lbl" for="' + field.id + '">' + esc(label) + '</label>' +
+        '<button class="q" data-role="' + field.role + '" data-n="' + (field.n || 0) + '" type="button">' +
+        esc(t("help")) + '</button></div>' +
+        '<p class="hint">' + esc(t(field.role)) + '</p>' +
+        '<textarea id="' + field.id + '">' + esc(e.boxes[field.id] || "") + '</textarea></div>';
+    }
+
+    var idx = 0;
+    var parts = [];
+    var introBoxes = fields.filter(function (f) { return f.group === "intro"; });
+    if (introBoxes.length) {
+      parts.push('<section class="part introPart"><h3 class="partHead">' + esc(t("intro")) + '</h3>' +
+        introBoxes.map(function (f) { return boxHtml(f, idx++); }).join("") + '</section>');
+    }
+    for (var n = 1; n <= 3; n++) {
+      var bodyBoxes = fields.filter(function (f) { return f.group === "body" && f.n === n; });
+      if (!bodyBoxes.length) continue;
+      parts.push('<section class="part bodyPart b' + n + '"><h3 class="partHead">' + esc(t("body")) + ' ' + n + '</h3>' +
+        bodyBoxes.map(function (f) { return boxHtml(f, idx++); }).join("") + '</section>');
+    }
+    var endBoxes = fields.filter(function (f) { return f.group === "end"; });
+    if (endBoxes.length) {
+      parts.push('<section class="part conclPart"><h3 class="partHead">' + esc(t("conclusion")) + '</h3>' +
+        endBoxes.map(function (f) { return boxHtml(f, idx++); }).join("") + '</section>');
+    }
+
     app.innerHTML = header() + '<section class="card"><h2>' + esc(e.title) + '</h2>' +
       '<div class="levels">' + ["easy", "medium", "hard"].map(function (name) {
         return '<button class="' + (name === level ? "gold on" : "ghost") + '" data-level="' + name + '"><b>' +
           esc(t(name)) + '</b><br><small>' + esc(t(name === "easy" ? "easyB" : name === "medium" ? "medB" : "hardB")) + '</small></button>';
-      }).join("") + '</div><p>' + esc(t("write")) + '</p>' +
-      fields.map(function (field, index) {
-        var label = (field.group === "body" ? t("body") + " " + field.n + " · " : "") + t(field.role);
-        return '<div class="box" style="animation-delay:' + (index * 30) + 'ms"><div class="head"><label class="lbl" for="' + field.id + '">' +
-          esc(label) + '</label><button class="q" data-role="' + field.role + '" type="button">' + esc(t("help")) + '</button></div>' +
-          '<p>' + esc(t(field.role)) + '</p><textarea id="' + field.id + '">' + esc(e.boxes[field.id] || "") + '</textarea></div>';
-      }).join("") +
+      }).join("") + '</div><p class="hint">' + esc(t("write")) + '</p>' +
+      parts.join("") +
       '<p id="warn" class="warn" hidden></p><p><button class="coral" id="make">' + esc(t("make")) + '</button></p></section>';
     bindBase();
     Array.prototype.forEach.call(document.querySelectorAll("[data-level]"), function (btn) {
@@ -711,7 +618,7 @@
       btn.onclick = function () {
         keepBoxes();
         view.help = btn.getAttribute("data-role");
-        showHelp(view.help);
+        showHelp(view.help, Number(btn.getAttribute("data-n")) || 0);
       };
     });
     document.getElementById("make").onclick = function () {
@@ -776,20 +683,43 @@
     render();
   }
 
-  function showHelp(role) {
+  function examplesFor(role, n) {
+    var ex = window.ESSAY_EX || {};
+    if (n && ex[role] && ex[role][String(n)]) return ex[role][String(n)];
+    if (ex[role] && ex[role].length) return ex[role];
+    return [];
+  }
+
+  function showHelp(role, n) {
     var d = data();
     var lang = d.lang;
-    var lines = EXAMPLES[role] || EXAMPLES.point;
-    var cached = d.gloss[lang + ":ex:" + role];
-    var tr = (lang !== "en" && cached && cached.length === lines.length) ? cached : null;
-    var list = lines.map(function (line, i) {
-      return '<li><span class="exEn">' + esc(line) + '</span>' +
-        '<span class="exTr">' + esc(tr ? tr[i] : "") + '</span></li>';
+    var rows = examplesFor(role, n);
+    var key = role + (n ? ":" + n : "");
+    var names = ROLE_NAMES[lang] || ROLE_NAMES.en;
+    var flat = [];
+    rows.forEach(function (row) {
+      if (row.lead) flat.push(row.lead);
+      flat.push(row.text);
+    });
+    var cached = d.gloss[lang + ":ex:" + key];
+    var tr = (lang !== "en" && cached && cached.length === flat.length) ? cached : null;
+    var at = 0;
+    var list = rows.map(function (row) {
+      var lead = "";
+      if (row.lead) {
+        lead = '<span class="exLead">' + esc(row.lead) + '</span>';
+        if (tr) lead += '<span class="exLead">' + esc(tr[at]) + '</span>';
+        at++;
+      }
+      var en = '<span class="exEn">' + esc(row.text) + '</span>';
+      var ttext = tr ? '<span class="exTr">' + esc(tr[at] || "") + '</span>' : '<span class="exTr"></span>';
+      at++;
+      return '<li>' + lead + en + ttext + '</li>';
     }).join("");
     var sheet = document.createElement("div");
     sheet.className = "modal";
-    var names = ROLE_NAMES[lang] || ROLE_NAMES.en;
-    sheet.innerHTML = '<div class="sheet"><h2>' + esc(names[role] || names.point) + '</h2>' +
+    sheet.innerHTML = '<div class="sheet"><h2>' + esc(names[role] || names.point) +
+      (n ? ' <span class="exN">' + esc(t("body")) + ' ' + n + '</span>' : '') + '</h2>' +
       '<p class="exWhat">' + esc(t(role)) + '</p>' +
       '<p class="exNote">' + esc(t("samples")) + '</p>' +
       '<ol class="exList">' + list + '</ol>' +
@@ -800,15 +730,31 @@
     document.addEventListener("keydown", function (event) {
       if (event.key === "Escape") closeHelp(sheet);
     });
-    if (lang === "en" || tr) return;
-    api({ kind: "translate", lang: lang, texts: lines }).then(function (res) {
+    if (lang === "en" || tr || !flat.length) return;
+    api({ kind: "translate", lang: lang, texts: flat }).then(function (res) {
       var texts = (res && res.texts) || [];
-      if (texts.length !== lines.length) return;
+      if (texts.length !== flat.length) return;
       var fresh = data();
-      fresh.gloss[lang + ":ex:" + role] = texts;
+      fresh.gloss[lang + ":ex:" + key] = texts;
       save(fresh);
-      var nodes = sheet.querySelectorAll(".exTr");
-      Array.prototype.forEach.call(nodes, function (node, i) { node.textContent = texts[i] || ""; });
+      var node = sheet.querySelector(".exList");
+      if (node) {
+        var at2 = 0;
+        Array.prototype.forEach.call(node.querySelectorAll("li"), function (li) {
+          var leads = li.querySelectorAll(".exLead");
+          var en = li.querySelector(".exEn");
+          var trn = li.querySelector(".exTr");
+          if (leads.length) {
+            var add = document.createElement("span");
+            add.className = "exLead";
+            add.textContent = texts[at2] || "";
+            en.parentNode.insertBefore(add, en);
+            at2++;
+          }
+          if (trn) trn.textContent = texts[at2] || "";
+          at2++;
+        });
+      }
     }).catch(function () {});
   }
 

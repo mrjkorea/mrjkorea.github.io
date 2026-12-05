@@ -246,3 +246,75 @@ mark.word:hover .tip, mark.word:focus .tip, mark.word.show .tip { display: block
 .topic .check.half { background: var(--coral); font-size: 15px; }
 .mine.doneRow { background: #e9fff3; border-radius: 14px; padding: 8px 10px; }
 .miniTick { color: var(--leaf); font-weight: 700; }
+
+/* Readability pass: dark text on pale panels, no white text on light colours */
+:root {
+  --ink: #171f2b;
+  --ink-soft: #4a3f36;
+  --line: #e7d3b6;
+}
+body { color: var(--ink); }
+.hint { color: var(--ink-soft); font-size: 0.95rem; margin: 2px 0 6px; }
+.tag { color: var(--ink-soft); }
+
+/* Group cards: tinted paper, dark words, colour kept in the border and icon */
+.cat {
+  background: #fffdf8;
+  color: var(--ink);
+  border: 2px solid #efe2cd;
+  box-shadow: 0 6px 0 #efe2cd, 0 14px 28px rgba(60, 30, 10, 0.10);
+  background: linear-gradient(135deg,
+    color-mix(in srgb, var(--c1) 14%, #ffffff),
+    color-mix(in srgb, var(--c2) 24%, #ffffff));
+  border-color: color-mix(in srgb, var(--c1) 38%, #ffffff);
+  box-shadow: 0 6px 0 color-mix(in srgb, var(--c2) 26%, #ffffff), 0 14px 28px rgba(60, 30, 10, 0.10);
+}
+.cat:hover { box-shadow: 0 10px 0 color-mix(in srgb, var(--c2) 30%, #ffffff), 0 20px 34px rgba(60, 30, 10, 0.16); }
+.cat::after { background: rgba(255, 255, 255, 0.35); }
+.cat::after { background: color-mix(in srgb, var(--c2) 16%, transparent); }
+.cat::before { background: radial-gradient(120px 80px at 15% 0%, rgba(255, 255, 255, 0.85), transparent 70%); }
+.catIcon { background: linear-gradient(135deg, var(--c1), var(--c2)); }
+.catIcon svg { stroke: #ffffff; filter: drop-shadow(0 1px 1px rgba(0, 0, 0, 0.25)); }
+.catText b { color: var(--ink); }
+.catTr { color: var(--ink-soft); opacity: 1; }
+.catN { color: var(--ink-soft); opacity: 1; }
+.catGo { color: var(--c2); }
+
+/* Day 1: introduction, each body, and the conclusion as separate coloured parts */
+.part {
+  border-radius: 22px; padding: 12px 14px 6px; margin: 16px 0;
+  border: 2px solid transparent;
+}
+.part .head { display: flex; justify-content: space-between; gap: 8px; align-items: center; }
+.partHead {
+  font-family: Fraunces, serif; font-size: 1.12rem; margin: 0 0 8px;
+  display: inline-block; padding: 3px 12px; border-radius: 999px; color: #ffffff;
+}
+.introPart {
+  background: #ecfbf3; border-color: #bfe9d3;
+}
+.introPart .partHead { background: #16794f; }
+.bodyPart {
+  background: #eef3ff; border-color: #c9d8f7;
+}
+.bodyPart .partHead { background: #2b4fa2; }
+.bodyPart.b2 { background: #f1efff; border-color: #d6cff7; }
+.bodyPart.b2 .partHead { background: #5138a8; }
+.bodyPart.b3 { background: #eef8ff; border-color: #c6e3f3; }
+.bodyPart.b3 .partHead { background: #14617f; }
+.conclPart {
+  background: #fff0f5; border-color: #f4c9dd;
+}
+.conclPart .partHead { background: #a41f5e; }
+.part textarea { background: #ffffff; }
+.part .q { background: #ffe08a; color: var(--ink); box-shadow: 0 4px 0 #d8a92c; }
+.part .box + .box { margin-top: 10px; padding-top: 10px; border-top: 1px dashed rgba(23, 31, 43, 0.14); }
+
+/* Faded line above an example: the sentence that example belongs to */
+.exLead {
+  display: block; font-style: italic; font-size: 0.86rem; color: #7b6a5b;
+  margin: 0 0 2px;
+}
+.exLead + .exEn { margin-top: 1px; }
+.exN { font-family: "Atkinson Hyperlegible", sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b5344; }
+.exList li { border-left-color: #d9a41c; }
