@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Operation Override TEST</title>
+</head>
+<body data-oo-scene="opening" data-oo-place="opening">
+<p class="notice">TEST. This is a try of the new game.</p>
+<label>Language
+  <select data-oo-lang id="lang">
+    <option value="en">English</option>
+    <option value="ko">한국어</option>
+    <option value="zh-Hans">中文</option>
+    <option value="ja">日本語</option>
+    <option value="es">Español</option>
+    <option value="hi">हिन्दी</option>
+    <option value="de">Deutsch</option>
+    <option value="vi">Tiếng Việt</option>
+    <option value="pt-BR">Português</option>
+    <option value="id">Bahasa Indonesia</option>
+    <option value="fr">Français</option>
+    <option value="ar">العربية</option>
+    <option value="tr">Türkçe</option>
+    <option value="it">Italiano</option>
+    <option value="pl">Polski</option>
+  </select>
+</label>
+<div id="stage">
+  <img data-oo-media="still" alt="Opening still" src="still.svg">
+  <p data-oo-caption id="cap">The story opens.</p>
+</div>
+<iframe id="lesson" title="Lesson" hidden src="about:blank"></iframe>
+<p data-oo-final id="final" hidden></p>
+<button type="button" data-oo-next id="next">Next</button>
+<button type="button" id="teacher">Teacher</button>
+<div id="panel" hidden>
+  <label>Teacher password <input id="pw" type="password" data-oo-password></label>
+  <button type="button" id="pw-go">Open</button>
+  <p id="pw-bad" hidden>That password isn't right.</p>
+  <div id="jumps" hidden></div>
+</div>
+<script type="module">
+import "./teacher/teacher.js";
+const scenes = [
+  ["opening", "opening", "still", "The story opens."],
+  ["map", "map", "still", "Dad's red and cream balloon flies to France."],
+  ["arrival", "01-france", "still", "The drone's claws take the blank keycap."],
+  ["greeting", "01-france", "still", "Welcome to France."],
+  ["friend", "01-france", "still", "Our key is the letter f."],
+  ["history", "01-france", "still", "A short history of France."],
+  ["lesson", "L01", "still", "Lesson L01"],
+  ["key-won", "01-france", "still", "Dad's magnet pulls the keycap. The hold is empty."],
+  ["l02", "02-amsterdam", "still", "Amsterdam arrival. The rope takes the keycap."],
+];
+let index = 0;
+const cap = document.getElementById("cap");
+const img = document.querySelector("[data-oo-media]");
+const frame = document.getElementById("lesson");
+const next = document.getElementById("next");
+const final = document.getElementById("final");
+function show(i) {
+  index = i;
+  const [scene, place, media, text] = scenes[i];
+  document.body.dataset.ooScene = scene;
+  document.body.dataset.ooPlace = place;
+  img.dataset.ooMedia = media;
+  cap.textContent = text;
+  const lesson = scene === "lesson";
+  frame.hidden = !lesson;
+  cap.hidden = lesson;
+  img.hidden = lesson;
+  next.hidden = lesson;
+  final.hidden = scene !== "ending";
+  if (lesson) {
+    const id = place === "L37" ? "L37" : place === "L01" ? "L01" : "L01";
+    frame.src = `lessons/play.html?id=${id}&embed=1`;
+  }
+  if (scene === "ending") {
+    final.hidden = false;
+    final.textContent = "The keycaps are home.";
+    cap.textContent = "The keycaps are home.";
+  }
+}
+document.getElementById("lang").addEventListener("change", (event) => {
+  const code = event.target.value;
+  document.documentElement.lang = code;
+  document.documentElement.dir = code === "ar" ? "rtl" : "ltr";
+});
+next.addEventListener("click", () => {
+  if (index < scenes.length - 1) show(index + 1);
+});
+window.addEventListener("message", (event) => {
+  if (!event.data || event.data.type !== "oo-lesson-done") return;
+  const won = scenes.findIndex((row) => row[0] === "key-won");
+  if (won >= 0) show(won);
+});
+const jumps = document.getElementById("jumps");
+const ORDER = ["L01", "L02", "L03", "L04", "R01", "L05", "L36", "L37", "ending"];
+document.getElementById("teacher").addEventListener("click", () => {
+  document.getElementById("panel").hidden = false;
+  if (window.OOTeacher) window.OOTeacher.open();
+});
+document.getElementById("pw-go").addEventListener("click", () => {
+  const ok = window.OOTeacher && window.OOTeacher.unlock(document.getElementById("pw").value);
+  document.getElementById("pw-bad").hidden = !!ok;
+  jumps.hidden = !ok;
+  if (!ok) return;
+  jumps.replaceChildren();
+  for (const id of ORDER) {
+    const button = document.createElement("button");
+    button.type = "button";
+    button.dataset.ooJump = id;
+    button.textContent = id === "ending" ? "Ending" : id;
+    button.addEventListener("click", () => {
+      if (id === "ending") {
+        scenes.push(["ending", "ending", "still", "The keycaps are home."]);
+        show(scenes.length - 1);
+        return;
+      }
+      if (id === "L37" || id === "L01") {
+        document.body.dataset.ooScene = "lesson";
+        document.body.dataset.ooPlace = id;
+        frame.hidden = false;
+        frame.src = `lessons/play.html?id=${id}&embed=1`;
+        next.hidden = true;
+      }
+    });
+    jumps.appendChild(button);
+  }
+});
+fetch("films/01-france/greeting.mp4").catch(() => {});
+show(0);
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+{
+  "name": "oo-game-try-qa",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/rules.test.mjs && node run.mjs --self-test",
+    "audit": "node run.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.49.1"
+  }
+}

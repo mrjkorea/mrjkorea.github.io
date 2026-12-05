@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "films": {
+    "opening/opening": { "url": "../operation-override-media/game-try/films/opening-film.mp4", "accepted": false },
+    "01-france/greeting": null
+  },
+  "stills": {
+    "opening/opening": "still.svg",
+    "01-france/greeting": "still.svg"
+  }
+}
