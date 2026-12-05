@@ -9,54 +9,56 @@
   "The shell comes off.",
   "A brown shell is on a tree.",
   "Some cicadas have long wings.",
-  "Some cicadas sing on hot days. Some cicadas sing in summer.",
-  "All cicadas sing in summer."
+  "Some cicadas sing on hot days. Some cicadas sing at night.",
+  "All cicadas come out of a shell."
  ],
  "quiz": [
   {
-   "q": "What does all mean on this page?",
+   "q": "The shell comes off. What do the words \"comes off\" mean?",
    "options": [
-    "Every cicada is an insect",
-    "No cicada is an insect",
-    "Only one is an insect"
-   ],
-   "answer": 0
-  },
-  {
-   "q": "What do cicadas do with a tree on this page?",
-   "options": [
-    "They all leave the tree",
-    "None go near a tree",
-    "Some go up a tree and some stay"
-   ],
-   "answer": 2
-  },
-  {
-   "q": "What does comes off mean for the shell?",
-   "options": [
-    "The shell stays stuck",
-    "The shell comes off and falls away",
-    "The shell grows new wings"
+    "The shell stays on",
+    "The shell is no longer on",
+    "The shell starts to sing"
    ],
    "answer": 1
   },
   {
-   "q": "Why does this page name hot days and summer?",
+   "q": "Why might you hear a cicada at night?",
    "options": [
-    "Some cicadas sing on hot days and in summer",
-    "Cicadas stay quiet in summer",
-    "Cicadas lose their wings on hot days"
+    "A shell sings on the tree",
+    "Cicadas do not sing at night",
+    "Some cicadas sing at night"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "One cicada goes up a tree. What can another cicada do?",
+   "options": [
+    "It can stay on a tree",
+    "It has to leave the tree",
+    "It has to become a shell"
    ],
    "answer": 0
   },
   {
-   "q": "What kind of wings do some cicadas have?",
+   "q": "A friend says one cicada is not an insect. Is the friend right?",
    "options": [
-    "No wings",
-    "Short wings",
-    "Long wings"
+    "Yes. Cicadas are shells.",
+    "No. All cicadas are insects.",
+    "Yes. Only some cicadas are insects."
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Where is a brown shell?",
+   "options": [
+    "On a long wing",
+    "Inside a song",
+    "On a tree"
    ],
    "answer": 2
   }
- ]
+ ],
+ "narration": "Documentary voice (Fish)",
+ "credit": "Written by Gemini 4 Neon, checked by Grok 4.7, pictures by Grok Imagine"
 }
