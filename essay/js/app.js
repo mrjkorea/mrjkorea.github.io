@@ -56,8 +56,20 @@
       voiceFailed: "The voice did not load. Check the internet, then press Play again.",
       play: "Play", pause: "Pause", restart: "Start again", speed: "Speed", voice: "Voice",
       readingScore: "Your reading score",
-      readingNone: "Read the essay in Pronounce and come back. Your reading score will appear here.",
-      readingLines: "{n} lines checked today",
+      readingNone: "Say the sentences below. Your reading score appears here.",
+      readingLines: "{n} of {m} sentences passed",
+      readTitle: "Say each sentence",
+      readHow: "Listen to one sentence, then say it. Each sentence needs {n}% to pass.",
+      hear: "Listen",
+      sayBtn: "Say it",
+      recording: "Recording… say the sentence now",
+      checking: "Checking your words…",
+      again: "Try again. Say the whole sentence.",
+      lineOk: "Passed",
+      dlWait: "First time only: a short download, about a minute. Please wait. {n}%",
+      dlReady: "The checker is ready. From now on it works without internet.",
+      dlFail: "The checker did not load. Check the internet, then try again.",
+      micNo: "This page cannot use the microphone. Open it in Chrome or Safari.",
       quiz: "10-word quiz",
       check: "Check",
       score: "You got {n} out of 10.",
@@ -133,8 +145,20 @@
       voiceFailed: "목소리를 받지 못했어. 인터넷을 확인하고 재생을 다시 눌러.",
       play: "재생", pause: "멈춤", restart: "처음부터", speed: "속도", voice: "목소리",
       readingScore: "내 읽기 점수",
-      readingNone: "Pronounce에서 글을 읽고 돌아와. 그러면 읽기 점수가 여기에 나와.",
-      readingLines: "오늘 확인한 문장 {n}개",
+      readingNone: "아래 문장을 소리 내어 읽어. 그러면 읽기 점수가 여기에 나와.",
+      readingLines: "문장 {m}개 중 {n}개 통과",
+      readTitle: "문장 하나씩 말하기",
+      readHow: "한 문장을 듣고 따라 말해. 문장마다 {n}% 이상이면 통과야.",
+      hear: "듣기",
+      sayBtn: "말하기",
+      recording: "녹음 중… 지금 문장을 말해.",
+      checking: "네 발음을 확인하는 중…",
+      again: "다시 해 봐. 문장 전체를 말해.",
+      lineOk: "통과",
+      dlWait: "처음 한 번만 짧게 내려받아. 1분쯤 걸려. 조금만 기다려 줘. {n}%",
+      dlReady: "준비됐어. 이제부터는 인터넷 없이도 돼.",
+      dlFail: "발음 검사를 불러오지 못했어. 인터넷을 확인하고 다시 눌러 줘.",
+      micNo: "이 페이지에서는 마이크를 쓸 수 없어. Chrome이나 Safari로 열어 줘.",
       quiz: "단어 10개 퀴즈",
       check: "확인",
       score: "10개 중 {n}개 맞았어.",
@@ -287,8 +311,9 @@
       metadata: {
         title: essay.title, step: step, level: essay.level || "", words: essay.words || "",
         school: essay.school || "", essayWords: essay.wordCount || "",
-        listening: essay.listenPlays || 0, pronPct: essay.pronPct != null ? essay.pronPct : "",
-        pronLines: essay.pronLines || "", quizScore: essay.quizScore != null ? essay.quizScore : ""
+        listening: essay.listenPlays || 0, readPct: essay.readPct != null ? essay.readPct : "",
+        readPassed: essay.readPassed || "", readTotal: essay.readTotal || "",
+        quizScore: essay.quizScore != null ? essay.quizScore : ""
       }
     };
     if (scoreMax) { opts.scoreValue = scoreValue; opts.scoreMax = scoreMax; }
@@ -854,11 +879,10 @@
     if (!e || !e.rewrite) { view.name = "rewrite"; render(); return; }
     var words = e.newWords || [];
     var q = Math.min(view.q || 0, Math.max(words.length - 1, 0));
-    var pron = readingScore(e);
+    var pron = readScore(e);
     app.innerHTML = header() + '<section class="card"><h2>' + esc(t("day3")) + '</h2>' +
       '<div id="listen"></div>' +
-      '<p class="note">' + esc(t("practiceNote")) + '</p>' +
-      '<p><button class="teal" id="speak">' + esc(t("practice")) + '</button></p>' +
+      '<div id="read"></div>' +
       readingHtml(pron) +
       quizHtml(e, words, q) + '</section>';
     bindBase();
@@ -870,72 +894,70 @@
         voiceLoading: t("voiceLoading"), voiceReady: t("voiceReady"), voiceFailed: t("voiceFailed")
       });
     }
-    recordReading(e, pron);
-    document.getElementById("speak").onclick = function () {
-      var text = e.rewrite;
-      localStorage.setItem("mrj-essay-speak", text);
-      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(function () {});
-      window.open("https://mrjkorea.github.io/pronounce/practice/", "_blank", "noopener");
-    };
+    if (window.EssaySpeak) {
+      window.EssaySpeak.mount(document.getElementById("read"), e.rewrite, {
+        labels: {
+          readTitle: t("readTitle"), readHow: t("readHow"), hear: t("hear"), sayBtn: t("sayBtn"),
+          recording: t("recording"), checking: t("checking"), again: t("again"), lineOk: t("lineOk"),
+          dlWait: t("dlWait"), dlReady: t("dlReady"), dlFail: t("dlFail"), micNo: t("micNo")
+        },
+        onUpdate: function (summary) { saveRead(e.topicId, summary); }
+      });
+    }
     var check = document.getElementById("check");
     if (check) check.onclick = function () { grade(words, q); };
   }
 
-  /* The student reads the essay in Pronounce, which is on this same site, so the
-     reading score is already on this device under its own key. Read it back and
-     file it with the essay: one row per new reading, in the same book as every
-     other program (MRJ_SCORES -> ClassroomMetrics). */
-  function flat(s) {
-    return String(s || "").toLowerCase().replace(/[\u2018\u2019]/g, "'").replace(/[\u201c\u201d]/g, '"')
-      .replace(/\s+/g, " ").trim();
-  }
-
-  function readingScore(e) {
-    var hist;
-    try { hist = JSON.parse(localStorage.getItem("pronounce-practice-history-v1") || "[]"); }
-    catch (err) { return null; }
-    if (!Array.isArray(hist) || !hist.length) return null;
-    var essay = flat(e.rewrite);
-    if (!essay) return null;
-    var today = new Date().toDateString();
-    var hit = hist.filter(function (r) {
-      var text = flat(r && r.text);
-      return text.length > 8 && essay.indexOf(text) > -1 && new Date(r.at).toDateString() === today;
-    });
-    if (!hit.length) return null;
-    var sum = 0, latest = 0;
-    hit.forEach(function (r) { sum += Number(r.scorePct) || 0; latest = Math.max(latest, r.at || 0); });
-    return { pct: Math.round(sum / hit.length), lines: hit.length, at: latest };
+  /* Day 3 reading check is built into this page (js/speak.js): the student
+     listens to each sentence of their own essay, says it, and the HuBERT
+     phoneme checker from Pronounce scores every word. The run is filed with
+     the essay once every sentence has passed: one row, average score, into the
+     same book as every other program (MRJ_SCORES -> ClassroomMetrics). */
+  function readScore(e) {
+    if (e.readPct == null) return null;
+    return { pct: e.readPct, passed: e.readPassed || 0, total: e.readTotal || 0 };
   }
 
   function readingHtml(pron) {
     if (!pron) return '<p class="readScore waiting"><b>' + esc(t("readingScore")) + ':</b> ' + esc(t("readingNone")) + '</p>';
-    return '<p class="readScore"><b>' + esc(t("readingScore")) + ': ' + esc(pron.pct) + '%</b> \u00b7 ' +
-      esc(t("readingLines").replace("{n}", pron.lines)) + '</p>';
+    var lines = t("readingLines").replace("{n}", String(pron.passed)).replace("{m}", String(pron.total));
+    return '<p class="readScore"><b>' + esc(t("readingScore")) + ': ' + esc(pron.pct) + '%</b> \u00b7 ' + esc(lines) + '</p>';
   }
 
-  function recordReading(e, pron) {
-    if (!pron || e.pronAt === pron.at) return;
+  function saveRead(topicId, summary) {
     var fresh = data();
-    var row = fresh.essays[e.topicId];
-    if (!row) return;
-    row.pronPct = pron.pct;
-    row.pronLines = pron.lines;
-    row.pronAt = pron.at;
-    row.updated = Date.now();
+    var row = fresh.essays[topicId];
+    if (!row || !summary || !summary.total || !summary.tried) return;
+    row.readPct = summary.pct;
+    row.readPassed = summary.passed;
+    row.readTotal = summary.total;
+    row.readAt = Date.now();
+    row.updated = row.updated || Date.now();
+    var post = summary.done && row.readRun !== summary.runId;
+    if (post) {
+      row.readRun = summary.runId;
+      row.readDoneAt = Date.now();
+      row.step = 3;
+    }
     save(fresh);
-    if (!window.MRJ_SCORES || !student()) return;
+    var live = document.querySelector(".readScore");
+    if (live && row.readPct != null) {
+      var words = t("readingLines").replace("{n}", String(row.readPassed || 0)).replace("{m}", String(row.readTotal || 0));
+      live.className = "readScore";
+      live.innerHTML = '<b>' + esc(t("readingScore")) + ': ' + esc(row.readPct) + '%</b> \u00b7 ' + esc(words);
+    }
+    if (!post || !window.MRJ_SCORES || !student()) return;
     MRJ_SCORES.post({
       courseName: "Essay",
       itemId: "essay:" + row.topicId + ":day3-read",
       itemType: "pronunciation",
-      scoreValue: pron.pct,
+      scoreValue: summary.pct,
       scoreMax: 100,
-      correctness: pron.pct >= 60 ? "correct" : "incorrect",
+      correctness: summary.pct >= 50 ? "correct" : "incorrect",
       metadata: {
-        title: row.title, step: 3, lines: pron.lines,
+        title: row.title, step: 3, lines: summary.total, passed: summary.passed,
         level: row.level || "", school: row.school || "", words: row.words || "",
-        essayWords: row.wordCount || "", source: "pronounce-practice"
+        essayWords: row.wordCount || "", source: "essay-speak", grader: "hubert-phoneme", passMark: 50
       }
     });
   }
@@ -986,6 +1008,7 @@
 
   function render() {
     if (window.__essayListenStop) { window.__essayListenStop(); window.__essayListenStop = null; }
+    if (window.__essaySpeakStop) { window.__essaySpeakStop(); window.__essaySpeakStop = null; }
     if (view.name === "topics") return renderTopics();
     if (view.name === "write") return renderWrite();
     if (view.name === "paper") return renderPaper();

@@ -318,3 +318,41 @@ body { color: var(--ink); }
 .exLead + .exEn { margin-top: 1px; }
 .exN { font-family: "Atkinson Hyperlegible", sans-serif; font-size: 0.85rem; font-weight: 700; color: #6b5344; }
 .exList li { border-left-color: #d9a41c; }
+
+/* ---------- Day 3: say each sentence (built-in checker) ---------- */
+.readCheck { margin: 16px 0 6px; }
+.readCheck h3 { font-family: Fraunces, serif; font-size: 1.3rem; margin: 0 0 4px; color: var(--ink); }
+.readHow { color: var(--ink-soft); margin: 0 0 10px; font-size: 0.98rem; }
+.dl { background: #eef4ff; border: 2px solid #c9dcf7; border-radius: 14px; padding: 10px 12px; margin: 0 0 12px; }
+.dl .dlText { margin: 0 0 8px; color: #17365c; font-size: 0.95rem; font-weight: 700; }
+.dl .dlTrack { height: 12px; background: #d7e5f8; border-radius: 999px; overflow: hidden; }
+.dl .dlTrack i { display: block; height: 100%; width: 2%; background: #2a6fc0; border-radius: 999px; transition: width .25s ease; }
+.dl.ok { background: #e8fbef; border-color: #b7e6c8; }
+.dl.ok .dlText { color: #14602f; }
+.dl.bad { background: #fdeceb; border-color: #f3c1bd; }
+.dl.bad .dlText { color: #8f2318; }
+
+.sentList { list-style: none; margin: 0; padding: 0; counter-reset: s; }
+.sent {
+  background: #fff; border: 1px solid #e3dcd0; border-left: 6px solid #c9c1b4;
+  border-radius: 14px; padding: 12px 14px; margin: 0 0 12px;
+}
+.sent.done { border-left-color: #2f9e62; background: #fbfffc; }
+.sent.busy { border-left-color: var(--teal); }
+.sentText { font-size: 1.12rem; line-height: 1.65; color: var(--ink); margin: 0 0 10px; }
+.sentBtns { display: flex; flex-wrap: wrap; gap: 10px; }
+.sentBtns button { font-size: 0.95rem; padding: 9px 16px; }
+.sentBtns button:disabled { opacity: .7; }
+.sentNote { margin: 10px 0 0; font-size: 0.92rem; color: #4a3f36; }
+.sentNote.live { color: #0d6a67; font-weight: 700; }
+.sentNote.bad { color: #8f2318; font-weight: 700; }
+.sentScore { margin: 10px 0 0; font-size: 1.05rem; }
+.sentScore b { font-size: 1.25rem; }
+.sentScore.pass b, .sentScore .ok { color: #14602f; }
+.sentScore.fail b { color: #8f2318; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 0; }
+.chip { border-radius: 999px; padding: 4px 10px; font-size: 0.95rem; font-weight: 700; border: 1px solid transparent; }
+.chip b { font-weight: 800; opacity: .75; font-size: 0.82rem; }
+.chip.green { background: #dcf6e4; color: #14602f; border-color: #a9dfba; }
+.chip.yellow { background: #fdf1cd; color: #6f4a00; border-color: #e9cf87; }
+.chip.red { background: #fde7e4; color: #8f2318; border-color: #f0bdb6; }
