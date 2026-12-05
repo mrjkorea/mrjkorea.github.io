@@ -126,6 +126,27 @@ button, .key { touch-action: manipulation; font: inherit; color: inherit; }
 }
 .stage:not(.show-keys):not(.is-father) #hand { display: none !important; }
 .stage-btn:disabled { opacity: 0.4; }
+.teacher-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  align-items: center;
+  margin: 6px 0 0;
+}
+.teacher-row input, .teacher-row select {
+  min-height: 32px;
+  border: 0;
+  border-radius: 999px;
+  padding: 4px 10px;
+  font: inherit;
+  font-weight: 800;
+  color: #243038;
+  background: #fffaf3;
+}
+.teacher-note { margin: 4px 0 0; text-align: center; font-weight: 800; }
+.overlay input, .overlay select, .overlay form, .overlay label { pointer-events: auto; }
+span.stage-btn.locked { cursor: default; opacity: 0.55; }
 #hand.over-key {
   position: fixed;
   z-index: 9;
@@ -290,6 +311,22 @@ button, .key { touch-action: manipulation; font: inherit; color: inherit; }
   color: #fffaf3;
   text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
 }
+.picture-mode .where,
+.picture-mode .ask {
+  position: relative;
+  z-index: 2;
+  box-sizing: border-box;
+  width: fit-content;
+  max-width: min(680px, 94vw);
+  margin: 8px auto;
+  padding: 6px 12px;
+  background: #102028e6;
+  border-radius: 12px;
+  text-shadow: none;
+}
+.picture-mode .ask { margin-bottom: 12px; line-height: 1.35; }
+.picture-mode .pic { margin-top: 12px; }
+.picture-mode .hear { position: relative; z-index: 1; clear: both; margin: 0 auto 6px; }
 .where { font-weight: 800; font-size: 16px; }
 .ask, .hint, .father-note { font-size: 16px; }
 .done { font-size: 28px; font-weight: 800; }
@@ -422,7 +459,9 @@ button.ch, button.chip { cursor: pointer; }
 .msg.good { background: var(--good); color: #0f6b3a; }
 .msg.info { background: #e7f0fa; color: #163a66; }
 .banner {
-  margin: 4px auto 0;
+  position: relative;
+  z-index: 3;
+  margin: 6px auto 12px;
   max-width: 920px;
   color: #e7eef2;
   font-size: 10px;
@@ -637,7 +676,7 @@ button.pic {
 body.index { overflow: auto; height: auto; background: #102830; }
 body.index #app { height: auto; }
 .index-page h1 { margin: 0 0 8px; font-size: 32px; }
-.index-page a.stage-btn, .not-ready a.stage-btn { display: inline-block; text-decoration: none; margin: 4px; }
+.index-page a.stage-btn, .index-page span.stage-btn, .not-ready a.stage-btn, .not-ready span.stage-btn { display: inline-block; text-decoration: none; margin: 4px; }
 .group { margin: 18px 0; padding: 12px; border-radius: 16px; background: #18343d; }
 .group h2 { margin: 0 0 8px; font-size: 18px; }
 .ready { color: #b7f0c2; }

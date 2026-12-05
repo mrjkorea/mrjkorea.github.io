@@ -70,14 +70,29 @@
 
   function boot() {
     const app = document.getElementById("app");
-    if (!app || !window.OO || !window.OOCatalog) return;
+    const Gate = window.OOGate;
+    if (!app || !window.OO || !window.OOCatalog || !Gate) return;
     const params = new URLSearchParams(window.location.search);
     const filmOnly = params.get("film") === "1";
     const chainPlay = params.get("chain") === "1";
     const asked = params.get("id") || (filmOnly ? "R05" : "");
+    let progress = Gate.load(window.localStorage, window.sessionStorage);
+    let passOpen = false;
+    let teacherNote = "";
 
     function page(html) {
       app.innerHTML = html;
+    }
+
+    function saveProgress() {
+      Gate.save(window.localStorage, window.sessionStorage, progress);
+    }
+
+    function filmLink() {
+      if (Gate.lessonOpen(progress, "R05", OOCatalog.sequence)) {
+        return '<a class="stage-btn" href="play.html?film=1">Play the review cinematic</a>';
+      }
+      return '<span class="stage-btn locked" data-lesson="R05" data-film="1" data-open="no">Play the review cinematic · Not yet</span>';
     }
 
     function showNotReady(id) {
@@ -88,7 +103,66 @@
         + (meta ? "<p>" + esc(OOCatalog.label(id)) + "</p>" : "")
         + '<p><a class="stage-btn" href="index.html">All lessons</a> '
         + (next ? '<a class="stage-btn" href="play.html?id=' + next + (chainPlay ? "&chain=1" : "") + '">Next in order</a> ' : "")
-        + '<a class="stage-btn" href="play.html?film=1">Play the review cinematic</a></p></main>');
+        + filmLink() + "</p></main>");
+    }
+
+    function showWait(id, note) {
+      const front = Gate.frontId(progress, OOCatalog.sequence);
+      let html = '<main class="not-ready"><p class="kicker">Test only</p><h1>' + esc(OOCatalog.label(id)) + "</h1>";
+      html += '<p class="wait-note">' + esc(Gate.waitCopy(progress, id, OOCatalog.sequence)) + "</p>";
+      html += '<p><a class="stage-btn" href="index.html">All lessons</a> ';
+      html += '<a class="stage-btn" href="play.html?id=' + front + '">Play the open one</a></p>';
+      html += '<div class="teacher-row">';
+      if (!passOpen) html += '<button type="button" class="stage-btn" id="teacher-open">Teacher</button>';
+      else {
+        html += '<form id="teacher-form"><input type="password" id="teacher-pass" aria-label="Teacher password" autocomplete="off">';
+        html += '<button type="submit" class="stage-btn">Go</button></form>';
+      }
+      html += "</div>";
+      if (note) html += '<p class="teacher-note">' + esc(note) + "</p>";
+      html += "</main>";
+      page(html);
+      const openBtn = document.getElementById("teacher-open");
+      if (openBtn) openBtn.addEventListener("click", function () {
+        passOpen = true;
+        showWait(id, "");
+        const input = document.getElementById("teacher-pass");
+        if (input) input.focus();
+      });
+      const form = document.getElementById("teacher-form");
+      if (form) form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        const input = document.getElementById("teacher-pass");
+        const result = Gate.login(progress, input ? input.value : "");
+        if (!result.ok) {
+          showWait(id, "That is not the teacher password.");
+          const again = document.getElementById("teacher-pass");
+          if (again) again.focus();
+          return;
+        }
+        progress = result.progress;
+        saveProgress();
+        passOpen = false;
+        loadLesson();
+      });
+    }
+
+    function loadLesson() {
+      progress = Gate.load(window.localStorage, window.sessionStorage);
+      const gateId = filmOnly ? "R05" : asked;
+      if (OOCatalog.get(gateId) && !Gate.lessonOpen(progress, gateId, OOCatalog.sequence)) {
+        showWait(gateId, "");
+        return;
+      }
+      fetch("data/" + asked + ".json", { cache: "no-store" }).then(function (response) {
+        if (!response.ok) throw new Error("missing");
+        return response.json();
+      }).then(function (raw) {
+        start(raw);
+      }).catch(function () {
+        if (filmOnly) start(filmStub());
+        else showNotReady(asked);
+      });
     }
 
     if (!asked) {
@@ -99,16 +173,7 @@
       page('<main class="not-ready"><h1>That lesson is not in the list.</h1><p><a class="stage-btn" href="index.html">All lessons</a></p></main>');
       return;
     }
-
-    fetch("data/" + asked + ".json", { cache: "no-store" }).then(function (response) {
-      if (!response.ok) throw new Error("missing");
-      return response.json();
-    }).then(function (raw) {
-      start(raw);
-    }).catch(function () {
-      if (filmOnly) start(filmStub());
-      else showNotReady(asked);
-    });
+    loadLesson();
 
     function start(raw) {
       let lesson;
@@ -656,24 +721,107 @@
       }
 
       function goStage(index) {
-        if (!api.canReplay(state)) return;
+        const out = Gate.goToStage(progress, api, state, index);
+        if (out.state === state) return;
+        progress = out.progress;
+        saveProgress();
         wakeStage();
         advanceToken += 1;
         advanceKey = "";
         window.clearTimeout(filmTimer);
         stopLine();
         speech.stopKey();
-        const carry = {
-          fatherHeard: true,
-          teaseIndex: state.teaseIndex || 0,
-          happyIndex: state.happyIndex || 0,
-          upsetIndex: state.upsetIndex || 0
-        };
-        state = api.newState(index, carry);
+        state = out.state;
         pose = { boy: "idle", drone: "hover", dad: "idle" };
         render();
         showBanner(api.STAGES[index].name);
         hearCurrent();
+      }
+
+      function skipThisPart() {
+        if (!Gate.isTeacher(progress) || state.phase !== "play") return;
+        wakeStage();
+        advanceToken += 1;
+        advanceKey = "";
+        window.clearTimeout(filmTimer);
+        stopLine();
+        speech.stopKey();
+        const out = Gate.teacherSkip(progress, api, state);
+        progress = out.progress;
+        saveProgress();
+        state = out.state;
+        pose = state.phase === "all-clear"
+          ? { boy: "win", drone: "hurt", dad: "idle" }
+          : { boy: "idle", drone: "hover", dad: "idle" };
+        render();
+        handleEffects(out.effects || []);
+      }
+
+      function repeatThisLesson() {
+        if (!Gate.isTeacher(progress)) return;
+        progress = Gate.repeatLesson(progress, lesson.id);
+        saveProgress();
+        advanceToken += 1;
+        advanceKey = "";
+        window.clearTimeout(filmTimer);
+        stopLine();
+        speech.stopKey();
+        state = api.startLesson();
+        pose = { boy: "talk", drone: "talk", dad: "explain" };
+        lastProgress = -1;
+        teacherNote = "This lesson has to be done again.";
+        render();
+      }
+
+      function checkThisLesson() {
+        if (!Gate.isTeacher(progress)) return;
+        if (state.phase === "all-clear") progress = Gate.markFinished(progress, lesson.id);
+        const next = Gate.checkLesson(progress, lesson.id);
+        if (!Gate.isChecked(next, lesson.id)) {
+          teacherNote = "Finish the lesson, then check it.";
+          render();
+          return;
+        }
+        progress = next;
+        saveProgress();
+        teacherNote = OOCatalog.nextId(lesson.id) ? "Checked. The next one is open." : "Checked.";
+        render();
+      }
+
+      function syncProgress() {
+        if (filmOnly) return;
+        let next = progress;
+        if (state.phase === "play") next = Gate.noteReached(next, lesson.id, state.stageIndex);
+        if (state.phase === "all-clear") next = Gate.markFinished(next, lesson.id);
+        if (JSON.stringify(next) === JSON.stringify(progress)) return;
+        progress = next;
+        saveProgress();
+      }
+
+      function teacherBar() {
+        const teacher = Gate.isTeacher(progress);
+        let html = '<div class="teacher-row" data-teacher="' + (teacher ? "yes" : "no") + '">';
+        if (!teacher && !passOpen) {
+          html += '<button type="button" class="stage-btn" id="teacher-open">Teacher</button>';
+        } else if (!teacher) {
+          html += '<form id="teacher-form"><input type="password" id="teacher-pass" aria-label="Teacher password" autocomplete="off">';
+          html += '<button type="submit" class="stage-btn">Go</button>';
+          html += '<button type="button" class="stage-btn" id="teacher-cancel">Back</button></form>';
+        } else {
+          const canSkip = state.phase === "play";
+          html += '<button type="button" class="stage-btn" id="skip-stage"' + (canSkip ? "" : " disabled") + ">Skip this part</button>";
+          html += '<button type="button" class="stage-btn" id="repeat-lesson">Do this lesson again</button>';
+          html += '<button type="button" class="stage-btn" id="check-lesson"' + (Gate.isFinished(progress, lesson.id) ? "" : " disabled") + ">I checked this</button>";
+          html += '<label>Go to <select id="jump-lesson">';
+          OOCatalog.sequence.forEach(function (id) {
+            html += '<option value="' + id + '"' + (id === lesson.id ? " selected" : "") + ">" + esc(OOCatalog.label(id)) + "</option>";
+          });
+          html += "</select></label>";
+          html += '<button type="button" class="stage-btn" id="teacher-off">Teacher off</button>';
+        }
+        html += "</div>";
+        if (teacherNote) html += '<p class="teacher-note">' + esc(teacherNote) + "</p>";
+        return html;
       }
 
       function spriteSrc(who, name) {
@@ -856,6 +1004,7 @@
 
       function render() {
         if (!built) buildShell();
+        syncProgress();
         const stage = api.stageOf(state) || api.STAGES[0];
         const father = state.phase === "father";
         const gate = state.phase === "gate";
@@ -888,6 +1037,8 @@
         stageEl.dataset.keyboard = keysOn ? "yes" : "no";
         stageEl.dataset.progress = String(p);
         stageEl.dataset.inside = inside ? "yes" : "no";
+        stageEl.dataset.teacher = Gate.isTeacher(progress) ? "yes" : "no";
+        stageEl.dataset.reached = String(Gate.reachedOf(progress, lesson.id));
         const speechNow = api.currentSpeech(state);
         if (speechNow && !hidden) stageEl.dataset.speech = speechNow.text;
         else delete stageEl.dataset.speech;
@@ -932,17 +1083,20 @@
           placeHand();
         });
 
-        const locked = !api.canReplay(state);
+        const heard = !!state.fatherHeard;
+        const replayIntro = heard;
         let topHtml = '<div class="titlebar"><p class="kicker">' + esc(lesson.title) + "</p></div>";
         topHtml += '<nav class="stages" aria-label="Replay a part">';
-        if (lesson.kind === "review") topHtml += '<button type="button" class="stage-btn' + (film && state.film === "open" ? " on" : "") + '" data-zap="1"' + (locked ? " disabled" : "") + ">Zap</button>";
-        else topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1"' + (locked ? " disabled" : "") + ">Father</button>";
+        if (lesson.kind === "review") topHtml += '<button type="button" class="stage-btn' + (film && state.film === "open" ? " on" : "") + '" data-zap="1"' + (replayIntro ? "" : " disabled") + ">Zap</button>";
+        else topHtml += '<button type="button" class="stage-btn' + (father ? " on" : "") + '" data-father="1"' + (replayIntro ? "" : " disabled") + ">Father</button>";
         api.STAGES.forEach(function (item, index) {
           const on = !father && !gate && !film && index === state.stageIndex && state.phase !== "all-clear";
-          topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (locked ? " disabled" : "") + ">" + esc(item.name) + "</button>";
+          const open = Gate.stageOpen(progress, lesson.id, index, heard);
+          topHtml += '<button type="button" class="stage-btn' + (on ? " on" : "") + '" data-stage="' + index + '"' + (open ? "" : ' disabled title="Not yet"') + ">" + esc(item.name) + "</button>";
         });
         if (musicStarted) topHtml += '<button type="button" class="stage-btn" id="mute">' + (music.muted() ? "Music off" : "Music on") + "</button>";
         topHtml += '<a class="stage-btn" href="index.html">Index</a></nav>';
+        topHtml += teacherBar();
         topHtml += '<p class="banner">This is a test. Short o, sh, f, t, h, s, n, and r are phonetic recordings by margo_heston (Freesound, English Phonemes, 2013), license CC BY-NC 4.0. Fine for this test. Not cleared for the finished game.</p>';
         top.innerHTML = topHtml;
 
@@ -970,8 +1124,11 @@
           body += '<p class="hint">Watch the drone.</p>';
         } else if (state.phase === "all-clear") {
           body += '<p class="done">' + esc(lesson.done) + "</p>";
-          const next = chainPlay ? OOCatalog.nextId(lesson.id) : "";
-          if (next) body += '<p class="hint"><a class="stage-btn" href="play.html?id=' + next + '&chain=1">Next</a></p>';
+          const next = OOCatalog.nextId(lesson.id);
+          const nextOpen = !!(next && Gate.lessonOpen(progress, next, OOCatalog.sequence));
+          if (chainPlay && nextOpen) body += '<p class="hint"><a class="stage-btn" href="play.html?id=' + next + '&chain=1">Next</a></p>';
+          else if (next && !Gate.isChecked(progress, lesson.id) && !Gate.isTeacher(progress)) body += '<p class="hint">You finished. Your teacher will open the next one.</p>';
+          else if (next && Gate.isTeacher(progress) && !Gate.isChecked(progress, lesson.id)) body += '<p class="hint">Tap I checked this to open the next one.</p>';
         } else if (stage.kind === "type") {
           const line = stage.lines[state.itemIndex];
           const steps = api.flatten(line);
@@ -1028,6 +1185,57 @@
         });
         app.querySelectorAll("button[data-stage]").forEach(function (button) {
           button.addEventListener("click", function () { goStage(Number(button.getAttribute("data-stage"))); });
+        });
+        const teacherOpen = document.getElementById("teacher-open");
+        if (teacherOpen) teacherOpen.addEventListener("click", function () {
+          passOpen = true;
+          teacherNote = "";
+          render();
+          const input = document.getElementById("teacher-pass");
+          if (input) input.focus();
+        });
+        const teacherCancel = document.getElementById("teacher-cancel");
+        if (teacherCancel) teacherCancel.addEventListener("click", function () {
+          passOpen = false;
+          teacherNote = "";
+          render();
+        });
+        const teacherForm = document.getElementById("teacher-form");
+        if (teacherForm) teacherForm.addEventListener("submit", function (event) {
+          event.preventDefault();
+          const input = document.getElementById("teacher-pass");
+          const result = Gate.login(progress, input ? input.value : "");
+          if (!result.ok) {
+            teacherNote = "That is not the teacher password.";
+            render();
+            const again = document.getElementById("teacher-pass");
+            if (again) again.focus();
+            return;
+          }
+          progress = result.progress;
+          saveProgress();
+          passOpen = false;
+          teacherNote = "";
+          render();
+        });
+        const teacherOff = document.getElementById("teacher-off");
+        if (teacherOff) teacherOff.addEventListener("click", function () {
+          progress = Gate.logout(progress);
+          saveProgress();
+          teacherNote = "";
+          render();
+        });
+        const skipBtn = document.getElementById("skip-stage");
+        if (skipBtn) skipBtn.addEventListener("click", skipThisPart);
+        const repeatBtn = document.getElementById("repeat-lesson");
+        if (repeatBtn) repeatBtn.addEventListener("click", repeatThisLesson);
+        const checkBtn = document.getElementById("check-lesson");
+        if (checkBtn) checkBtn.addEventListener("click", checkThisLesson);
+        const jump = document.getElementById("jump-lesson");
+        if (jump) jump.addEventListener("change", function () {
+          const id = jump.value;
+          if (!id || id === lesson.id || !Gate.isTeacher(progress)) return;
+          window.location.href = "play.html?id=" + id + (chainPlay ? "&chain=1" : "");
         });
         app.querySelectorAll("button[data-key]").forEach(function (button) {
           button.addEventListener("click", function () { press(button.getAttribute("data-key")); });
