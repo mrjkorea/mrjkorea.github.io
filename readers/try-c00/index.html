@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cicadas — Level C reader</title>
+<style>
+  :root{ --ink:#17202a; --mut:#5b6b7c; --line:#dfe6ec; --accent:#1f7a5c; --warn:#b03a2e; }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+       color:var(--ink);background:#f5f7f9;line-height:1.5}
+  .wrap{max-width:760px;margin:0 auto;padding:18px 16px 64px}
+  header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:10px}
+  h1{font-size:26px;margin:0}
+  .badge{background:var(--accent);color:#fff;border-radius:999px;padding:3px 11px;font-size:13px;font-weight:700;letter-spacing:.4px}
+  .sub{color:var(--mut);font-size:14px;margin:0 0 16px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin:14px 0;
+        box-shadow:0 1px 2px rgba(20,30,40,.05)}
+  .pic{width:100%;border-radius:10px;display:block;background:#e8edf1;aspect-ratio:4/3;object-fit:cover}
+  .page-text{font-size:30px;line-height:1.35;margin:14px 0 6px}
+  .row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:10px}
+  button{font:inherit;border-radius:10px;border:1px solid var(--line);background:#fff;padding:11px 16px;cursor:pointer}
+  button:active{transform:translateY(1px)}
+  button.primary{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:600}
+  button.ghost{background:#f0f4f7}
+  button:disabled{opacity:.45;cursor:default}
+  .counter{color:var(--mut);font-size:14px;margin-left:auto}
+  .opt{display:block;width:100%;text-align:left;margin:8px 0;padding:13px 14px;font-size:17px}
+  .opt.right{background:#e6f5ee;border-color:#9ed2b9;font-weight:600}
+  .opt.wrong{background:#fdecea;border-color:#efb3ac}
+  .q{font-size:20px;font-weight:600;margin:4px 0 10px}
+  .score{font-size:20px;font-weight:700;margin-top:12px}
+  .hint{color:var(--mut);font-size:13px}
+  .hidden{display:none !important}
+  .tabs{display:flex;gap:8px;margin:6px 0 4px}
+  .tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><h1>Cicadas</h1><span class="badge">LEVEL C</span></header>
+  <p class="sub">8 pages · new book · narrator: Documentary (Fish) · 5 quiz questions</p>
+
+  <div class="tabs">
+    <button id="tabRead" class="on" onclick="tab('read')">Read &amp; listen</button>
+    <button id="tabQuiz" onclick="tab('quiz')">Quiz</button>
+  </div>
+
+  <section id="read">
+    <div class="card">
+      <img id="pic" class="pic" alt="">
+      <div id="ptext" class="page-text"></div>
+      <div class="row">
+        <button class="primary" onclick="playPage()">▶ Listen</button>
+        <button class="ghost" onclick="prev()">◀ Back</button>
+        <button class="ghost" onclick="next()">Next ▶</button>
+        <span id="counter" class="counter"></span>
+      </div>
+      <div class="row">
+        <button class="ghost" onclick="playAll()">▶ Read the whole book</button>
+        <span class="hint">Words stay still while the voice reads them.</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="quiz" class="hidden">
+    <div class="card">
+      <div id="qnum" class="hint"></div>
+      <div id="qtext" class="q"></div>
+      <div id="qopts"></div>
+      <div class="row"><button class="ghost" onclick="playQ()">▶ Hear the question</button>
+        <span id="qfeed" class="hint"></span></div>
+      <div class="row"><button id="qnext" class="primary hidden" onclick="nextQ()">Next question ▶</button></div>
+      <div id="qend" class="score hidden"></div>
+    </div>
+  </section>
+</div>
+
+<script>
+let book, i = 0, qi = 0, score = 0, answered = false, audio = null;
+const $ = id => document.getElementById(id);
+
+fetch('book.json').then(r => r.json()).then(d => {
+  book = d; $('pic').src = 'assets/p1.jpg'; render();
+});
+
+function render(){
+  $('pic').src = 'assets/p' + (i+1) + '.jpg';
+  $('ptext').textContent = book.pages[i];
+  $('counter').textContent = (i+1) + ' / ' + book.pages.length;
+}
+function stopAudio(){ if (audio){ audio.pause(); audio = null; } }
+function playPage(){
+  stopAudio();
+  audio = new Audio('assets/p' + (i+1) + '.mp3');
+  audio.play().catch(()=>{});
+}
+function next(){ if (i < book.pages.length - 1){ i++; render(); stopAudio(); } }
+function prev(){ if (i > 0){ i--; render(); stopAudio(); } }
+
+let chain = false;
+function playAll(){
+  stopAudio(); chain = true; i = 0; render();
+  step();
+  function step(){
+    audio = new Audio('assets/p' + (i+1) + '.mp3');
+    audio.onended = () => {
+      if (!chain) return;
+      if (i < book.pages.length - 1){ i++; render(); step(); }
+      else { chain = false; }
+    };
+    audio.play().catch(()=>{ chain = false; });
+  }
+}
+document.addEventListener('click', e => { if (!e.target.closest('#read')) chain = false; });
+
+function tab(which){
+  $('read').classList.toggle('hidden', which !== 'read');
+  $('quiz').classList.toggle('hidden', which !== 'quiz');
+  $('tabRead').classList.toggle('on', which === 'read');
+  $('tabQuiz').classList.toggle('on', which === 'quiz');
+  stopAudio(); chain = false;
+  if (which === 'quiz') renderQ();
+}
+
+function renderQ(){
+  answered = false;
+  const q = book.quiz[qi];
+  $('qnum').textContent = 'Question ' + (qi+1) + ' of ' + book.quiz.length;
+  $('qtext').textContent = q.q;
+  $('qfeed').textContent = '';
+  $('qnext').classList.add('hidden');
+  const box = $('qopts'); box.innerHTML = '';
+  q.options.forEach((o, k) => {
+    const b = document.createElement('button');
+    b.className = 'opt'; b.textContent = o;
+    b.onclick = () => answer(k, b);
+    box.appendChild(b);
+  });
+}
+function answer(k, btn){
+  if (answered) return;
+  answered = true;
+  const q = book.quiz[qi];
+  const btns = [...$('qopts').children];
+  btns[q.answer].classList.add('right');
+  if (k !== q.answer) btn.classList.add('wrong');
+  else score++;
+  $('qfeed').textContent = k === q.answer ? 'Yes!' : 'The answer is: ' + q.options[q.answer];
+  $('qnext').classList.remove('hidden');
+  if (qi === book.quiz.length - 1) $('qnext').textContent = 'See score ▶';
+}
+function nextQ(){
+  if (qi < book.quiz.length - 1){ qi++; renderQ(); }
+  else {
+    $('qopts').innerHTML = '';
+    $('qtext').textContent = 'Quiz finished';
+    $('qnum').textContent = '';
+    $('qnext').classList.add('hidden');
+    $('qfeed').textContent = '';
+    const end = $('qend');
+    end.classList.remove('hidden');
+    end.textContent = 'Score: ' + score + ' of ' + book.quiz.length;
+    if (score === book.quiz.length) end.textContent += ' — perfect.';
+    qi = 0; score = 0;
+  }
+}
+function playQ(){
+  stopAudio();
+  audio = new Audio('assets/q' + (qi+1) + '.mp3');
+  audio.play().catch(()=>{});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+{
+ "slug": "C-00",
+ "level": "C",
+ "title": "Cicadas",
+ "pages": [
+  "All cicadas are insects.",
+  "Some cicadas go up a tree. Some cicadas stay on a tree.",
+  "Some cicadas come out of a shell. The shell is brown.",
+  "The shell comes off.",
+  "A brown shell is on a tree.",
+  "Some cicadas have long wings.",
+  "Some cicadas sing on hot days. Some cicadas sing in summer.",
+  "All cicadas sing in summer."
+ ],
+ "quiz": [
+  {
+   "q": "What does all mean on this page?",
+   "options": [
+    "Every cicada is an insect",
+    "No cicada is an insect",
+    "Only one is an insect"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What do cicadas do with a tree on this page?",
+   "options": [
+    "They all leave the tree",
+    "None go near a tree",
+    "Some go up a tree and some stay"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What does comes off mean for the shell?",
+   "options": [
+    "The shell stays stuck",
+    "The shell comes off and falls away",
+    "The shell grows new wings"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Why does this page name hot days and summer?",
+   "options": [
+    "Some cicadas sing on hot days and in summer",
+    "Cicadas stay quiet in summer",
+    "Cicadas lose their wings on hot days"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What kind of wings do some cicadas have?",
+   "options": [
+    "No wings",
+    "Short wings",
+    "Long wings"
+   ],
+   "answer": 2
+  }
+ ]
+}
